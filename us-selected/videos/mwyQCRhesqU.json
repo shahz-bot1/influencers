@@ -1,0 +1,29 @@
+{
+ "video_id": "mwyQCRhesqU",
+ "title": "Is Sandisk an Undervalued Stock to Buy Now?",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-11-28T16:00:07.836617+00:00",
+ "source_note": "Detailed summary generated from video captions; note: captions at one point say 'Micron' where SanDisk is meant, and the $11bn quarterly revenue / $30bn FCF figures are far above SanDisk's reported scale — the video presents them as SanDisk's; possible mix-up in the video or captions (earlier SNDK entries also carried Micron-scale figures)",
+ "summary": "Parkevtate asks why SanDisk is crashing — down over 58% in three months — when the business is booming, and whether it is a buying opportunity. The headline evidence is the buyback: in the most recent quarter the company generated $5.7bn of adjusted free cash flow and spent $5bn of it buying back its own stock, the strongest possible signal management thinks the shares are undervalued. He argues the peak-earnings fear is mitigated by long-term contracts: customer demand signals extend beyond fiscal 2030, the industry is supply-constrained and supply is inelastic, and data centres have grown from about 20% of industry bits early in the decade to roughly half today. Flash storage lets data centres retain broader context without costly recomputation; automotive is a growing vector. First-quarter fiscal 2027 revenue came in at $11bn, up 378% year on year — 60% volume, 40% pricing — with Wall Street expecting about 40% annual EPS growth; the balance sheet holds over $5.2bn in cash and almost no debt, and the forward P/E is just 2.17. His free-cash-flow estimates run to $30bn in fiscal 2027 and $38bn next year, then slowing to $42-44.9bn, giving a $114 fair value against a $78 price. The bear case is peak earnings will not last forever and profits could collapse once data-centre spending slows — but he says they need only last one or two more years to justify the price. Micron reports 17 December; he will cover it live for members. Call: SNDK BUY reiterated.",
+ "calls": [
+  {
+   "video_id": "mwyQCRhesqU",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Is Sandisk an Undervalued Stock to Buy Now?",
+   "published_at": "2026-11-28T16:00:07.836617+00:00",
+   "analyzed_at": "2026-11-28T19:01:56Z",
+   "collab": false,
+   "ticker": "SNDK",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "~$78 (stated, after an 11% drop; down over 58% in 3 months)",
+   "fair_value": "$114",
+   "thesis": "BUY reiterated — 'an attractive stock to buy at current market prices' after the crash; business booming (FQ1 FY27 revenue $11bn, +378% YoY, 60% volume / 40% pricing) with customer demand signals extending beyond FY2030 and $5bn of $5.7bn quarterly FCF spent on buybacks.",
+   "base_case": "FCF $30bn FY27 (from $11bn), $38bn next year, then slowing to ~$42-44.9bn; forward P/E just 2.17; peak earnings need only last 1-2 more years to justify the price.",
+   "bull_case": "Long-term contracts lock in supply-constrained NAND demand; data center now ~half of industry bits; automotive a growing vector.",
+   "bear_case": "Peak earnings will not last forever; risk profits/cash flow collapse once data-centre spending slows."
+  }
+ ]
+}
