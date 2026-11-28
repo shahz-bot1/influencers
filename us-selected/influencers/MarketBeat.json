@@ -4,6 +4,78 @@
  "slug": "MarketBeat",
  "calls": [
   {
+   "ticker": "MU",
+   "tickerSlug": "MU",
+   "direction": "BUY",
+   "date": "2026-11-27T23:55:12.499388+00:00",
+   "price": "P/E ~8x, forward ~3x (stated); up ~121% since Dec watch-list add",
+   "video_id": "Az72ewVoBiU"
+  },
+  {
+   "ticker": "CEG",
+   "tickerSlug": "CEG",
+   "direction": "BUY",
+   "date": "2026-11-27T23:55:12.499388+00:00",
+   "price": "~19x earnings (stated), in line with the S&P 500",
+   "video_id": "Az72ewVoBiU"
+  },
+  {
+   "ticker": "CRDO",
+   "tickerSlug": "CRDO",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-11-27T23:55:12.499388+00:00",
+   "price": "down >30% from watch-list add (stated)",
+   "video_id": "Az72ewVoBiU"
+  },
+  {
+   "ticker": "NBIS",
+   "tickerSlug": "NBIS",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-11-27T23:55:12.499388+00:00",
+   "price": "trading around watch-list add level (stated); gave back all summer gains",
+   "video_id": "Az72ewVoBiU"
+  },
+  {
+   "ticker": "EVTL",
+   "tickerSlug": "EVTL",
+   "direction": "BUY",
+   "date": "2026-11-27T23:55:12.499388+00:00",
+   "price": "~$0.26 (stated), down from ~$4",
+   "video_id": "Az72ewVoBiU"
+  },
+  {
+   "ticker": "USAR",
+   "tickerSlug": "USAR",
+   "direction": "BUY",
+   "date": "2026-11-27T23:55:12.499388+00:00",
+   "price": null,
+   "video_id": "Az72ewVoBiU"
+  },
+  {
+   "ticker": "IONQ",
+   "tickerSlug": "IONQ",
+   "direction": "BUY",
+   "date": "2026-11-27T23:55:12.499388+00:00",
+   "price": "down ~60% from watch-list add (stated)",
+   "video_id": "Az72ewVoBiU"
+  },
+  {
+   "ticker": "PLTR",
+   "tickerSlug": "PLTR",
+   "direction": "HOLD",
+   "date": "2026-11-27T23:55:12.499388+00:00",
+   "price": null,
+   "video_id": "Az72ewVoBiU"
+  },
+  {
+   "ticker": "MELI",
+   "tickerSlug": "MELI",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-11-27T23:55:12.499388+00:00",
+   "price": "down ~11% on the watch list (stated)",
+   "video_id": "Az72ewVoBiU"
+  },
+  {
    "ticker": "SFD",
    "tickerSlug": "SFD",
    "direction": "BUY",
