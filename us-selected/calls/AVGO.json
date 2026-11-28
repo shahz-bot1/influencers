@@ -3,6 +3,25 @@
  "slug": "AVGO",
  "calls": [
   {
+   "video_id": "mBcy1h2bn6A",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Stock Market Crash: 5 Undervalued Semiconductor Stocks to Buy Now Before They Bounce Back",
+   "published_at": "2026-11-28T12:55:56.131812+00:00",
+   "analyzed_at": "2026-11-28T14:58:29Z",
+   "collab": false,
+   "ticker": "AVGO",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "$297 (stated)",
+   "fair_value": "$450",
+   "thesis": "BUY reiterated — Broadcom helps Alphabet/OpenAI build proprietary data-center chips as an NVDA alternative, plus connectivity/services. Owns it; one of his largest positions alongside NVDA.",
+   "base_case": "Custom-chip + connectivity demand from hyperscalers grows with data-center build-out.",
+   "bull_case": null,
+   "bear_case": null
+  },
+  {
    "video_id": "GOTdQ4MYzGU",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -495,19 +514,19 @@
   },
   {
    "channel": "MarketBeat",
-   "idx": 1
-  },
-  {
-   "channel": "BWB - Business With Brian",
    "idx": 2
   },
   {
-   "channel": "Couch Investor",
+   "channel": "BWB - Business With Brian",
    "idx": 3
   },
   {
+   "channel": "Couch Investor",
+   "idx": 4
+  },
+  {
    "channel": "Mark Roussin CPA",
-   "idx": 11
+   "idx": 12
   }
  ]
 }
