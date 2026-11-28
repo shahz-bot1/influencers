@@ -3,6 +3,25 @@
  "slug": "NVDA",
  "calls": [
   {
+   "video_id": "mBcy1h2bn6A",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Stock Market Crash: 5 Undervalued Semiconductor Stocks to Buy Now Before They Bounce Back",
+   "published_at": "2026-11-28T12:55:56.131812+00:00",
+   "analyzed_at": "2026-11-28T14:58:29Z",
+   "collab": false,
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "~$148 (stated); near 52-week low $141",
+   "fair_value": "not legible in captions; most recent stated FV $298 (24 Nov)",
+   "thesis": "BUY reiterated — sell-off on AI-boom durability fears, leadership turmoil, export/local data-center restrictions has pushed NVDA to 'ridiculously cheap' levels near its 52-wk low; 'a great buying opportunity for long-term investors'. He has added more; now one of his largest positions.",
+   "base_case": "Risks elevated but always have been; innovative company that has soared over 3/5/10/20yr despite violent downturns.",
+   "bull_case": null,
+   "bear_case": "AI-boom durability concerns, export restrictions, regulatory/political scrutiny persist."
+  },
+  {
    "video_id": "GOTdQ4MYzGU",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -1041,23 +1060,23 @@
   },
   {
    "channel": "MarketBeat",
-   "idx": 1
-  },
-  {
-   "channel": "BWB - Business With Brian",
    "idx": 2
   },
   {
-   "channel": "Couch Investor",
+   "channel": "BWB - Business With Brian",
    "idx": 3
   },
   {
+   "channel": "Couch Investor",
+   "idx": 4
+  },
+  {
    "channel": "Joseph Carlson After Hours",
-   "idx": 7
+   "idx": 8
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 10
+   "idx": 11
   }
  ]
 }
