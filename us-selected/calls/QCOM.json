@@ -3,6 +3,25 @@
  "slug": "QCOM",
  "calls": [
   {
+   "video_id": "mBcy1h2bn6A",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Stock Market Crash: 5 Undervalued Semiconductor Stocks to Buy Now Before They Bounce Back",
+   "published_at": "2026-11-28T12:55:56.131812+00:00",
+   "analyzed_at": "2026-11-28T14:58:29Z",
+   "collab": false,
+   "ticker": "QCOM",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "$167 (stated)",
+   "fair_value": "$273",
+   "thesis": "BUY — Qualcomm depressed by smartphone/consumer-electronics headwinds from soaring component prices, but on the cusp of data-center revenue; already signed Meta and Amazon as data-center customers, expects billion-dollar deals announced in a few months. He already bought and wants to add more.",
+   "base_case": "Headwind now, tailwind next: data-center deals land in coming months and re-rate the stock.",
+   "bull_case": "Major data-center deals in the billions announced within months; stock soars.",
+   "bear_case": "Smartphone unit declines persist longer; data-center revenue arrives later than expected."
+  },
+  {
    "video_id": "dfjB8Cs9d2s",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -132,7 +151,7 @@
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 7
+   "idx": 8
   }
  ]
 }
