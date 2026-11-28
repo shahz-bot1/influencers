@@ -3,6 +3,25 @@
  "slug": "PLTR",
  "calls": [
   {
+   "video_id": "Az72ewVoBiU",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "If You Own Stocks Right Now... Watch This!",
+   "published_at": "2026-11-27T23:55:12.499388+00:00",
+   "analyzed_at": "2026-11-28T07:00:47Z",
+   "collab": false,
+   "ticker": "PLTR",
+   "direction": "HOLD",
+   "flip": true,
+   "stance_flip": "BUY (26 Nov) -> HOLD",
+   "price_at_call": null,
+   "thesis": "Chris, a long-time shareholder, says the best move in the drawdown is to just hold it if you believe in it — don't sell a winner into volatility, don't add, just hold.",
+   "base_case": "Hold through the volatility; the thesis is intact.",
+   "bull_case": "AI platform demand keeps compounding and patience pays.",
+   "bear_case": "Valuation compresses further in the sell-off and holding costs opportunity elsewhere.",
+   "guest": "Chris Marutch"
+  },
+  {
    "video_id": "Q9Oy6pQMXHI",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
@@ -209,15 +228,15 @@
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 1
+   "idx": 2
   },
   {
    "channel": "Couch Investor",
-   "idx": 3
+   "idx": 4
   },
   {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 4
+   "idx": 5
   }
  ]
 }
