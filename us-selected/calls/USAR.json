@@ -1,0 +1,31 @@
+{
+ "ticker": "USAR",
+ "slug": "USAR",
+ "calls": [
+  {
+   "video_id": "Az72ewVoBiU",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "If You Own Stocks Right Now... Watch This!",
+   "published_at": "2026-11-27T23:55:12.499388+00:00",
+   "analyzed_at": "2026-11-28T07:00:47Z",
+   "collab": false,
+   "ticker": "USAR",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": null,
+   "thesis": "Contrarian value play — a domestic mine-to-magnet rare-earth supplier; when the thesis hasn't changed and the stock is on sale, keep buying.",
+   "base_case": "Mines get built out and start shipping ore, changing the whole scenario.",
+   "bull_case": "A domestic supply premium emerges as production ramps.",
+   "bear_case": "Long build-out, commodity cooling, no near-term revenue.",
+   "guest": "Jeffrey Neil Johnson"
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "MarketBeat",
+   "idx": 0
+  }
+ ]
+}
