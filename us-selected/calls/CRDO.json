@@ -3,6 +3,25 @@
  "slug": "CRDO",
  "calls": [
   {
+   "video_id": "Az72ewVoBiU",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "If You Own Stocks Right Now... Watch This!",
+   "published_at": "2026-11-27T23:55:12.499388+00:00",
+   "analyzed_at": "2026-11-28T07:00:47Z",
+   "collab": false,
+   "ticker": "CRDO",
+   "direction": "CONDITIONAL_BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "down >30% from watch-list add (stated)",
+   "thesis": "Copper-to-optical 1.6T connectivity becomes the data-centre standard; the sell-off creates a really nice entry point with a solid 12 months ahead once AI sentiment cools.",
+   "base_case": "Demand for Credo's connectivity holds and the stock recovers as sentiment normalises.",
+   "bull_case": "The optical transition accelerates and Credo rides Nvidia product cycles.",
+   "bear_case": "The sentiment reset continues and valuation stays under pressure.",
+   "guest": "Chris Marutch"
+  },
+  {
    "video_id": "cbkQCsrubBM",
    "channel": "BWB - Business With Brian",
    "handle": "@BusinessWithBrian",
@@ -98,16 +117,16 @@
  ],
  "byInf": [
   {
-   "channel": "BWB - Business With Brian",
+   "channel": "MarketBeat",
    "idx": 0
   },
   {
-   "channel": "MarketBeat",
+   "channel": "BWB - Business With Brian",
    "idx": 1
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 2
+   "idx": 3
   }
  ]
 }
