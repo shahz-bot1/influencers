@@ -3,6 +3,25 @@
  "slug": "MRVL",
  "calls": [
   {
+   "video_id": "mBcy1h2bn6A",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Stock Market Crash: 5 Undervalued Semiconductor Stocks to Buy Now Before They Bounce Back",
+   "published_at": "2026-11-28T12:55:56.131812+00:00",
+   "analyzed_at": "2026-11-28T14:58:29Z",
+   "collab": false,
+   "ticker": "MRVL",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "$129 (stated)",
+   "fair_value": "$247",
+   "thesis": "BUY reiterated — Marvell builds proprietary chips and excels in data-center connectivity as centers grow larger and spread out; demand soaring, revenue and margins rising, management forecasting significant growth for years.",
+   "base_case": "Connectivity + custom silicon demand compounds as data centers scale.",
+   "bull_case": null,
+   "bear_case": null
+  },
+  {
    "video_id": "C5DXsIEjHtg",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -157,11 +176,11 @@
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 1
+   "idx": 2
   },
   {
    "channel": "MarketBeat",
-   "idx": 6
+   "idx": 7
   }
  ]
 }
