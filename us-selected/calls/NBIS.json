@@ -3,6 +3,25 @@
  "slug": "NBIS",
  "calls": [
   {
+   "video_id": "Az72ewVoBiU",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "If You Own Stocks Right Now... Watch This!",
+   "published_at": "2026-11-27T23:55:12.499388+00:00",
+   "analyzed_at": "2026-11-28T07:00:47Z",
+   "collab": false,
+   "ticker": "NBIS",
+   "direction": "CONDITIONAL_BUY",
+   "flip": true,
+   "stance_flip": "HOLD (7 Nov) -> CONDITIONAL_BUY",
+   "price_at_call": "trading around watch-list add level (stated); gave back all summer gains",
+   "thesis": "Transition from GPU landlord to neocloud provider pressures the stock now, but that pressure creates a really nice entry point — solid 12 months ahead once AI sentiment cools.",
+   "base_case": "The neocloud transition completes and demand returns.",
+   "bull_case": "The transition lands and Nebius re-rates as a scaled neocloud.",
+   "bear_case": "The transition drags on and balance-sheet/valuation caution returns.",
+   "guest": "Chris Marutch"
+  },
+  {
    "video_id": "PdXPhETtRlo",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -483,20 +502,20 @@
  ],
  "byInf": [
   {
-   "channel": "Couch Investor",
+   "channel": "MarketBeat",
    "idx": 0
   },
   {
+   "channel": "Couch Investor",
+   "idx": 1
+  },
+  {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 2
+   "idx": 3
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 6
-  },
-  {
-   "channel": "MarketBeat",
-   "idx": 12
+   "idx": 7
   }
  ]
 }
