@@ -3,6 +3,25 @@
  "slug": "MU",
  "calls": [
   {
+   "video_id": "Az72ewVoBiU",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "If You Own Stocks Right Now... Watch This!",
+   "published_at": "2026-11-27T23:55:12.499388+00:00",
+   "analyzed_at": "2026-11-28T07:00:47Z",
+   "collab": false,
+   "ticker": "MU",
+   "direction": "BUY",
+   "flip": true,
+   "stance_flip": "UNCERTAIN (12 Nov) -> BUY (first explicit call since softening)",
+   "price_at_call": "P/E ~8x, forward ~3x (stated); up ~121% since Dec watch-list add",
+   "thesis": "Memory is essential to the AI trade, which isn't going away — at ~8x earnings and ~3x forward earnings he asks 'why am I not buying it now?'",
+   "base_case": "AI demand keeps memory tight and Micron compounds from here.",
+   "bull_case": "HBM/memory pricing stays strong and the multiple re-rates as the AI buildout continues.",
+   "bear_case": "AI sentiment reset deepens; the memory cycle turns and the stock gives back its gains.",
+   "guest": "Chris Marutch"
+  },
+  {
    "video_id": "DJ51f2dFpps",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -542,24 +561,24 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "MarketBeat",
    "idx": 0
   },
   {
-   "channel": "Couch Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 1
   },
   {
-   "channel": "BWB - Business With Brian",
+   "channel": "Couch Investor",
    "idx": 2
   },
   {
-   "channel": "Mark Roussin CPA",
-   "idx": 6
+   "channel": "BWB - Business With Brian",
+   "idx": 3
   },
   {
-   "channel": "MarketBeat",
-   "idx": 19
+   "channel": "Mark Roussin CPA",
+   "idx": 7
   }
  ]
 }
