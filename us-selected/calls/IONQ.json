@@ -3,6 +3,25 @@
  "slug": "IONQ",
  "calls": [
   {
+   "video_id": "Az72ewVoBiU",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "If You Own Stocks Right Now... Watch This!",
+   "published_at": "2026-11-27T23:55:12.499388+00:00",
+   "analyzed_at": "2026-11-28T07:00:47Z",
+   "collab": false,
+   "ticker": "IONQ",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "down ~60% from watch-list add (stated)",
+   "thesis": "Jeffrey is definitely buying quantum — the sector is accelerating faster than analysts expected, timelines pulled forward ~a year, and the quantum cycle is coming now. Note: co-guest Chris is waiting for proof before buying.",
+   "base_case": "Quantum timelines keep accelerating toward commercial use cases.",
+   "bull_case": "A breakthrough moment arrives like AI did and the leaders re-rate sharply.",
+   "bear_case": "No usable use cases yet; units are costly and need ultra-cold cooling, commercialisation stays years out.",
+   "guest": "Jeffrey Neil Johnson"
+  },
+  {
    "video_id": "4SXGb-YZjTk",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -99,12 +118,16 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "MarketBeat",
    "idx": 0
   },
   {
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 1
+  },
+  {
    "channel": "BWB - Business With Brian",
-   "idx": 2
+   "idx": 3
   }
  ]
 }
