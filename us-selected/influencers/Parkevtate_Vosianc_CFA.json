@@ -4,6 +4,54 @@
  "slug": "Parkevtate_Vosianc_CFA",
  "calls": [
   {
+   "ticker": "SNDK",
+   "tickerSlug": "SNDK",
+   "direction": "BUY",
+   "date": "2026-11-28T16:00:07.836617+00:00",
+   "price": "~$78 (stated, after an 11% drop; down over 58% in 3 months)",
+   "video_id": "mwyQCRhesqU"
+  },
+  {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "BUY",
+   "date": "2026-11-28T12:55:56.131812+00:00",
+   "price": "~$148 (stated); near 52-week low $141",
+   "video_id": "mBcy1h2bn6A"
+  },
+  {
+   "ticker": "AVGO",
+   "tickerSlug": "AVGO",
+   "direction": "BUY",
+   "date": "2026-11-28T12:55:56.131812+00:00",
+   "price": "$297 (stated)",
+   "video_id": "mBcy1h2bn6A"
+  },
+  {
+   "ticker": "SNDK",
+   "tickerSlug": "SNDK",
+   "direction": "BUY",
+   "date": "2026-11-28T12:55:56.131812+00:00",
+   "price": "a little over $72 (stated)",
+   "video_id": "mBcy1h2bn6A"
+  },
+  {
+   "ticker": "MRVL",
+   "tickerSlug": "MRVL",
+   "direction": "BUY",
+   "date": "2026-11-28T12:55:56.131812+00:00",
+   "price": "$129 (stated)",
+   "video_id": "mBcy1h2bn6A"
+  },
+  {
+   "ticker": "QCOM",
+   "tickerSlug": "QCOM",
+   "direction": "BUY",
+   "date": "2026-11-28T12:55:56.131812+00:00",
+   "price": "$167 (stated)",
+   "video_id": "mBcy1h2bn6A"
+  },
+  {
    "ticker": "ORCL",
    "tickerSlug": "ORCL",
    "direction": "BUY",
