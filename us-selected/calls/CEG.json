@@ -3,6 +3,25 @@
  "slug": "CEG",
  "calls": [
   {
+   "video_id": "Az72ewVoBiU",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "If You Own Stocks Right Now... Watch This!",
+   "published_at": "2026-11-27T23:55:12.499388+00:00",
+   "analyzed_at": "2026-11-28T07:00:47Z",
+   "collab": false,
+   "ticker": "CEG",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "~19x earnings (stated), in line with the S&P 500",
+   "thesis": "Definitely a buy-the-dip scenario — the gold standard of data-centre nuclear deals; the pullback is sentiment around the data-centre trade, not fundamentals.",
+   "base_case": "Sentiment calms and the stock resumes its rise as the main nuclear data-centre player.",
+   "bull_case": "Data-centre deals keep landing and the market pays up for contracted nuclear power.",
+   "bear_case": "A data-centre slowdown removes the growth leg and the small dividend leaves little cushion vs other utilities.",
+   "guest": "Chris Marutch"
+  },
+  {
    "video_id": "B4RHeQik2uk",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -57,11 +76,11 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "MarketBeat",
    "idx": 0
   },
   {
-   "channel": "MarketBeat",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 1
   }
  ]
