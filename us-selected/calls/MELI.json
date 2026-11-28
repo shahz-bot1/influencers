@@ -3,6 +3,25 @@
  "slug": "MELI",
  "calls": [
   {
+   "video_id": "Az72ewVoBiU",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "If You Own Stocks Right Now... Watch This!",
+   "published_at": "2026-11-27T23:55:12.499388+00:00",
+   "analyzed_at": "2026-11-28T07:00:47Z",
+   "collab": false,
+   "ticker": "MELI",
+   "direction": "CONDITIONAL_BUY",
+   "flip": true,
+   "stance_flip": "BUY (23 Oct) -> CONDITIONAL_BUY (softening: wait for further decline)",
+   "price_at_call": "down ~11% on the watch list (stated)",
+   "thesis": "Dominant LatAm e-commerce/fintech — pressure is typically a multi-year buying opportunity, but entry points come only if the stock gets pushed down further.",
+   "base_case": "Further weakness creates the entry for the next ride up.",
+   "bull_case": "Dominance plus fintech growth reassert and the dip proves a multi-year buying opportunity.",
+   "bear_case": "Consumer sentiment keeps punishing discretionary and the slide continues.",
+   "guest": "Jeffrey Neil Johnson"
+  },
+  {
    "video_id": "G7QAXqMVtbw",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -169,24 +188,24 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "MarketBeat",
    "idx": 0
   },
   {
-   "channel": "Couch Investor",
-   "idx": 2
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 1
   },
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Couch Investor",
    "idx": 3
   },
   {
-   "channel": "MarketBeat",
+   "channel": "Mark Roussin CPA",
    "idx": 4
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 9
+   "idx": 10
   }
  ]
 }
