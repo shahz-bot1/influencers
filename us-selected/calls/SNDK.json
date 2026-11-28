@@ -3,6 +3,44 @@
  "slug": "SNDK",
  "calls": [
   {
+   "video_id": "mwyQCRhesqU",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Is Sandisk an Undervalued Stock to Buy Now?",
+   "published_at": "2026-11-28T16:00:07.836617+00:00",
+   "analyzed_at": "2026-11-28T19:01:56Z",
+   "collab": false,
+   "ticker": "SNDK",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "~$78 (stated, after an 11% drop; down over 58% in 3 months)",
+   "fair_value": "$114",
+   "thesis": "BUY reiterated — 'an attractive stock to buy at current market prices' after the crash; business booming (FQ1 FY27 revenue $11bn, +378% YoY, 60% volume / 40% pricing) with customer demand signals extending beyond FY2030 and $5bn of $5.7bn quarterly FCF spent on buybacks.",
+   "base_case": "FCF $30bn FY27 (from $11bn), $38bn next year, then slowing to ~$42-44.9bn; forward P/E just 2.17; peak earnings need only last 1-2 more years to justify the price.",
+   "bull_case": "Long-term contracts lock in supply-constrained NAND demand; data center now ~half of industry bits; automotive a growing vector.",
+   "bear_case": "Peak earnings will not last forever; risk profits/cash flow collapse once data-centre spending slows."
+  },
+  {
+   "video_id": "mBcy1h2bn6A",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Stock Market Crash: 5 Undervalued Semiconductor Stocks to Buy Now Before They Bounce Back",
+   "published_at": "2026-11-28T12:55:56.131812+00:00",
+   "analyzed_at": "2026-11-28T14:58:29Z",
+   "collab": false,
+   "ticker": "SNDK",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "a little over $72 (stated)",
+   "fair_value": "$113",
+   "thesis": "BUY — SanDisk management 'so optimistic' on long-term demand they are choosy about contracts; can sign nearly all forecast supply for next couple of years. Revenue +300% YoY last quarter, margins soaring; agentic AI boosts NAND storage demand for data centers.",
+   "base_case": "Contracted demand exceeds supply for years; NAND helps cut data-center compute costs.",
+   "bull_case": null,
+   "bear_case": null
+  },
+  {
    "video_id": "uc81ZM85WMc",
    "channel": "BWB - Business With Brian",
    "handle": "@BusinessWithBrian",
@@ -97,12 +135,12 @@
  ],
  "byInf": [
   {
-   "channel": "BWB - Business With Brian",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
-   "idx": 1
+   "channel": "BWB - Business With Brian",
+   "idx": 2
   }
  ]
 }
