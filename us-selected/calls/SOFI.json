@@ -3,6 +3,25 @@
  "slug": "SOFI",
  "calls": [
   {
+   "video_id": "PolMapbxgRs",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "5 TOP Stocks to BUY in December",
+   "published_at": "2026-11-29T15:59:53.692455+00:00",
+   "analyzed_at": "2026-11-29T19:02:54Z",
+   "collab": false,
+   "ticker": "SOFI",
+   "direction": "BUY",
+   "flip": true,
+   "stance_flip": "UNCERTAIN -> BUY",
+   "price_at_call": "Target $20 (22x on $0.90 2027 EPS); base $14.40, bull $27.50",
+   "fair_value": "$20",
+   "thesis": "BUY — FLIP from UNCERTAIN. $20+ in 12-24 months: record $1.4bn quarterly net revenue, $241m net income, 2027 guide $6.4bn revenue / $2.24bn EBITDA / $0.90 EPS; bank charter funds lending from deposits; SoFi Plus targeting 1m customers by end-2027.",
+   "base_case": "$0.90 EPS at 22x gives ~$19.80.",
+   "bull_case": "Earnings reach $1.10 at 25x, ~$27.50.",
+   "bear_case": "Credit quality deteriorates if unemployment rises and consumers fall behind on unsecured loans."
+  },
+  {
    "video_id": "DGBfitcr_nM",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -220,16 +239,20 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Mark Roussin CPA",
    "idx": 0
   },
   {
-   "channel": "Couch Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 1
   },
   {
+   "channel": "Couch Investor",
+   "idx": 2
+  },
+  {
    "channel": "MarketBeat",
-   "idx": 10
+   "idx": 11
   }
  ]
 }
