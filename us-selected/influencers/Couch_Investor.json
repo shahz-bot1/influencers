@@ -4,6 +4,62 @@
  "slug": "Couch_Investor",
  "calls": [
   {
+   "ticker": "DLO",
+   "tickerSlug": "DLO",
+   "direction": "SELL",
+   "date": "2026-11-29T16:59:53.692455+00:00",
+   "price": "Not stated (position up 15.5%)",
+   "video_id": "VMYAAk3YXxQ"
+  },
+  {
+   "ticker": "GOOGL",
+   "tickerSlug": "GOOGL",
+   "direction": "BUY",
+   "date": "2026-11-29T16:59:53.692455+00:00",
+   "price": "Added as a new position; above $268 floor, resistance $322",
+   "video_id": "VMYAAk3YXxQ"
+  },
+  {
+   "ticker": "AMD",
+   "tickerSlug": "AMD",
+   "direction": "BUY",
+   "date": "2026-11-29T16:59:53.692455+00:00",
+   "price": "Buy zone $395-$430; at $424, resistance $553",
+   "video_id": "VMYAAk3YXxQ"
+  },
+  {
+   "ticker": "NU",
+   "tickerSlug": "NU",
+   "direction": "BUY",
+   "date": "2026-11-29T16:59:53.692455+00:00",
+   "price": "Buy zone; at $12.90",
+   "video_id": "VMYAAk3YXxQ"
+  },
+  {
+   "ticker": "NBIS",
+   "tickerSlug": "NBIS",
+   "direction": "BUY",
+   "date": "2026-11-29T16:59:53.692455+00:00",
+   "price": "Buy zone; floor $85.39, resistance $110 / $181",
+   "video_id": "VMYAAk3YXxQ"
+  },
+  {
+   "ticker": "META",
+   "tickerSlug": "META",
+   "direction": "BUY",
+   "date": "2026-11-29T16:59:53.692455+00:00",
+   "price": "$628 close; resistance $676",
+   "video_id": "VMYAAk3YXxQ"
+  },
+  {
+   "ticker": "AVGO",
+   "tickerSlug": "AVGO",
+   "direction": "BUY",
+   "date": "2026-11-29T16:59:53.692455+00:00",
+   "price": "Buy zone; floor $300, closed $312, resistance $342",
+   "video_id": "VMYAAk3YXxQ"
+  },
+  {
    "ticker": "INTC",
    "tickerSlug": "INTC",
    "direction": "BUY",
