@@ -3,6 +3,25 @@
  "slug": "NBIS",
  "calls": [
   {
+   "video_id": "VMYAAk3YXxQ",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "I Just Sold Half of a Long Term Position. Here's Why",
+   "published_at": "2026-11-29T16:59:53.692455+00:00",
+   "analyzed_at": "2026-11-29T19:02:54Z",
+   "collab": false,
+   "ticker": "NBIS",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Buy zone; floor $85.39, resistance $110 / $181",
+   "fair_value": null,
+   "thesis": "BUY reiterated (was BUY 26 Nov) — reclaimed a floor at $85.39 and still in the buy zone.",
+   "base_case": "Holds $85.39 and grinds toward $110.",
+   "bull_case": "Reclaims $181 big resistance.",
+   "bear_case": "Loses the $85.39 floor."
+  },
+  {
    "video_id": "Az72ewVoBiU",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
@@ -502,20 +521,20 @@
  ],
  "byInf": [
   {
-   "channel": "MarketBeat",
+   "channel": "Couch Investor",
    "idx": 0
   },
   {
-   "channel": "Couch Investor",
+   "channel": "MarketBeat",
    "idx": 1
   },
   {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 3
+   "idx": 4
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 7
+   "idx": 8
   }
  ]
 }
