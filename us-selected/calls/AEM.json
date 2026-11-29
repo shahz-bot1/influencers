@@ -3,6 +3,25 @@
  "slug": "AEM",
  "calls": [
   {
+   "video_id": "PolMapbxgRs",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "5 TOP Stocks to BUY in December",
+   "published_at": "2026-11-29T15:59:53.692455+00:00",
+   "analyzed_at": "2026-11-29T19:02:54Z",
+   "collab": false,
+   "ticker": "AEM",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Not stated (recently added to his position)",
+   "fair_value": null,
+   "thesis": "BUY, first tracked — Agnico Eagle, one of the largest gold producers (Canada, Finland, Australia, Mexico); high-quality assets, low geopolitical risk. Gold thesis into 2027: falling real yields, weakening dollar, US debt/money-printing pressure. Diversifies his tech-heavy book.",
+   "base_case": "Real yields fall and gold rebounds; AEM benefits.",
+   "bull_case": "Gold rallies into 2027 on dollar weakness.",
+   "bear_case": "Mining stocks stay volatile in a broad correction; gold fails to rebound."
+  },
+  {
    "video_id": "7mzj-HjCFOQ",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
@@ -43,8 +62,12 @@
  ],
  "byInf": [
   {
-   "channel": "MarketBeat",
+   "channel": "Mark Roussin CPA",
    "idx": 0
+  },
+  {
+   "channel": "MarketBeat",
+   "idx": 1
   }
  ]
 }
