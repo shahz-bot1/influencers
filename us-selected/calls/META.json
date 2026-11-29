@@ -3,6 +3,25 @@
  "slug": "META",
  "calls": [
   {
+   "video_id": "VMYAAk3YXxQ",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "I Just Sold Half of a Long Term Position. Here's Why",
+   "published_at": "2026-11-29T16:59:53.692455+00:00",
+   "analyzed_at": "2026-11-29T19:02:54Z",
+   "collab": false,
+   "ticker": "META",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "$628 close; resistance $676",
+   "fair_value": null,
+   "thesis": "BUY reiterated (was BUY 25 Nov) — still undervalued in his view, a good buy going forward as it forms a base; closed the week at $628.",
+   "base_case": "Forms a base above $628.",
+   "bull_case": "Breaks $676 resistance.",
+   "bear_case": "Fails to hold the base and rolls over."
+  },
+  {
    "video_id": "GwoBqeOX6Jo",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -521,24 +540,24 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Couch Investor",
    "idx": 0
   },
   {
-   "channel": "Couch Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 1
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 3
-  },
-  {
-   "channel": "Joseph Carlson After Hours",
    "idx": 4
   },
   {
-   "channel": "BWB - Business With Brian",
+   "channel": "Joseph Carlson After Hours",
    "idx": 5
+  },
+  {
+   "channel": "BWB - Business With Brian",
+   "idx": 6
   }
  ]
 }
