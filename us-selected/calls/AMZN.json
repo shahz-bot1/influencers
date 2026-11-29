@@ -3,6 +3,25 @@
  "slug": "AMZN",
  "calls": [
   {
+   "video_id": "PolMapbxgRs",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "5 TOP Stocks to BUY in December",
+   "published_at": "2026-11-29T15:59:53.692455+00:00",
+   "analyzed_at": "2026-11-29T19:02:54Z",
+   "collab": false,
+   "ticker": "AMZN",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Target $325 at 22x (12-24 months)",
+   "fair_value": "$325",
+   "thesis": "BUY reiterated (was BUY 15 Nov) — his largest holding. If new data-centre supply is constrained by power/permitting/financing, existing capacity (AWS, +39% YoY, ~$184bn run rate, management guiding 40%+ growth for two more years) becomes even more valuable.",
+   "base_case": "AWS keeps growing ~40% and the 22x multiple holds, ~$325.",
+   "bull_case": "AWS growth compounds and operating margins expand.",
+   "bear_case": "Data-centre projects are cancelled because AI demand deteriorates, not delayed by supply constraints."
+  },
+  {
    "video_id": "dtBhkmbO8ME",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -431,24 +450,24 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Mark Roussin CPA",
    "idx": 0
   },
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 1
   },
   {
    "channel": "Joseph Carlson After Hours",
-   "idx": 2
+   "idx": 3
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 4
+   "idx": 5
   },
   {
    "channel": "Couch Investor",
-   "idx": 6
+   "idx": 7
   }
  ]
 }
