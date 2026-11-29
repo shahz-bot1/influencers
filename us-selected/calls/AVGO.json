@@ -3,6 +3,25 @@
  "slug": "AVGO",
  "calls": [
   {
+   "video_id": "VMYAAk3YXxQ",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "I Just Sold Half of a Long Term Position. Here's Why",
+   "published_at": "2026-11-29T16:59:53.692455+00:00",
+   "analyzed_at": "2026-11-29T19:02:54Z",
+   "collab": false,
+   "ticker": "AVGO",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Buy zone; floor $300, closed $312, resistance $342",
+   "fair_value": null,
+   "thesis": "BUY reiterated (was BUY 19 Nov) — still in the buy zone on valuation, still mispriced in his view, but must still report quarterly figures.",
+   "base_case": "Holds $300 and reports well.",
+   "bull_case": "Clears $342 resistance.",
+   "bear_case": "Earnings disappoint and it breaks below $300."
+  },
+  {
    "video_id": "mBcy1h2bn6A",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -509,24 +528,24 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Couch Investor",
    "idx": 0
   },
   {
-   "channel": "MarketBeat",
-   "idx": 2
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 1
   },
   {
-   "channel": "BWB - Business With Brian",
+   "channel": "MarketBeat",
    "idx": 3
   },
   {
-   "channel": "Couch Investor",
+   "channel": "BWB - Business With Brian",
    "idx": 4
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 12
+   "idx": 13
   }
  ]
 }
