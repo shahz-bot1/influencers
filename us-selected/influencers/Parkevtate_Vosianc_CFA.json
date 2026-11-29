@@ -4,6 +4,14 @@
  "slug": "Parkevtate_Vosianc_CFA",
  "calls": [
   {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "BUY",
+   "date": "2026-11-29T12:55:39.187803+00:00",
+   "price": "Current price not stated in captions; forward P/E 9.8 (stated, record low); DCF fair value $297",
+   "video_id": "Xj8FnpsL4FY"
+  },
+  {
    "ticker": "SNDK",
    "tickerSlug": "SNDK",
    "direction": "BUY",
