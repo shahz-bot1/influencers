@@ -3,6 +3,25 @@
  "slug": "HOOD",
  "calls": [
   {
+   "video_id": "PolMapbxgRs",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "5 TOP Stocks to BUY in December",
+   "published_at": "2026-11-29T15:59:53.692455+00:00",
+   "analyzed_at": "2026-11-29T19:02:54Z",
+   "collab": false,
+   "ticker": "HOOD",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "$65; target ~$90 at 30x, internal projection $100+ in 12-24 months",
+   "fair_value": "~$90-$100+",
+   "thesis": "BUY reiterated (was BUY 15 Nov) — buy-the-dip after the pullback from ~$150 to $65. Robinhood is now a full financial ecosystem (5.2m Gold subs, 1.3m credit-card customers, ~$5bn banking deposits, retirement +50% YoY), earnings expected +40% next year.",
+   "base_case": "Earnings grow ~40% and a 30x multiple gives ~$90 in 12 months.",
+   "bull_case": "Customers keep bringing more wealth onto the platform; $100+ in 12-24 months.",
+   "bear_case": "Trading activity dries up and revenue concentration in trading bites."
+  },
+  {
    "video_id": "_10-UkM-akU",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -46,7 +65,7 @@
   },
   {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 1
+   "idx": 2
   }
  ]
 }
