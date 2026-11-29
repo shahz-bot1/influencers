@@ -3,6 +3,25 @@
  "slug": "NU",
  "calls": [
   {
+   "video_id": "VMYAAk3YXxQ",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "I Just Sold Half of a Long Term Position. Here's Why",
+   "published_at": "2026-11-29T16:59:53.692455+00:00",
+   "analyzed_at": "2026-11-29T19:02:54Z",
+   "collab": false,
+   "ticker": "NU",
+   "direction": "BUY",
+   "flip": true,
+   "stance_flip": "UNCERTAIN -> BUY",
+   "price_at_call": "Buy zone; at $12.90",
+   "fair_value": null,
+   "thesis": "BUY — FLIP from UNCERTAIN (26 Oct). Back at $12.90 and still in his buy zone after Brazil picked a new finance minister.",
+   "base_case": "Brazil sentiment improves and NU holds the buy zone.",
+   "bull_case": "Breaks above $13.45 resistance.",
+   "bear_case": "Brazil risk flares again and NU breaks down."
+  },
+  {
    "video_id": "sXGem-t2cRI",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
