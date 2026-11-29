@@ -3,6 +3,25 @@
  "slug": "GOOGL",
  "calls": [
   {
+   "video_id": "VMYAAk3YXxQ",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "I Just Sold Half of a Long Term Position. Here's Why",
+   "published_at": "2026-11-29T16:59:53.692455+00:00",
+   "analyzed_at": "2026-11-29T19:02:54Z",
+   "collab": false,
+   "ticker": "GOOGL",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Added as a new position; above $268 floor, resistance $322",
+   "fair_value": null,
+   "thesis": "BUY reiterated (was BUY 25 Nov) — added Google as a new position in his portfolio.",
+   "base_case": "Holds above the $268 floor and builds a base.",
+   "bull_case": "Breaks above $322 resistance.",
+   "bear_case": "Falls back below $268."
+  },
+  {
    "video_id": "16ecnTnGG0g",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -645,28 +664,28 @@
  ],
  "byInf": [
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Couch Investor",
    "idx": 0
   },
   {
-   "channel": "Couch Investor",
+   "channel": "Mark Roussin CPA",
    "idx": 1
   },
   {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 2
+   "idx": 3
   },
   {
    "channel": "Joseph Carlson After Hours",
-   "idx": 6
+   "idx": 7
   },
   {
    "channel": "MarketBeat",
-   "idx": 9
+   "idx": 10
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 22
+   "idx": 23
   }
  ]
 }
