@@ -3,6 +3,25 @@
  "slug": "AMD",
  "calls": [
   {
+   "video_id": "VMYAAk3YXxQ",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "I Just Sold Half of a Long Term Position. Here's Why",
+   "published_at": "2026-11-29T16:59:53.692455+00:00",
+   "analyzed_at": "2026-11-29T19:02:54Z",
+   "collab": false,
+   "ticker": "AMD",
+   "direction": "BUY",
+   "flip": true,
+   "stance_flip": "HOLD -> BUY",
+   "price_at_call": "Buy zone $395-$430; at $424, resistance $553",
+   "fair_value": null,
+   "thesis": "BUY — FLIP from HOLD (4 Nov). Back at $424 and still inside his $395-$430 buy zone after the rebound.",
+   "base_case": "Stays in the buy zone and reclaims higher ground.",
+   "bull_case": "Reclaims $553 resistance.",
+   "bear_case": "Loses the $395 buy-zone floor."
+  },
+  {
    "video_id": "IJeUTCnXoog",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -425,24 +444,24 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Couch Investor",
    "idx": 0
   },
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 1
   },
   {
+   "channel": "Mark Roussin CPA",
+   "idx": 2
+  },
+  {
    "channel": "BWB - Business With Brian",
-   "idx": 4
+   "idx": 5
   },
   {
    "channel": "MarketBeat",
-   "idx": 7
-  },
-  {
-   "channel": "Couch Investor",
-   "idx": 9
+   "idx": 8
   }
  ]
 }
