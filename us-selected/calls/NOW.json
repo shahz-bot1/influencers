@@ -3,6 +3,25 @@
  "slug": "NOW",
  "calls": [
   {
+   "video_id": "PolMapbxgRs",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "5 TOP Stocks to BUY in December",
+   "published_at": "2026-11-29T15:59:53.692455+00:00",
+   "analyzed_at": "2026-11-29T19:02:54Z",
+   "collab": false,
+   "ticker": "NOW",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Current ~$92.80; target ~$125 (mid-20s multiple, ~35% upside)",
+   "fair_value": "~$125",
+   "thesis": "BUY, first tracked — ServiceNow is another \"SaaS apocalypse\" overreaction: 2027 EPS growth ~21% at a forward P/E below 20x, subscription revenue +21% YoY to ~$4bn last quarter, outlook raised. AI agents are an opportunity, not just a threat: someone must manage/orchestrate them.",
+   "base_case": "EPS grows ~21% in 2027 and the multiple re-rates to mid-20s, ~$125.",
+   "bull_case": "ServiceNow monetises AI-agent deployment/management across enterprises.",
+   "bear_case": "Customers spend less on ServiceNow because AI agents cut seat counts; thesis breaks."
+  },
+  {
    "video_id": "8UI6Nu03VL8",
    "channel": "The German Value Investor",
    "handle": "@TheGermanValueInvestor",
@@ -88,16 +107,20 @@
  ],
  "byInf": [
   {
-   "channel": "The German Value Investor",
+   "channel": "Mark Roussin CPA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "The German Value Investor",
    "idx": 1
   },
   {
-   "channel": "MarketBeat",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 2
+  },
+  {
+   "channel": "MarketBeat",
+   "idx": 3
   }
  ]
 }
