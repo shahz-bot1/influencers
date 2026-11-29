@@ -3,6 +3,25 @@
  "slug": "NVDA",
  "calls": [
   {
+   "video_id": "Xj8FnpsL4FY",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "My Shocking Nvidia Stock Prediction for 2027 | NVDA Stock Price Prediction",
+   "published_at": "2026-11-29T12:55:39.187803+00:00",
+   "analyzed_at": "2026-11-29T14:57:33Z",
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Current price not stated in captions; forward P/E 9.8 (stated, record low); DCF fair value $297",
+   "fair_value": "$297 (DCF, stated)",
+   "thesis": "BUY reiterated (was BUY 28 Nov, FV ~$298). Updates his 2027 NVDA prediction now Jensen Huang is back as CEO: FY28 (calendar 2027) revenue growth 75% to $740bn per management guidance (raised from 70%), operating margin easing 65% to ~63% as suppliers are paid more to ramp capacity, ~2% buyback shrink, EPS $16.55. Expects the forward P/E to re-rate from 9.8x toward 16x by end-2027 (still below the 26.7x of 2026 and 36.4x of 2025), giving a $275-$315 price range by end of 2027. Anthropic's $100bn+ IPO raise is a big positive he says investors underappreciate; the OpenAI IPO and the SEC/board investigations are the remaining overhangs.",
+   "base_case": "FY28 revenue +75% to $740bn, margin ~63%, EPS $16.55; 16x forward P/E puts a floor near $265.",
+   "bull_case": "Next fiscal year: revenue +62%, margin ~61.5%, buybacks 2.9%, EPS $26.72; 16x gives a $265-$427 range. Supply unlocks faster and the multiple re-rates further.",
+   "bear_case": "Export restrictions on sales via Southeast Asia data centres, SEC/board investigations and circular-financing probes, and a data-centre build-out slowdown.",
+   "collab": false
+  },
+  {
    "video_id": "mBcy1h2bn6A",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -1060,23 +1079,23 @@
   },
   {
    "channel": "MarketBeat",
-   "idx": 2
-  },
-  {
-   "channel": "BWB - Business With Brian",
    "idx": 3
   },
   {
-   "channel": "Couch Investor",
+   "channel": "BWB - Business With Brian",
    "idx": 4
   },
   {
+   "channel": "Couch Investor",
+   "idx": 5
+  },
+  {
    "channel": "Joseph Carlson After Hours",
-   "idx": 8
+   "idx": 9
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 11
+   "idx": 12
   }
  ]
 }
