@@ -1,0 +1,31 @@
+{
+ "ticker": "DLO",
+ "slug": "DLO",
+ "calls": [
+  {
+   "video_id": "VMYAAk3YXxQ",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "I Just Sold Half of a Long Term Position. Here's Why",
+   "published_at": "2026-11-29T16:59:53.692455+00:00",
+   "analyzed_at": "2026-11-29T19:02:54Z",
+   "collab": false,
+   "ticker": "DLO",
+   "direction": "SELL",
+   "flip": true,
+   "stance_flip": "UNCERTAIN -> SELL",
+   "price_at_call": "Not stated (position up 15.5%)",
+   "fair_value": null,
+   "thesis": "SELL (trim) — sold almost half his dLocal position, keeping ~half. Not bearish on DLO; he wants the cash in higher-conviction beaten-down names (META, GOOGL, NBIS, AVGO, MU) that would rise much faster if sentiment flips. DLO has been flat for years with few catalysts.",
+   "base_case": "Keeps ~half the position: still a good, cheap, profitable company worth holding long-term.",
+   "bull_case": "Redeployed cash into beaten-down AI names compounds faster on a sentiment flip.",
+   "bear_case": "Micron/Broadcom etc. fall further post-earnings after he adds; DLO outperforms while he is out."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Couch Investor",
+   "idx": 0
+  }
+ ]
+}
