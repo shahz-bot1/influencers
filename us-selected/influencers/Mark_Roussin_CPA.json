@@ -4,6 +4,46 @@
  "slug": "Mark_Roussin_CPA",
  "calls": [
   {
+   "ticker": "NOW",
+   "tickerSlug": "NOW",
+   "direction": "BUY",
+   "date": "2026-11-29T15:59:53.692455+00:00",
+   "price": "Current ~$92.80; target ~$125 (mid-20s multiple, ~35% upside)",
+   "video_id": "PolMapbxgRs"
+  },
+  {
+   "ticker": "AMZN",
+   "tickerSlug": "AMZN",
+   "direction": "BUY",
+   "date": "2026-11-29T15:59:53.692455+00:00",
+   "price": "Target $325 at 22x (12-24 months)",
+   "video_id": "PolMapbxgRs"
+  },
+  {
+   "ticker": "HOOD",
+   "tickerSlug": "HOOD",
+   "direction": "BUY",
+   "date": "2026-11-29T15:59:53.692455+00:00",
+   "price": "$65; target ~$90 at 30x, internal projection $100+ in 12-24 months",
+   "video_id": "PolMapbxgRs"
+  },
+  {
+   "ticker": "SOFI",
+   "tickerSlug": "SOFI",
+   "direction": "BUY",
+   "date": "2026-11-29T15:59:53.692455+00:00",
+   "price": "Target $20 (22x on $0.90 2027 EPS); base $14.40, bull $27.50",
+   "video_id": "PolMapbxgRs"
+  },
+  {
+   "ticker": "AEM",
+   "tickerSlug": "AEM",
+   "direction": "BUY",
+   "date": "2026-11-29T15:59:53.692455+00:00",
+   "price": "Not stated (recently added to his position)",
+   "video_id": "PolMapbxgRs"
+  },
+  {
    "ticker": "QQQM",
    "tickerSlug": "QQQM",
    "direction": "BUY",
