@@ -4,6 +4,22 @@
  "slug": "Parkevtate_Vosianc_CFA",
  "calls": [
   {
+   "ticker": "TTD",
+   "tickerSlug": "TTD",
+   "direction": "BUY",
+   "date": "2026-11-30T14:45:46.399272+00:00",
+   "price": "FV $24.55 vs price ~$14; forward P/E 14.1",
+   "video_id": "9jkYVRfUdhY"
+  },
+  {
+   "ticker": "UBER",
+   "tickerSlug": "UBER",
+   "direction": "BUY",
+   "date": "2026-11-30T12:55:46.399272+00:00",
+   "price": "FV $107 vs price $66; forward P/E 15",
+   "video_id": "lwZAc_hbp8s"
+  },
+  {
    "ticker": "NVDA",
    "tickerSlug": "NVDA",
    "direction": "BUY",
