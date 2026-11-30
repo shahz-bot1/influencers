@@ -1,0 +1,29 @@
+{
+ "ticker": "PSIX",
+ "slug": "PSIX",
+ "calls": [
+  {
+   "video_id": "p3BDzEzimxk",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "Where to Buy the Dip in AI Power Stocks (And What to Avoid)",
+   "published_at": "2026-11-29T23:55:13.821092+00:00",
+   "ticker": "PSIX",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "No price level given",
+   "thesis": "Power Solutions International builds fuel-agnostic engines plus soundproofed AI enclosures for data-centre generators; Q3 sales +33%, record operating income ~$40.9m, EPS $1.30, P/E ~10 (forward sub-8) — deep value, but riskier than the other two buys.",
+   "base_case": "CFO transition resolved, major supply agreements locked down, Wisconsin factory expanding 150k to ~800k sq ft; next quarter starts a turnaround.",
+   "bull_case": "At ~10x earnings vs ~35-60x for SEI/GNRC, the cheapest of the three buys with the most upside if sentiment turns.",
+   "bear_case": "Stock down 45% YTD on CFO-resignation noise and oil-sector softness; more volatile than SEI/GNRC.",
+   "analyzed_at": "2026-11-30T06:56:49Z"
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "MarketBeat",
+   "idx": 0
+  }
+ ]
+}
