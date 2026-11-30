@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T23:12:35.972622+00:00",
+ "updated": "2026-11-30T23:15:10.595609+00:00",
  "tickers": [
   {
    "ticker": "AAPL",
@@ -1594,6 +1594,23 @@
    "nCalls": 1
   },
   {
+   "ticker": "FCEL",
+   "slug": "FCEL",
+   "lastDate": "2026-11-29T23:55:13.821092+00:00",
+   "chips": [
+    {
+     "dir": "AVOID",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "MarketBeat"
+   ],
+   "lastStated": "No price level given",
+   "nCalls": 1
+  },
+  {
    "ticker": "FCNCA",
    "slug": "FCNCA",
    "lastDate": "2026-10-01T22:58:20.857323+00:00",
@@ -1835,7 +1852,7 @@
   {
    "ticker": "GNRC",
    "slug": "GNRC",
-   "lastDate": "2026-10-29T22:29:49.860520+00:00",
+   "lastDate": "2026-11-29T23:55:13.821092+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -1847,7 +1864,7 @@
     "MarketBeat"
    ],
    "lastStated": "No price level given",
-   "nCalls": 1
+   "nCalls": 2
   },
   {
    "ticker": "GOLD",
@@ -3541,18 +3558,36 @@
   {
    "ticker": "PLUG",
    "slug": "PLUG",
-   "lastDate": "2026-11-15T18:16:01.139404+00:00",
+   "lastDate": "2026-11-29T23:55:13.821092+00:00",
    "chips": [
     {
      "dir": "AVOID",
-     "n": 1,
-     "avg": "$1.9"
+     "n": 2,
+     "avg": "$1.45"
     }
    ],
    "influencers": [
+    "MarketBeat",
     "Parkevtate Vosianc CFA"
    ],
-   "lastStated": "No stated price; forward P/S 1.9 (stated)",
+   "lastStated": "Sub-$1 (delisting risk)",
+   "nCalls": 2
+  },
+  {
+   "ticker": "PSIX",
+   "slug": "PSIX",
+   "lastDate": "2026-11-29T23:55:13.821092+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "MarketBeat"
+   ],
+   "lastStated": "No price level given",
    "nCalls": 1
   },
   {
@@ -4003,6 +4038,23 @@
    ],
    "lastStated": "~$70 market (stated); DCF fair value $104; forward P/E 14.6",
    "nCalls": 3
+  },
+  {
+   "ticker": "SEI",
+   "slug": "SEI",
+   "lastDate": "2026-11-29T23:55:13.821092+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": "$100"
+    }
+   ],
+   "influencers": [
+    "MarketBeat"
+   ],
+   "lastStated": "Consensus PT over $100 (analysts', nearly double current price)",
+   "nCalls": 1
   },
   {
    "ticker": "SENEA",
@@ -4531,19 +4583,19 @@
   {
    "ticker": "TTD",
    "slug": "TTD",
-   "lastDate": "2026-11-12T19:05:37Z",
+   "lastDate": "2026-11-30T14:45:46.399272+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 1,
-     "avg": "$18"
+     "avg": "$24.55"
     }
    ],
    "influencers": [
     "Parkevtate Vosianc CFA"
    ],
-   "lastStated": "18",
-   "nCalls": 2
+   "lastStated": "FV $24.55 vs price ~$14; forward P/E 14.1",
+   "nCalls": 3
   },
   {
    "ticker": "TTWO",
@@ -4616,12 +4668,12 @@
   {
    "ticker": "UBER",
    "slug": "UBER",
-   "lastDate": "2026-11-18T21:58:14.600589+00:00",
+   "lastDate": "2026-11-30T12:55:46.399272+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 4,
-     "avg": "$73.33"
+     "avg": "$72.33"
     },
     {
      "dir": "CONDITIONAL_BUY",
@@ -4630,14 +4682,14 @@
     }
    ],
    "influencers": [
-    "Joseph Carlson After Hours",
     "Parkevtate Vosianc CFA",
+    "Joseph Carlson After Hours",
     "MarketBeat",
     "Mark Roussin CPA",
     "Couch Investor"
    ],
-   "lastStated": "Buy trigger $60 (stated); currently ~13% above",
-   "nCalls": 15
+   "lastStated": "FV $107 vs price $66; forward P/E 15",
+   "nCalls": 16
   },
   {
    "ticker": "UEC",
@@ -5156,14 +5208,14 @@
    "name": "MarketBeat",
    "handle": "@marketbeatmedia",
    "slug": "MarketBeat",
-   "nCalls": 166,
-   "nVideos": 57
+   "nCalls": 171,
+   "nVideos": 58
   },
   {
    "name": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
    "slug": "Parkevtate_Vosianc_CFA",
-   "nCalls": 354,
+   "nCalls": 356,
    "nVideos": 302
   },
   {
@@ -5175,6 +5227,16 @@
   }
  ],
  "videos": [
+  {
+   "id": "p3BDzEzimxk",
+   "title": "Where to Buy the Dip in AI Power Stocks (And What to Avoid)",
+   "creator": "MarketBeat",
+   "channels": [
+    "MarketBeat"
+   ],
+   "published_at": "2026-11-29T23:55:13.821092+00:00",
+   "nCalls": 5
+  },
   {
    "id": "VMYAAk3YXxQ",
    "title": "I Just Sold Half of a Long Term Position. Here's Why",
