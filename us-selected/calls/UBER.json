@@ -3,6 +3,24 @@
  "slug": "UBER",
  "calls": [
   {
+   "video_id": "lwZAc_hbp8s",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Interesting News for Uber Stock Investors",
+   "published_at": "2026-11-30T12:55:46.399272+00:00",
+   "ticker": "UBER",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "FV $107 vs price $66; forward P/E 15",
+   "thesis": "BUY reiterated: still one of his best stocks to buy — 5th straight quarter of 20%+ gross bookings growth, 35% EPS growth, 200M+ monthly active platform customers; driverless tech is a risk but also an upside catalyst via partnerships.",
+   "base_case": "Tesla Cybercab sales ($30k + $300/mo) are geofenced and pricey; Waymo pulled off highways after unsafe decisions — both slow the autonomous threat.",
+   "bull_case": "AV partners get ~30% higher utilisation on Uber's network; third-party fleet financing lets Uber scale its own AV fleet without balance-sheet strain.",
+   "bear_case": "Driverless tech remains the key risk; higher oil prices squeeze driver supply, especially in Brazil and India.",
+   "analyzed_at": "2026-11-30T14:58:22Z",
+   "collab": false
+  },
+  {
    "video_id": "79nNZtk2cPY",
    "channel": "Joseph Carlson After Hours",
    "handle": "@JosephCarlsonAfterHours",
@@ -246,24 +264,24 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Carlson After Hours",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Joseph Carlson After Hours",
    "idx": 1
   },
   {
    "channel": "MarketBeat",
-   "idx": 2
+   "idx": 3
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 11
+   "idx": 12
   },
   {
    "channel": "Couch Investor",
-   "idx": 13
+   "idx": 14
   }
  ]
 }
