@@ -3,6 +3,24 @@
  "slug": "TTD",
  "calls": [
   {
+   "video_id": "9jkYVRfUdhY",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Down 62% in 2026, Is it Finally Time to Buy The Trade Desk Stock? | TTD Stock Analysis",
+   "published_at": "2026-11-30T14:45:46.399272+00:00",
+   "ticker": "TTD",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "FV $24.55 vs price ~$14; forward P/E 14.1",
+   "thesis": "BUY reiterated, low conviction: one good Q3 ($736M revenue, beat low expectations) after several disappointing quarters; risk/reward attractive but he needs more quarters before trusting leadership to deliver continued growth.",
+   "base_case": "Q4 revenue guide >=$755M (+2.6% QoQ, well below the usual ~25% seasonal jump); 15% headcount cut to save $100M+ in 2027.",
+   "bull_case": "Valuation near historic lows (forward P/E 14.1); DCF FV $24.55 vs ~$14; turnaround takes hold as AI products and execution improve.",
+   "bear_case": "Q4 deceleration and no 2027 revenue guidance raise uncertainty; Amazon competition still pressuring; only one good quarter so far.",
+   "analyzed_at": "2026-11-30T14:58:22Z",
+   "collab": false
+  },
+  {
    "video_id": "_Ywo7iFZ2NM",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
