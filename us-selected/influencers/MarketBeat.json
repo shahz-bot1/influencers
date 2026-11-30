@@ -4,6 +4,46 @@
  "slug": "MarketBeat",
  "calls": [
   {
+   "ticker": "SEI",
+   "tickerSlug": "SEI",
+   "direction": "BUY",
+   "date": "2026-11-29T23:55:13.821092+00:00",
+   "price": "Consensus PT over $100 (analysts', nearly double current price)",
+   "video_id": "p3BDzEzimxk"
+  },
+  {
+   "ticker": "GNRC",
+   "tickerSlug": "GNRC",
+   "direction": "BUY",
+   "date": "2026-11-29T23:55:13.821092+00:00",
+   "price": "No price level given",
+   "video_id": "p3BDzEzimxk"
+  },
+  {
+   "ticker": "PSIX",
+   "tickerSlug": "PSIX",
+   "direction": "BUY",
+   "date": "2026-11-29T23:55:13.821092+00:00",
+   "price": "No price level given",
+   "video_id": "p3BDzEzimxk"
+  },
+  {
+   "ticker": "PLUG",
+   "tickerSlug": "PLUG",
+   "direction": "AVOID",
+   "date": "2026-11-29T23:55:13.821092+00:00",
+   "price": "Sub-$1 (delisting risk)",
+   "video_id": "p3BDzEzimxk"
+  },
+  {
+   "ticker": "FCEL",
+   "tickerSlug": "FCEL",
+   "direction": "AVOID",
+   "date": "2026-11-29T23:55:13.821092+00:00",
+   "price": "No price level given",
+   "video_id": "p3BDzEzimxk"
+  },
+  {
    "ticker": "MU",
    "tickerSlug": "MU",
    "direction": "BUY",
