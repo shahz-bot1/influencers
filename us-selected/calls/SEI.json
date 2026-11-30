@@ -1,0 +1,29 @@
+{
+ "ticker": "SEI",
+ "slug": "SEI",
+ "calls": [
+  {
+   "video_id": "p3BDzEzimxk",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "Where to Buy the Dip in AI Power Stocks (And What to Avoid)",
+   "published_at": "2026-11-29T23:55:13.821092+00:00",
+   "ticker": "SEI",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "Consensus PT over $100 (analysts', nearly double current price)",
+   "thesis": "Solaris Energy Infrastructure is the crown jewel of the behind-the-meter power pivot: truck-mounted gas generation that gets AI data centres running while they wait 5-7 years for a grid connection; blowout Q3, 900MW 15-year tech contract, major insider buying.",
+   "base_case": "Power must come before chips can run, so behind-the-meter demand keeps growing regardless of the chip pullback.",
+   "bull_case": "Short interest ~25-26% with ~5 days to cover; a catalyst could force a squeeze and push the stock toward the $100+ consensus target.",
+   "bear_case": "General AI-thesis skepticism is weighing on the stock; high short interest reflects real doubt the buildout converts to earnings.",
+   "analyzed_at": "2026-11-30T06:56:49Z"
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "MarketBeat",
+   "idx": 0
+  }
+ ]
+}
