@@ -3,6 +3,23 @@
  "slug": "GNRC",
  "calls": [
   {
+   "video_id": "p3BDzEzimxk",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "Where to Buy the Dip in AI Power Stocks (And What to Avoid)",
+   "published_at": "2026-11-29T23:55:13.821092+00:00",
+   "ticker": "GNRC",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "No price level given",
+   "thesis": "Generac's commercial/industrial backup generators supply the N+1/2N redundancy every data centre must have; $2.4bn 7-year Amazon supply deal, record Q3 with a margin hike, Sussex facility tripling manufacturing capacity.",
+   "base_case": "Every 100MW+ data centre needs 100MW of always-on backup; Generac is the name brand in ~90% of cases.",
+   "bull_case": "Capacity tripling at Sussex plus the Amazon deal keeps growth compounding; the AI pullback is a buying entry point.",
+   "bear_case": "Gains from earlier this year have largely vanished in the last few weeks as AI sentiment soured.",
+   "analyzed_at": "2026-11-30T06:56:49Z"
+  },
+  {
    "video_id": "g1GeJQnFse8",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
