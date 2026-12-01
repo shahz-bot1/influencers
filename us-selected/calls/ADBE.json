@@ -3,6 +3,24 @@
  "slug": "ADBE",
  "calls": [
   {
+   "video_id": "U5pCrxwlqnU",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Is Adobe Stock an Undervalued Stock to Buy Right Now in December (2026)? | ADBE Stock Analysis",
+   "published_at": "2026-12-01T12:55:43.479163+00:00",
+   "ticker": "ADBE",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "DCF fair value $356 vs market $233 (~53% undervalued); forward P/E 8.5",
+   "thesis": "BUY reiterated (was BUY 4 Nov, FV $360) — ranked a top-10 stock to buy right now, high conviction; owns it and interested in adding more; freemium shift working with 100M+ Creative MAU (+70% YoY).",
+   "base_case": "Freemium momentum (100M+ MAU, +70% YoY; total MAU 1B+, +20%) and EPS growth 14% (Wall Street) to 16-18% (his forecast) vs 8.5 forward P/E.",
+   "bull_case": "Free users convert to paying and the market re-rates a double-digit grower off an 8.5 forward P/E.",
+   "bear_case": "AI is one of the largest risks to any company he follows and threatens Adobe's model; Q4 guidance only 1-2% growth; free-to-paying conversion unproven; new CEO takes over 1 Dec.",
+   "analyzed_at": "2026-12-01T14:56:53Z",
+   "collab": false
+  },
+  {
    "video_id": "ZYeZiDarwGw",
    "channel": "The German Value Investor",
    "handle": "@TheGermanValueInvestor",
@@ -107,16 +125,16 @@
  ],
  "byInf": [
   {
-   "channel": "The German Value Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
-   "idx": 2
+   "channel": "The German Value Investor",
+   "idx": 1
   },
   {
    "channel": "Couch Investor",
-   "idx": 5
+   "idx": 6
   }
  ]
 }
