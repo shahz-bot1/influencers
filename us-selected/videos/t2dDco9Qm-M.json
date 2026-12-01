@@ -1,0 +1,27 @@
+{
+ "video_id": "t2dDco9Qm-M",
+ "title": "Why Is Upstart Stock Crashing, and is it a Buying Opportunity? | UPST Stock Analysis",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-11-29T06:55:04.906079+00:00",
+ "summary": "Parkevtate Vosianc revisits Upstart after a sharp fall, asking whether the AI lender is still a buying opportunity as AI stocks have de-rated. He calls it one of the highest-risk stocks he owns but also one of the highest-upside ones, because its AI makes lending decisions far more efficiently than legacy methods, especially in complex markets like home loans, where automation reached 40% versus 5% a year ago. His core argument is that Upstart's underwriting does not need to beat legacy methods on defaults, only come close, since it wins on cost and on a far better borrower experience. Macro developments have not been positive: higher rates and slower consumer and business spending led management to cut revenue guidance to $1.35 billion from $1.4 billion. He welcomes the shift back toward a pure platform model, with loans held on the balance sheet down to 4.8% of total loans, and notes a bank charter targeted for early 2027 would lower funding costs through deposits. He raised his risk estimate, cutting his discounted-cash-flow fair value to $32 from his prior $57, but with the market price at $17, near its 52-week low, and a forward P/E of 5.9, he calls it a great buying opportunity and says it may be one of the next stocks he buys. Call: UPST BUY reiterated (was BUY 1 Nov).",
+ "calls": [
+  {
+   "video_id": "t2dDco9Qm-M",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Why Is Upstart Stock Crashing, and is it a Buying Opportunity? | UPST Stock Analysis",
+   "published_at": "2026-11-29T06:55:04.906079+00:00",
+   "ticker": "UPST",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "DCF fair value $32 (cut) vs market $17 (near 52-week low); forward P/E 5.9",
+   "thesis": "BUY reiterated (was BUY 1 Nov, FV $57) — “great buying opportunity”, one of the next stocks he may buy if the price stays around $17; highest-upside stock in his portfolio; AI lending is far more efficient than legacy methods, especially home loans where automation hit 40% vs 5% a year ago.",
+   "base_case": "Macro headwinds (higher rates, slowing consumer/business spending); revenue guidance cut to $1.35B from $1.4B; shifting back toward a platform model — loans on the balance sheet down to 4.8% of total; bank charter targeted early 2027 would cut funding costs via deposits.",
+   "bull_case": "Historically cheap at 5.9x forward P/E — “trading like a mature car company”; AI lending need only be close to legacy on defaults to win on cost and consumer experience; home-loan automation still scaling.",
+   "bear_case": "No macro improvement assumed; rates may rise once or twice more into mid-2027; guidance cut shows headwinds biting; balance-sheet lending risk if the platform transition stalls.",
+   "analyzed_at": "2026-12-01T23:05:00Z",
+   "collab": false
+  }
+ ]
+}
