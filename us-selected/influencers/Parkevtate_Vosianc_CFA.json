@@ -4,6 +4,14 @@
  "slug": "Parkevtate_Vosianc_CFA",
  "calls": [
   {
+   "ticker": "ADBE",
+   "tickerSlug": "ADBE",
+   "direction": "BUY",
+   "date": "2026-12-01T12:55:43.479163+00:00",
+   "price": "DCF fair value $356 vs market $233 (~53% undervalued); forward P/E 8.5",
+   "video_id": "U5pCrxwlqnU"
+  },
+  {
    "ticker": "TTD",
    "tickerSlug": "TTD",
    "direction": "BUY",
@@ -26,6 +34,14 @@
    "date": "2026-11-29T12:55:39.187803+00:00",
    "price": "Current price not stated in captions; forward P/E 9.8 (stated, record low); DCF fair value $297",
    "video_id": "Xj8FnpsL4FY"
+  },
+  {
+   "ticker": "UPST",
+   "tickerSlug": "UPST",
+   "direction": "BUY",
+   "date": "2026-11-29T06:55:04.906079+00:00",
+   "price": "DCF fair value $32 (cut) vs market $17 (near 52-week low); forward P/E 5.9",
+   "video_id": "t2dDco9Qm-M"
   },
   {
    "ticker": "SNDK",
