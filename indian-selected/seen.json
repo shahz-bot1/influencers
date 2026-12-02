@@ -563,5 +563,41 @@
   "published_at": "2026-11-26T15:26:11.567901+00:00",
   "analyzed_at": "2026-11-27T01:28:39.733402+00:00",
   "alerted": true
+ },
+ "lzgxlM1fNtw": {
+  "channel": "Rahul Jain",
+  "title": "The Right Way to Find The Best Mutual Fund !",
+  "published_at": "2026-11-26T15:26:11.567901+00:00",
+  "analyzed_at": "2026-11-28T01:27:54.860679+00:00",
+  "alerted": true,
+  "caption_failed": true,
+  "collab": true,
+  "collab_byline": "Rahul Jain - Hindi and Rahul Jain"
+ },
+ "mm6pUfgYcDY": {
+  "channel": "Rahul Jain",
+  "title": "BOLD Prediction: AI will pick stocks by 2030 & beat Fund Managers - Learn it now | Rahul Jain G2G",
+  "published_at": "2026-11-26T15:26:11.567901+00:00",
+  "analyzed_at": "2026-11-28T01:27:54.860679+00:00",
+  "alerted": true,
+  "caption_failed": true,
+  "collab": true,
+  "collab_byline": "Good 2 Great By Rahul Jain and 4 more"
+ },
+ "uUxjDVXV1MQ": {
+  "channel": "Rahul Jain - Hindi",
+  "title": "Don\u2019t Chase Gold, Silver or Sensex in 2027 \u2014 Invest Here... | Rahul Jain Hindi",
+  "published_at": "2026-11-27T15:26:13.947855+00:00",
+  "analyzed_at": "2026-11-28T01:27:54.860679+00:00",
+  "alerted": false,
+  "skipped": "no English captions",
+  "skipped_permanent": true
+ },
+ "L2V0Vqr6zQU": {
+  "channel": "Rahul Jain",
+  "title": "10 STUPID Investing Mistakes You MUST Avoid Amid This Market Rally & Gold/Silver CRASH | Rahul Jain",
+  "published_at": "2026-12-01T14:26:14.782497+00:00",
+  "analyzed_at": "2026-12-02T01:27:48.559009+00:00",
+  "alerted": true
  }
 }
