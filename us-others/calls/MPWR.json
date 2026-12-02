@@ -3,6 +3,24 @@
  "slug": "MPWR",
  "calls": [
   {
+   "video_id": "S_sE7Fc3wPI",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "PROOF the Stock Crash is Over, 7 Stocks I'm Buying December 2026",
+   "published_at": "2026-11-30T04:55:25.110596+00:00",
+   "ticker": "MPWR",
+   "direction": "BUY",
+   "stated_price": "No explicit price target; 1.0x PEG",
+   "thesis": "44% revenue growth with diversified sales beyond AI data centers, so it holds up even if AI spending slows.",
+   "base_case": "44% growth at 1.0x PEG; attractive despite being pricier than BE or VST because revenue is diversified.",
+   "bull_case": "Diversified demand keeps growth strong even if the AI data-center trade pauses.",
+   "bear_case": "Relatively expensive at 1.0x PEG versus 0.54x for BE and 0.35x for VST; may lag pure-play AI power names when the AI trade returns.",
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-02T05:05:00+00:00"
+  },
+  {
    "video_id": "XHNZMOhHa8g",
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
