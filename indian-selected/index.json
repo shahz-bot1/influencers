@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T01:31:46.343350+00:00",
+ "updated": "2026-12-02T01:29:37.132902+00:00",
  "tickers": [
   {
    "ticker": "AVGO",
@@ -492,7 +492,7 @@
    "handle": "@torahulj",
    "slug": "Rahul_Jain",
    "nCalls": 27,
-   "nVideos": 30
+   "nVideos": 31
   },
   {
    "name": "Rahul Jain - Hindi",
@@ -503,6 +503,16 @@
   }
  ],
  "videos": [
+  {
+   "id": "L2V0Vqr6zQU",
+   "title": "10 STUPID Investing Mistakes You MUST Avoid Amid This Market Rally & Gold/Silver CRASH | Rahul Jain",
+   "creator": "Rahul Jain",
+   "channels": [
+    "Rahul Jain"
+   ],
+   "published_at": "2026-12-01",
+   "nCalls": 0
+  },
   {
    "id": "FTy1qMweScI",
    "title": "The Biggest Bet Of Century - Anthropic  - 9000% Growth At $1.2Tn Valuation Justified? - Rahul Jain",
