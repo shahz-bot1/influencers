@@ -3,6 +3,24 @@
  "slug": "UBER",
  "calls": [
   {
+   "video_id": "9nTjfbR9dMM",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "My 9 Top-Ranked Stocks to Buy Right Now in December",
+   "published_at": "2026-12-02T12:56:09.982033+00:00",
+   "ticker": "UBER",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Fair value $107; market a little under $66 (~60% undervalued)",
+   "thesis": "BUY reiterated — one of his larger positions, wants to add more through 2026 and into 2027; driverless-car threat is overblown.",
+   "base_case": "Tesla driverless rollout is slow and narrow; Waymo pulled cars from highways in some situations.",
+   "bull_case": "Regulatory approvals stay slow and driverless stays two steps forward, one back.",
+   "bear_case": "An inevitable driverless incident could still dent sentiment.",
+   "analyzed_at": "2026-12-02T15:01:44Z",
+   "collab": false
+  },
+  {
    "video_id": "lwZAc_hbp8s",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -269,19 +287,19 @@
   },
   {
    "channel": "Joseph Carlson After Hours",
-   "idx": 1
+   "idx": 2
   },
   {
    "channel": "MarketBeat",
-   "idx": 3
+   "idx": 4
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 12
+   "idx": 13
   },
   {
    "channel": "Couch Investor",
-   "idx": 14
+   "idx": 15
   }
  ]
 }
