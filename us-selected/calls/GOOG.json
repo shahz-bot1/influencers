@@ -1,0 +1,30 @@
+{
+ "ticker": "GOOG",
+ "slug": "GOOG",
+ "calls": [
+  {
+   "video_id": "nwmreCPSseQ",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Is Alphabet Stock an Excellent AI Stock to Buy Right Now in December? | GOOG Stock Analysis",
+   "published_at": "2026-12-01T21:58:08.848712+00:00",
+   "ticker": "GOOG",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "DCF fair value $391 vs market $295 (~30% undervalued); previous FV lower",
+   "thesis": "BUY reiterated (was BUY on GOOGL) — Gemini overtook Anthropic on OpenRouter spend for the first time this year (51.5% vs 48.5%); full-stack AI (own chips, data centres, models, cloud) plus six products with 1B+ monthly users; revised FCF lower 2026–29 on higher capex but higher from 2030, lifting fair value.",
+   "base_case": "Spending hundreds of billions on AI; evidence of return on investment as Gemini gains share; TPUs performing extremely well vs Nvidia in direct testing.",
+   "bull_case": "AI investments scale across a huge user base at lower cost per user; from 2030 the AI spend pays back more than the 2026–29 FCF given up.",
+   "bear_case": "Capex stays elevated for years and the 2026–29 FCF cut is tens of billions; monetization must arrive on schedule.",
+   "analyzed_at": "2026-12-02T06:58:35Z",
+   "collab": false
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 0
+  }
+ ]
+}
