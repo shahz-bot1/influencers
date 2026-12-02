@@ -3,6 +3,24 @@
  "slug": "MCD",
  "calls": [
   {
+   "video_id": "9nTjfbR9dMM",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "My 9 Top-Ranked Stocks to Buy Right Now in December",
+   "published_at": "2026-12-02T12:56:09.982033+00:00",
+   "ticker": "MCD",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Fair value $351; market $278 (~25% undervalued)",
+   "thesis": "BUY reiterated — diversifies the list; relatively low-risk name that does well in booms and downturns alike.",
+   "base_case": "Booms bring more visits and bigger orders; downturns bring trade-down share from Chipotle/Cava.",
+   "bull_case": "Steady compounding through the cycle with trade-down gains.",
+   "bear_case": "Only ~25% undervalued — the smallest discount on the list.",
+   "analyzed_at": "2026-12-02T15:01:44Z",
+   "collab": false
+  },
+  {
    "video_id": "fbgsQde4kRU",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
