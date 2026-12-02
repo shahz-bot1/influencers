@@ -1,0 +1,27 @@
+{
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-02T19:58:01.507332+00:00",
+ "summary": "Parkevtate Vosianc CFA reacts to the latest news for Nvidia investors: Jensen Huang's testimony before Congress and CFO Colette Kress's remarks to Wall Street analysts on the company's prospects after the resignation-and-reinstatement saga (the captions render her surname as 'Colette Crest'). Kress says the roadmap is fully intact — Vera Rubin and everything planned going forward — with no major changes in policy, technology or innovation despite the distraction, and reiterates the 75% revenue growth target for the coming fiscal year, stressing demand exceeds supply and the growth figure is supply-constrained, with additional supply now secured. Hyperscaler remaining performance obligations exceed $2.5 trillion, up from roughly $2 trillion a few months earlier, driven by OpenAI and Anthropic, the latter now holding over $200 billion in cash after its IPO. He argues the accelerated-computing buildout will take decades, not a few years, with physical AI, robotics and healthcare use cases still to come, and notes agentic AI has even revived CPU demand. On valuation, he cites a forward P/E of 9.4x as stated and a discounted cash flow fair value of $298 against a $157 market price. He reiterates his BUY ranking, keeps Nvidia as his largest portfolio position and one of his top nine stocks to buy in December, and says he is buying and interested in adding more. Calls: NVDA BUY reiterated, DCF fair value $298 vs market $157.",
+ "title": "Huge News for Nvidia Stock Investors! | NVDA Stock Analysis",
+ "video_id": "plBr4R3OcNU",
+ "calls": [
+  {
+   "video_id": "plBr4R3OcNU",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Huge News for Nvidia Stock Investors! | NVDA Stock Analysis",
+   "published_at": "2026-12-02T19:58:01.507332+00:00",
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "DCF fair value $298 vs market $157 (~90% undervalued); forward P/E 9.4x as stated",
+   "thesis": "BUY reiterated (was BUY, FV $298) — CFO Colette Kress reiterated 75% revenue growth for the coming fiscal year with demand exceeding supply; roadmap intact (Vera Rubin) and hyperscaler remaining performance obligations above $2.5T, up from ~$2T a few months ago. He is buying and adding more; Nvidia is his largest position and stays on his top-9 buy list for December.",
+   "base_case": "Demand exceeds supply, so 75% growth is supply-constrained; additional supply secured for the coming fiscal year. Buildout is in its early stages — only LLM providers and agentic AI so far.",
+   "bull_case": "Physical AI, robotics and healthcare/drug-discovery use cases proliferate; demand stays strong for a decade-plus before any peak; forward P/E 9.4x and DCF FV $298 vs $157 leave the stock cheap on every method he uses.",
+   "bear_case": "Governance saga (Huang resignation/reinstatement, House/Senate hearings this week) and the board investigation remain an overhang; supply constraints cap how much of the demand converts to revenue.",
+   "analyzed_at": "2026-12-02T23:00:08Z",
+   "collab": false
+  }
+ ]
+}
