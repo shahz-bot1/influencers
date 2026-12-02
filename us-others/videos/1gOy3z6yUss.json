@@ -1,0 +1,46 @@
+{
+ "video_id": "1gOy3z6yUss",
+ "title": "The Next 5 Days Will Make Millionaires",
+ "creator": "Joseph Hogue, CFA",
+ "handle": "@josephhogue",
+ "published_at": "2026-11-18T04:55:25.110596+00:00",
+ "summary": "Hogue's weekly update is dominated by two events: the Anthropic IPO on Thursday and Nvidia's earnings on Tuesday, framed by the Jensen Huang resignation saga. He expects Anthropic (ticker ANT, $70-$78 range, about a $1.4T valuation, raising about $64B, book 6x oversubscribed, $26B of private-placement commitments from AMD, Broadcom, Google, Micron, Microsoft, Nvidia and TSMC) to price above its range (about $80-85) and trade above $100 on day one — but he will not buy the pop, citing Jay Ritter's IPO data (average 19% first-day return, 50% for above-range pricings) and the usual fade as hype cools and lockups expire over six months; he plans to wait 3-6 months and buy after earnings prove the fundamentals. He then retells the Huang/MegaSpeed story — Alice Huang, introduced by her husband Kang, allegedly became close to Jensen Huang around 2023 to steer Nvidia chips to Chinese users via Singapore data centres, with Chinese regulators and spy agencies later pressuring the couple — calling it a 'Greek tragedy' and noting the board has not named a permanent CEO, with interim CFO Colette Kress (about 20-22% Kalshi odds) versus Ian Buck (about 36%). His Nvidia valuation is the headline: 74% expected revenue growth and a 66% EBITDA margin versus AMD's 24%, yet only about 10.2x forward earnings against a five-year average of about 32x; at a conservative 20x his $15.83 forward EPS he sets a $317 target, about 98% above the roughly $161 price, and says he is buying the dip. AMD, Broadcom, Marvell and Intel are compared only as valuation foils. Captions garble names ('ABGO', 'Marvel') and the interim-CEO/CFO wording. Calls: NVDA BUY ($317 target), ANT CONDITIONAL_BUY (wait 3-6 months post-IPO); AMD, AVGO, MRVL, INTC UNCERTAIN (mentions only).",
+ "calls": [
+  {
+   "video_id": "1gOy3z6yUss",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "The Next 5 Days Will Make Millionaires",
+   "published_at": "2026-11-18T04:55:25.110596+00:00",
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "stated_price": "$317 price target (20x forward P/E on $15.83 forward EPS); ~$161 current (+98%)",
+   "thesis": "Buying the dip ahead of Tuesday's earnings: 74% expected revenue growth and 66% EBITDA margins at only ~10.2x forward earnings versus a 5-year average of ~32x; Huang's exit does not erase the multi-year chip lead or the locked-in customer base.",
+   "base_case": "The board confirms the aggressive AI backstops and commitments continue and a credible permanent CEO emerges; the stock re-rates toward 20x forward earnings, or $317.",
+   "bull_case": "Re-rates toward the 5-year average 30x forward earnings (~$475); at the 57x peak multiple it would be about 5x the current price.",
+   "bear_case": "Succession uncertainty lingers, growth and margins fade post-Huang, or the neo-cloud backstops stop and data-centre funding (and Nvidia demand) dries up.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-02T05:05:00+00:00"
+  },
+  {
+   "video_id": "1gOy3z6yUss",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "The Next 5 Days Will Make Millionaires",
+   "published_at": "2026-11-18T04:55:25.110596+00:00",
+   "ticker": "ANT",
+   "direction": "CONDITIONAL_BUY",
+   "stated_price": "IPO range $70-$78; ~$1.4T valuation; raising ~$64B; he expects pricing ~$80-85 and first trade above $100",
+   "thesis": "Expects a 15-20% first-day pop (book 6x oversubscribed, 20% allocated to retail) but will not buy day one; wait 3-6 months for the IPO fade and lockup supply, then buy once earnings prove the fundamentals.",
+   "base_case": "Prices above range and pops 15-20% day one, then fades over 1-6 months as hype cools and lockups expire; buy at the 5-6 month bottom.",
+   "bull_case": "The IPO pop and sentiment boost lift the whole AI trade, and Anthropic proves revenue against its $900B of commitments.",
+   "bear_case": "First earnings show the AI revenue is not there to support the infrastructure spend, and lockup selling drives the stock well below its IPO price.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-02T05:05:00+00:00"
+  }
+ ]
+}
