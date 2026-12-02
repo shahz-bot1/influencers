@@ -4,6 +4,22 @@
  "slug": "Asymmetric_Investing",
  "calls": [
   {
+   "ticker": "SOFI",
+   "tickerSlug": "SOFI",
+   "direction": "BUY",
+   "date": "2026-12-01T04:55:25.110596+00:00",
+   "price": null,
+   "video_id": "bySn-44c8Ps"
+  },
+  {
+   "ticker": "GOOGL",
+   "tickerSlug": "GOOGL",
+   "direction": "BUY",
+   "date": "2026-12-01T04:55:25.110596+00:00",
+   "price": null,
+   "video_id": "qCjdduDhIlQ"
+  },
+  {
    "ticker": "AXON",
    "tickerSlug": "AXON",
    "direction": "BUY",
