@@ -30,6 +30,24 @@
    "analyzed_at": "2026-11-19T04:57:50.440891+00:00"
   },
   {
+   "video_id": "BBCf70In_mg",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "ONE Stock I'm Buying for 2X Returns this Week",
+   "published_at": "2026-11-18T04:55:25.110596+00:00",
+   "ticker": "FTNT",
+   "direction": "BUY",
+   "stated_price": "2.3x growth-adjusted P/E; down 33% in the last month",
+   "thesis": "Adding shares at 2.3x growth-adjusted P/E, back into value territory for a cybersecurity leader after a 33% monthly selloff.",
+   "base_case": "Cyber demand from agentic AI keeps growing and Fortinet holds its valuation around 2.3x growth-adjusted P/E.",
+   "bull_case": "Valuation re-rates toward the 3-4x growth-adjusted P/E the cyber group normally carries.",
+   "bear_case": "The group stays expensive versus other themes and earnings growth stalls as cyber vendors spend heavily to capture share.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-02T05:05:00+00:00"
+  },
+  {
    "video_id": "yZ04xcND2A4",
    "channel": "Daniel Pronk",
    "handle": "@danielpronk",
@@ -100,7 +118,7 @@
   },
   {
    "channel": "Daniel Pronk",
-   "idx": 2
+   "idx": 3
   }
  ]
 }
