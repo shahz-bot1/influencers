@@ -3,6 +3,24 @@
  "slug": "MRVL",
  "calls": [
   {
+   "video_id": "NhbV7Md0_Gw",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Why Is Marvell Stock Falling and Is It a Buying Opportunity? | MRVL Stock Analysis",
+   "published_at": "2026-12-02T18:35:46.879047+00:00",
+   "ticker": "MRVL",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Below $150 (was above $300 earlier in 2026, down >50%); forward PE under 21x; DCF fair value $248",
+   "thesis": "BUY reiterated (was BUY) — sell-off too significant; Q3 beat guidance, FY28 revenue target raised again to $22B (+80% vs FY27); still undervalued after the drop.",
+   "base_case": "Demand keeps accelerating; FY28 revenue $22B; combined FY31 revenue ~$115B with ~$11B revenue synergies.",
+   "bull_case": "Lumentum integration enables lower power/higher performance co-design and faster time to market.",
+   "bear_case": "Shareholder dilution (900M to ~1.44B shares); investors unconvinced the deal adds enough value; cloud-spend slowdown risk from 2028.",
+   "analyzed_at": "2026-12-02T19:01:18Z",
+   "collab": false
+  },
+  {
    "video_id": "mBcy1h2bn6A",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -176,11 +194,11 @@
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 2
+   "idx": 3
   },
   {
    "channel": "MarketBeat",
-   "idx": 7
+   "idx": 8
   }
  ]
 }
