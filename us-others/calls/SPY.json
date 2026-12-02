@@ -19,6 +19,24 @@
    "stance_flip": false
   },
   {
+   "video_id": "Grtqt6C9l7w",
+   "channel": "Tom Nash",
+   "handle": "@TomNashTV",
+   "video_title": "The UNTHINKABLE is About to Happen to Stocks",
+   "published_at": "2026-11-23T04:55:25.110596+00:00",
+   "ticker": "SPY",
+   "direction": "BUY",
+   "stated_price": null,
+   "thesis": "S&P 500 is 11% below its record high, past his 10%-below-high double-down threshold, so dollar-cost averagers should double down now.",
+   "base_case": "Keep dollar-cost averaging and double down at 11% below the high; markets recover before the headlines improve, so staying invested beats timing.",
+   "bull_case": "Bull markets last longer and pay far more than corrections cost; 9 of the last 14 corrections never became bear markets, and missing the best days destroys returns (JP Morgan study: $10k over 2003-2022 grew to $65k stayed invested vs $11.7k missing the best 30 days).",
+   "bear_case": "Stocks could fall another 10-20% and he does not know when the recovery comes; a Fed hike is expected on 9 December and money gets more expensive.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-02T05:05:00+00:00"
+  },
+  {
    "video_id": "s-H0yY1OPII",
    "channel": "Tom Nash",
    "handle": "@TomNashTV",
