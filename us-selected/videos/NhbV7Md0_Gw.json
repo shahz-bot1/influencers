@@ -1,0 +1,27 @@
+{
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-02T18:35:46.879047+00:00",
+ "summary": "Parkevtate Vosianc CFA revisits Marvell after results that disappointed the market, sending the stock down roughly 6% after hours; it has lost more than half its value, from over $300 earlier this year to below $150. He had upgraded Marvell to a buying opportunity shortly before, and now tests whether he was too early. The quarter itself beat guidance: revenue of $3.155 billion rose 52% year over year, and management raised its fiscal 2028 revenue target again — from $18 billion to $20 billion at its October investor day, and now to $22 billion, 80% growth on fiscal 2027. The overhang is the Lumentum acquisition, announced 2 November: an all-stock deal at 4.5 Marvell shares per Lumentum share, lifting shares outstanding from about 900 million to about 1.44 billion, with investors doubting the dilution is worth it. He argues both businesses are booming, the deal brings over $1 billion in annual cost synergies a year after closing, $11 billion of revenue synergies and about $115 billion of combined revenue by 2031, and that Lumentum itself is undervalued; owning more of the supply chain should let Marvell co-design with customers and bring products to market faster,. With the stock below $150 and forward P/E under 21 times, his updated discounted cash flow model gives a $248 fair value, so the sell-off makes it a better value — more for less. Calls: MRVL BUY reiterated, DCF fair value $248 vs market below $150.",
+ "title": "Why Is Marvell Stock Falling and Is It a Buying Opportunity? | MRVL Stock Analysis",
+ "video_id": "NhbV7Md0_Gw",
+ "calls": [
+  {
+   "video_id": "NhbV7Md0_Gw",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Why Is Marvell Stock Falling and Is It a Buying Opportunity? | MRVL Stock Analysis",
+   "published_at": "2026-12-02T18:35:46.879047+00:00",
+   "ticker": "MRVL",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Below $150 (was above $300 earlier in 2026, down >50%); forward PE under 21x; DCF fair value $248",
+   "thesis": "BUY reiterated (was BUY) — sell-off too significant; Q3 beat guidance, FY28 revenue target raised again to $22B (+80% vs FY27); still undervalued after the drop.",
+   "base_case": "Demand keeps accelerating; FY28 revenue $22B; combined FY31 revenue ~$115B with ~$11B revenue synergies.",
+   "bull_case": "Lumentum integration enables lower power/higher performance co-design and faster time to market.",
+   "bear_case": "Shareholder dilution (900M to ~1.44B shares); investors unconvinced the deal adds enough value; cloud-spend slowdown risk from 2028.",
+   "analyzed_at": "2026-12-02T19:01:18Z",
+   "collab": false
+  }
+ ]
+}
