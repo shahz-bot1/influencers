@@ -28,6 +28,24 @@
    "analyzed_at": "2026-11-19T04:57:50.440891+00:00"
   },
   {
+   "video_id": "BBCf70In_mg",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "ONE Stock I'm Buying for 2X Returns this Week",
+   "published_at": "2026-11-18T04:55:25.110596+00:00",
+   "ticker": "ZS",
+   "direction": "BUY",
+   "stated_price": "1.8x growth-adjusted P/E; down 15% in the last month",
+   "thesis": "Picking up Zscaler on the dip at 1.8x growth-adjusted P/E, the cheapest of the five pure-play cyber names he follows.",
+   "base_case": "AI-driven cyber demand keeps growing and Zscaler holds its relative valuation.",
+   "bull_case": "Re-rates toward the group's 3-4x norm as the AI-replacement fear fades.",
+   "bear_case": "Cyber stocks stay expensive versus other themes and must grow into their valuations.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-02T05:05:00+00:00"
+  },
+  {
    "video_id": "XHNZMOhHa8g",
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
