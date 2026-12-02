@@ -3,6 +3,24 @@
  "slug": "CRDO",
  "calls": [
   {
+   "video_id": "cRAhLgo60Xw",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "The AI Winners Everyone Forgot Are Still Down Hard. Here's What I'd Buy",
+   "published_at": "2026-12-02T16:59:46.879047+00:00",
+   "ticker": "CRDO",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Down ~65% from 52-week high; ~$20B market cap; forward PE ~14.4x; YTD -26.4%",
+   "thesis": "BUY (first tracked) — risk-reward favours the reward at these prices; Q2 was a good quarter (revenue +102% YoY) and growth stays far above peers.",
+   "base_case": "Growth: FY27 revenue +87%, EPS +80%; FY28 +52%/+50%; FY29 +32%/+30%.",
+   "bull_case": "Margins recover as new optical products scale; 1.6T links ramp late FY27/FY28.",
+   "bear_case": "One customer ~50% of revenue (assumed SpaceX); gross margin guide dips to 65-67% next two quarters; customer concentration.",
+   "analyzed_at": "2026-12-02T19:01:18Z",
+   "collab": false
+  },
+  {
    "video_id": "Az72ewVoBiU",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
@@ -117,16 +135,20 @@
  ],
  "byInf": [
   {
-   "channel": "MarketBeat",
+   "channel": "Couch Investor",
    "idx": 0
   },
   {
-   "channel": "BWB - Business With Brian",
+   "channel": "MarketBeat",
    "idx": 1
   },
   {
+   "channel": "BWB - Business With Brian",
+   "idx": 2
+  },
+  {
    "channel": "Mark Roussin CPA",
-   "idx": 3
+   "idx": 4
   }
  ]
 }
