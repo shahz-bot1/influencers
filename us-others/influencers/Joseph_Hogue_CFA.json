@@ -4,6 +4,126 @@
  "slug": "Joseph_Hogue_CFA",
  "calls": [
   {
+   "ticker": "ICAP",
+   "tickerSlug": "ICAP",
+   "direction": "BUY",
+   "date": "2026-12-01T16:55:25.110596+00:00",
+   "price": null,
+   "video_id": "e_ijryHh-Sw"
+  },
+  {
+   "ticker": "QVOL",
+   "tickerSlug": "QVOL",
+   "direction": "BUY",
+   "date": "2026-12-01T16:55:25.110596+00:00",
+   "price": null,
+   "video_id": "e_ijryHh-Sw"
+  },
+  {
+   "ticker": "BNDS",
+   "tickerSlug": "BNDS",
+   "direction": "BUY",
+   "date": "2026-12-01T16:55:25.110596+00:00",
+   "price": null,
+   "video_id": "e_ijryHh-Sw"
+  },
+  {
+   "ticker": "SMCI",
+   "tickerSlug": "SMCI",
+   "direction": "BUY",
+   "date": "2026-11-30T04:55:25.110596+00:00",
+   "price": null,
+   "video_id": "S_sE7Fc3wPI"
+  },
+  {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "BUY",
+   "date": "2026-11-30T04:55:25.110596+00:00",
+   "price": null,
+   "video_id": "S_sE7Fc3wPI"
+  },
+  {
+   "ticker": "MU",
+   "tickerSlug": "MU",
+   "direction": "BUY",
+   "date": "2026-11-30T04:55:25.110596+00:00",
+   "price": null,
+   "video_id": "S_sE7Fc3wPI"
+  },
+  {
+   "ticker": "AVGO",
+   "tickerSlug": "AVGO",
+   "direction": "BUY",
+   "date": "2026-11-30T04:55:25.110596+00:00",
+   "price": null,
+   "video_id": "S_sE7Fc3wPI"
+  },
+  {
+   "ticker": "TSM",
+   "tickerSlug": "TSM",
+   "direction": "BUY",
+   "date": "2026-11-30T04:55:25.110596+00:00",
+   "price": null,
+   "video_id": "S_sE7Fc3wPI"
+  },
+  {
+   "ticker": "BE",
+   "tickerSlug": "BE",
+   "direction": "BUY",
+   "date": "2026-11-30T04:55:25.110596+00:00",
+   "price": null,
+   "video_id": "S_sE7Fc3wPI"
+  },
+  {
+   "ticker": "MPWR",
+   "tickerSlug": "MPWR",
+   "direction": "BUY",
+   "date": "2026-11-30T04:55:25.110596+00:00",
+   "price": null,
+   "video_id": "S_sE7Fc3wPI"
+  },
+  {
+   "ticker": "ANET",
+   "tickerSlug": "ANET",
+   "direction": "AVOID",
+   "date": "2026-11-30T04:55:25.110596+00:00",
+   "price": null,
+   "video_id": "S_sE7Fc3wPI"
+  },
+  {
+   "ticker": "PWR",
+   "tickerSlug": "PWR",
+   "direction": "AVOID",
+   "date": "2026-11-30T04:55:25.110596+00:00",
+   "price": null,
+   "video_id": "S_sE7Fc3wPI"
+  },
+  {
+   "ticker": "RBRK",
+   "tickerSlug": "RBRK",
+   "direction": "AVOID",
+   "date": "2026-11-30T04:55:25.110596+00:00",
+   "price": null,
+   "video_id": "S_sE7Fc3wPI"
+  },
+  {
+   "ticker": "S",
+   "tickerSlug": "S",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-11-30T04:55:25.110596+00:00",
+   "price": null,
+   "video_id": "S_sE7Fc3wPI"
+  },
+  {
+   "ticker": "OKTA",
+   "tickerSlug": "OKTA",
+   "direction": "HOLD",
+   "date": "2026-11-30T04:55:25.110596+00:00",
+   "price": null,
+   "video_id": "S_sE7Fc3wPI"
+  },
+  {
    "ticker": "SOFI",
    "tickerSlug": "SOFI",
    "direction": "BUY",
@@ -74,6 +194,46 @@
    "date": "2026-11-25T16:55:38.246952+00:00",
    "price": "Buyout target ~$219/share (~38% upside)",
    "video_id": "BnYpdgbFhkY"
+  },
+  {
+   "ticker": "AVGO",
+   "tickerSlug": "AVGO",
+   "direction": "BUY",
+   "date": "2026-11-23T04:55:25.110596+00:00",
+   "price": null,
+   "video_id": "zbD5mTsZX5g"
+  },
+  {
+   "ticker": "AMZN",
+   "tickerSlug": "AMZN",
+   "direction": "BUY",
+   "date": "2026-11-23T04:55:25.110596+00:00",
+   "price": null,
+   "video_id": "zbD5mTsZX5g"
+  },
+  {
+   "ticker": "TSM",
+   "tickerSlug": "TSM",
+   "direction": "BUY",
+   "date": "2026-11-23T04:55:25.110596+00:00",
+   "price": null,
+   "video_id": "zbD5mTsZX5g"
+  },
+  {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "BUY",
+   "date": "2026-11-23T04:55:25.110596+00:00",
+   "price": null,
+   "video_id": "zbD5mTsZX5g"
+  },
+  {
+   "ticker": "MU",
+   "tickerSlug": "MU",
+   "direction": "BUY",
+   "date": "2026-11-23T04:55:25.110596+00:00",
+   "price": null,
+   "video_id": "zbD5mTsZX5g"
   },
   {
    "ticker": "IQQI",
@@ -154,6 +314,54 @@
    "date": "2026-11-19T04:57:50.440891+00:00",
    "price": null,
    "video_id": "scqLPoVoRmY"
+  },
+  {
+   "ticker": "BABA",
+   "tickerSlug": "BABA",
+   "direction": "BUY",
+   "date": "2026-11-18T04:55:25.110596+00:00",
+   "price": null,
+   "video_id": "BBCf70In_mg"
+  },
+  {
+   "ticker": "FTNT",
+   "tickerSlug": "FTNT",
+   "direction": "BUY",
+   "date": "2026-11-18T04:55:25.110596+00:00",
+   "price": null,
+   "video_id": "BBCf70In_mg"
+  },
+  {
+   "ticker": "ZS",
+   "tickerSlug": "ZS",
+   "direction": "BUY",
+   "date": "2026-11-18T04:55:25.110596+00:00",
+   "price": null,
+   "video_id": "BBCf70In_mg"
+  },
+  {
+   "ticker": "PANW",
+   "tickerSlug": "PANW",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-11-18T04:55:25.110596+00:00",
+   "price": null,
+   "video_id": "BBCf70In_mg"
+  },
+  {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "BUY",
+   "date": "2026-11-18T04:55:25.110596+00:00",
+   "price": null,
+   "video_id": "1gOy3z6yUss"
+  },
+  {
+   "ticker": "ANT",
+   "tickerSlug": "ANT",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-11-18T04:55:25.110596+00:00",
+   "price": null,
+   "video_id": "1gOy3z6yUss"
   },
   {
    "ticker": "AVAV",
