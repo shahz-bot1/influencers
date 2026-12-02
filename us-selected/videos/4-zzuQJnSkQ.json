@@ -1,0 +1,27 @@
+{
+ "creator": "Couch Investor",
+ "published_at": "2026-12-01T15:59:50.601260+00:00",
+ "summary": "Couch Investor asks whether the market has bottomed, laying out five signs it may have: good news is now working, bad news is no longer dragging the market down, the number of stocks making new lows is shrinking, down days are quieter, and leaders have stopped falling. He cites Dell's blowout quarter followed by a rebound, Micron falling to $548 then recovering past $700 pre-market, and the violent swings around 20 November — the Qs down 5.7% and SMH down 10.6% on the Friday, then up 7% and 15% on the Monday after Jensen Huang's return. The main stock is Rubrik: Q3 revenue rose 32% year over year (40% excluding fading one-off material-rights revenue), subscription ARR rose 32%, and free cash flow margin hit 20.9%, yet the stock fell almost 20% after the report. He sold his Rubrik position earlier on valuation — a $20 billion market cap on under $2 billion of trailing revenue — but says he would buy back in if the price gets more attractive and execution continues. He also covers Nebius's new distribution deal letting big companies buy its Nvidia-based AI compute through IT suppliers CDW, WWT and TD Synnex, and Nvidia's 4% pre-market rise on a report that Trump is seriously considering a US government stake, ahead of Huang's closed-door House session and Thursday's public Senate hearing. Calls: RBRK CONDITIONAL_BUY, flip from SELL; NVDA and NBIS discussed with no call.",
+ "title": "If You Own AI Stocks, Watch This Before You Sell",
+ "video_id": "4-zzuQJnSkQ",
+ "calls": [
+  {
+   "video_id": "4-zzuQJnSkQ",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "If You Own AI Stocks, Watch This Before You Sell",
+   "published_at": "2026-12-01T15:59:50.601260+00:00",
+   "ticker": "RBRK",
+   "direction": "CONDITIONAL_BUY",
+   "flip": true,
+   "stance_flip": "SELL → CONDITIONAL_BUY",
+   "price_at_call": "No price given; stock down ~20% after a good quarter, still up 31% YTD",
+   "thesis": "FLIP from SELL — sold Rubrik earlier on valuation and still calls it expensive, but says he would buy back in if the price becomes more attractive and execution continues; Q3 was strong (revenue +32% YoY, subscription ARR +32%, FCF margin 20.9%).",
+   "base_case": "Good quarter with beats across the board and operating leverage rising; AI is a tailwind for identity resilience and Agent Cloud trials are converting to paid.",
+   "bull_case": "Execution continues and the price comes in; material-rights drag fades and growth re-accelerates toward 40% ex-material-rights.",
+   "bear_case": "Expensive at a ~$20B market cap on under $2B revenue; cloud net-new ARR growth slowed to 17% and NRR slipped to 119%; Q4 guide below Q3 as hardware exits.",
+   "analyzed_at": "2026-12-02T06:58:35Z",
+   "collab": false
+  }
+ ]
+}
