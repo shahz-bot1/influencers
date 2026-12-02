@@ -3,6 +3,42 @@
  "slug": "ORCL",
  "calls": [
   {
+   "video_id": "j0KBL2vYb6w",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "BUY THE DIP! 5 Hot Stocks to Buy Now (December’s Top Picks With Upside Ahead)",
+   "published_at": "2026-12-01T23:55:15.652640+00:00",
+   "ticker": "ORCL",
+   "direction": "BUY",
+   "flip": true,
+   "stance_flip": "CONDITIONAL_BUY → BUY",
+   "price_at_call": "No target; oversold and highly divergent from MACD",
+   "thesis": "FLIP from CONDITIONAL_BUY — poster child for AI spending fears; debt ballooned over two years but backlog swelled by far more, backed by signed contracts and prefunded accounts; monetization already showing and spending peak forecast; oversold with catalysts ahead.",
+   "base_case": "May wallow at low levels another quarter before the rebound begins; trend in place for accelerating monetization, reduced spending and improving profitability.",
+   "bull_case": "Rebound evolves into a sustainable multi-year uptrend as backlog converts to cash flow into the early next decade.",
+   "bear_case": "Debt load and customer concentration (hyperscalers); even a strong December earnings report may not satisfy the bears.",
+   "analyzed_at": "2026-12-02T06:58:35Z",
+   "collab": false
+  },
+  {
+   "video_id": "IKOjY1HY0ZM",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "Wall Street Is Quietly Loading Up on These Stocks",
+   "published_at": "2026-12-01T15:59:50.601260+00:00",
+   "ticker": "ORCL",
+   "direction": "AVOID",
+   "flip": true,
+   "stance_flip": "UNCERTAIN → AVOID",
+   "price_at_call": "No price",
+   "thesis": "FLIP from UNCERTAIN — “not one I like at all”; rejects Oracle on its huge debt load even though Tepper added $172M in Q3 as an AI infrastructure play.",
+   "base_case": "Tepper buying and the cloud-infrastructure theme keep it on the radar.",
+   "bull_case": "Debt could be worked through if backlog converts, but he wants no part of it.",
+   "bear_case": "Huge debt load; he dislikes the name outright.",
+   "analyzed_at": "2026-12-02T06:58:35Z",
+   "collab": false
+  },
+  {
    "video_id": "_VR2sGCZbww",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -98,16 +134,20 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "MarketBeat",
    "idx": 0
   },
   {
-   "channel": "MarketBeat",
+   "channel": "Mark Roussin CPA",
+   "idx": 1
+  },
+  {
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 2
   },
   {
    "channel": "Couch Investor",
-   "idx": 5
+   "idx": 7
   }
  ]
 }
