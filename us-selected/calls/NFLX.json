@@ -3,6 +3,24 @@
  "slug": "NFLX",
  "calls": [
   {
+   "video_id": "9nTjfbR9dMM",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "My 9 Top-Ranked Stocks to Buy Right Now in December",
+   "published_at": "2026-12-02T12:56:09.982033+00:00",
+   "ticker": "NFLX",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Fair value over $98; market a little under $62 (~60% undervalued)",
+   "thesis": "BUY reiterated — owns it, bought multiple times this year, plans to add more if price stays here; negative sentiment is the bargain.",
+   "base_case": "Streaming tailwind and content economics support rising revenue; industry-best margins and retention.",
+   "bull_case": "Adapts to changing tastes as it has for decades; sentiment turns.",
+   "bear_case": "Short-form shift is a headwind; engagement growth very slow amid 300M+ subscribers.",
+   "analyzed_at": "2026-12-02T15:01:44Z",
+   "collab": false
+  },
+  {
    "video_id": "dpYc5rfMIEY",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -402,15 +420,15 @@
   },
   {
    "channel": "Joseph Carlson After Hours",
-   "idx": 1
-  },
-  {
-   "channel": "The German Value Investor",
    "idx": 2
   },
   {
+   "channel": "The German Value Investor",
+   "idx": 3
+  },
+  {
    "channel": "Couch Investor",
-   "idx": 9
+   "idx": 10
   }
  ]
 }
