@@ -3,6 +3,24 @@
  "slug": "AMD",
  "calls": [
   {
+   "video_id": "IKOjY1HY0ZM",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "Wall Street Is Quietly Loading Up on These Stocks",
+   "published_at": "2026-12-01T15:59:50.601260+00:00",
+   "ticker": "AMD",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "No price",
+   "thesis": "BUY reiterated (was BUY) — personally very bullish on AMD despite Tepper selling $115M in Q3; calls the timing spot-on but keeps his stance.",
+   "base_case": "Q3 sale was well timed; the correction changed the entry price.",
+   "bull_case": "Holds a bullish view into 2027 as AI infrastructure broadens beyond GPUs.",
+   "bear_case": "A major holder sold; semiconductor exposure is being repriced across the sector.",
+   "analyzed_at": "2026-12-02T06:58:35Z",
+   "collab": false
+  },
+  {
    "video_id": "VMYAAk3YXxQ",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -444,24 +462,24 @@
  ],
  "byInf": [
   {
-   "channel": "Couch Investor",
+   "channel": "Mark Roussin CPA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Couch Investor",
    "idx": 1
   },
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 2
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 5
+   "idx": 6
   },
   {
    "channel": "MarketBeat",
-   "idx": 8
+   "idx": 9
   }
  ]
 }
