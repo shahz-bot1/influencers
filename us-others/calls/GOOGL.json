@@ -3,6 +3,24 @@
  "slug": "GOOGL",
  "calls": [
   {
+   "video_id": "qCjdduDhIlQ",
+   "channel": "Asymmetric Investing",
+   "handle": "@asymmetricinvesting",
+   "video_title": "10 Reasons to BUY Alphabet Stock",
+   "published_at": "2026-12-01T04:55:25.110596+00:00",
+   "ticker": "GOOGL",
+   "direction": "BUY",
+   "stated_price": "about 20-21x forward earnings; $3.5 trillion market cap (no explicit price target given)",
+   "thesis": "Alphabet is a great buy at ~20x forward earnings: search AI (AI Mode) should reaccelerate growth in 2027, Cloud is growing 100% YoY, and distribution (YouTube, Android, Chrome) plus hidden value (Waymo, SpaceX, Anthropic stakes) is underappreciated.",
+   "base_case": "Search revenue growth reaccelerates from 12% toward 15-20% in 2027 as AI Mode monetizes; Cloud keeps compounding and operating cash flow (27% CAGR since mid-2024) keeps growing.",
+   "bull_case": "Cloud doubles to roughly search's size, Waymo scales in 15+ cities with falling costs, and the $75B SpaceX stake plus Anthropic stake and Google Ventures/Capital G portfolios add hidden value.",
+   "bear_case": "Search growth has decelerated from ~20% to ~10-12% as queries shift to ChatGPT/Claude; free cash flow is negative on heavy capex, so the AI bet must pay off.",
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-02T05:05:00+00:00"
+  },
+  {
    "video_id": "HooqeUxWhOk",
    "channel": "Asymmetric Investing",
    "handle": "@asymmetricinvesting",
@@ -63,11 +81,11 @@
   },
   {
    "channel": "Joseph Hogue, CFA",
-   "idx": 1
+   "idx": 2
   },
   {
    "channel": "Sven Carlin",
-   "idx": 4
+   "idx": 5
   }
  ]
 }
