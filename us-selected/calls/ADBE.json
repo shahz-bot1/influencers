@@ -3,6 +3,24 @@
  "slug": "ADBE",
  "calls": [
   {
+   "video_id": "9nTjfbR9dMM",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "My 9 Top-Ranked Stocks to Buy Right Now in December",
+   "published_at": "2026-12-02T12:56:09.982033+00:00",
+   "ticker": "ADBE",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Fair value $356; market $226 (~57% undervalued)",
+   "thesis": "BUY reiterated — owns it, wants to add a lot more; freemium/premium shift and new CEO are working, engagement and new users accelerating.",
+   "base_case": "More free services/access are accelerating user engagement and new users.",
+   "bull_case": "New CEO's longer-term strategy, still to be detailed, becomes a catalyst.",
+   "bear_case": "Strategy is early-stage; AI landscape still shifting.",
+   "analyzed_at": "2026-12-02T15:01:44Z",
+   "collab": false
+  },
+  {
    "video_id": "U5pCrxwlqnU",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -130,11 +148,11 @@
   },
   {
    "channel": "The German Value Investor",
-   "idx": 1
+   "idx": 2
   },
   {
    "channel": "Couch Investor",
-   "idx": 6
+   "idx": 7
   }
  ]
 }
