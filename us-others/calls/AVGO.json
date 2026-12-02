@@ -3,6 +3,42 @@
  "slug": "AVGO",
  "calls": [
   {
+   "video_id": "S_sE7Fc3wPI",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "PROOF the Stock Crash is Over, 7 Stocks I'm Buying December 2026",
+   "published_at": "2026-11-30T04:55:25.110596+00:00",
+   "ticker": "AVGO",
+   "direction": "BUY",
+   "stated_price": "No explicit price target; 0.46x PEG",
+   "thesis": "Custom AI accelerators (TPU) plus networking hardware; 50% revenue growth and a credible Nvidia alternative for hyperscalers.",
+   "base_case": "50% revenue growth, 53% EBITDA growth; a pick alongside NVDA, MU and TSM for diversification away from pure chipmakers.",
+   "bull_case": "If Nvidia stops backstopping partners, customers may run to Broadcom, boosting its sales forecast.",
+   "bear_case": "Down 10% year-to-date; growth depends on hyperscaler capex holding up.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-02T05:05:00+00:00"
+  },
+  {
+   "video_id": "zbD5mTsZX5g",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "BUY HEAVY! These 5 Stocks Will Print Millionaires",
+   "published_at": "2026-11-23T04:55:25.110596+00:00",
+   "ticker": "AVGO",
+   "direction": "BUY",
+   "stated_price": "Fair value $525/share (45x $11.65 forecast EPS) vs $311 current; +68-69%",
+   "thesis": "Leader in custom AI accelerators and high-speed networking; 65% revenue growth this year and next, 70% earnings growth.",
+   "base_case": "45x P/E on $11.65 EPS gives $525; trades at 44x trailing but only 18x forward earnings.",
+   "bull_case": "If Nvidia stops backstopping partners, customers may run to Broadcom; investors once paid up to 180x earnings in 2024.",
+   "bear_case": "Down 12% for the year and 9% over the last month; growth depends on hyperscaler capex holding.",
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-02T05:05:00+00:00"
+  },
+  {
    "video_id": "DOldWUpT3d8",
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
@@ -59,7 +95,7 @@
   },
   {
    "channel": "Jose Najarro Stocks",
-   "idx": 1
+   "idx": 3
   }
  ]
 }
