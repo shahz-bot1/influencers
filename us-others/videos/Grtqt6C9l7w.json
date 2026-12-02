@@ -1,0 +1,46 @@
+{
+ "video_id": "Grtqt6C9l7w",
+ "title": "The UNTHINKABLE is About to Happen to Stocks",
+ "creator": "Tom Nash",
+ "handle": "@TomNashTV",
+ "published_at": "2026-11-23T04:55:25.110596+00:00",
+ "summary": "Tom Nash reacts to a brutal Friday sell-off: the S&P 500 fell 3.5%, its seventh straight red day (longest streak since COVID), the Nasdaq dropped 5% and gave back all its 2026 gains, Nvidia fell 14% in a day, and the S&P is now about 11% below its record high with roughly $6 trillion of value wiped out in 45 days. His core argument is a disconnect between prices and fundamentals: S&P 500 companies reported 32% Q3 earnings growth and 14.4% revenue growth, yet the index trades at 16.4x forward earnings, around its lowest since COVID in 2020. He defends the AI capex boom as 'good capex' — Amazon, Google, Meta and Microsoft spent a combined almost $202 billion in Q3, up 356% since Q1 2024, but demand is effectively pre-sold — and argues Nvidia's moat survives Jensen Huang's exit and the alleged SEC probe at about 9x forward earnings. He also dismisses a Democratic AI data-centre moratorium as impractical, expects one Fed hike on 9 December but easing from mid-2027 as oil (down 21% from its October peak) cools inflation, and blames part of the sell-off on liquidity drained by the Anthropic IPO (over $80 billion raised). He leans on a JP Morgan study showing $10,000 invested 2003-2022 grew to $65,000 if held through everything but only $11,700 if the best 30 days were missed, and a Vanguard finding that 99% of $1M+ investors did not sell in the COVID crash. His system: stop checking the portfolio, keep dollar-cost averaging, hold cash and bonds, review businesses not prices, and double down on the S&P at 10% below its high — now triggered at 11% below. Caption garbles 'Anthropic' as 'Antropic' throughout. Calls: SPY BUY (double down), NVDA BUY reiterated; PLTR only a passing mention (UNCERTAIN, no stance change).",
+ "calls": [
+  {
+   "video_id": "Grtqt6C9l7w",
+   "channel": "Tom Nash",
+   "handle": "@TomNashTV",
+   "video_title": "The UNTHINKABLE is About to Happen to Stocks",
+   "published_at": "2026-11-23T04:55:25.110596+00:00",
+   "ticker": "SPY",
+   "direction": "BUY",
+   "stated_price": null,
+   "thesis": "S&P 500 is 11% below its record high, past his 10%-below-high double-down threshold, so dollar-cost averagers should double down now.",
+   "base_case": "Keep dollar-cost averaging and double down at 11% below the high; markets recover before the headlines improve, so staying invested beats timing.",
+   "bull_case": "Bull markets last longer and pay far more than corrections cost; 9 of the last 14 corrections never became bear markets, and missing the best days destroys returns (JP Morgan study: $10k over 2003-2022 grew to $65k stayed invested vs $11.7k missing the best 30 days).",
+   "bear_case": "Stocks could fall another 10-20% and he does not know when the recovery comes; a Fed hike is expected on 9 December and money gets more expensive.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-02T05:05:00+00:00"
+  },
+  {
+   "video_id": "Grtqt6C9l7w",
+   "channel": "Tom Nash",
+   "handle": "@TomNashTV",
+   "video_title": "The UNTHINKABLE is About to Happen to Stocks",
+   "published_at": "2026-11-23T04:55:25.110596+00:00",
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "stated_price": "About 9x forward earnings",
+   "thesis": "Extremely optimistic on the long-term prospects: the sell-off is creating one of the most lucrative opportunities in years, with Q3 revenue of $116B up 103% year-on-year and the stock at about 9x forward earnings.",
+   "base_case": "The moat (CUDA, customer and supplier relationships, supply chains) does not vanish because Jensen Huang left; a 40% valuation cut implies Huang alone was worth 40% of the company, which he rejects.",
+   "bull_case": "AI demand for compute keeps increasing and the AI investment cycle has years of growth ahead; the hyperscalers' capex is 'good capex' because demand is effectively pre-sold for 5-10 years.",
+   "bear_case": "The CEO exit and the alleged SEC accounting probe are legitimate concerns with nothing concrete seen yet; some AI projects may fail or be overspent and some investors will lose money.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-02T05:05:00+00:00"
+  }
+ ]
+}
