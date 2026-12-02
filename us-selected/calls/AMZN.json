@@ -3,6 +3,42 @@
  "slug": "AMZN",
  "calls": [
   {
+   "video_id": "9nTjfbR9dMM",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "My 9 Top-Ranked Stocks to Buy Right Now in December",
+   "published_at": "2026-12-02T12:56:09.982033+00:00",
+   "ticker": "AMZN",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Fair value $354; market ~$259 (~30% undervalued)",
+   "thesis": "BUY reiterated — owns it, added at least once, wants to add more; AWS is the most lucrative segment and is accelerating.",
+   "base_case": "AWS acceleration justifies the ~$200B 2026 capex push into AI.",
+   "bull_case": "AWS keeps accelerating and AI capex earns a lucrative return.",
+   "bear_case": "Soaring capex; free cash flow expected negative this year and next.",
+   "analyzed_at": "2026-12-02T15:01:44Z",
+   "collab": false
+  },
+  {
+   "video_id": "IKOjY1HY0ZM",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "Wall Street Is Quietly Loading Up on These Stocks",
+   "published_at": "2026-12-01T15:59:50.601260+00:00",
+   "ticker": "AMZN",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "No price; his top holding",
+   "thesis": "BUY reiterated (was BUY) — Amazon is his top holding and one he is very bullish on; Tepper cut $131M and Citadel cut $1.5B in Q3, but he reads the timing as spot-on then and the risk/reward as different now.",
+   "base_case": "Q3 trims came before the correction; valuations have reset since 30 Sep.",
+   "bull_case": "Stays a top holding through the correction; Q3 sellers may return at lower prices.",
+   "bear_case": "Two major firms trimmed; the Q3 selling was well timed.",
+   "analyzed_at": "2026-12-02T06:58:35Z",
+   "collab": false
+  },
+  {
    "video_id": "PolMapbxgRs",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -450,24 +486,24 @@
  ],
  "byInf": [
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Mark Roussin CPA",
    "idx": 1
   },
   {
    "channel": "Joseph Carlson After Hours",
-   "idx": 3
-  },
-  {
-   "channel": "BWB - Business With Brian",
    "idx": 5
   },
   {
-   "channel": "Couch Investor",
+   "channel": "BWB - Business With Brian",
    "idx": 7
+  },
+  {
+   "channel": "Couch Investor",
+   "idx": 9
   }
  ]
 }
