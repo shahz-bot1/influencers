@@ -3,6 +3,24 @@
  "slug": "ANET",
  "calls": [
   {
+   "video_id": "S_sE7Fc3wPI",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "PROOF the Stock Crash is Over, 7 Stocks I'm Buying December 2026",
+   "published_at": "2026-11-30T04:55:25.110596+00:00",
+   "ticker": "ANET",
+   "direction": "AVOID",
+   "stated_price": "No explicit price target; ~1.5x PEG",
+   "thesis": "Relatively expensive at ~1.5x PEG versus 0.33-0.59x for the other infrastructure names; only 38% growth with little operating leverage.",
+   "base_case": "38% revenue growth, 40% EBITDA growth — decent, but the most expensive name in the group.",
+   "bull_case": null,
+   "bear_case": "Priced at roughly 1.5x the PEG-adjusted cost of peers with no compensating growth edge.",
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-02T05:05:00+00:00"
+  },
+  {
    "video_id": "XHNZMOhHa8g",
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
