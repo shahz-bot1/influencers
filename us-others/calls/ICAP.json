@@ -1,0 +1,30 @@
+{
+ "ticker": "ICAP",
+ "slug": "ICAP",
+ "calls": [
+  {
+   "video_id": "e_ijryHh-Sw",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "Could THIS ETF Deserve a Place in Your Portfolio",
+   "published_at": "2026-12-01T16:55:25.110596+00:00",
+   "ticker": "ICAP",
+   "direction": "BUY",
+   "stated_price": "About $0.25 per share monthly distribution, ~10% rate; 16% price return over the last 3 years",
+   "thesis": "His pick for the income investor: the InfraCap Equity Income ETF is a diversified income portfolio (at least 80% dividend-paying stocks plus preferred/convertible securities, call options and modest leverage) that produces cash flow without the full market roller coaster.",
+   "base_case": "Dividend stocks across sectors (holdings include Marvell, Lockheed Martin, Nvidia and Lennar) balanced on yield, valuation and growth, plus option and preferred income, keep monthly cash flow coming.",
+   "bull_case": "The diversified income mix keeps delivering both the ~10% distribution rate and price appreciation, as it has with a 16% price return over three years.",
+   "bear_case": "Call options and modest leverage can cap upside or add risk in a sharp market move; no explicit bear case stated.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-02T05:05:00+00:00"
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Joseph Hogue, CFA",
+   "idx": 0
+  }
+ ]
+}
