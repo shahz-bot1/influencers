@@ -1,0 +1,30 @@
+{
+ "ticker": "QVOL",
+ "slug": "QVOL",
+ "calls": [
+  {
+   "video_id": "e_ijryHh-Sw",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "Could THIS ETF Deserve a Place in Your Portfolio",
+   "published_at": "2026-12-01T16:55:25.110596+00:00",
+   "ticker": "QVOL",
+   "direction": "BUY",
+   "stated_price": "Shares traded $95-$105; $1 per month distribution over the last 4 months, ~12% annualized",
+   "thesis": "His pick for the growth-with-income investor: the InfraCap Option Income ETF gives Nasdaq exposure with a selective options overlay, so investors get income without selling away all the upside.",
+   "base_case": "Biggest Nasdaq names (Alphabet, AMD, Micron, Meta) keep appreciating while management selectively uses options on individual companies to add income.",
+   "bull_case": "The selective, actively managed overlay preserves capital appreciation while sustaining the ~12% annualized distribution.",
+   "bear_case": "The fund launched in May 2026, so there is little long-term performance data, and he gives no guarantee it holds its price or maintains the 12% distribution.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-02T05:05:00+00:00"
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Joseph Hogue, CFA",
+   "idx": 0
+  }
+ ]
+}
