@@ -3,6 +3,24 @@
  "slug": "BE",
  "calls": [
   {
+   "video_id": "j0KBL2vYb6w",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "BUY THE DIP! 5 Hot Stocks to Buy Now (December’s Top Picks With Upside Ahead)",
+   "published_at": "2026-12-01T23:55:15.652640+00:00",
+   "ticker": "BE",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Could easily move to $320, then higher; ~50% upside just to reach existing highs",
+   "thesis": "BUY reiterated (was BUY) — “screaming buy”; Bloom Energy fuel cells in high demand from hyperscalers; SpaceX deal ~50% bigger than the Oracle deal, effectively doubling the backlog; power units deliver within ~90 days of order.",
+   "base_case": "Already up 150%+ YTD and spiked 40%+ in days on the SpaceX news, but still trading at a decent valuation with future growth unpriced.",
+   "bull_case": "More hyperscaler deals plus expansion into other industries; fresh high before mid-2027, then higher as it grows into its outlook.",
+   "bear_case": "Chasing a stock that just ran 40%+; must fulfil surging demand and a doubled backlog.",
+   "analyzed_at": "2026-12-02T06:58:35Z",
+   "collab": false
+  },
+  {
    "video_id": "Cns_lx_FV9Q",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -118,16 +136,16 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "MarketBeat",
    "idx": 0
   },
   {
-   "channel": "BWB - Business With Brian",
-   "idx": 2
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 1
   },
   {
-   "channel": "MarketBeat",
-   "idx": 5
+   "channel": "BWB - Business With Brian",
+   "idx": 3
   }
  ]
 }
