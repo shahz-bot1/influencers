@@ -4,6 +4,30 @@
  "slug": "Daniel_Pronk",
  "calls": [
   {
+   "ticker": "IESC",
+   "tickerSlug": "IESC",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-01T04:55:25.110596+00:00",
+   "price": null,
+   "video_id": "QaYaZZW0Pok"
+  },
+  {
+   "ticker": "KKR",
+   "tickerSlug": "KKR",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-01T04:55:25.110596+00:00",
+   "price": null,
+   "video_id": "QaYaZZW0Pok"
+  },
+  {
+   "ticker": "BAM",
+   "tickerSlug": "BAM",
+   "direction": "BUY",
+   "date": "2026-12-01T04:55:25.110596+00:00",
+   "price": null,
+   "video_id": "QaYaZZW0Pok"
+  },
+  {
    "ticker": "AMZN",
    "tickerSlug": "AMZN",
    "direction": "BUY",
