@@ -1,0 +1,28 @@
+{
+ "video_id": "bySn-44c8Ps",
+ "title": "SoFi Stock Analysis: Is It Finally Time to Buy?",
+ "creator": "Asymmetric Investing",
+ "handle": "@asymmetricinvesting",
+ "published_at": "2026-12-01T04:55:25.110596+00:00",
+ "summary": "Travis Hoium makes the case for SoFi as one of his December buys for the Asymmetric Portfolio, with the actual buy list going out to premium newsletter subscribers the next morning. The stock is down about 54% over the past year while the business keeps improving, which he calls the kind of setup he wants to buy. SoFi has a $17.5 billion market cap, trades at about 25x trailing earnings, about 16x forward earnings and 1.6x book value — a premium to Bank of America (1.1x) and Wells Fargo (1.4x) but below JPMorgan Chase (2.3x), justified by a 57% five-year revenue CAGR versus the big banks. Member count has compounded 37% since the end of 2022, though products per member is only about 1.5, leaving cross-sell headroom. Lending is the growth engine (revenue +35%, contribution profit ~30% CAGR) and financial services has more than tripled since mid-2024 to about $900 million in contribution profit, while the technology platform disappointed after losing Chime as a customer late in 2025. Management guided to 27% revenue growth, 35% adjusted EBITDA growth and 48% adjusted EPS growth to $0.90 in 2027. He also compares SoFi with Robinhood, which he also owns, and walks through a Fiscal AI sponsorship demo using SoFi member and marketing-spend data ($87 marketing spend per new member over the past 12 months). Call: SOFI BUY reiterated (~$13.51, no target).",
+ "calls": [
+  {
+   "video_id": "bySn-44c8Ps",
+   "channel": "Asymmetric Investing",
+   "handle": "@asymmetricinvesting",
+   "video_title": "SoFi Stock Analysis: Is It Finally Time to Buy?",
+   "published_at": "2026-12-01T04:55:25.110596+00:00",
+   "ticker": "SOFI",
+   "direction": "BUY",
+   "stated_price": "about $13.51 per share (current price cited, no target given)",
+   "thesis": "December buy for the Asymmetric Portfolio: a digital-first bank whose business is improving while the stock is down ~54% over the past year, trading at ~16x forward earnings and 1.6x book.",
+   "base_case": "2027 guidance of 27% revenue growth, 35% adjusted EBITDA growth and 48% adjusted EPS growth to $0.90; member growth (37% CAGR since end-2022) and financial services (~$900M contribution profit) keep compounding.",
+   "bull_case": "Cross-sell improves from ~1.5 products per member and lending (revenue +35%, contribution profit ~30% CAGR) drives a re-rating as the company grows into its book value.",
+   "bear_case": "The Galileo technology platform disappointed (lost customer Chime late in 2025) and is not a growth driver; lending credit quality would show up in contribution profit if defaults rise.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-02T05:05:00+00:00"
+  }
+ ]
+}
