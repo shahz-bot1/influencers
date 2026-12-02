@@ -1,0 +1,28 @@
+{
+ "video_id": "us6qpYnXIoQ",
+ "title": "Anthropic Stock Analysis In 6 Minutes (ANT Stock)",
+ "creator": "Brian Feroldi",
+ "handle": "@BrianFeroldiYT",
+ "published_at": "2026-11-30T04:55:25.110596+00:00",
+ "summary": "Brian Feroldi runs his standard checklist over Anthropic, which listed on 19 November at $83 a share, in a rapid six-minute analysis. He walks through Claude's four models — Opus, Sonnet and Haiku plus a garbled 'Fable' that appears to be a caption error — and the revenue mix: over 80% consumption-based token billing and about 17% subscriptions, roughly 70% of revenue from the US. He places Anthropic in phase two, hypergrowth, close to phase three: revenue has grown near-vertically since the Claude 4 launch, operating cash flow is about $6 billion, but net income still loses tens of billions a quarter, albeit shrinking, and no capital is returned to shareholders. The moat is thin but stable, growth potential is 'as high as it could possibly get' with a trillion-dollar-plus addressable market, and management is good but unproven — all seven co-founders remain, each worth tens of billions. Risks dominate the second half: about $900 billion of compute commitments, dependence on the data-centre build-out, and competition from cash-rich Meta, Google and SpaceX, offset by over $200 billion of cash. He rates risk 2 out of 5 and calls the stock expensive at $83 — about 11-13x 2027 price-to-sales — but not extremely so, and would buy only at $55 or less, below a $1 trillion market cap. Nvidia, Microsoft and Google appear only as valuation comparables. Call: ANT CONDITIONAL_BUY at $55 or less (first tracked Anthropic call).",
+ "calls": [
+  {
+   "video_id": "us6qpYnXIoQ",
+   "channel": "Brian Feroldi",
+   "handle": "@BrianFeroldiYT",
+   "video_title": "Anthropic Stock Analysis In 6 Minutes (ANT Stock)",
+   "published_at": "2026-11-30T04:55:25.110596+00:00",
+   "ticker": "ANT",
+   "direction": "CONDITIONAL_BUY",
+   "stated_price": "$55 or less (buy below a $1 trillion market cap; IPO price $83)",
+   "thesis": "Exciting hypergrowth frontier-AI business with a thin but stable moat and good-but-unproven management, but expensive at the $83 IPO price — only a buy at $55 or less.",
+   "base_case": "At the $83 IPO price the stock trades at about 11-13x 2027 price-to-sales — expensive in absolute terms but not extremely expensive given the growth rate.",
+   "bull_case": "Revenue keeps growing near-vertically after the Claude 4 launch, so the forward price-to-sales ratio compresses sharply on 2027 sales estimates.",
+   "bear_case": "About $900 billion of compute commitments require hypergrowth to continue, and a single model miss against cash-rich rivals Meta, Google and SpaceX could sharply cut revenue growth.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-02T05:05:00+00:00"
+  }
+ ]
+}
