@@ -3,6 +3,24 @@
  "slug": "PINS",
  "calls": [
   {
+   "video_id": "9nTjfbR9dMM",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "My 9 Top-Ranked Stocks to Buy Right Now in December",
+   "published_at": "2026-12-02T12:56:09.982033+00:00",
+   "ticker": "PINS",
+   "direction": "BUY",
+   "flip": true,
+   "stance_flip": "SELL -> BUY",
+   "price_at_call": "Fair value $29; market a little over $20 (~45% undervalued)",
+   "thesis": "BUY — owns it alongside Meta as an offset; small enough to keep growing even as Meta takes share.",
+   "base_case": "Pinterest can counter Meta's share gains and stay in its growth stage given its much smaller size.",
+   "bull_case": "Counteracts Meta's engagement gains and re-accelerates growth.",
+   "bear_case": "Meta's AI-driven engagement gains come at Pinterest's expense.",
+   "analyzed_at": "2026-12-02T15:01:44Z",
+   "collab": false
+  },
+  {
    "video_id": "fbgsQde4kRU",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
