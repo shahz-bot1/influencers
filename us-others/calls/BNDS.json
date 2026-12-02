@@ -1,0 +1,30 @@
+{
+ "ticker": "BNDS",
+ "slug": "BNDS",
+ "calls": [
+  {
+   "video_id": "e_ijryHh-Sw",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "Could THIS ETF Deserve a Place in Your Portfolio",
+   "published_at": "2026-12-01T16:55:25.110596+00:00",
+   "ticker": "BNDS",
+   "direction": "BUY",
+   "stated_price": "Nearly 15% return since inception; ~8% dividend yield over the last year",
+   "thesis": "His pick for the protection investor: the InfraCap Bond Income ETF is an actively managed corporate-bond fund that aims to deliver income and protection without putting money to sleep.",
+   "base_case": "At least 80% in fixed income (mostly corporate bonds, plus preferred/hybrid securities) balances credit and interest-rate risk while paying an ~8% yield.",
+   "bull_case": "Active management keeps beating the US Aggregate Bond Index while delivering bond-like stability with equity-beating returns.",
+   "bear_case": "Corporate bonds carry credit risk, bonds carry interest-rate risk and preferred securities can be volatile; protection does not mean no risk.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-02T05:05:00+00:00"
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Joseph Hogue, CFA",
+   "idx": 0
+  }
+ ]
+}
