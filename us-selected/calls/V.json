@@ -3,6 +3,24 @@
  "slug": "V",
  "calls": [
   {
+   "video_id": "9nTjfbR9dMM",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "My 9 Top-Ranked Stocks to Buy Right Now in December",
+   "published_at": "2026-12-02T12:56:09.982033+00:00",
+   "ticker": "V",
+   "direction": "HOLD",
+   "flip": true,
+   "stance_flip": "BUY -> HOLD",
+   "price_at_call": "Removed from top-9 buy list; no price/FV stated (up over 23% YTD in 2026)",
+   "thesis": "HOLD — removed from the top-9 buy list because valuation no longer belongs in the top ranking; still owns it and 'not interested in selling anytime soon'.",
+   "base_case": "Still a great company at a great price; held in his personal portfolio.",
+   "bull_case": "Valuation could re-earn a top-9 spot on a pullback.",
+   "bear_case": "Up 23% YTD, valuation has run ahead of the other names on the list.",
+   "analyzed_at": "2026-12-02T15:01:44Z",
+   "collab": false
+  },
+  {
    "video_id": "14b4SyffbD4",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -87,7 +105,7 @@
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 4
+   "idx": 5
   }
  ]
 }
