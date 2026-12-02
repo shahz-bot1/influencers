@@ -3,6 +3,24 @@
  "slug": "SOFI",
  "calls": [
   {
+   "video_id": "bySn-44c8Ps",
+   "channel": "Asymmetric Investing",
+   "handle": "@asymmetricinvesting",
+   "video_title": "SoFi Stock Analysis: Is It Finally Time to Buy?",
+   "published_at": "2026-12-01T04:55:25.110596+00:00",
+   "ticker": "SOFI",
+   "direction": "BUY",
+   "stated_price": "about $13.51 per share (current price cited, no target given)",
+   "thesis": "December buy for the Asymmetric Portfolio: a digital-first bank whose business is improving while the stock is down ~54% over the past year, trading at ~16x forward earnings and 1.6x book.",
+   "base_case": "2027 guidance of 27% revenue growth, 35% adjusted EBITDA growth and 48% adjusted EPS growth to $0.90; member growth (37% CAGR since end-2022) and financial services (~$900M contribution profit) keep compounding.",
+   "bull_case": "Cross-sell improves from ~1.5 products per member and lending (revenue +35%, contribution profit ~30% CAGR) drives a re-rating as the company grows into its book value.",
+   "bear_case": "The Galileo technology platform disappointed (lost customer Chime late in 2025) and is not a growth driver; lending credit quality would show up in contribution profit if defaults rise.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-02T05:05:00+00:00"
+  },
+  {
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
    "video_id": "yREsOM2y6io",
@@ -85,12 +103,12 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Hogue, CFA",
+   "channel": "Asymmetric Investing",
    "idx": 0
   },
   {
-   "channel": "Asymmetric Investing",
-   "idx": 5
+   "channel": "Joseph Hogue, CFA",
+   "idx": 1
   }
  ]
 }
