@@ -3,6 +3,24 @@
  "slug": "SMCI",
  "calls": [
   {
+   "video_id": "S_sE7Fc3wPI",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "PROOF the Stock Crash is Over, 7 Stocks I'm Buying December 2026",
+   "published_at": "2026-11-30T04:55:25.110596+00:00",
+   "ticker": "SMCI",
+   "direction": "BUY",
+   "stated_price": "Fair value $55/share (0.5x sales) to $65/share (10x earnings) vs ~$16.6bn market cap now",
+   "thesis": "Too cheap to ignore: 80% revenue growth, 35% earnings growth, gross margin up to 12.8%; trades at 0.31x sales and 4.9x earnings, cheapest ever.",
+   "base_case": "Fair value $55-65/share, roughly double from here, on modest 0.5x sales / 10x earnings.",
+   "bull_case": "Analysts expect revenue to double to $77bn this year; he expects ~$81bn, with earnings jumping 80% to $6.52.",
+   "bear_case": "Management trust still not earned back; further China data-center restrictions could force server makers to cut next-year sales estimates.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-02T05:05:00+00:00"
+  },
+  {
    "video_id": "KB6BUs0VDrE",
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
