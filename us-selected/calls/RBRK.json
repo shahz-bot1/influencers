@@ -3,6 +3,24 @@
  "slug": "RBRK",
  "calls": [
   {
+   "video_id": "4-zzuQJnSkQ",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "If You Own AI Stocks, Watch This Before You Sell",
+   "published_at": "2026-12-01T15:59:50.601260+00:00",
+   "ticker": "RBRK",
+   "direction": "CONDITIONAL_BUY",
+   "flip": true,
+   "stance_flip": "SELL → CONDITIONAL_BUY",
+   "price_at_call": "No price given; stock down ~20% after a good quarter, still up 31% YTD",
+   "thesis": "FLIP from SELL — sold Rubrik earlier on valuation and still calls it expensive, but says he would buy back in if the price becomes more attractive and execution continues; Q3 was strong (revenue +32% YoY, subscription ARR +32%, FCF margin 20.9%).",
+   "base_case": "Good quarter with beats across the board and operating leverage rising; AI is a tailwind for identity resilience and Agent Cloud trials are converting to paid.",
+   "bull_case": "Execution continues and the price comes in; material-rights drag fades and growth re-accelerates toward 40% ex-material-rights.",
+   "bear_case": "Expensive at a ~$20B market cap on under $2B revenue; cloud net-new ARR growth slowed to 17% and NRR slipped to 119%; Q4 guide below Q3 as hardware exits.",
+   "analyzed_at": "2026-12-02T06:58:35Z",
+   "collab": false
+  },
+  {
    "video_id": "wyGECTepDR0",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
@@ -107,11 +125,11 @@
  ],
  "byInf": [
   {
-   "channel": "MarketBeat",
+   "channel": "Couch Investor",
    "idx": 0
   },
   {
-   "channel": "Couch Investor",
+   "channel": "MarketBeat",
    "idx": 1
   }
  ]
