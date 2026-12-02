@@ -4,6 +4,46 @@
  "slug": "MarketBeat",
  "calls": [
   {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "BUY",
+   "date": "2026-12-01T23:55:15.652640+00:00",
+   "price": "No target; ~15x current-year earnings, ~65% discount to historical P/E; low $120s probably the low of the move",
+   "video_id": "j0KBL2vYb6w"
+  },
+  {
+   "ticker": "ORCL",
+   "tickerSlug": "ORCL",
+   "direction": "BUY",
+   "date": "2026-12-01T23:55:15.652640+00:00",
+   "price": "No target; oversold and highly divergent from MACD",
+   "video_id": "j0KBL2vYb6w"
+  },
+  {
+   "ticker": "ALAB",
+   "tickerSlug": "ALAB",
+   "direction": "BUY",
+   "date": "2026-12-01T23:55:15.652640+00:00",
+   "price": "Expects a revert to the $440 region, then higher",
+   "video_id": "j0KBL2vYb6w"
+  },
+  {
+   "ticker": "BE",
+   "tickerSlug": "BE",
+   "direction": "BUY",
+   "date": "2026-12-01T23:55:15.652640+00:00",
+   "price": "Could easily move to $320, then higher; ~50% upside just to reach existing highs",
+   "video_id": "j0KBL2vYb6w"
+  },
+  {
+   "ticker": "PEP",
+   "tickerSlug": "PEP",
+   "direction": "BUY",
+   "date": "2026-12-01T23:55:15.652640+00:00",
+   "price": "First tracked BUY; ~17 P/E vs mid-20s historical; ~4% dividend",
+   "video_id": "j0KBL2vYb6w"
+  },
+  {
    "ticker": "SEI",
    "tickerSlug": "SEI",
    "direction": "BUY",
