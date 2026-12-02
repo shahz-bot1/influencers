@@ -1,0 +1,27 @@
+{
+ "creator": "Couch Investor",
+ "published_at": "2026-12-02T16:59:46.879047+00:00",
+ "summary": "Couch Investor opens by paying tribute to Warren Buffett, who died on 1 December, crediting Buffett's letters and books — and his own first stock, Coca-Cola — with teaching him the fundamentals of investing. He then turns to 'forgotten winners' of the AI buildout: companies whose businesses keep improving while their stocks have fallen hard. Credo leads: Q2 revenue rose 102% year over year with adjusted gross margin of 67.6%, but guidance for a slightly lower margin next quarter has the stock down about 10% pre-market and 65% from its 52-week high, despite fiscal 2027 revenue growth of 87% and EPS growth of 80% expected. He flags concentration risk — one customer, which he assumes is SpaceX, is about 50% of revenue — but argues that customer is building fast, and calls Credo a buy at a modest premium. Marvell is the contrast: Q3 revenue of $3.15 billion rose 52% year over year, data-centre revenue rose 75%, and the fiscal 2028 revenue target was raised to above $22 billion, yet the stock is also down after results, partly on the $115 billion all-stock Lumentum acquisition. He gives Marvell no explicit buy, steering viewers to Credo or Broadcom instead. He also covers three picks-and-shovels contractors — Comfort Systems (FIX), Quanta Services (PWR) and EMCOR (EME) — all growing fast with record backlogs, with no buy call on any. Calls: CRDO BUY first tracked; MRVL UNCERTAIN; FIX, PWR and EME UNCERTAIN; AVGO UNCERTAIN, passing mention only.",
+ "title": "The AI Winners Everyone Forgot Are Still Down Hard. Here's What I'd Buy",
+ "video_id": "cRAhLgo60Xw",
+ "calls": [
+  {
+   "video_id": "cRAhLgo60Xw",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "The AI Winners Everyone Forgot Are Still Down Hard. Here's What I'd Buy",
+   "published_at": "2026-12-02T16:59:46.879047+00:00",
+   "ticker": "CRDO",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Down ~65% from 52-week high; ~$20B market cap; forward PE ~14.4x; YTD -26.4%",
+   "thesis": "BUY (first tracked) — risk-reward favours the reward at these prices; Q2 was a good quarter (revenue +102% YoY) and growth stays far above peers.",
+   "base_case": "Growth: FY27 revenue +87%, EPS +80%; FY28 +52%/+50%; FY29 +32%/+30%.",
+   "bull_case": "Margins recover as new optical products scale; 1.6T links ramp late FY27/FY28.",
+   "bear_case": "One customer ~50% of revenue (assumed SpaceX); gross margin guide dips to 65-67% next two quarters; customer concentration.",
+   "analyzed_at": "2026-12-02T19:01:18Z",
+   "collab": false
+  }
+ ]
+}
