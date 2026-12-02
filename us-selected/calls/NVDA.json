@@ -3,6 +3,60 @@
  "slug": "NVDA",
  "calls": [
   {
+   "video_id": "plBr4R3OcNU",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Huge News for Nvidia Stock Investors! | NVDA Stock Analysis",
+   "published_at": "2026-12-02T19:58:01.507332+00:00",
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "DCF fair value $298 vs market $157 (~90% undervalued); forward P/E 9.4x as stated",
+   "thesis": "BUY reiterated (was BUY, FV $298) — CFO Colette Kress reiterated 75% revenue growth for the coming fiscal year with demand exceeding supply; roadmap intact (Vera Rubin) and hyperscaler remaining performance obligations above $2.5T, up from ~$2T a few months ago. He is buying and adding more; Nvidia is his largest position and stays on his top-9 buy list for December.",
+   "base_case": "Demand exceeds supply, so 75% growth is supply-constrained; additional supply secured for the coming fiscal year. Buildout is in its early stages — only LLM providers and agentic AI so far.",
+   "bull_case": "Physical AI, robotics and healthcare/drug-discovery use cases proliferate; demand stays strong for a decade-plus before any peak; forward P/E 9.4x and DCF FV $298 vs $157 leave the stock cheap on every method he uses.",
+   "bear_case": "Governance saga (Huang resignation/reinstatement, House/Senate hearings this week) and the board investigation remain an overhang; supply constraints cap how much of the demand converts to revenue.",
+   "analyzed_at": "2026-12-02T23:00:08Z",
+   "collab": false
+  },
+  {
+   "video_id": "9nTjfbR9dMM",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "My 9 Top-Ranked Stocks to Buy Right Now in December",
+   "published_at": "2026-12-02T12:56:09.982033+00:00",
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Fair value $298; market near 52-week low ~$153 (~95% undervalued)",
+   "thesis": "BUY reiterated — briefly downgraded off the top-9 list during the Huang resignation drama, restored days later after more detail and Q3 results with raised revenue guidance.",
+   "base_case": "Q3 results and upgraded forward revenue estimate support the valuation.",
+   "bull_case": "AI demand and guidance strength close the gap to fair value.",
+   "bear_case": "Governance drama (allegations, forced resignation, then reinstatement) and board investigation remain an overhang.",
+   "analyzed_at": "2026-12-02T15:01:44Z",
+   "collab": false
+  },
+  {
+   "video_id": "j0KBL2vYb6w",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "BUY THE DIP! 5 Hot Stocks to Buy Now (December’s Top Picks With Upside Ahead)",
+   "published_at": "2026-12-01T23:55:15.652640+00:00",
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "No target; ~15x current-year earnings, ~65% discount to historical P/E; low $120s probably the low of the move",
+   "thesis": "BUY reiterated (was BUY) — guest analyst Thomas Hughes calls Nvidia a “screaming buy” on valuation; the source of all things AI (GPUs, infrastructure, financing); entrenched GPU business locked into multi-year product cycles with breakup potential (robotics, photonics, physical AI segments).",
+   "base_case": "Valuation pricing the company as if it has no business; growth slowing to low-10% range but still high double-digit growth expected next year and the year after.",
+   "bull_case": "Executes on the outlook and the stock could rise far more than 10x over the next few years; earnings outlook may prove too cautious.",
+   "bear_case": "Jensen Huang saga creates near-term volatility (closed-door House hearing Tue 2 Dec, public Senate hearing Thu 3 Dec); questions over how much more a company this size can grow.",
+   "analyzed_at": "2026-12-02T06:58:35Z",
+   "collab": false
+  },
+  {
    "video_id": "Xj8FnpsL4FY",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -1079,23 +1133,23 @@
   },
   {
    "channel": "MarketBeat",
-   "idx": 3
+   "idx": 2
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 4
+   "idx": 7
   },
   {
    "channel": "Couch Investor",
-   "idx": 5
+   "idx": 8
   },
   {
    "channel": "Joseph Carlson After Hours",
-   "idx": 9
+   "idx": 12
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 12
+   "idx": 15
   }
  ]
 }
