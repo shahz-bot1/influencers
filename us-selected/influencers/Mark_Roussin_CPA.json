@@ -4,6 +4,38 @@
  "slug": "Mark_Roussin_CPA",
  "calls": [
   {
+   "ticker": "GOOGL",
+   "tickerSlug": "GOOGL",
+   "direction": "BUY",
+   "date": "2026-12-01T15:59:50.601260+00:00",
+   "price": "No price; bought a leap call last week, cashed out today for $1,400 profit per contract in 5 trading days",
+   "video_id": "IKOjY1HY0ZM"
+  },
+  {
+   "ticker": "AMZN",
+   "tickerSlug": "AMZN",
+   "direction": "BUY",
+   "date": "2026-12-01T15:59:50.601260+00:00",
+   "price": "No price; his top holding",
+   "video_id": "IKOjY1HY0ZM"
+  },
+  {
+   "ticker": "AMD",
+   "tickerSlug": "AMD",
+   "direction": "BUY",
+   "date": "2026-12-01T15:59:50.601260+00:00",
+   "price": "No price",
+   "video_id": "IKOjY1HY0ZM"
+  },
+  {
+   "ticker": "ORCL",
+   "tickerSlug": "ORCL",
+   "direction": "AVOID",
+   "date": "2026-12-01T15:59:50.601260+00:00",
+   "price": "No price",
+   "video_id": "IKOjY1HY0ZM"
+  },
+  {
    "ticker": "NOW",
    "tickerSlug": "NOW",
    "direction": "BUY",
