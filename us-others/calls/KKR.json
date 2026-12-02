@@ -1,0 +1,30 @@
+{
+ "ticker": "KKR",
+ "slug": "KKR",
+ "calls": [
+  {
+   "video_id": "QaYaZZW0Pok",
+   "channel": "Daniel Pronk",
+   "handle": "@danielpronk",
+   "video_title": "I'm Close To Buying This New Stock - Here's Why",
+   "published_at": "2026-12-01T04:55:25.110596+00:00",
+   "ticker": "KKR",
+   "direction": "CONDITIONAL_BUY",
+   "stated_price": "Forward P/E about 10.8 versus a 15.6 historical median (no target price stated)",
+   "thesis": "KKR is the stock he is closest to adding: the cheapest of the four at ~10.8x forward earnings with recurring fee-related earnings compounding ~24% a year, held back only by his ~8% BAM position carrying the same private-equity risk.",
+   "base_case": "Forward P/E of about 10.8 while fee-related earnings compound about 24% annually since 2020 and operating earnings hit a record $5.9 billion, up over 20% a year.",
+   "bull_case": "Fee-related earnings at an all-time high of $4.5 billion in the trailing 12 months and now larger than BAM's; insiders own about 30% and bought tens of millions of shares near $100 in early 2026, with $900M of buybacks this year.",
+   "bear_case": "A private-equity blow-up or a sharp fundamentals decline would hit KKR and BAM together; with only a 0.8% dividend yield there is no high dividend to floor the share price, so the stock stays volatile.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-02T05:05:00+00:00"
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Daniel Pronk",
+   "idx": 0
+  }
+ ]
+}
