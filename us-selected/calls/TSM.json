@@ -3,6 +3,24 @@
  "slug": "TSM",
  "calls": [
   {
+   "video_id": "9nTjfbR9dMM",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "My 9 Top-Ranked Stocks to Buy Right Now in December",
+   "published_at": "2026-12-02T12:56:09.982033+00:00",
+   "ticker": "TSM",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "No fair value or price stated in this video (prior stated FV $505, 24 Nov)",
+   "thesis": "BUY — NEW to the top-9 list this month; has not bought yet but 'very interested in adding' it; calls it the best manufacturing company in the world.",
+   "base_case": "Makes chips for Nvidia, AMD, Broadcom and Apple; wins whoever wins the AI race.",
+   "bull_case": "Driverless, robotics and a consumer-electronics rebound add new tailwinds.",
+   "bear_case": "AI slowdown would hit the whole semiconductor chain.",
+   "analyzed_at": "2026-12-02T15:01:44Z",
+   "collab": false
+  },
+  {
    "video_id": "Q9Oy6pQMXHI",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
@@ -230,20 +248,20 @@
  ],
  "byInf": [
   {
-   "channel": "MarketBeat",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "BWB - Business With Brian",
+   "channel": "MarketBeat",
    "idx": 1
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "BWB - Business With Brian",
    "idx": 2
   },
   {
    "channel": "Joseph Carlson After Hours",
-   "idx": 3
+   "idx": 4
   }
  ]
 }
