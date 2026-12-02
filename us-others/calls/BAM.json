@@ -3,6 +3,24 @@
  "slug": "BAM",
  "calls": [
   {
+   "video_id": "QaYaZZW0Pok",
+   "channel": "Daniel Pronk",
+   "handle": "@danielpronk",
+   "video_title": "I'm Close To Buying This New Stock - Here's Why",
+   "published_at": "2026-12-01T04:55:25.110596+00:00",
+   "ticker": "BAM",
+   "direction": "BUY",
+   "stated_price": "Around 24-25x forward earnings; about 4% dividend yield (no target price stated)",
+   "thesis": "Reiterated BUY: he owns BAM at almost 8% of his portfolio and buys whenever its dividend yield tops 4% (his '4% dividend rule'); it pays out 95-100% of earnings and grows almost for free off Brookfield Corporation.",
+   "base_case": "Pays out 95-100% of earnings as a dividend, around a 4% yield, with a roughly 56% cash-flow margin and 15-20% long-term growth.",
+   "bull_case": "Grows essentially for free as Brookfield Corporation grows, so it can keep paying out nearly all cash flow while compounding 15-20% a year.",
+   "bear_case": "Slower growth than KKR and exposed to the same private-equity risk — adding KKR would double down on that shared risk.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-02T05:05:00+00:00"
+  },
+  {
    "video_id": "H12AMJAOSE4",
    "channel": "Daniel Pronk",
    "handle": "@danielpronk",
