@@ -46,6 +46,24 @@
    "price_at_call": null
   },
   {
+   "video_id": "zbD5mTsZX5g",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "BUY HEAVY! These 5 Stocks Will Print Millionaires",
+   "published_at": "2026-11-23T04:55:25.110596+00:00",
+   "ticker": "AMZN",
+   "direction": "BUY",
+   "stated_price": "Fair value $384/share (30x $12.80 EPS) to $448 (35x); +53% to +78% vs $251 current",
+   "thesis": "AWS plus training chips, backed by e-commerce and advertising cash flow that lets it dominate when funding gets tight; 15% sales growth leveraged into 78% earnings growth.",
+   "base_case": "30x P/E on $12.80 EPS gives $384; it has not traded under 32x in the last 10 years, so 20x is fire-sale pricing.",
+   "bull_case": "35x P/E gives $448 (+78%); the five-year average is 45x, and it traded as high as 79-95x.",
+   "bear_case": "Only 15% revenue growth; a slower, lower-return name than the pure AI plays, though much less risky.",
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-02T05:05:00+00:00"
+  },
+  {
    "video_id": "vEJ58cI6zSY",
    "video_title": "The Stock Market Is Crashing - What I'm Doing Now",
    "channel": "Daniel Pronk",
@@ -125,11 +143,11 @@
   },
   {
    "channel": "Joseph Hogue, CFA",
-   "idx": 6
+   "idx": 3
   },
   {
    "channel": "Asymmetric Investing",
-   "idx": 8
+   "idx": 9
   }
  ]
 }
