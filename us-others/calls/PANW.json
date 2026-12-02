@@ -12,6 +12,24 @@
    "analyzed_at": "2026-11-19T04:57:50.440891+00:00"
   },
   {
+   "video_id": "BBCf70In_mg",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "ONE Stock I'm Buying for 2X Returns this Week",
+   "published_at": "2026-11-18T04:55:25.110596+00:00",
+   "ticker": "PANW",
+   "direction": "CONDITIONAL_BUY",
+   "stated_price": "Analyst average target $411 (+28%), low $300 (-7%); Q EPS $0.97 expected, he expects $0.98-$1.00",
+   "thesis": "Avoid into Wednesday's earnings (down after all four recent reports, flat earnings, 4.4x growth-adjusted P/E) but buy on any post-earnings dip; long-term cyber growth supports the price.",
+   "base_case": "Beats the $0.97 EPS bar on 33% sales growth and holds up; ~$4 FY EPS and 23% revenue growth to $14.1-14.2B.",
+   "bull_case": "Earnings break the down-after-earnings pattern and the stock grinds toward the $411 average target.",
+   "bear_case": "Falls 5.6-9.2% again after earnings as flat earnings and valuation weigh; the market implies a ~9.5% move either way.",
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-02T05:05:00+00:00"
+  },
+  {
    "video_id": "XHNZMOhHa8g",
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
