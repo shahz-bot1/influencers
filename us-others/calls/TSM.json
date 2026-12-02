@@ -1,0 +1,48 @@
+{
+ "ticker": "TSM",
+ "slug": "TSM",
+ "calls": [
+  {
+   "video_id": "S_sE7Fc3wPI",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "PROOF the Stock Crash is Over, 7 Stocks I'm Buying December 2026",
+   "published_at": "2026-11-30T04:55:25.110596+00:00",
+   "ticker": "TSM",
+   "direction": "BUY",
+   "stated_price": "No explicit price target; 0.46x PEG",
+   "thesis": "Only manufacturer of high-performance chips; a diversified manufacturing play rather than another chip designer.",
+   "base_case": "38% EBITDA growth on slower manufacturing-segment revenue growth; a pick alongside NVDA, MU and AVGO.",
+   "bull_case": "Makes the chips for Nvidia, AMD and Broadcom, so it wins whoever wins the accelerator race.",
+   "bear_case": "Down 19% over the last month; if Nvidia's growth slows, TSM feels it as a major customer.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-02T05:05:00+00:00"
+  },
+  {
+   "video_id": "zbD5mTsZX5g",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "BUY HEAVY! These 5 Stocks Will Print Millionaires",
+   "published_at": "2026-11-23T04:55:25.110596+00:00",
+   "ticker": "TSM",
+   "direction": "BUY",
+   "stated_price": "Fair value $437/share (25x $17.50 EPS) vs $328 current; +33%",
+   "thesis": "Makes over 90% of the world's high-performance chips — the closest thing to a monopoly in technology — with 46% revenue growth this year.",
+   "base_case": "25x P/E on $17.50 EPS gives $437; 64% earnings growth expected this year.",
+   "bull_case": "Pricing and margin power from its manufacturing monopoly protects the 64% earnings growth.",
+   "bear_case": "Lowest upside of the five (+33%); revenue growth slows to 37% next year and tracks Nvidia's fortunes as a big customer.",
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-02T05:05:00+00:00"
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Joseph Hogue, CFA",
+   "idx": 0
+  }
+ ]
+}
