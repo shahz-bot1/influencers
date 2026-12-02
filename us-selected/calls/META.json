@@ -3,6 +3,24 @@
  "slug": "META",
  "calls": [
   {
+   "video_id": "9nTjfbR9dMM",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "My 9 Top-Ranked Stocks to Buy Right Now in December",
+   "published_at": "2026-12-02T12:56:09.982033+00:00",
+   "ticker": "META",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Fair value $892; market ~$633 (~40% undervalued)",
+   "thesis": "BUY reiterated — owns it, added at least once this year, wants to add more; AI is lifting engagement and login frequency.",
+   "base_case": "AI investment already showing up in engagement and time on platform.",
+   "bull_case": "Personal AI agent MetaMuse (10M+ downloads in first 6 weeks) lifts engagement further.",
+   "bear_case": "Hundreds of billions in AI capex; negative free cash flow.",
+   "analyzed_at": "2026-12-02T15:01:44Z",
+   "collab": false
+  },
+  {
    "video_id": "VMYAAk3YXxQ",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -540,24 +558,24 @@
  ],
  "byInf": [
   {
-   "channel": "Couch Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Couch Investor",
    "idx": 1
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 4
-  },
-  {
-   "channel": "Joseph Carlson After Hours",
    "idx": 5
   },
   {
-   "channel": "BWB - Business With Brian",
+   "channel": "Joseph Carlson After Hours",
    "idx": 6
+  },
+  {
+   "channel": "BWB - Business With Brian",
+   "idx": 7
   }
  ]
 }
