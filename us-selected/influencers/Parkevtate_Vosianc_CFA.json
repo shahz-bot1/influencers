@@ -4,6 +4,110 @@
  "slug": "Parkevtate_Vosianc_CFA",
  "calls": [
   {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "BUY",
+   "date": "2026-12-02T19:58:01.507332+00:00",
+   "price": "DCF fair value $298 vs market $157 (~90% undervalued); forward P/E 9.4x as stated",
+   "video_id": "plBr4R3OcNU"
+  },
+  {
+   "ticker": "MRVL",
+   "tickerSlug": "MRVL",
+   "direction": "BUY",
+   "date": "2026-12-02T18:35:46.879047+00:00",
+   "price": "Below $150 (was above $300 earlier in 2026, down >50%); forward PE under 21x; DCF fair value $248",
+   "video_id": "NhbV7Md0_Gw"
+  },
+  {
+   "ticker": "AMZN",
+   "tickerSlug": "AMZN",
+   "direction": "BUY",
+   "date": "2026-12-02T12:56:09.982033+00:00",
+   "price": "Fair value $354; market ~$259 (~30% undervalued)",
+   "video_id": "9nTjfbR9dMM"
+  },
+  {
+   "ticker": "META",
+   "tickerSlug": "META",
+   "direction": "BUY",
+   "date": "2026-12-02T12:56:09.982033+00:00",
+   "price": "Fair value $892; market ~$633 (~40% undervalued)",
+   "video_id": "9nTjfbR9dMM"
+  },
+  {
+   "ticker": "NFLX",
+   "tickerSlug": "NFLX",
+   "direction": "BUY",
+   "date": "2026-12-02T12:56:09.982033+00:00",
+   "price": "Fair value over $98; market a little under $62 (~60% undervalued)",
+   "video_id": "9nTjfbR9dMM"
+  },
+  {
+   "ticker": "UBER",
+   "tickerSlug": "UBER",
+   "direction": "BUY",
+   "date": "2026-12-02T12:56:09.982033+00:00",
+   "price": "Fair value $107; market a little under $66 (~60% undervalued)",
+   "video_id": "9nTjfbR9dMM"
+  },
+  {
+   "ticker": "PINS",
+   "tickerSlug": "PINS",
+   "direction": "BUY",
+   "date": "2026-12-02T12:56:09.982033+00:00",
+   "price": "Fair value $29; market a little over $20 (~45% undervalued)",
+   "video_id": "9nTjfbR9dMM"
+  },
+  {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "BUY",
+   "date": "2026-12-02T12:56:09.982033+00:00",
+   "price": "Fair value $298; market near 52-week low ~$153 (~95% undervalued)",
+   "video_id": "9nTjfbR9dMM"
+  },
+  {
+   "ticker": "ADBE",
+   "tickerSlug": "ADBE",
+   "direction": "BUY",
+   "date": "2026-12-02T12:56:09.982033+00:00",
+   "price": "Fair value $356; market $226 (~57% undervalued)",
+   "video_id": "9nTjfbR9dMM"
+  },
+  {
+   "ticker": "MCD",
+   "tickerSlug": "MCD",
+   "direction": "BUY",
+   "date": "2026-12-02T12:56:09.982033+00:00",
+   "price": "Fair value $351; market $278 (~25% undervalued)",
+   "video_id": "9nTjfbR9dMM"
+  },
+  {
+   "ticker": "TSM",
+   "tickerSlug": "TSM",
+   "direction": "BUY",
+   "date": "2026-12-02T12:56:09.982033+00:00",
+   "price": "No fair value or price stated in this video (prior stated FV $505, 24 Nov)",
+   "video_id": "9nTjfbR9dMM"
+  },
+  {
+   "ticker": "V",
+   "tickerSlug": "V",
+   "direction": "HOLD",
+   "date": "2026-12-02T12:56:09.982033+00:00",
+   "price": "Removed from top-9 buy list; no price/FV stated (up over 23% YTD in 2026)",
+   "video_id": "9nTjfbR9dMM"
+  },
+  {
+   "ticker": "GOOG",
+   "tickerSlug": "GOOG",
+   "direction": "BUY",
+   "date": "2026-12-01T21:58:08.848712+00:00",
+   "price": "DCF fair value $391 vs market $295 (~30% undervalued); previous FV lower",
+   "video_id": "nwmreCPSseQ"
+  },
+  {
    "ticker": "ADBE",
    "tickerSlug": "ADBE",
    "direction": "BUY",
