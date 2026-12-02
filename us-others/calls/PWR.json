@@ -1,0 +1,30 @@
+{
+ "ticker": "PWR",
+ "slug": "PWR",
+ "calls": [
+  {
+   "video_id": "S_sE7Fc3wPI",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "PROOF the Stock Crash is Over, 7 Stocks I'm Buying December 2026",
+   "published_at": "2026-11-30T04:55:25.110596+00:00",
+   "ticker": "PWR",
+   "direction": "AVOID",
+   "stated_price": "No explicit price target; 1.4x PEG",
+   "thesis": "Most expensive of the AI power group at 1.4x PEG on only 27% growth; too pricey versus BE at 0.54x.",
+   "base_case": "27% revenue growth, but 1.4x PEG is far above peers.",
+   "bull_case": null,
+   "bear_case": "Flat over the last month while purer AI power names fell, suggesting it lags when the AI trade returns.",
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-02T05:05:00+00:00"
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Joseph Hogue, CFA",
+   "idx": 0
+  }
+ ]
+}
