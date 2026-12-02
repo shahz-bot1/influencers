@@ -1,0 +1,30 @@
+{
+ "ticker": "IESC",
+ "slug": "IESC",
+ "calls": [
+  {
+   "video_id": "QaYaZZW0Pok",
+   "channel": "Daniel Pronk",
+   "handle": "@danielpronk",
+   "video_title": "I'm Close To Buying This New Stock - Here's Why",
+   "published_at": "2026-12-01T04:55:25.110596+00:00",
+   "ticker": "IESC",
+   "direction": "CONDITIONAL_BUY",
+   "stated_price": "Around 14x forward earnings / ~15x trailing P/E including DBM; market cap about $7.8B (no target price stated)",
+   "thesis": "IES Holdings looks extremely cheap at ~14x forward earnings with revenue up 55% and a record $4.96B backlog; he has almost bought it repeatedly and would have on this dip if not for his large Tasmea holding carrying the same risk.",
+   "base_case": "Revenue up 55% year over year, operating income up 108%, backlog at a record $4.96 billion, trading around 14x forward earnings — near its Liberation Day sell-off level.",
+   "bull_case": "The $650M DBM Global steel acquisition adds about $1.7B of annual revenue and diversifies into reshoring/infrastructure; combined EBITDA of about $832M implies roughly $500M of earnings.",
+   "bear_case": "A pure new-construction contractor, so when construction slows IESC slows; it duplicates the data-centre risk of his Tasmea position, which he has more conviction in.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-02T05:05:00+00:00"
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Daniel Pronk",
+   "idx": 0
+  }
+ ]
+}
