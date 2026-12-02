@@ -3,6 +3,24 @@
  "slug": "GOOGL",
  "calls": [
   {
+   "video_id": "IKOjY1HY0ZM",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "Wall Street Is Quietly Loading Up on These Stocks",
+   "published_at": "2026-12-01T15:59:50.601260+00:00",
+   "ticker": "GOOGL",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "No price; bought a leap call last week, cashed out today for $1,400 profit per contract in 5 trading days",
+   "thesis": "BUY reiterated (was BUY) — still very bullish; Alphabet is one of his largest holdings; three firms cut it in Q3 13Fs (Druckenmiller exited $120M, Bridgewater cut ~$300M, Tepper cut $290M) but those filings are as of 30 Sep and the risk/reward has changed after the correction.",
+   "base_case": "Price paid matters more than who sold in September; valuations have changed dramatically since the filings.",
+   "bull_case": "Correction reprices a business he rates very highly; AI monetization and the full stack support the holding.",
+   "bear_case": "Three sophisticated firms reduced or exited; shares already down 15% since Q3.",
+   "analyzed_at": "2026-12-02T06:58:35Z",
+   "collab": false
+  },
+  {
    "video_id": "VMYAAk3YXxQ",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -664,28 +682,28 @@
  ],
  "byInf": [
   {
-   "channel": "Couch Investor",
+   "channel": "Mark Roussin CPA",
    "idx": 0
   },
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Couch Investor",
    "idx": 1
   },
   {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 3
+   "idx": 4
   },
   {
    "channel": "Joseph Carlson After Hours",
-   "idx": 7
+   "idx": 8
   },
   {
    "channel": "MarketBeat",
-   "idx": 10
+   "idx": 11
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 23
+   "idx": 24
   }
  ]
 }
