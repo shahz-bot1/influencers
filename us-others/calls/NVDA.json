@@ -3,6 +3,24 @@
  "slug": "NVDA",
  "calls": [
   {
+   "video_id": "S_sE7Fc3wPI",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "PROOF the Stock Crash is Over, 7 Stocks I'm Buying December 2026",
+   "published_at": "2026-11-30T04:55:25.110596+00:00",
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "stated_price": "No explicit price target; 0.33x PEG",
+   "thesis": "A steal at 0.33x PEG with 77% revenue growth expected; GPU advantage plus CUDA lock-in.",
+   "base_case": "77% revenue growth and 78% EBITDA growth over the next year while the stock is down 19% year-to-date.",
+   "bull_case": "Once-in-a-lifetime opportunity if hyperscaler capex holds; NVDA at half the PEG-adjusted price of AMD.",
+   "bear_case": "If expected earnings growth comes down, the 0.33x PEG adjusts higher; AI spending fears remain the overhang.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-02T05:05:00+00:00"
+  },
+  {
    "channel": "Daniel Pronk",
    "handle": "@danielpronk",
    "video_id": "crFI9NZdANY",
@@ -39,6 +57,42 @@
    "price_at_call": "~$125.53 Friday close (down ~14% on Friday)"
   },
   {
+   "video_id": "Grtqt6C9l7w",
+   "channel": "Tom Nash",
+   "handle": "@TomNashTV",
+   "video_title": "The UNTHINKABLE is About to Happen to Stocks",
+   "published_at": "2026-11-23T04:55:25.110596+00:00",
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "stated_price": "About 9x forward earnings",
+   "thesis": "Extremely optimistic on the long-term prospects: the sell-off is creating one of the most lucrative opportunities in years, with Q3 revenue of $116B up 103% year-on-year and the stock at about 9x forward earnings.",
+   "base_case": "The moat (CUDA, customer and supplier relationships, supply chains) does not vanish because Jensen Huang left; a 40% valuation cut implies Huang alone was worth 40% of the company, which he rejects.",
+   "bull_case": "AI demand for compute keeps increasing and the AI investment cycle has years of growth ahead; the hyperscalers' capex is 'good capex' because demand is effectively pre-sold for 5-10 years.",
+   "bear_case": "The CEO exit and the alleged SEC accounting probe are legitimate concerns with nothing concrete seen yet; some AI projects may fail or be overspent and some investors will lose money.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-02T05:05:00+00:00"
+  },
+  {
+   "video_id": "zbD5mTsZX5g",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "BUY HEAVY! These 5 Stocks Will Print Millionaires",
+   "published_at": "2026-11-23T04:55:25.110596+00:00",
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "stated_price": "Fair value $290/share (30x $9.67 EPS) vs $130 current; +123% over one year, $500 in two years (+283%)",
+   "thesis": "Generational opportunity: 75% revenue growth next year, $2.5tn order backlog, earnings set to double; trades under 16x earnings vs a 55x five-year average.",
+   "base_case": "30x P/E on $9.67 EPS gives $290; $16.61 EPS next year at 30x gives $500 over two years.",
+   "bull_case": "Market expects sales to almost double to $423bn; investors once paid 65-90x earnings.",
+   "bear_case": "Leadership turmoil (Huang ousted, interim CEO Kress) and fears Nvidia stops backstopping the AI financing chain; investors will stay sceptical and may never pay 55x again.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-02T05:05:00+00:00"
+  },
+  {
    "video_id": "vEJ58cI6zSY",
    "video_title": "The Stock Market Is Crashing - What I'm Doing Now",
    "channel": "Daniel Pronk",
@@ -52,6 +106,24 @@
    "published_at": "2026-11-19T22:55:34.818034+00:00",
    "analyzed_at": "2026-11-20T04:57:37.824596+00:00",
    "stance_flip": false
+  },
+  {
+   "video_id": "1gOy3z6yUss",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "The Next 5 Days Will Make Millionaires",
+   "published_at": "2026-11-18T04:55:25.110596+00:00",
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "stated_price": "$317 price target (20x forward P/E on $15.83 forward EPS); ~$161 current (+98%)",
+   "thesis": "Buying the dip ahead of Tuesday's earnings: 74% expected revenue growth and 66% EBITDA margins at only ~10.2x forward earnings versus a 5-year average of ~32x; Huang's exit does not erase the multi-year chip lead or the locked-in customer base.",
+   "base_case": "The board confirms the aggressive AI backstops and commitments continue and a credible permanent CEO emerges; the stock re-rates toward 20x forward earnings, or $317.",
+   "bull_case": "Re-rates toward the 5-year average 30x forward earnings (~$475); at the 57x peak multiple it would be about 5x the current price.",
+   "bear_case": "Succession uncertainty lingers, growth and margins fade post-Huang, or the neo-cloud backstops stop and data-centre funding (and Nvidia demand) dries up.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-02T05:05:00+00:00"
   },
   {
    "video_id": "ro12y589YEA",
@@ -263,23 +335,23 @@
  ],
  "byInf": [
   {
-   "channel": "Daniel Pronk",
+   "channel": "Joseph Hogue, CFA",
    "idx": 0
   },
   {
-   "channel": "Jose Najarro Stocks",
+   "channel": "Daniel Pronk",
    "idx": 1
   },
   {
-   "channel": "Asymmetric Investing",
-   "idx": 6
-  },
-  {
-   "channel": "Joseph Hogue, CFA",
-   "idx": 9
+   "channel": "Jose Najarro Stocks",
+   "idx": 2
   },
   {
    "channel": "Tom Nash",
+   "idx": 4
+  },
+  {
+   "channel": "Asymmetric Investing",
    "idx": 10
   }
  ]
