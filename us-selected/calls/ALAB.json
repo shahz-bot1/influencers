@@ -3,6 +3,24 @@
  "slug": "ALAB",
  "calls": [
   {
+   "video_id": "j0KBL2vYb6w",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "BUY THE DIP! 5 Hot Stocks to Buy Now (December’s Top Picks With Upside Ahead)",
+   "published_at": "2026-12-01T23:55:15.652640+00:00",
+   "ticker": "ALAB",
+   "direction": "BUY",
+   "flip": true,
+   "stance_flip": "CONDITIONAL_BUY → BUY",
+   "price_at_call": "Expects a revert to the $440 region, then higher",
+   "thesis": "FLIP from CONDITIONAL_BUY — “screaming buy”; Astera Labs is a critical connectivity/optics/photonics play becoming a standard-setter with design wins, entrenched in multi-year rack-scale builds; forecasting acceleration and pivoting to increasing profitability.",
+   "base_case": "Down 18% in three months and well under half its summer high; previous highs priced possibility, the correction priced fear.",
+   "bull_case": "Reverts to the $440 region then continues higher; acceleration, growth and profitability plus improving analyst sentiment.",
+   "bear_case": "Rebound may be slower and less sharp than past rallies; not every AI name rebounds — winners are the ones with orders, backlog and growth.",
+   "analyzed_at": "2026-12-02T06:58:35Z",
+   "collab": false
+  },
+  {
    "video_id": "cbkQCsrubBM",
    "channel": "BWB - Business With Brian",
    "handle": "@BusinessWithBrian",
@@ -34,11 +52,11 @@
  ],
  "byInf": [
   {
-   "channel": "BWB - Business With Brian",
+   "channel": "MarketBeat",
    "idx": 0
   },
   {
-   "channel": "MarketBeat",
+   "channel": "BWB - Business With Brian",
    "idx": 1
   }
  ]
