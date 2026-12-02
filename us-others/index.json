@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T04:59:04.669486+00:00",
+ "updated": "2026-12-02T05:12:10.555892+00:00",
  "tickers": [
   {
    "ticker": "AAOI",
@@ -186,13 +186,8 @@
    "chips": [
     {
      "dir": "BUY",
-     "n": 2,
+     "n": 3,
      "avg": "$2,010"
-    },
-    {
-     "dir": "CONDITIONAL_BUY",
-     "n": 1,
-     "avg": "$200"
     },
     {
      "dir": "SELL",
@@ -207,15 +202,15 @@
     "Asymmetric Investing"
    ],
    "lastStated": "P/OCF lowest since 2010; AWS revenue growth approaching 40%",
-   "nCalls": 9
+   "nCalls": 10
   },
   {
    "ticker": "ANET",
    "slug": "ANET",
-   "lastDate": "2026-11-09T05:10:39.474328+00:00",
+   "lastDate": "2026-11-30T04:55:25.110596+00:00",
    "chips": [
     {
-     "dir": "HOLD",
+     "dir": "AVOID",
      "n": 1,
      "avg": null
     }
@@ -224,13 +219,18 @@
     "Joseph Hogue, CFA"
    ],
    "lastStated": "No price stated",
-   "nCalls": 3
+   "nCalls": 4
   },
   {
    "ticker": "ANT",
    "slug": "ANT",
-   "lastDate": "2026-11-19T22:55:34.818034+00:00",
+   "lastDate": "2026-11-30T04:55:25.110596+00:00",
    "chips": [
+    {
+     "dir": "CONDITIONAL_BUY",
+     "n": 2,
+     "avg": null
+    },
     {
      "dir": "AVOID",
      "n": 2,
@@ -238,11 +238,13 @@
     }
    ],
    "influencers": [
+    "Brian Feroldi",
     "Daniel Pronk",
-    "Asymmetric Investing"
+    "Asymmetric Investing",
+    "Joseph Hogue, CFA"
    ],
    "lastStated": "",
-   "nCalls": 2
+   "nCalls": 4
   },
   {
    "ticker": "APP",
@@ -298,7 +300,7 @@
   {
    "ticker": "AVGO",
    "slug": "AVGO",
-   "lastDate": "2026-10-15T03:59:03.849525+00:00",
+   "lastDate": "2026-11-30T04:55:25.110596+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -311,7 +313,7 @@
     "Jose Najarro Stocks"
    ],
    "lastStated": "no price stated",
-   "nCalls": 4
+   "nCalls": 6
   },
   {
    "ticker": "AXON",
@@ -345,7 +347,7 @@
     "Joseph Hogue, CFA"
    ],
    "lastStated": "$109 per share",
-   "nCalls": 2
+   "nCalls": 3
   },
   {
    "ticker": "BAC",
@@ -367,36 +369,36 @@
   {
    "ticker": "BAM",
    "slug": "BAM",
-   "lastDate": "2026-10-12T03:57:21.387889+00:00",
+   "lastDate": "2026-12-01T04:55:25.110596+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 1,
-     "avg": "$4.4"
+     "avg": null
     }
    ],
    "influencers": [
     "Daniel Pronk"
    ],
    "lastStated": "4.4% yield; fwd P/E 21.7 (~30x+ historically); >6% of his portfolio",
-   "nCalls": 2
+   "nCalls": 3
   },
   {
    "ticker": "BE",
    "slug": "BE",
-   "lastDate": "2026-11-09T05:10:39.474328+00:00",
+   "lastDate": "2026-11-30T04:55:25.110596+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 1,
-     "avg": "$0.58"
+     "avg": null
     }
    ],
    "influencers": [
     "Joseph Hogue, CFA"
    ],
    "lastStated": "0.58x PEG",
-   "nCalls": 3
+   "nCalls": 4
   },
   {
    "ticker": "BEKE",
@@ -550,6 +552,23 @@
     "Asymmetric Investing"
    ],
    "lastStated": "sellable ~$5.95 vs buyout offer ~10c higher per captions; captions garble the he",
+   "nCalls": 1
+  },
+  {
+   "ticker": "BNDS",
+   "slug": "BNDS",
+   "lastDate": "2026-12-01T16:55:25.110596+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Joseph Hogue, CFA"
+   ],
+   "lastStated": "",
    "nCalls": 1
   },
   {
@@ -1057,7 +1076,7 @@
     "Daniel Pronk"
    ],
    "lastStated": "27x free cash flow (was ~40x before earnings); no share price stated; down 35% f",
-   "nCalls": 8
+   "nCalls": 9
   },
   {
    "ticker": "GDS",
@@ -1130,17 +1149,12 @@
   {
    "ticker": "GOOGL",
    "slug": "GOOGL",
-   "lastDate": "2026-10-29T04:58:25.783269+00:00",
+   "lastDate": "2026-12-01T04:55:25.110596+00:00",
    "chips": [
     {
      "dir": "BUY",
-     "n": 1,
+     "n": 2,
      "avg": "$20"
-    },
-    {
-     "dir": "HOLD",
-     "n": 1,
-     "avg": "$7"
     },
     {
      "dir": "AVOID",
@@ -1154,7 +1168,7 @@
     "Sven Carlin"
    ],
    "lastStated": "Down ~7-8% after hours; ~22x forward earnings; $265bn cash vs $125bn debt",
-   "nCalls": 5
+   "nCalls": 6
   },
   {
    "ticker": "GRAB",
@@ -1245,6 +1259,40 @@
     "Joseph Hogue, CFA"
    ],
    "lastStated": "Up 4% over the last year, 4.2% dividend yield",
+   "nCalls": 1
+  },
+  {
+   "ticker": "ICAP",
+   "slug": "ICAP",
+   "lastDate": "2026-12-01T16:55:25.110596+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Joseph Hogue, CFA"
+   ],
+   "lastStated": "",
+   "nCalls": 1
+  },
+  {
+   "ticker": "IESC",
+   "slug": "IESC",
+   "lastDate": "2026-12-01T04:55:25.110596+00:00",
+   "chips": [
+    {
+     "dir": "CONDITIONAL_BUY",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Daniel Pronk"
+   ],
+   "lastStated": "",
    "nCalls": 1
   },
   {
@@ -1406,6 +1454,23 @@
     "Joseph Hogue, CFA"
    ],
    "lastStated": "18x P/E",
+   "nCalls": 1
+  },
+  {
+   "ticker": "KKR",
+   "slug": "KKR",
+   "lastDate": "2026-12-01T04:55:25.110596+00:00",
+   "chips": [
+    {
+     "dir": "CONDITIONAL_BUY",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Daniel Pronk"
+   ],
+   "lastStated": "",
    "nCalls": 1
   },
   {
@@ -1605,10 +1670,10 @@
   {
    "ticker": "MPWR",
    "slug": "MPWR",
-   "lastDate": "2026-11-09T05:10:39.474328+00:00",
+   "lastDate": "2026-11-30T04:55:25.110596+00:00",
    "chips": [
     {
-     "dir": "CONDITIONAL_BUY",
+     "dir": "BUY",
      "n": 1,
      "avg": null
     }
@@ -1617,7 +1682,7 @@
     "Joseph Hogue, CFA"
    ],
    "lastStated": "No price stated",
-   "nCalls": 1
+   "nCalls": 2
   },
   {
    "ticker": "MRVL",
@@ -1674,12 +1739,12 @@
   {
    "ticker": "MU",
    "slug": "MU",
-   "lastDate": "2026-11-11T16:55:34.790305+00:00",
+   "lastDate": "2026-11-30T04:55:25.110596+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 2,
-     "avg": "$398.3"
+     "avg": "$14.6"
     },
     {
      "dir": "SELL",
@@ -1693,7 +1758,7 @@
     "Asymmetric Investing"
    ],
    "lastStated": "$782bn market cap",
-   "nCalls": 7
+   "nCalls": 9
   },
   {
    "ticker": "NBIS",
@@ -1842,12 +1907,12 @@
   {
    "ticker": "NVDA",
    "slug": "NVDA",
-   "lastDate": "2026-11-24T20:55:39.920530+00:00",
+   "lastDate": "2026-11-30T04:55:25.110596+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 2,
-     "avg": "$252.25"
+     "avg": null
     },
     {
      "dir": "CONDITIONAL_BUY",
@@ -1866,14 +1931,14 @@
     }
    ],
    "influencers": [
+    "Joseph Hogue, CFA",
     "Daniel Pronk",
     "Jose Najarro Stocks",
-    "Asymmetric Investing",
-    "Joseph Hogue, CFA",
-    "Tom Nash"
+    "Tom Nash",
+    "Asymmetric Investing"
    ],
    "lastStated": "No share price stated; ~$3.6T market cap; forward P/E ~9 per others he cites, fo",
-   "nCalls": 22
+   "nCalls": 26
   },
   {
    "ticker": "NVDY",
@@ -1912,19 +1977,19 @@
   {
    "ticker": "OKTA",
    "slug": "OKTA",
-   "lastDate": "2026-11-25T16:55:38.246952+00:00",
+   "lastDate": "2026-11-30T04:55:25.110596+00:00",
    "chips": [
     {
-     "dir": "BUY",
+     "dir": "HOLD",
      "n": 1,
-     "avg": "$208"
+     "avg": null
     }
    ],
    "influencers": [
     "Joseph Hogue, CFA"
    ],
    "lastStated": "Buyout target ~$208/share (~7.5% above Monday's price)",
-   "nCalls": 4
+   "nCalls": 5
   },
   {
    "ticker": "ORCL",
@@ -1959,7 +2024,7 @@
     "Joseph Hogue, CFA"
    ],
    "lastStated": "4.0x PEG",
-   "nCalls": 4
+   "nCalls": 5
   },
   {
    "ticker": "PATH",
@@ -2122,6 +2187,23 @@
    "nCalls": 1
   },
   {
+   "ticker": "PWR",
+   "slug": "PWR",
+   "lastDate": "2026-11-30T04:55:25.110596+00:00",
+   "chips": [
+    {
+     "dir": "AVOID",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Joseph Hogue, CFA"
+   ],
+   "lastStated": "",
+   "nCalls": 1
+  },
+  {
    "ticker": "PYPL",
    "slug": "PYPL",
    "lastDate": "2026-10-08T05:10:00+00:00",
@@ -2137,6 +2219,40 @@
    ],
    "lastStated": "~$50 (bought when it cratered back to ~$50/share)",
    "nCalls": 2
+  },
+  {
+   "ticker": "QVOL",
+   "slug": "QVOL",
+   "lastDate": "2026-12-01T16:55:25.110596+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Joseph Hogue, CFA"
+   ],
+   "lastStated": "",
+   "nCalls": 1
+  },
+  {
+   "ticker": "RBRK",
+   "slug": "RBRK",
+   "lastDate": "2026-11-30T04:55:25.110596+00:00",
+   "chips": [
+    {
+     "dir": "AVOID",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Joseph Hogue, CFA"
+   ],
+   "lastStated": "",
+   "nCalls": 1
   },
   {
    "ticker": "RCAT",
@@ -2209,19 +2325,19 @@
   {
    "ticker": "S",
    "slug": "S",
-   "lastDate": "2026-11-25T16:55:38.246952+00:00",
+   "lastDate": "2026-11-30T04:55:25.110596+00:00",
    "chips": [
     {
      "dir": "CONDITIONAL_BUY",
      "n": 1,
-     "avg": "$11"
+     "avg": null
     }
    ],
    "influencers": [
     "Joseph Hogue, CFA"
    ],
    "lastStated": "Buyout value ~$11-12B market cap (~35% above recent close)",
-   "nCalls": 1
+   "nCalls": 2
   },
   {
    "ticker": "SCHW",
@@ -2317,19 +2433,19 @@
   {
    "ticker": "SMCI",
    "slug": "SMCI",
-   "lastDate": "2026-11-11T16:55:34.790305+00:00",
+   "lastDate": "2026-11-30T04:55:25.110596+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 1,
-     "avg": "$18.9"
+     "avg": null
     }
    ],
    "influencers": [
     "Joseph Hogue, CFA"
    ],
    "lastStated": "$18.9bn market cap",
-   "nCalls": 3
+   "nCalls": 4
   },
   {
    "ticker": "SNDK",
@@ -2385,20 +2501,20 @@
   {
    "ticker": "SOFI",
    "slug": "SOFI",
-   "lastDate": "2026-11-27T16:55:26.285315+00:00",
+   "lastDate": "2026-12-01T04:55:25.110596+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 2,
-     "avg": "$44"
+     "avg": null
     }
    ],
    "influencers": [
-    "Joseph Hogue, CFA",
-    "Asymmetric Investing"
+    "Asymmetric Investing",
+    "Joseph Hogue, CFA"
    ],
    "lastStated": "$20 average analyst target; holds 6,000 shares",
-   "nCalls": 7
+   "nCalls": 8
   },
   {
    "ticker": "SOUN",
@@ -2466,7 +2582,7 @@
     "Tom Nash"
    ],
    "lastStated": "S&P ~10% below record; 17x forward earnings",
-   "nCalls": 3
+   "nCalls": 4
   },
   {
    "ticker": "SYM",
@@ -2637,6 +2753,23 @@
    ],
    "lastStated": "",
    "nCalls": 1
+  },
+  {
+   "ticker": "TSM",
+   "slug": "TSM",
+   "lastDate": "2026-11-30T04:55:25.110596+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Joseph Hogue, CFA"
+   ],
+   "lastStated": "",
+   "nCalls": 2
   },
   {
    "ticker": "UBER",
@@ -2836,7 +2969,7 @@
     "Joseph Hogue, CFA"
    ],
    "lastStated": "Buyout ~$260/share (33% premium, $43.9B)",
-   "nCalls": 6
+   "nCalls": 7
   }
  ],
  "influencers": [
@@ -2844,22 +2977,22 @@
    "name": "Asymmetric Investing",
    "handle": "@asymmetricinvesting",
    "slug": "Asymmetric_Investing",
-   "nCalls": 36,
-   "nVideos": 17
+   "nCalls": 38,
+   "nVideos": 19
   },
   {
    "name": "Brian Feroldi",
    "handle": "@BrianFeroldiYT",
    "slug": "Brian_Feroldi",
-   "nCalls": 1,
-   "nVideos": 1
+   "nCalls": 2,
+   "nVideos": 2
   },
   {
    "name": "Daniel Pronk",
    "handle": "@danielpronk",
    "slug": "Daniel_Pronk",
-   "nCalls": 39,
-   "nVideos": 18
+   "nCalls": 42,
+   "nVideos": 19
   },
   {
    "name": "Everything Money",
@@ -2879,8 +3012,8 @@
    "name": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
    "slug": "Joseph_Hogue_CFA",
-   "nCalls": 178,
-   "nVideos": 23
+   "nCalls": 204,
+   "nVideos": 28
   },
   {
    "name": "Patient Investor",
@@ -2900,8 +3033,8 @@
    "name": "Tom Nash",
    "handle": "@TomNashTV",
    "slug": "Tom_Nash",
-   "nCalls": 10,
-   "nVideos": 9
+   "nCalls": 12,
+   "nVideos": 10
   },
   {
    "name": "UNRIVALEDD INVESTING",
@@ -2912,6 +3045,66 @@
   }
  ],
  "videos": [
+  {
+   "id": "e_ijryHh-Sw",
+   "title": "Could THIS ETF Deserve a Place in Your Portfolio",
+   "creator": "Joseph Hogue, CFA",
+   "channels": [
+    "Joseph Hogue, CFA"
+   ],
+   "published_at": "2026-12-01T16:55:25.110596+00:00",
+   "nCalls": 3
+  },
+  {
+   "id": "QaYaZZW0Pok",
+   "title": "I'm Close To Buying This New Stock - Here's Why",
+   "creator": "Daniel Pronk",
+   "channels": [
+    "Daniel Pronk"
+   ],
+   "published_at": "2026-12-01T04:55:25.110596+00:00",
+   "nCalls": 3
+  },
+  {
+   "id": "bySn-44c8Ps",
+   "title": "SoFi Stock Analysis: Is It Finally Time to Buy?",
+   "creator": "Asymmetric Investing",
+   "channels": [
+    "Asymmetric Investing"
+   ],
+   "published_at": "2026-12-01T04:55:25.110596+00:00",
+   "nCalls": 1
+  },
+  {
+   "id": "qCjdduDhIlQ",
+   "title": "10 Reasons to BUY Alphabet Stock",
+   "creator": "Asymmetric Investing",
+   "channels": [
+    "Asymmetric Investing"
+   ],
+   "published_at": "2026-12-01T04:55:25.110596+00:00",
+   "nCalls": 1
+  },
+  {
+   "id": "us6qpYnXIoQ",
+   "title": "Anthropic Stock Analysis In 6 Minutes (ANT Stock)",
+   "creator": "Brian Feroldi",
+   "channels": [
+    "Brian Feroldi"
+   ],
+   "published_at": "2026-11-30T04:55:25.110596+00:00",
+   "nCalls": 1
+  },
+  {
+   "id": "S_sE7Fc3wPI",
+   "title": "PROOF the Stock Crash is Over, 7 Stocks I'm Buying December 2026",
+   "creator": "Joseph Hogue, CFA",
+   "channels": [
+    "Joseph Hogue, CFA"
+   ],
+   "published_at": "2026-11-30T04:55:25.110596+00:00",
+   "nCalls": 12
+  },
   {
    "id": "xMXKZM2CRuQ",
    "title": "🚨MAJOR BUY: Last EASY Wealth Opportunity For Decades",
@@ -3023,6 +3216,26 @@
    "nCalls": 3
   },
   {
+   "id": "Grtqt6C9l7w",
+   "title": "The UNTHINKABLE is About to Happen to Stocks",
+   "creator": "Tom Nash",
+   "channels": [
+    "Tom Nash"
+   ],
+   "published_at": "2026-11-23T04:55:25.110596+00:00",
+   "nCalls": 2
+  },
+  {
+   "id": "zbD5mTsZX5g",
+   "title": "BUY HEAVY! These 5 Stocks Will Print Millionaires",
+   "creator": "Joseph Hogue, CFA",
+   "channels": [
+    "Joseph Hogue, CFA"
+   ],
+   "published_at": "2026-11-23T04:55:25.110596+00:00",
+   "nCalls": 5
+  },
+  {
    "id": "nzJDTRHSzFA",
    "title": "Elon Musk's AI Cash Warning",
    "creator": "Jose Najarro Stocks",
@@ -3081,6 +3294,26 @@
    ],
    "published_at": "2026-11-18T16:55:34.210540+00:00",
    "nCalls": 9
+  },
+  {
+   "id": "BBCf70In_mg",
+   "title": "ONE Stock I'm Buying for 2X Returns this Week",
+   "creator": "Joseph Hogue, CFA",
+   "channels": [
+    "Joseph Hogue, CFA"
+   ],
+   "published_at": "2026-11-18T04:55:25.110596+00:00",
+   "nCalls": 4
+  },
+  {
+   "id": "1gOy3z6yUss",
+   "title": "The Next 5 Days Will Make Millionaires",
+   "creator": "Joseph Hogue, CFA",
+   "channels": [
+    "Joseph Hogue, CFA"
+   ],
+   "published_at": "2026-11-18T04:55:25.110596+00:00",
+   "nCalls": 2
   },
   {
    "id": "ro12y589YEA",
