@@ -1,0 +1,30 @@
+{
+ "ticker": "ELV",
+ "slug": "ELV",
+ "calls": [
+  {
+   "video_id": "WQhEMZQ_wms",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "Is the Market Crash Over? 3 Stocks to Buy Right Now",
+   "published_at": "2026-12-02T23:55:06.052624+00:00",
+   "ticker": "ELV",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "13x earnings; 0.4x sales; 1.9x book vs 2.6x industry average",
+   "thesis": "BUY (first tracked) — guest Mark Likenfeld: Elevance Health is a profitable, cash-flow-positive insurer trading cheaply, with double-digit annual cash-flow growth expected through the decade and a policy tailwind if Medicaid cuts are reduced (8.2M Medicaid members).",
+   "base_case": "Cash flow grows double digits through the decade; even talk of smaller Medicaid cuts lifts sentiment.",
+   "bull_case": "Medicaid/Medicare cuts are actually reduced under a bipartisan healthcare deal, a big win for Elevance's 8.2M Medicaid members.",
+   "bear_case": "Healthcare policy stays hostile and the cuts go through; health-insurance sentiment stays depressed.",
+   "analyzed_at": "2026-12-03T06:56:22Z",
+   "collab": false
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "MarketBeat",
+   "idx": 0
+  }
+ ]
+}
