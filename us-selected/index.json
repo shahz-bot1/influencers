@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T23:11:54.852431+00:00",
+ "updated": "2026-12-03T23:17:07.752958+00:00",
  "tickers": [
   {
    "ticker": "AAPL",
@@ -243,12 +243,12 @@
   {
    "ticker": "AMD",
    "slug": "AMD",
-   "lastDate": "2026-12-01T15:59:50.601260+00:00",
+   "lastDate": "2026-12-03T14:45:07.483267+00:00",
    "chips": [
     {
      "dir": "BUY",
-     "n": 2,
-     "avg": "$395"
+     "n": 3,
+     "avg": "$430.5"
     },
     {
      "dir": "CONDITIONAL_BUY",
@@ -259,22 +259,17 @@
      "dir": "HOLD",
      "n": 1,
      "avg": null
-    },
-    {
-     "dir": "AVOID",
-     "n": 1,
-     "avg": "$479"
     }
    ],
    "influencers": [
+    "Parkevtate Vosianc CFA",
     "Mark Roussin CPA",
     "Couch Investor",
-    "Parkevtate Vosianc CFA",
     "BWB - Business With Brian",
     "MarketBeat"
    ],
-   "lastStated": "No price",
-   "nCalls": 28
+   "lastStated": "Market ~$466 (up 8% on the day; peak ~$650 in Oct 2026); DCF fair value $529 (~1",
+   "nCalls": 29
   },
   {
    "ticker": "AMPX",
@@ -845,19 +840,19 @@
   {
    "ticker": "CELH",
    "slug": "CELH",
-   "lastDate": "2026-10-30T11:55:39.676815+00:00",
+   "lastDate": "2026-12-03T15:59:59.348896+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 1,
-     "avg": "$43"
+     "avg": "$32"
     }
    ],
    "influencers": [
     "Parkevtate Vosianc CFA"
    ],
-   "lastStated": "Fair value $43 vs $28 (~55% upside over 12-18 months)",
-   "nCalls": 3
+   "lastStated": "Market $32; DCF fair value over $43",
+   "nCalls": 4
   },
   {
    "ticker": "CENTA",
@@ -1151,12 +1146,12 @@
   {
    "ticker": "CRWV",
    "slug": "CRWV",
-   "lastDate": "2026-11-26T00:55:16.941331+00:00",
+   "lastDate": "2026-12-03T13:56:07.483267+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 2,
-     "avg": "$43"
+     "avg": "$51"
     },
     {
      "dir": "AVOID",
@@ -1165,13 +1160,13 @@
     }
    ],
    "influencers": [
-    "Couch Investor",
     "Parkevtate Vosianc CFA",
+    "Couch Investor",
     "BWB - Business With Brian",
     "MarketBeat"
    ],
-   "lastStated": "~$43 (stated; near 52-week low $40)",
-   "nCalls": 18
+   "lastStated": "Market $51; DCF fair value $79",
+   "nCalls": 19
   },
   {
    "ticker": "CSCO",
@@ -1471,6 +1466,23 @@
    "nCalls": 1
   },
   {
+   "ticker": "ELV",
+   "slug": "ELV",
+   "lastDate": "2026-12-02T23:55:06.052624+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": "$13"
+    }
+   ],
+   "influencers": [
+    "MarketBeat"
+   ],
+   "lastStated": "13x earnings; 0.4x sales; 1.9x book vs 2.6x industry average",
+   "nCalls": 1
+  },
+  {
    "ticker": "EME",
    "slug": "EME",
    "lastDate": "2026-10-04T22:55:19.341103+00:00",
@@ -1502,6 +1514,23 @@
     "MarketBeat"
    ],
    "lastStated": "Off ~5% (stated)",
+   "nCalls": 1
+  },
+  {
+   "ticker": "EQNR",
+   "slug": "EQNR",
+   "lastDate": "2026-12-02T23:55:06.052624+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": "$8"
+    }
+   ],
+   "influencers": [
+    "MarketBeat"
+   ],
+   "lastStated": "8x PE, 6x forward PE; 0.8x sales; under 4x cash flow; ~3% yield",
    "nCalls": 1
   },
   {
@@ -1846,6 +1875,23 @@
    "nCalls": 2
   },
   {
+   "ticker": "GM",
+   "slug": "GM",
+   "lastDate": "2026-12-02T23:55:06.052624+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": "$6"
+    }
+   ],
+   "influencers": [
+    "MarketBeat"
+   ],
+   "lastStated": "6x forward earnings vs 14x industry median; 0.4x sales; 4x cash flow; $10B/yr fr",
+   "nCalls": 1
+  },
+  {
    "ticker": "GNRC",
    "slug": "GNRC",
    "lastDate": "2026-11-29T23:55:13.821092+00:00",
@@ -1899,7 +1945,7 @@
   {
    "ticker": "GOOGL",
    "slug": "GOOGL",
-   "lastDate": "2026-12-01T15:59:50.601260+00:00",
+   "lastDate": "2026-12-03T16:59:59.348896+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -1908,8 +1954,8 @@
     },
     {
      "dir": "CONDITIONAL_BUY",
-     "n": 1,
-     "avg": "$250"
+     "n": 2,
+     "avg": "$275"
     },
     {
      "dir": "HOLD",
@@ -1918,6 +1964,7 @@
     }
    ],
    "influencers": [
+    "The German Value Investor",
     "Mark Roussin CPA",
     "Couch Investor",
     "Parkevtate Vosianc CFA",
@@ -1925,8 +1972,8 @@
     "MarketBeat",
     "BWB - Business With Brian"
    ],
-   "lastStated": "No price; bought a leap call last week, cashed out today for $1,400 profit per c",
-   "nCalls": 41
+   "lastStated": "Market under $300 (off $400 high, -27%); adjusted P/E ~25-30 (headline 15 inflat",
+   "nCalls": 42
   },
   {
    "ticker": "GRAL",
@@ -2348,7 +2395,7 @@
   {
    "ticker": "KO",
    "slug": "KO",
-   "lastDate": "2026-11-10T12:00:03.267303+00:00",
+   "lastDate": "2026-12-03T15:59:59.348896+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -2359,8 +2406,8 @@
    "influencers": [
     "Parkevtate Vosianc CFA"
    ],
-   "lastStated": "$96 (stated market; DCF fair value $100)",
-   "nCalls": 4
+   "lastStated": "Market $96; DCF fair value $95 (fair price)",
+   "nCalls": 5
   },
   {
    "ticker": "KOPN",
@@ -2452,20 +2499,20 @@
   {
    "ticker": "LLY",
    "slug": "LLY",
-   "lastDate": "2026-11-10T12:00:03.267303+00:00",
+   "lastDate": "2026-12-03T16:59:59.348896+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 2,
-     "avg": "$1,523"
+     "avg": "$1,386"
     }
    ],
    "influencers": [
     "Parkevtate Vosianc CFA",
     "MarketBeat"
    ],
-   "lastStated": "Stated prices garbled in captions; prior DCF $1,523 (20 Oct)",
-   "nCalls": 6
+   "lastStated": "Market $1,386; DCF fair value $1,657 (~20% below FV); forward P/E 27; EPS foreca",
+   "nCalls": 7
   },
   {
    "ticker": "LNC",
@@ -2958,12 +3005,12 @@
   {
    "ticker": "NBIS",
    "slug": "NBIS",
-   "lastDate": "2026-11-29T16:59:53.692455+00:00",
+   "lastDate": "2026-12-03T13:56:07.483267+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 2,
-     "avg": "$92.69"
+     "avg": "$156.69"
     },
     {
      "dir": "CONDITIONAL_BUY",
@@ -2977,13 +3024,13 @@
     }
    ],
    "influencers": [
+    "Parkevtate Vosianc CFA",
     "Couch Investor",
     "MarketBeat",
-    "Parkevtate Vosianc CFA",
     "BWB - Business With Brian"
    ],
-   "lastStated": "Buy zone; floor $85.39, resistance $110 / $181",
-   "nCalls": 30
+   "lastStated": "DCF fair value $228; caption garbles the market price as '$14' (NBIS was trading",
+   "nCalls": 31
   },
   {
    "ticker": "NEM",
@@ -3181,12 +3228,12 @@
   {
    "ticker": "NVDA",
    "slug": "NVDA",
-   "lastDate": "2026-12-02T19:58:01.507332+00:00",
+   "lastDate": "2026-12-03T12:56:07.483267+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 5,
-     "avg": "$151"
+     "avg": "$104"
     },
     {
      "dir": "HOLD",
@@ -3202,8 +3249,8 @@
     "Joseph Carlson After Hours",
     "Mark Roussin CPA"
    ],
-   "lastStated": "DCF fair value $298 vs market $157 (~90% undervalued); forward P/E 9.4x as state",
-   "nCalls": 67
+   "lastStated": "Market $157; DCF fair value $298 (same as 2 Dec); EPS forecast +47%/yr; ~$390B p",
+   "nCalls": 68
   },
   {
    "ticker": "NVO",
@@ -3456,12 +3503,12 @@
   {
    "ticker": "PEP",
    "slug": "PEP",
-   "lastDate": "2026-12-01T23:55:15.652640+00:00",
+   "lastDate": "2026-12-03T15:59:59.348896+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 2,
-     "avg": "$80"
+     "avg": "$79.5"
     },
     {
      "dir": "HOLD",
@@ -3470,12 +3517,12 @@
     }
    ],
    "influencers": [
-    "MarketBeat",
     "Parkevtate Vosianc CFA",
+    "MarketBeat",
     "The German Value Investor"
    ],
-   "lastStated": "First tracked BUY; ~17 P/E vs mid-20s historical; ~4% dividend",
-   "nCalls": 7
+   "lastStated": "Market $142; DCF fair value $190",
+   "nCalls": 8
   },
   {
    "ticker": "PFE",
@@ -4021,20 +4068,20 @@
   {
    "ticker": "SCHD",
    "slug": "SCHD",
-   "lastDate": "2026-11-24T14:59:49.753110+00:00",
+   "lastDate": "2026-12-03T15:59:59.348896+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 2,
-     "avg": "$19"
+     "avg": "$32"
     }
    ],
    "influencers": [
     "Mark Roussin CPA",
     "BWB - Business With Brian"
    ],
-   "lastStated": "",
-   "nCalls": 7
+   "lastStated": "Up 32% YTD vs ~7% for S&P 500/Nasdaq; ~3% dividend yield; 0.06% expense ratio",
+   "nCalls": 8
   },
   {
    "ticker": "SE",
@@ -5221,32 +5268,102 @@
    "name": "Mark Roussin CPA",
    "handle": "@markroussincpa",
    "slug": "Mark_Roussin_CPA",
-   "nCalls": 104,
-   "nVideos": 33
+   "nCalls": 105,
+   "nVideos": 34
   },
   {
    "name": "MarketBeat",
    "handle": "@marketbeatmedia",
    "slug": "MarketBeat",
-   "nCalls": 176,
-   "nVideos": 59
+   "nCalls": 179,
+   "nVideos": 60
   },
   {
    "name": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
    "slug": "Parkevtate_Vosianc_CFA",
-   "nCalls": 371,
-   "nVideos": 308
+   "nCalls": 379,
+   "nVideos": 313
   },
   {
    "name": "The German Value Investor",
    "handle": "@TheGermanValueInvestor",
    "slug": "The_German_Value_Investor",
-   "nCalls": 19,
-   "nVideos": 12
+   "nCalls": 20,
+   "nVideos": 13
   }
  ],
  "videos": [
+  {
+   "id": "9Y6HI34Z0ZA",
+   "title": "I'm LOADING UP on SCHD (Here's Why)",
+   "creator": "Mark Roussin CPA",
+   "channels": [
+    "Mark Roussin CPA"
+   ],
+   "published_at": "2026-12-03",
+   "nCalls": 1
+  },
+  {
+   "id": "B1mYfYiB8UU",
+   "title": "Should You Buy the Dip in AMD Stock? My Answer Might Surprise You",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-03",
+   "nCalls": 1
+  },
+  {
+   "id": "JSNayWqVVHw",
+   "title": "Is Nvidia Stock Worth the Risk? | NVDA Stock Analysis",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-03",
+   "nCalls": 1
+  },
+  {
+   "id": "L345hS2EtKQ",
+   "title": "Nvidia Delivers Fantastic News for CoreWeave and Nebius Stock Investors | CRWV Stock Analysis | NBIS",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-03",
+   "nCalls": 2
+  },
+  {
+   "id": "U_OFMD9vhBc",
+   "title": "Is Eli Lilly Stock an Undervalued Stock to Buy Right Now in December?",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-03",
+   "nCalls": 1
+  },
+  {
+   "id": "iuuPVjc-Txo",
+   "title": "Alphabet Stock at a P/E of 15: Is It Really Cheap?",
+   "creator": "The German Value Investor",
+   "channels": [
+    "The German Value Investor"
+   ],
+   "published_at": "2026-12-03",
+   "nCalls": 1
+  },
+  {
+   "id": "vBo53D0agvY",
+   "title": "3 Buying Opportunities for Investors in December Outside of AI Stocks",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-03",
+   "nCalls": 3
+  },
   {
    "id": "plBr4R3OcNU",
    "title": "Huge News for Nvidia Stock Investors! | NVDA Stock Analysis",
@@ -5286,6 +5403,16 @@
    ],
    "published_at": "2026-12-02T12:56:09.982033+00:00",
    "nCalls": 10
+  },
+  {
+   "id": "WQhEMZQ_wms",
+   "title": "Is the Market Crash Over? 3 Stocks to Buy Right Now",
+   "creator": "MarketBeat",
+   "channels": [
+    "MarketBeat"
+   ],
+   "published_at": "2026-12-02",
+   "nCalls": 3
   },
   {
    "id": "j0KBL2vYb6w",
