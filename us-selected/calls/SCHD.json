@@ -3,6 +3,24 @@
  "slug": "SCHD",
  "calls": [
   {
+   "video_id": "9Y6HI34Z0ZA",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "I'm LOADING UP on SCHD (Here's Why)",
+   "published_at": "2026-12-03T15:59:59.348896+00:00",
+   "ticker": "SCHD",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Up 32% YTD vs ~7% for S&P 500/Nasdaq; ~3% dividend yield; 0.06% expense ratio",
+   "thesis": "BUY reiterated (was BUY 24 Nov) — loading up again after a dip; best complement to an S&P/tech-heavy portfolio and a foundational position he keeps accumulating and reinvesting, not trading.",
+   "base_case": "Quality dividend growers (free cash flow vs debt, ROE, yield, 5-yr dividend growth) balance a growth portfolio across cycles.",
+   "bull_case": "Dividend trifecta — appreciation + income + ~10%/yr dividend growth; his model has $100k compounding to $150k+ annual dividend income in 30 years.",
+   "bear_case": "Not immune to a broad sell-off; concentrated in healthcare, staples and energy; valuations after the 2026 run need watching.",
+   "analyzed_at": "2026-12-03T19:02:04Z",
+   "collab": false
+  },
+  {
    "video_id": "gB9A-LaKjcs",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -121,7 +139,7 @@
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 2
+   "idx": 3
   }
  ]
 }
