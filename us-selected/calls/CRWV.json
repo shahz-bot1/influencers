@@ -3,6 +3,24 @@
  "slug": "CRWV",
  "calls": [
   {
+   "video_id": "L345hS2EtKQ",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Nvidia Delivers Fantastic News for CoreWeave and Nebius Stock Investors | CRWV Stock Analysis | NBIS",
+   "published_at": "2026-12-03T13:56:07.483267+00:00",
+   "ticker": "CRWV",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Market $51; DCF fair value $79",
+   "thesis": "BUY reiterated (was BUY) — Nvidia CFO said neoclouds are essential and will exist long-term, easing the key post-contract renewal fear; DCF fair value $79 vs $51 market.",
+   "base_case": "Hyperscalers keep renting extra capacity when short; customers prepay large shares of long contracts, funding new data-centre builds.",
+   "bull_case": "Existing contracts renew at attractive prices and new customers replace any that end; demand stays ahead of supply.",
+   "bear_case": "Over $65B long-term debt and rising cost of capital; if renewal prices fall below current levels they may not cover debt service.",
+   "analyzed_at": "2026-12-03T14:59:57Z",
+   "collab": false
+  },
+  {
    "video_id": "PdXPhETtRlo",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -326,20 +344,20 @@
  ],
  "byInf": [
   {
-   "channel": "Couch Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Couch Investor",
    "idx": 1
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 6
+   "idx": 7
   },
   {
    "channel": "MarketBeat",
-   "idx": 11
+   "idx": 12
   }
  ]
 }
