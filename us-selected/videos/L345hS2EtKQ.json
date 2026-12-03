@@ -1,0 +1,46 @@
+{
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-03",
+ "source_note": "Detailed summary generated from video captions; note: captions garbled in places",
+ "summary": "Parkevtate Vosianc CFA reiterates BUY on both CoreWeave (CRWV) and Nebius (NBIS) after Nvidia's CFO told analysts at a conference that neoclouds are essential to the AI ecosystem and will still exist in the long run, sending both stocks higher. The CFO said neoclouds support enterprises and sovereign clouds, and that even hyperscalers rent extra capacity from them when short - he has reported major contracts with Microsoft, Meta and others despite those companies spending hundreds of billions on their own data centres. That reassurance addresses the key fear: what happens when the current three-to-six-year contracts end, and whether customers renew or new customers replace them. The other big risk is debt: CoreWeave carries over $65 billion of long-term debt and faces a rising cost of capital, while Nebius is in better shape with under $16 billion. Both increasingly ask customers to prepay large shares of long contracts to fund new data-centre builds. His discounted cash flow fair values are $79 for CoreWeave versus a $51 market price, and $228 for Nebius. He stresses both are among the riskiest stocks he covers - riskier than most, though less so than quantum computing names - and suit only investors with a high risk tolerance.",
+ "title": "Nvidia Delivers Fantastic News for CoreWeave and Nebius Stock Investors | CRWV Stock Analysis | NBIS",
+ "video_id": "L345hS2EtKQ",
+ "calls": [
+  {
+   "video_id": "L345hS2EtKQ",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Nvidia Delivers Fantastic News for CoreWeave and Nebius Stock Investors | CRWV Stock Analysis | NBIS",
+   "published_at": "2026-12-03T13:56:07.483267+00:00",
+   "ticker": "CRWV",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Market $51; DCF fair value $79",
+   "thesis": "BUY reiterated (was BUY) — Nvidia CFO said neoclouds are essential and will exist long-term, easing the key post-contract renewal fear; DCF fair value $79 vs $51 market.",
+   "base_case": "Hyperscalers keep renting extra capacity when short; customers prepay large shares of long contracts, funding new data-centre builds.",
+   "bull_case": "Existing contracts renew at attractive prices and new customers replace any that end; demand stays ahead of supply.",
+   "bear_case": "Over $65B long-term debt and rising cost of capital; if renewal prices fall below current levels they may not cover debt service.",
+   "analyzed_at": "2026-12-03T14:59:57Z",
+   "collab": false
+  },
+  {
+   "video_id": "L345hS2EtKQ",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Nvidia Delivers Fantastic News for CoreWeave and Nebius Stock Investors | CRWV Stock Analysis | NBIS",
+   "published_at": "2026-12-03T13:56:07.483267+00:00",
+   "ticker": "NBIS",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "DCF fair value $228; caption garbles the market price as '$14' (NBIS was trading ~$114)",
+   "thesis": "BUY reiterated (was BUY) — same Nvidia CFO reassurance on neoclouds' long-term existence; DCF fair value $228, well above the market price.",
+   "base_case": "Hyperscaler demand and customer prepayments sustain the business; stronger balance sheet than CoreWeave (under $16B long-term debt).",
+   "bull_case": "Contracts renew or are replaced at attractive prices; neocloud demand keeps growing as hyperscalers stay supply-constrained.",
+   "bear_case": "Among the riskiest stocks he covers; renewal risk after current contracts end and debt-service risk if new prices come in lower.",
+   "analyzed_at": "2026-12-03T14:59:57Z",
+   "collab": false
+  }
+ ]
+}
