@@ -3,6 +3,24 @@
  "slug": "GOOGL",
  "calls": [
   {
+   "video_id": "iuuPVjc-Txo",
+   "channel": "The German Value Investor",
+   "handle": "@TheGermanValueInvestor",
+   "video_title": "Alphabet Stock at a P/E of 15: Is It Really Cheap?",
+   "published_at": "2026-12-03T16:59:59.348896+00:00",
+   "ticker": "GOOGL",
+   "direction": "CONDITIONAL_BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Market under $300 (off $400 high, -27%); adjusted P/E ~25-30 (headline 15 inflated by $127B investment gains); base-case FV $270, bear FV $120, bull FV ~60% above current; buy limit ~$195",
+   "thesis": "First tracked call — CONDITIONAL_BUY at ~$195. Outstanding company (score 1.86) but not cheap now; risk/reward not good enough yet. He called it a buy at ~$100 in 2022-23 and bought then, but exited too early (outside tracked history).",
+   "base_case": "Double-digit growth for 5 years then 8%, fair P/E 21 gives FV $270 — just below the current price.",
+   "bull_case": "Cloud growing over 100% to $30B/quarter, could overtake Search within 1-2 years; Berkshire and Li Lu bought in; 17% profit growth for 5 years then 12% gives FV ~60% above current.",
+   "bear_case": "Capex 34% of revenue, negative free cash flow, ~$1T purchase commitments, share count rising again (+1.7%) after buybacks stopped; Anthropic triple-dependency; no insider buys in 24 months, insiders sold $300M.",
+   "analyzed_at": "2026-12-03T19:02:04Z",
+   "collab": false
+  },
+  {
    "video_id": "IKOjY1HY0ZM",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -682,28 +700,32 @@
  ],
  "byInf": [
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "The German Value Investor",
    "idx": 0
   },
   {
-   "channel": "Couch Investor",
+   "channel": "Mark Roussin CPA",
    "idx": 1
   },
   {
+   "channel": "Couch Investor",
+   "idx": 2
+  },
+  {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 4
+   "idx": 5
   },
   {
    "channel": "Joseph Carlson After Hours",
-   "idx": 8
+   "idx": 9
   },
   {
    "channel": "MarketBeat",
-   "idx": 11
+   "idx": 12
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 24
+   "idx": 25
   }
  ]
 }
