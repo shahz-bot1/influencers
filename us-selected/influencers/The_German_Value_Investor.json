@@ -4,6 +4,14 @@
  "slug": "The_German_Value_Investor",
  "calls": [
   {
+   "ticker": "GOOGL",
+   "tickerSlug": "GOOGL",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-03T16:59:59.348896+00:00",
+   "price": "Market under $300 (off $400 high, -27%); adjusted P/E ~25-30 (headline 15 inflated by $127B investment gains); base-case FV $270, bear FV $120, bull FV ~60% above current; buy limit ~$195",
+   "video_id": "iuuPVjc-Txo"
+  },
+  {
    "ticker": "NOW",
    "tickerSlug": "NOW",
    "direction": "AVOID",
