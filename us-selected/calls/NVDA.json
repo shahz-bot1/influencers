@@ -3,6 +3,24 @@
  "slug": "NVDA",
  "calls": [
   {
+   "video_id": "JSNayWqVVHw",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Is Nvidia Stock Worth the Risk? | NVDA Stock Analysis",
+   "published_at": "2026-12-03T12:56:07.483267+00:00",
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Market $157; DCF fair value $298 (same as 2 Dec); EPS forecast +47%/yr; ~$390B purchase commitments over 4-5 years",
+   "thesis": "BUY reiterated (was BUY) — he added to his position; it is now his largest holding. Leadership distraction let rivals close the gap slightly, but NVDA stays comfortably ahead and FV $298 vs $157 is 'ridiculously undervalued'.",
+   "base_case": "Revenue +75% next fiscal year, supply-constrained; $390B purchase commitments secure priority supply from TSMC/Micron/SK Hynix/Samsung/ASML.",
+   "bull_case": "R&D leverage at scale (R&D now under 10% of revenue vs 20-30% historically) funds innovation rivals cannot match; demand exceeds supply for years.",
+   "bear_case": "$390B of purchase commitments is inventory risk if demand slows; governance/headline overhang persists (Huang testifying to Congress as the video aired).",
+   "analyzed_at": "2026-12-03T14:59:57Z",
+   "collab": false
+  },
+  {
    "video_id": "plBr4R3OcNU",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -1133,23 +1151,23 @@
   },
   {
    "channel": "MarketBeat",
-   "idx": 2
+   "idx": 3
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 7
-  },
-  {
-   "channel": "Couch Investor",
    "idx": 8
   },
   {
+   "channel": "Couch Investor",
+   "idx": 9
+  },
+  {
    "channel": "Joseph Carlson After Hours",
-   "idx": 12
+   "idx": 13
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 15
+   "idx": 16
   }
  ]
 }
