@@ -1,0 +1,28 @@
+{
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-03",
+ "source_note": "Detailed summary generated from video captions; note: captions garbled in places",
+ "summary": "Parkevtate Vosianc CFA upgrades AMD to a BUY, flipping from UNCERTAIN, after Alphabet's Waymo signed a multi-year deal to power its driverless cars with AMD CPUs. AMD rose more than 8% on the news, but neither company disclosed the deal's value or length, and it is not exclusive: Waymo also uses technology from Nvidia, Samsung, SanDisk and TSMC. Waymo is expanding across US cities but recently barred its cars from highways after incidents. AMD peaked near $650 in October 2026 and now trades around $466, range-bound since June. Vosianc had downgraded AMD to a hold months earlier because the valuation looked rich despite excellent prospects, and that call proved right as the stock drifted down. Now he sees the risk-reward as worthwhile: Wall Street forecasts earnings per share growing 69% a year, driven by the data-centre business, where agentic AI and physical AI are making CPUs more important and AMD's CPUs are arguably best-in-class, even though its GPUs remain a distant second to Nvidia. His discounted cash flow model gives a fair value of $529, about 13% above the market price, and AMD trades at 26.45x forward earnings - still more than double Nvidia's multiple, but cheap versus its own history, with revenue growth only just starting to accelerate off a much smaller base than Nvidia.",
+ "title": "Should You Buy the Dip in AMD Stock? My Answer Might Surprise You",
+ "video_id": "B1mYfYiB8UU",
+ "calls": [
+  {
+   "video_id": "B1mYfYiB8UU",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Should You Buy the Dip in AMD Stock? My Answer Might Surprise You",
+   "published_at": "2026-12-03T14:45:07.483267+00:00",
+   "ticker": "AMD",
+   "direction": "BUY",
+   "flip": true,
+   "stance_flip": "UNCERTAIN -> BUY",
+   "price_at_call": "Market ~$466 (up 8% on the day; peak ~$650 in Oct 2026); DCF fair value $529 (~13% undervalued); forward P/E 26.45x",
+   "thesis": "BUY (upgrade from his earlier HOLD) — Waymo multi-year CPU deal plus DCF fair value $529 vs ~$466 market; EPS forecast +69%/yr on data-centre CPU strength.",
+   "base_case": "Data-centre CPU demand keeps growing as agentic AI and physical AI make CPUs more important; revenue growth only just starting to accelerate.",
+   "bull_case": "Waymo/physical AI becomes a new demand catalyst; AMD's data-centre CPUs are arguably best-in-class and it grows off a much smaller base than Nvidia.",
+   "bear_case": "Still expensive vs Nvidia (26.45x forward P/E, more than double Nvidia's); Waymo deal is non-exclusive with no dollar value or term disclosed.",
+   "analyzed_at": "2026-12-03T14:59:57Z",
+   "collab": false
+  }
+ ]
+}
