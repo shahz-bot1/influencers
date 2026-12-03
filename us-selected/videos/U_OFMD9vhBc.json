@@ -1,0 +1,28 @@
+{
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-03",
+ "source_note": "Detailed summary generated from video captions; note: captions garbled in places",
+ "summary": "Parkevtate Vosianc CFA reiterates BUY on Eli Lilly (LLY), with a discounted cash flow fair value of $1,657 versus a $1,386 market price, roughly 20% undervalued, even after the stock rose almost 30% in 2026. Lilly is one of his best performers this year, he owns it and wants to add more. Its injectable weight-loss treatments hold 60% of total obesity prescriptions and 70% of injectable prescriptions; international sales rose 53% to 58% market share, and the pill version launched in early 2026 has reached 40% new-patient share in US obesity, with prescriptions doubling quarter on quarter. International launches are still very early, with only four countries tracked. A big catalyst could come in the fourth quarter with US type-2 diabetes approval for the pill, since diabetes is half of US GLP-1 volume. The headwind is pricing: management forecasts a mid-teens price decline in 2027 from competition and regulatory pressure, though volume growth should more than offset it. Only 10% of US patients and 2% internationally are treated, so the market is in its early innings. Operating margins have soared to 51.25% from about 15% in 2017, and Wall Street forecasts earnings per share growing about 21% a year, close to his own 25% estimate.",
+ "title": "Is Eli Lilly Stock an Undervalued Stock to Buy Right Now in December?",
+ "video_id": "U_OFMD9vhBc",
+ "calls": [
+  {
+   "video_id": "U_OFMD9vhBc",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Is Eli Lilly Stock an Undervalued Stock to Buy Right Now in December? | LLY Stock Analysis",
+   "published_at": "2026-12-03T16:59:59.348896+00:00",
+   "ticker": "LLY",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Market $1,386; DCF fair value $1,657 (~20% below FV); forward P/E 27; EPS forecast +21-25%/yr",
+   "thesis": "BUY reiterated (was BUY 10 Nov) — still a buying opportunity after +30% in 2026; he owns it and wants to add more. GLP-1 dominance: 60% of total obesity prescriptions, 70% of injectable; operating margins 51%+.",
+   "base_case": "Q4 US type-2 diabetes approval for the pill expands the market (diabetes is half of US GLP-1 volume); international launches early (4 countries tracked).",
+   "bull_case": "Only 10% of US and 2% of international patients treated — huge untapped market; pipeline beyond weight loss adds growth later.",
+   "bear_case": "Mid-teens price declines forecast for 2027 as competition and regulatory pressure push down GLP-1 pricing.",
+   "analyzed_at": "2026-12-03T19:02:04Z",
+   "collab": false
+  }
+ ]
+}
