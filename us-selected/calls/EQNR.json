@@ -1,0 +1,30 @@
+{
+ "ticker": "EQNR",
+ "slug": "EQNR",
+ "calls": [
+  {
+   "video_id": "WQhEMZQ_wms",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "Is the Market Crash Over? 3 Stocks to Buy Right Now",
+   "published_at": "2026-12-02T23:55:06.052624+00:00",
+   "ticker": "EQNR",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "8x PE, 6x forward PE; 0.8x sales; under 4x cash flow; ~3% yield",
+   "thesis": "BUY (first tracked) — guest Mark Likenfeld (Oxford Club): Norwegian oil & gas major is a true value stock, dirt cheap on every metric, cash-flow positive, and just signed an 18-year deal to supply Germany with natural gas as it moves off Russian gas.",
+   "base_case": "Oil/gas prices stabilise or bounce; Equinor keeps minting cash at a single-digit PE with a 3% yield.",
+   "bull_case": "Institutions notice the stock (only ~5% institutional ownership now) and pile in, pushing it higher; the German gas deal anchors long-term cash flow.",
+   "bear_case": "Oil and gas prices tank and the stock goes with them; energy sector stays out of favour.",
+   "analyzed_at": "2026-12-03T06:56:22Z",
+   "collab": false
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "MarketBeat",
+   "idx": 0
+  }
+ ]
+}
