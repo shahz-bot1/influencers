@@ -3,6 +3,24 @@
  "slug": "AMD",
  "calls": [
   {
+   "video_id": "B1mYfYiB8UU",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Should You Buy the Dip in AMD Stock? My Answer Might Surprise You",
+   "published_at": "2026-12-03T14:45:07.483267+00:00",
+   "ticker": "AMD",
+   "direction": "BUY",
+   "flip": true,
+   "stance_flip": "UNCERTAIN -> BUY",
+   "price_at_call": "Market ~$466 (up 8% on the day; peak ~$650 in Oct 2026); DCF fair value $529 (~13% undervalued); forward P/E 26.45x",
+   "thesis": "BUY (upgrade from his earlier HOLD) — Waymo multi-year CPU deal plus DCF fair value $529 vs ~$466 market; EPS forecast +69%/yr on data-centre CPU strength.",
+   "base_case": "Data-centre CPU demand keeps growing as agentic AI and physical AI make CPUs more important; revenue growth only just starting to accelerate.",
+   "bull_case": "Waymo/physical AI becomes a new demand catalyst; AMD's data-centre CPUs are arguably best-in-class and it grows off a much smaller base than Nvidia.",
+   "bear_case": "Still expensive vs Nvidia (26.45x forward P/E, more than double Nvidia's); Waymo deal is non-exclusive with no dollar value or term disclosed.",
+   "analyzed_at": "2026-12-03T14:59:57Z",
+   "collab": false
+  },
+  {
    "video_id": "IKOjY1HY0ZM",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -462,24 +480,24 @@
  ],
  "byInf": [
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Couch Investor",
+   "channel": "Mark Roussin CPA",
    "idx": 1
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Couch Investor",
    "idx": 2
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 6
+   "idx": 7
   },
   {
    "channel": "MarketBeat",
-   "idx": 9
+   "idx": 10
   }
  ]
 }
