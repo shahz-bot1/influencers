@@ -3,6 +3,24 @@
  "slug": "PEP",
  "calls": [
   {
+   "video_id": "vBo53D0agvY",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "3 Buying Opportunities for Investors in December Outside of AI Stocks",
+   "published_at": "2026-12-03T15:59:59.348896+00:00",
+   "ticker": "PEP",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Market $142; DCF fair value $190",
+   "thesis": "BUY reiterated (was BUY 15 Nov) — excellent business, undervalued vs Coca-Cola, though not Hall of Fame (margins a step below KO); long-term winner despite near-term headwinds.",
+   "base_case": "Long-term portfolio management (divestitures, acquisitions, new brands) plus distribution/logistics know-how carry it through the soft patch.",
+   "bull_case": "Decades of operating learning and distributor relationships as one of the three biggest beverage companies in the world.",
+   "bear_case": "Consumers have less disposable income and are choosing healthier options; salty snacks and sugary drinks portfolio works against it near term.",
+   "analyzed_at": "2026-12-03T19:02:04Z",
+   "collab": false
+  },
+  {
    "video_id": "j0KBL2vYb6w",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
@@ -120,16 +138,16 @@
  ],
  "byInf": [
   {
-   "channel": "MarketBeat",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "MarketBeat",
    "idx": 1
   },
   {
    "channel": "The German Value Investor",
-   "idx": 2
+   "idx": 3
   }
  ]
 }
