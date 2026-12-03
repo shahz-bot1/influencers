@@ -4,6 +4,70 @@
  "slug": "Parkevtate_Vosianc_CFA",
  "calls": [
   {
+   "ticker": "LLY",
+   "tickerSlug": "LLY",
+   "direction": "BUY",
+   "date": "2026-12-03T16:59:59.348896+00:00",
+   "price": "Market $1,386; DCF fair value $1,657 (~20% below FV); forward P/E 27; EPS forecast +21-25%/yr",
+   "video_id": "U_OFMD9vhBc"
+  },
+  {
+   "ticker": "CELH",
+   "tickerSlug": "CELH",
+   "direction": "BUY",
+   "date": "2026-12-03T15:59:59.348896+00:00",
+   "price": "Market $32; DCF fair value over $43",
+   "video_id": "vBo53D0agvY"
+  },
+  {
+   "ticker": "KO",
+   "tickerSlug": "KO",
+   "direction": "BUY",
+   "date": "2026-12-03T15:59:59.348896+00:00",
+   "price": "Market $96; DCF fair value $95 (fair price)",
+   "video_id": "vBo53D0agvY"
+  },
+  {
+   "ticker": "PEP",
+   "tickerSlug": "PEP",
+   "direction": "BUY",
+   "date": "2026-12-03T15:59:59.348896+00:00",
+   "price": "Market $142; DCF fair value $190",
+   "video_id": "vBo53D0agvY"
+  },
+  {
+   "ticker": "AMD",
+   "tickerSlug": "AMD",
+   "direction": "BUY",
+   "date": "2026-12-03T14:45:07.483267+00:00",
+   "price": "Market ~$466 (up 8% on the day; peak ~$650 in Oct 2026); DCF fair value $529 (~13% undervalued); forward P/E 26.45x",
+   "video_id": "B1mYfYiB8UU"
+  },
+  {
+   "ticker": "CRWV",
+   "tickerSlug": "CRWV",
+   "direction": "BUY",
+   "date": "2026-12-03T13:56:07.483267+00:00",
+   "price": "Market $51; DCF fair value $79",
+   "video_id": "L345hS2EtKQ"
+  },
+  {
+   "ticker": "NBIS",
+   "tickerSlug": "NBIS",
+   "direction": "BUY",
+   "date": "2026-12-03T13:56:07.483267+00:00",
+   "price": "DCF fair value $228; caption garbles the market price as '$14' (NBIS was trading ~$114)",
+   "video_id": "L345hS2EtKQ"
+  },
+  {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "BUY",
+   "date": "2026-12-03T12:56:07.483267+00:00",
+   "price": "Market $157; DCF fair value $298 (same as 2 Dec); EPS forecast +47%/yr; ~$390B purchase commitments over 4-5 years",
+   "video_id": "JSNayWqVVHw"
+  },
+  {
    "ticker": "NVDA",
    "tickerSlug": "NVDA",
    "direction": "BUY",
