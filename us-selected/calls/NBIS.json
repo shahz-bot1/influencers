@@ -3,6 +3,24 @@
  "slug": "NBIS",
  "calls": [
   {
+   "video_id": "L345hS2EtKQ",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Nvidia Delivers Fantastic News for CoreWeave and Nebius Stock Investors | CRWV Stock Analysis | NBIS",
+   "published_at": "2026-12-03T13:56:07.483267+00:00",
+   "ticker": "NBIS",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "DCF fair value $228; caption garbles the market price as '$14' (NBIS was trading ~$114)",
+   "thesis": "BUY reiterated (was BUY) — same Nvidia CFO reassurance on neoclouds' long-term existence; DCF fair value $228, well above the market price.",
+   "base_case": "Hyperscaler demand and customer prepayments sustain the business; stronger balance sheet than CoreWeave (under $16B long-term debt).",
+   "bull_case": "Contracts renew or are replaced at attractive prices; neocloud demand keeps growing as hyperscalers stay supply-constrained.",
+   "bear_case": "Among the riskiest stocks he covers; renewal risk after current contracts end and debt-service risk if new prices come in lower.",
+   "analyzed_at": "2026-12-03T14:59:57Z",
+   "collab": false
+  },
+  {
    "video_id": "VMYAAk3YXxQ",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -521,20 +539,20 @@
  ],
  "byInf": [
   {
-   "channel": "Couch Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "MarketBeat",
+   "channel": "Couch Investor",
    "idx": 1
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
-   "idx": 4
+   "channel": "MarketBeat",
+   "idx": 2
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 8
+   "idx": 9
   }
  ]
 }
