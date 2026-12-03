@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T01:31:57.142127+00:00",
+ "updated": "2026-12-03T01:31:58.366243+00:00",
  "tickers": [
   {
    "ticker": "AVGO",
@@ -485,7 +485,7 @@
    "handle": "@AkshatZayn",
    "slug": "Akshat_Shrivastava",
    "nCalls": 14,
-   "nVideos": 13
+   "nVideos": 14
   },
   {
    "name": "Rahul Jain",
@@ -503,6 +503,16 @@
   }
  ],
  "videos": [
+  {
+   "id": "Sdc-tRTgCxg",
+   "title": "How I pay 0% tax on my income (As an Indian) | Akshat Shrivastava",
+   "creator": "Akshat Shrivastava",
+   "channels": [
+    "Akshat Shrivastava"
+   ],
+   "published_at": "2026-12-02",
+   "nCalls": 0
+  },
   {
    "id": "L2V0Vqr6zQU",
    "title": "10 STUPID Investing Mistakes You MUST Avoid Amid This Market Rally & Gold/Silver CRASH | Rahul Jain",
