@@ -1,0 +1,28 @@
+{
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-03",
+ "source_note": "Detailed summary generated from video captions; note: captions garbled in places",
+ "summary": "Parkevtate Vosianc CFA reiterates BUY on Nvidia (NVDA), with a discounted cash flow fair value of $298 versus a $157 market price, and reveals he added to his position so it is now his largest holding. The video centres on whether Jensen Huang's resignation and return as CEO damaged Nvidia's competitive position. CFO Colette Kress told analysts the position had not changed, but Vosianc disagrees: the weeks of leadership turmoil distracted management from customers and product design, letting rivals close the gap slightly - though Nvidia remains comfortably ahead. He also unpacks the $390 billion of purchase commitments over the next four to five years. Kress argues they are necessary because the industry is supply-constrained, not demand-constrained: supply is highly inelastic, TSMC alone is spending $50-60 billion a year on capex, and a new fab takes years. Nvidia expects revenue to grow 75% next fiscal year and could grow more with more supply. The inventory risk if demand slows is limited, he argues, because Nvidia talks constantly with its four or five big hyperscaler customers. Wall Street forecasts earnings per share growing over 47% a year, and scale now lets Nvidia spend billions more on R&D while it falls below 10% of revenue, versus 20-30% historically - an advantage rivals cannot match.",
+ "title": "Is Nvidia Stock Worth the Risk? | NVDA Stock Analysis",
+ "video_id": "JSNayWqVVHw",
+ "calls": [
+  {
+   "video_id": "JSNayWqVVHw",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Is Nvidia Stock Worth the Risk? | NVDA Stock Analysis",
+   "published_at": "2026-12-03T12:56:07.483267+00:00",
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Market $157; DCF fair value $298 (same as 2 Dec); EPS forecast +47%/yr; ~$390B purchase commitments over 4-5 years",
+   "thesis": "BUY reiterated (was BUY) — he added to his position; it is now his largest holding. Leadership distraction let rivals close the gap slightly, but NVDA stays comfortably ahead and FV $298 vs $157 is 'ridiculously undervalued'.",
+   "base_case": "Revenue +75% next fiscal year, supply-constrained; $390B purchase commitments secure priority supply from TSMC/Micron/SK Hynix/Samsung/ASML.",
+   "bull_case": "R&D leverage at scale (R&D now under 10% of revenue vs 20-30% historically) funds innovation rivals cannot match; demand exceeds supply for years.",
+   "bear_case": "$390B of purchase commitments is inventory risk if demand slows; governance/headline overhang persists (Huang testifying to Congress as the video aired).",
+   "analyzed_at": "2026-12-03T14:59:57Z",
+   "collab": false
+  }
+ ]
+}
