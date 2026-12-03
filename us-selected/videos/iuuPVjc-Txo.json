@@ -1,0 +1,28 @@
+{
+ "creator": "The German Value Investor",
+ "published_at": "2026-12-03",
+ "source_note": "Detailed summary generated from video captions; note: captions garbled in places",
+ "summary": "The German Value Investor takes a viewer-voted look at Alphabet (GOOGL) and issues a first-tracked CONDITIONAL_BUY with a buy limit near $195, well below the current sub-$300 price. His headline argument: the P/E of 15 shown on many portals is misleading: $127 billion of investment gains inflated profits, and adjusting for them puts the P/E at 25-30. Alphabet is up over 800% since 2016 but crashed 40% in 2021; he called it a buy near $100 in 2022-23 and bought, but exited too early, then watched it jump 170% in 2025 before falling 27% from its $400 high. Search grew 12% but is slowing, with ad revenue per query falling, while YouTube ads and subscriptions grew about 10% each. The star is Google Cloud, up over 100% to $30 billion a quarter - nearly half of Search - and it could overtake Search within two years. The catch is investment: capex hit 34% of revenue, $160 billion in twelve months, with about $200 billion expected in 2026 and more next year, while depreciation will have to rise sharply from $28 billion and free cash flow is already negative. He also flags a triple dependency on Anthropic, nearly $1 trillion of purchase commitments, share issuance diluting holders 1.7% as buybacks stopped, and no insider buying in 24 months, though Berkshire Hathaway and Li Lu bought in. His scenarios give a base-case fair value of $270, a bear case of $120 and a bull case about 60% above the current price.",
+ "title": "Alphabet Stock at a P/E of 15: Is It Really Cheap?",
+ "video_id": "iuuPVjc-Txo",
+ "calls": [
+  {
+   "video_id": "iuuPVjc-Txo",
+   "channel": "The German Value Investor",
+   "handle": "@TheGermanValueInvestor",
+   "video_title": "Alphabet Stock at a P/E of 15: Is It Really Cheap?",
+   "published_at": "2026-12-03T16:59:59.348896+00:00",
+   "ticker": "GOOGL",
+   "direction": "CONDITIONAL_BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Market under $300 (off $400 high, -27%); adjusted P/E ~25-30 (headline 15 inflated by $127B investment gains); base-case FV $270, bear FV $120, bull FV ~60% above current; buy limit ~$195",
+   "thesis": "First tracked call — CONDITIONAL_BUY at ~$195. Outstanding company (score 1.86) but not cheap now; risk/reward not good enough yet. He called it a buy at ~$100 in 2022-23 and bought then, but exited too early (outside tracked history).",
+   "base_case": "Double-digit growth for 5 years then 8%, fair P/E 21 gives FV $270 — just below the current price.",
+   "bull_case": "Cloud growing over 100% to $30B/quarter, could overtake Search within 1-2 years; Berkshire and Li Lu bought in; 17% profit growth for 5 years then 12% gives FV ~60% above current.",
+   "bear_case": "Capex 34% of revenue, negative free cash flow, ~$1T purchase commitments, share count rising again (+1.7%) after buybacks stopped; Anthropic triple-dependency; no insider buys in 24 months, insiders sold $300M.",
+   "analyzed_at": "2026-12-03T19:02:04Z",
+   "collab": false
+  }
+ ]
+}
