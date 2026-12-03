@@ -3,6 +3,24 @@
  "slug": "LLY",
  "calls": [
   {
+   "video_id": "U_OFMD9vhBc",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Is Eli Lilly Stock an Undervalued Stock to Buy Right Now in December? | LLY Stock Analysis",
+   "published_at": "2026-12-03T16:59:59.348896+00:00",
+   "ticker": "LLY",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Market $1,386; DCF fair value $1,657 (~20% below FV); forward P/E 27; EPS forecast +21-25%/yr",
+   "thesis": "BUY reiterated (was BUY 10 Nov) — still a buying opportunity after +30% in 2026; he owns it and wants to add more. GLP-1 dominance: 60% of total obesity prescriptions, 70% of injectable; operating margins 51%+.",
+   "base_case": "Q4 US type-2 diabetes approval for the pill expands the market (diabetes is half of US GLP-1 volume); international launches early (4 countries tracked).",
+   "bull_case": "Only 10% of US and 2% of international patients treated — huge untapped market; pipeline beyond weight loss adds growth later.",
+   "bear_case": "Mid-teens price declines forecast for 2027 as competition and regulatory pressure push down GLP-1 pricing.",
+   "analyzed_at": "2026-12-03T19:02:04Z",
+   "collab": false
+  },
+  {
    "video_id": "14b4SyffbD4",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -99,7 +117,7 @@
   },
   {
    "channel": "MarketBeat",
-   "idx": 2
+   "idx": 3
   }
  ]
 }
