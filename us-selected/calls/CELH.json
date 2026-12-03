@@ -3,6 +3,24 @@
  "slug": "CELH",
  "calls": [
   {
+   "video_id": "vBo53D0agvY",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "3 Buying Opportunities for Investors in December Outside of AI Stocks",
+   "published_at": "2026-12-03T15:59:59.348896+00:00",
+   "ticker": "CELH",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Market $32; DCF fair value over $43",
+   "thesis": "BUY reiterated (was BUY 30 Oct) — undervalued non-AI pick; international expansion only just beginning with excellent revenue growth; PepsiCo as a big strategic investor validates execution.",
+   "base_case": "Early-stage international runway plus PepsiCo partnership support continued growth.",
+   "bull_case": "PepsiCo backing and early international expansion; energy drinks gaining beverage share.",
+   "bear_case": "SKU cuts went too far and hurt market share and revenue growth; some strategic decisions did not work out.",
+   "analyzed_at": "2026-12-03T19:02:04Z",
+   "collab": false
+  },
+  {
    "video_id": "6EAT85y5dtM",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
