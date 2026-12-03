@@ -3,6 +3,24 @@
  "slug": "KO",
  "calls": [
   {
+   "video_id": "vBo53D0agvY",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "3 Buying Opportunities for Investors in December Outside of AI Stocks",
+   "published_at": "2026-12-03T15:59:59.348896+00:00",
+   "ticker": "KO",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Market $96; DCF fair value $95 (fair price)",
+   "thesis": "BUY reiterated (was BUY 10 Nov) — Hall-of-Fame business trading at a fair price; he has recommended it since $53-55 and it has nearly doubled; stable in booms and recessions, gains share in bad times.",
+   "base_case": "Steady sales through the cycle; away-from-home channels (restaurants, theme parks, McDonald's exclusivity) strengthen share in good times.",
+   "bull_case": "Distribution network and marketing moat rivals cannot replicate; low volatility vs semiconductor-type names.",
+   "bear_case": "Fairly valued at $96 vs $95 FV — limited upside at the current price compared with undervalued peers.",
+   "analyzed_at": "2026-12-03T19:02:04Z",
+   "collab": false
+  },
+  {
    "video_id": "14b4SyffbD4",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
