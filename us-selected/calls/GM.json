@@ -1,0 +1,30 @@
+{
+ "ticker": "GM",
+ "slug": "GM",
+ "calls": [
+  {
+   "video_id": "WQhEMZQ_wms",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "Is the Market Crash Over? 3 Stocks to Buy Right Now",
+   "published_at": "2026-12-02T23:55:06.052624+00:00",
+   "ticker": "GM",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "6x forward earnings vs 14x industry median; 0.4x sales; 4x cash flow; $10B/yr free cash flow",
+   "thesis": "BUY (first tracked) — guest Mark Likenfeld: GM is dirt cheap yet earnings are expected to grow 27% over the next two years, with $10B annual free cash flow and talks with the Pentagon about manufacturing motors for drones as a potential windfall.",
+   "base_case": "Earnings and cash flow keep growing (cash flow +8% in 2028, +12% in 2029) while the stock rerates from 6x forward earnings.",
+   "bull_case": "The Pentagon drone-motor deal lands and adds a new growth leg on top of a cheap auto business.",
+   "bear_case": "Consumer spending rolls over in a recession; autos are cyclical and the valuation stays depressed.",
+   "analyzed_at": "2026-12-03T06:56:22Z",
+   "collab": false
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "MarketBeat",
+   "idx": 0
+  }
+ ]
+}
