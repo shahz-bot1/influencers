@@ -3,6 +3,28 @@
  "slug": "NFLX",
  "calls": [
   {
+   "video_id": "C8CRiAwyIiI",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "title": "My Top 4 Stocks to Buy in December for 2027",
+   "published_at": "2026-12-04T17:00:42.587562+00:00",
+   "caption_ok": true,
+   "caption_file": "captions/C8CRiAwyIiI_en.txt",
+   "detected_at": "2026-12-04T19:00:42.587562+00:00",
+   "ticker": "NFLX",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "DCF fair value ~$83, ~36% upside from ~$60; trailing P/E 17, forward 16.5",
+   "thesis": "BUY (first explicit call; 29 Nov was UNCERTAIN) — free-cash-flow machine at 17x trailing earnings, down 45% from the peak; he still holds a tiny position and leans toward FCF names into 2027; ads growing 80%+ this year.",
+   "base_case": "Double-digit revenue growth (13% this year, ~11% FY27-28), margins and FCF expand, buybacks at these prices.",
+   "bull_case": "Topline growth reaccelerates and the ads business scales faster than expected.",
+   "bear_case": "Ads growth stalls and topline growth fades or subscribers are lost.",
+   "video_title": "My Top 4 Stocks to Buy in December for 2027",
+   "analyzed_at": "2026-12-04T19:05:33Z",
+   "collab": false
+  },
+  {
    "video_id": "9nTjfbR9dMM",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -415,20 +437,20 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Couch Investor",
    "idx": 0
   },
   {
-   "channel": "Joseph Carlson After Hours",
-   "idx": 2
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 1
   },
   {
-   "channel": "The German Value Investor",
+   "channel": "Joseph Carlson After Hours",
    "idx": 3
   },
   {
-   "channel": "Couch Investor",
-   "idx": 10
+   "channel": "The German Value Investor",
+   "idx": 4
   }
  ]
 }
