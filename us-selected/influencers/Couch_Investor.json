@@ -4,6 +4,70 @@
  "slug": "Couch_Investor",
  "calls": [
   {
+   "ticker": "FIX",
+   "tickerSlug": "FIX",
+   "direction": "BUY",
+   "date": "2026-12-04T18:00:42.587562+00:00",
+   "price": "Forward P/E ~18; EPS expected +30% next year; market cap ~$40-50B",
+   "video_id": "PcNt52XPUvc"
+  },
+  {
+   "ticker": "VRT",
+   "tickerSlug": "VRT",
+   "direction": "BUY",
+   "date": "2026-12-04T18:00:42.587562+00:00",
+   "price": "Forward P/E 18, trailing 32; market cap ~$69B",
+   "video_id": "PcNt52XPUvc"
+  },
+  {
+   "ticker": "PWR",
+   "tickerSlug": "PWR",
+   "direction": "BUY",
+   "date": "2026-12-04T18:00:42.587562+00:00",
+   "price": "Forward P/E ~28 (FY27 EPS ~$22.40); market cap ~$90B; pays a dividend",
+   "video_id": "PcNt52XPUvc"
+  },
+  {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "BUY",
+   "date": "2026-12-04T17:00:42.587562+00:00",
+   "price": "DCF fair value ~$300 (100% upside); trailing P/E 15.8, forward 10.2",
+   "video_id": "C8CRiAwyIiI"
+  },
+  {
+   "ticker": "AVGO",
+   "tickerSlug": "AVGO",
+   "direction": "BUY",
+   "date": "2026-12-04T17:00:42.587562+00:00",
+   "price": "DCF fair value ~$505 (56% upside); forward P/E 19.6, trailing 43.4",
+   "video_id": "C8CRiAwyIiI"
+  },
+  {
+   "ticker": "SOFI",
+   "tickerSlug": "SOFI",
+   "direction": "BUY",
+   "date": "2026-12-04T17:00:42.587562+00:00",
+   "price": "DCF fair value ~$22 (66% upside); trailing P/E 24.2, forward 15.9",
+   "video_id": "C8CRiAwyIiI"
+  },
+  {
+   "ticker": "NFLX",
+   "tickerSlug": "NFLX",
+   "direction": "BUY",
+   "date": "2026-12-04T17:00:42.587562+00:00",
+   "price": "DCF fair value ~$83, ~36% upside from ~$60; trailing P/E 17, forward 16.5",
+   "video_id": "C8CRiAwyIiI"
+  },
+  {
+   "ticker": "MU",
+   "tickerSlug": "MU",
+   "direction": "BUY",
+   "date": "2026-12-04T17:00:42.587562+00:00",
+   "price": "DCF fair value ~29% above current price; bull +110%, bear -54%; forward P/E 4.2",
+   "video_id": "C8CRiAwyIiI"
+  },
+  {
    "ticker": "CRDO",
    "tickerSlug": "CRDO",
    "direction": "BUY",
