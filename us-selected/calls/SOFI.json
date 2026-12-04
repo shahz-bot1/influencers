@@ -3,6 +3,28 @@
  "slug": "SOFI",
  "calls": [
   {
+   "video_id": "C8CRiAwyIiI",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "title": "My Top 4 Stocks to Buy in December for 2027",
+   "published_at": "2026-12-04T17:00:42.587562+00:00",
+   "caption_ok": true,
+   "caption_file": "captions/C8CRiAwyIiI_en.txt",
+   "detected_at": "2026-12-04T19:00:42.587562+00:00",
+   "ticker": "SOFI",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "DCF fair value ~$22 (66% upside); trailing P/E 24.2, forward 15.9",
+   "thesis": "BUY reiterated — down 51.5% YTD despite guidance improving all year; FY27 revenue guide +27%, EPS 90c vs 61c this year; members up 35% with no slowdown in borrowing, spending, saving or investing.",
+   "base_case": "Revenue growth 20-26% in coming years; 2027 guidance needs no capital raise.",
+   "bull_case": "Macro stabilises and the profitable-growth name re-rates toward a premium multiple.",
+   "bear_case": "More rate hikes than the two assumed hit lending demand and growth.",
+   "video_title": "My Top 4 Stocks to Buy in December for 2027",
+   "analyzed_at": "2026-12-04T19:05:33Z",
+   "collab": false
+  },
+  {
    "video_id": "PolMapbxgRs",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -239,20 +261,20 @@
  ],
  "byInf": [
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Couch Investor",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Mark Roussin CPA",
    "idx": 1
   },
   {
-   "channel": "Couch Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 2
   },
   {
    "channel": "MarketBeat",
-   "idx": 11
+   "idx": 12
   }
  ]
 }
