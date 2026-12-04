@@ -3,6 +3,24 @@
  "slug": "ET",
  "calls": [
   {
+   "video_id": "BkEyYhCJ4Y4",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "4 Stocking Stuffer Stocks Under $20 You'll Wish You Bought in 2027",
+   "published_at": "2026-12-03T23:55:07.909562+00:00",
+   "ticker": "ET",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "~13x earnings, ~11.5x forward PE; 6.7% dividend yield; 52-week range ~$16-$21.50",
+   "thesis": "BUY reiterated (was BUY 14 Oct) — guest Chris Marott: Energy Transfer is a pipeline network, not an oil-price play; distributable cash flow $2.52B in Q3, up 33% YoY and more than twice the distribution, so the 6.7% yield looks safe and keeps rising fractionally every quarter.",
+   "base_case": "Steady cash generation from the Permian-linked pipeline network; dividend keeps inching up quarterly.",
+   "bull_case": "Natural-gas demand — data centres as a tailwind on top — keeps the network growing.",
+   "bear_case": "The payout looks stretched at ~90% of earnings if distributable cash flow weakens; MLP tax reporting deters some holders.",
+   "analyzed_at": "2026-12-04T06:57:32Z",
+   "collab": false
+  },
+  {
    "video_id": "28bDFCRLjMs",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
