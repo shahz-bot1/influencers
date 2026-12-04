@@ -3,6 +3,28 @@
  "slug": "CMG",
  "calls": [
   {
+   "video_id": "mAoN-04jrIA",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "title": "Tired of the Volatility in AI Stocks? These 2 Restaurant Stocks are Performing Relatively Well",
+   "published_at": "2026-12-04T17:00:42.587562+00:00",
+   "caption_ok": true,
+   "caption_file": "captions/mAoN-04jrIA_en.txt",
+   "detected_at": "2026-12-04T19:00:42.587562+00:00",
+   "ticker": "CMG",
+   "direction": "HOLD",
+   "flip": true,
+   "stance_flip": "BUY -> HOLD",
+   "price_at_call": "DCF fair value ~$31 vs $37.23 (~17% overvalued); near the 52-week high",
+   "thesis": "FLIP: was BUY 30 Oct, now HOLD — downgraded today: the share price has run ahead of the fundamental improvement over the past month and a half, trading ~17% above his $31 fair value near its 52-week high.",
+   "base_case": "Digital ordering and cheaper delivery still help; tech trends lift the whole restaurant industry.",
+   "bull_case": "Fundamentals catch up to the price and the stock consolidates rather than corrects.",
+   "bear_case": "Price stays ahead of fundamentals and the multiple compresses.",
+   "video_title": "Tired of the Volatility in AI Stocks? These 2 Restaurant Stocks are Performing Relatively Well",
+   "analyzed_at": "2026-12-04T19:05:33Z",
+   "collab": false
+  },
+  {
    "video_id": "6EAT85y5dtM",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
