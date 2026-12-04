@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T23:17:07.752958+00:00",
+ "updated": "2026-12-04T23:12:24.203030+00:00",
  "tickers": [
   {
    "ticker": "AAPL",
@@ -291,12 +291,12 @@
   {
    "ticker": "AMZN",
    "slug": "AMZN",
-   "lastDate": "2026-12-02T12:56:09.982033+00:00",
+   "lastDate": "2026-12-04T14:46:12.307522+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 5,
-     "avg": "$23,452.33"
+     "avg": "$23,342.33"
     }
    ],
    "influencers": [
@@ -307,7 +307,7 @@
     "Couch Investor"
    ],
    "lastStated": "Fair value $354; market ~$259 (~30% undervalued)",
-   "nCalls": 29
+   "nCalls": 30
   },
   {
    "ticker": "ANET",
@@ -544,12 +544,12 @@
   {
    "ticker": "AVGO",
    "slug": "AVGO",
-   "lastDate": "2026-11-29T16:59:53.692455+00:00",
+   "lastDate": "2026-12-04T17:00:42.587562+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 5,
-     "avg": "$204"
+     "avg": "$272.33"
     }
    ],
    "influencers": [
@@ -559,8 +559,8 @@
     "BWB - Business With Brian",
     "Mark Roussin CPA"
    ],
-   "lastStated": "Buy zone; floor $300, closed $312, resistance $342",
-   "nCalls": 32
+   "lastStated": "DCF fair value ~$505 (56% upside); forward P/E 19.6, trailing 43.4",
+   "nCalls": 33
   },
   {
    "ticker": "AXON",
@@ -993,19 +993,19 @@
   {
    "ticker": "CMG",
    "slug": "CMG",
-   "lastDate": "2026-10-30T11:55:39.676815+00:00",
+   "lastDate": "2026-12-04T17:00:42.587562+00:00",
    "chips": [
     {
-     "dir": "BUY",
+     "dir": "HOLD",
      "n": 1,
-     "avg": null
+     "avg": "$31"
     }
    ],
    "influencers": [
     "Parkevtate Vosianc CFA"
    ],
-   "lastStated": "~$33",
-   "nCalls": 2
+   "lastStated": "DCF fair value ~$31 vs $37.23 (~17% overvalued); near the 52-week high",
+   "nCalls": 3
   },
   {
    "ticker": "COHU",
@@ -1432,6 +1432,23 @@
    "nCalls": 1
   },
   {
+   "ticker": "EAT",
+   "slug": "EAT",
+   "lastDate": "2026-12-03T21:58:02.967542+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": "$300"
+    }
+   ],
+   "influencers": [
+    "Joseph Carlson After Hours"
+   ],
+   "lastStated": "Fair value ~$300/share (his estimate, 20-22x forward PE); bought $20,000 today, ",
+   "nCalls": 1
+  },
+  {
    "ticker": "EBAY",
    "slug": "EBAY",
    "lastDate": "2026-10-23T00:56:17.261892+00:00",
@@ -1553,19 +1570,19 @@
   {
    "ticker": "ET",
    "slug": "ET",
-   "lastDate": "2026-10-13T22:55:26.540873+00:00",
+   "lastDate": "2026-12-03T23:55:07.909562+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 1,
-     "avg": "$30"
+     "avg": "$13"
     }
    ],
    "influencers": [
     "MarketBeat"
    ],
-   "lastStated": "under $30 (stated); ~11.7x forward P/E, 6.67% yield ($1.36/yr), consensus PT ~$2",
-   "nCalls": 1
+   "lastStated": "~13x earnings, ~11.5x forward PE; 6.7% dividend yield; 52-week range ~$16-$21.50",
+   "nCalls": 2
   },
   {
    "ticker": "ETN",
@@ -1672,12 +1689,35 @@
   {
    "ticker": "FICO",
    "slug": "FICO",
-   "lastDate": "2026-11-05T19:58:14.766137+00:00",
+   "lastDate": "2026-12-04T16:00:42.587562+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 1,
+     "avg": "$835"
+    },
+    {
+     "dir": "CONDITIONAL_BUY",
+     "n": 1,
      "avg": null
+    }
+   ],
+   "influencers": [
+    "Parkevtate Vosianc CFA",
+    "Couch Investor"
+   ],
+   "lastStated": "DCF fair value $835 vs ~$700 (~20% upside); forward P/E 13.9",
+   "nCalls": 4
+  },
+  {
+   "ticker": "FIX",
+   "slug": "FIX",
+   "lastDate": "2026-12-04T18:00:42.587562+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 2,
+     "avg": "$509"
     },
     {
      "dir": "CONDITIONAL_BUY",
@@ -1687,33 +1727,11 @@
    ],
    "influencers": [
     "Couch Investor",
-    "Parkevtate Vosianc CFA"
-   ],
-   "lastStated": "DCF fair value $1,153, ~24% upside vs current price (stock down ~45% YTD)",
-   "nCalls": 3
-  },
-  {
-   "ticker": "FIX",
-   "slug": "FIX",
-   "lastDate": "2026-11-24T23:55:07.531413+00:00",
-   "chips": [
-    {
-     "dir": "BUY",
-     "n": 1,
-     "avg": "$1,000"
-    },
-    {
-     "dir": "CONDITIONAL_BUY",
-     "n": 1,
-     "avg": null
-    }
-   ],
-   "influencers": [
     "MarketBeat",
     "BWB - Business With Brian"
    ],
-   "lastStated": "over $1,000 (stated; ~$2,073 in June, down ~30% in 3 months); P/E low 20s",
-   "nCalls": 2
+   "lastStated": "Forward P/E ~18; EPS expected +30% next year; market cap ~$40-50B",
+   "nCalls": 3
   },
   {
    "ticker": "FN",
@@ -1990,6 +2008,23 @@
     "MarketBeat"
    ],
    "lastStated": "",
+   "nCalls": 1
+  },
+  {
+   "ticker": "HBAN",
+   "slug": "HBAN",
+   "lastDate": "2026-12-03T23:55:07.909562+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": "$8"
+    }
+   ],
+   "influencers": [
+    "MarketBeat"
+   ],
+   "lastStated": "Forward PE ~8; net interest income $2.1B in Q3 (+1% QoQ, +37% YoY)",
    "nCalls": 1
   },
   {
@@ -2678,7 +2713,7 @@
   {
    "ticker": "MCD",
    "slug": "MCD",
-   "lastDate": "2026-12-02T12:56:09.982033+00:00",
+   "lastDate": "2026-12-04T17:00:42.587562+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -2689,8 +2724,8 @@
    "influencers": [
     "Parkevtate Vosianc CFA"
    ],
-   "lastStated": "Fair value $351; market $278 (~25% undervalued)",
-   "nCalls": 4
+   "lastStated": "DCF fair value ~$351 vs $279 (~25% undervalued)",
+   "nCalls": 5
   },
   {
    "ticker": "MCO",
@@ -2984,23 +3019,23 @@
   {
    "ticker": "MU",
    "slug": "MU",
-   "lastDate": "2026-11-27T23:55:12.499388+00:00",
+   "lastDate": "2026-12-04T17:00:42.587562+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 5,
-     "avg": "$354"
+     "avg": "$18.5"
     }
    ],
    "influencers": [
+    "Couch Investor",
     "MarketBeat",
     "Parkevtate Vosianc CFA",
-    "Couch Investor",
     "BWB - Business With Brian",
     "Mark Roussin CPA"
    ],
-   "lastStated": "P/E ~8x, forward ~3x (stated); up ~121% since Dec watch-list add",
-   "nCalls": 33
+   "lastStated": "DCF fair value ~29% above current price; bull +110%, bear -54%; forward P/E 4.2",
+   "nCalls": 34
   },
   {
    "ticker": "NBIS",
@@ -3069,27 +3104,22 @@
   {
    "ticker": "NFLX",
    "slug": "NFLX",
-   "lastDate": "2026-12-02T12:56:09.982033+00:00",
+   "lastDate": "2026-12-04T17:00:42.587562+00:00",
    "chips": [
     {
      "dir": "BUY",
-     "n": 3,
-     "avg": "$73.67"
-    },
-    {
-     "dir": "HOLD",
-     "n": 1,
-     "avg": null
+     "n": 4,
+     "avg": "$76"
     }
    ],
    "influencers": [
+    "Couch Investor",
     "Parkevtate Vosianc CFA",
     "Joseph Carlson After Hours",
-    "The German Value Investor",
-    "Couch Investor"
+    "The German Value Investor"
    ],
-   "lastStated": "Fair value over $98; market a little under $62 (~60% undervalued)",
-   "nCalls": 25
+   "lastStated": "DCF fair value ~$83, ~36% upside from ~$60; trailing P/E 17, forward 16.5",
+   "nCalls": 26
   },
   {
    "ticker": "NICE",
@@ -3150,6 +3180,23 @@
    "nCalls": 1
   },
   {
+   "ticker": "NOK",
+   "slug": "NOK",
+   "lastDate": "2026-12-03T23:55:07.909562+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": "$10"
+    }
+   ],
+   "influencers": [
+    "MarketBeat"
+   ],
+   "lastStated": "Under $10; ~17x forward PE vs ~50x trailing; down 15% in 3 months, +28% YTD",
+   "nCalls": 1
+  },
+  {
    "ticker": "NOW",
    "slug": "NOW",
    "lastDate": "2026-11-29T15:59:53.692455+00:00",
@@ -3177,19 +3224,20 @@
   {
    "ticker": "NU",
    "slug": "NU",
-   "lastDate": "2026-11-29T16:59:53.692455+00:00",
+   "lastDate": "2026-12-03T23:55:07.909562+00:00",
    "chips": [
     {
      "dir": "BUY",
-     "n": 1,
-     "avg": "$12.9"
+     "n": 2,
+     "avg": "$12.57"
     }
    ],
    "influencers": [
+    "MarketBeat",
     "Couch Investor"
    ],
-   "lastStated": "Buy zone; at $12.90",
-   "nCalls": 5
+   "lastStated": "~$12.25; down 27% YTD; consensus analyst target $17.91 (~50% upside)",
+   "nCalls": 6
   },
   {
    "ticker": "NUKZ",
@@ -3228,12 +3276,12 @@
   {
    "ticker": "NVDA",
    "slug": "NVDA",
-   "lastDate": "2026-12-03T12:56:07.483267+00:00",
+   "lastDate": "2026-12-04T17:00:42.587562+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 5,
-     "avg": "$104"
+     "avg": "$205.67"
     },
     {
      "dir": "HOLD",
@@ -3242,15 +3290,15 @@
     }
    ],
    "influencers": [
+    "Couch Investor",
     "Parkevtate Vosianc CFA",
     "MarketBeat",
     "BWB - Business With Brian",
-    "Couch Investor",
     "Joseph Carlson After Hours",
     "Mark Roussin CPA"
    ],
-   "lastStated": "Market $157; DCF fair value $298 (same as 2 Dec); EPS forecast +47%/yr; ~$390B p",
-   "nCalls": 68
+   "lastStated": "DCF fair value ~$300 (100% upside); trailing P/E 15.8, forward 10.2",
+   "nCalls": 70
   },
   {
    "ticker": "NVO",
@@ -3684,6 +3732,23 @@
     "MarketBeat"
    ],
    "lastStated": "",
+   "nCalls": 1
+  },
+  {
+   "ticker": "PWR",
+   "slug": "PWR",
+   "lastDate": "2026-12-04T18:00:42.587562+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": "$28"
+    }
+   ],
+   "influencers": [
+    "Couch Investor"
+   ],
+   "lastStated": "Forward P/E ~28 (FY27 EPS ~$22.40); market cap ~$90B; pays a dividend",
    "nCalls": 1
   },
   {
@@ -4286,12 +4351,12 @@
   {
    "ticker": "SOFI",
    "slug": "SOFI",
-   "lastDate": "2026-11-29T15:59:53.692455+00:00",
+   "lastDate": "2026-12-04T17:00:42.587562+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 3,
-     "avg": "$16.5"
+     "avg": "$18.33"
     },
     {
      "dir": "HOLD",
@@ -4300,13 +4365,13 @@
     }
    ],
    "influencers": [
+    "Couch Investor",
     "Mark Roussin CPA",
     "Parkevtate Vosianc CFA",
-    "Couch Investor",
     "MarketBeat"
    ],
-   "lastStated": "Target $20 (22x on $0.90 2027 EPS); base $14.40, bull $27.50",
-   "nCalls": 14
+   "lastStated": "DCF fair value ~$22 (66% upside); trailing P/E 24.2, forward 15.9",
+   "nCalls": 15
   },
   {
    "ticker": "SOUN",
@@ -4996,12 +5061,12 @@
   {
    "ticker": "VRT",
    "slug": "VRT",
-   "lastDate": "2026-11-17T16:00:01.309952+00:00",
+   "lastDate": "2026-12-04T18:00:42.587562+00:00",
    "chips": [
     {
      "dir": "BUY",
-     "n": 2,
-     "avg": "$189"
+     "n": 3,
+     "avg": "$103.5"
     },
     {
      "dir": "CONDITIONAL_BUY",
@@ -5010,12 +5075,13 @@
     }
    ],
    "influencers": [
+    "Couch Investor",
     "Mark Roussin CPA",
     "MarketBeat",
     "BWB - Business With Brian"
    ],
-   "lastStated": "~$189 (Mon close, ~50% off 52-week high near $380); analyst avg PT ~$335 (~78% u",
-   "nCalls": 6
+   "lastStated": "Forward P/E 18, trailing 32; market cap ~$69B",
+   "nCalls": 7
   },
   {
    "ticker": "VST",
@@ -5254,15 +5320,15 @@
    "name": "Couch Investor",
    "handle": "@CouchInvestor",
    "slug": "Couch_Investor",
-   "nCalls": 154,
-   "nVideos": 86
+   "nCalls": 162,
+   "nVideos": 88
   },
   {
    "name": "Joseph Carlson After Hours",
    "handle": "@JosephCarlsonAfterHours",
    "slug": "Joseph_Carlson_After_Hours",
-   "nCalls": 65,
-   "nVideos": 16
+   "nCalls": 66,
+   "nVideos": 17
   },
   {
    "name": "Mark Roussin CPA",
@@ -5275,15 +5341,15 @@
    "name": "MarketBeat",
    "handle": "@marketbeatmedia",
    "slug": "MarketBeat",
-   "nCalls": 179,
-   "nVideos": 60
+   "nCalls": 183,
+   "nVideos": 61
   },
   {
    "name": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
    "slug": "Parkevtate_Vosianc_CFA",
-   "nCalls": 379,
-   "nVideos": 313
+   "nCalls": 384,
+   "nVideos": 317
   },
   {
    "name": "The German Value Investor",
@@ -5294,6 +5360,86 @@
   }
  ],
  "videos": [
+  {
+   "id": "PcNt52XPUvc",
+   "title": "3 Overlooked AI Stocks With Massive Backlogs",
+   "creator": "Couch Investor",
+   "channels": [
+    "Couch Investor"
+   ],
+   "published_at": "2026-12-04T18:00:42.587562+00:00",
+   "nCalls": 3
+  },
+  {
+   "id": "C8CRiAwyIiI",
+   "title": "My Top 4 Stocks to Buy in December for 2027",
+   "creator": "Couch Investor",
+   "channels": [
+    "Couch Investor"
+   ],
+   "published_at": "2026-12-04T17:00:42.587562+00:00",
+   "nCalls": 5
+  },
+  {
+   "id": "mAoN-04jrIA",
+   "title": "Tired of the Volatility in AI Stocks? These 2 Restaurant Stocks are Performing Relatively Well",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-04T17:00:42.587562+00:00",
+   "nCalls": 2
+  },
+  {
+   "id": "NdFwZC9wMBA",
+   "title": "Why Is FICO Stock Falling, and is it a Buying Opportunity Right Now in December?",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-04T16:00:42.587562+00:00",
+   "nCalls": 1
+  },
+  {
+   "id": "7j9j5O6PJ1g",
+   "title": "Interesting News for Amazon Stock Investors | AMZN Stock Analysis",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-04T14:46:12.307522+00:00",
+   "nCalls": 1
+  },
+  {
+   "id": "5LtmpYHF4LM",
+   "title": "The Evidence That Proves Why Jensen Huang Is Worth $1 Trillion to Nvidia | NVDA Stock Analysis",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-04T12:56:12.307522+00:00",
+   "nCalls": 1
+  },
+  {
+   "id": "BkEyYhCJ4Y4",
+   "title": "4 Stocking Stuffer Stocks Under $20 You'll Wish You Bought in 2027",
+   "creator": "MarketBeat",
+   "channels": [
+    "MarketBeat"
+   ],
+   "published_at": "2026-12-03T23:55:07.909562+00:00",
+   "nCalls": 4
+  },
+  {
+   "id": "97X3RGNXi2M",
+   "title": "I Just Bought $20,000 Of This NEW Stock",
+   "creator": "Joseph Carlson After Hours",
+   "channels": [
+    "Joseph Carlson After Hours"
+   ],
+   "published_at": "2026-12-03T21:58:02.967542+00:00",
+   "nCalls": 1
+  },
   {
    "id": "9Y6HI34Z0ZA",
    "title": "I'm LOADING UP on SCHD (Here's Why)",
