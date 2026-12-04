@@ -3,6 +3,28 @@
  "slug": "MCD",
  "calls": [
   {
+   "video_id": "mAoN-04jrIA",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "title": "Tired of the Volatility in AI Stocks? These 2 Restaurant Stocks are Performing Relatively Well",
+   "published_at": "2026-12-04T17:00:42.587562+00:00",
+   "caption_ok": true,
+   "caption_file": "captions/mAoN-04jrIA_en.txt",
+   "detected_at": "2026-12-04T19:00:42.587562+00:00",
+   "ticker": "MCD",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "DCF fair value ~$351 vs $279 (~25% undervalued)",
+   "thesis": "BUY reiterated — still a buying opportunity after the recent run-up; robotic food delivery and kiosks cut the cost of serving customers and should lift occasions; low- to mid-single-digit FCF growth for years.",
+   "base_case": "Modest FCF growth; tech tailwinds (robotics, kiosks) widen margins over time.",
+   "bull_case": "Robotic delivery sharply lowers delivery cost, driving many more order occasions.",
+   "bear_case": "Near-term growth stays low single-digit and the tech payoff is slower than hoped.",
+   "video_title": "Tired of the Volatility in AI Stocks? These 2 Restaurant Stocks are Performing Relatively Well",
+   "analyzed_at": "2026-12-04T19:05:33Z",
+   "collab": false
+  },
+  {
    "video_id": "9nTjfbR9dMM",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
