@@ -1,0 +1,32 @@
+{
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-04T14:46:12.307522+00:00",
+ "source_note": "Detailed summary generated from video captions",
+ "summary": "The video centres on comments by Amazon AWS CEO Matt Garman at an investor conference, who said AI demand far exceeds supply and that the supply constraints are broad-based — not just GPUs or memory, but energy, components, data-centre capacity and disk — with relaxing one constraint exposing the next. The creator notes Nvidia CFO Colette Kress made the same point days earlier, saying Nvidia has significantly more demand than supply. He argues the fundamental driver is durable: companies spend on AI to replace or augment labour, with developed-world firms spending an estimated $10-30 trillion a year on labour that AI could improve, so the spending is a rational cost-saving and revenue-improving investment. He favours spreading AI capex over more years rather than concentrating it, though he concedes firms may rush before regulation mounts. He also highlights Amazon's proprietary chips, which he says perform strongly versus Intel, AMD and Nvidia, and notes AMD's chip business is already a $25 billion annual revenue run rate. On valuation, Amazon trades at a forward P/E of 24, roughly its recent average, while he estimates EPS growth of 26-28% a year versus Wall Street's 23.6%. His updated DCF revises free cash flow lower — negative $41 billion in 2026 and negative $24 billion in 2027 — as Amazon accelerates data-centre build-out, but he still calls the stock undervalued. Note: the captions garble the exact DCF fair-value figure and the current price. Call: BUY — Amazon is ranked among the best nine stocks to buy in December; he owns the shares and is interested in adding more.",
+ "title": "Interesting News for Amazon Stock Investors | AMZN Stock Analysis",
+ "video_id": "7j9j5O6PJ1g",
+ "calls": [
+  {
+   "video_id": "7j9j5O6PJ1g",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "title": "Interesting News for Amazon Stock Investors | AMZN Stock Analysis",
+   "published_at": "2026-12-04T14:46:12.307522+00:00",
+   "caption_ok": true,
+   "caption_file": "captions/7j9j5O6PJ1g_en.txt",
+   "detected_at": "2026-12-04T14:56:12.307522+00:00",
+   "ticker": "AMZN",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Forward P/E 24; EPS growth est. 26-28%/yr vs Wall St 23.6%; new DCF fair value not stated clearly in captions (prior FV $354 on 2 Dec)",
+   "thesis": "BUY reiterated — ranked one of his top 9 stocks to buy in December; owns it, interested in adding. AWS CEO Garman: AI demand far exceeds supply, broad-based constraints; AMZN undervalued on DCF and forward P/E.",
+   "base_case": "AWS (most lucrative segment) accelerates faster than Wall St expects; EPS growth 26-28%/yr vs forward P/E 24.",
+   "bull_case": "AI demand far exceeds supply across energy, chips, memory and data centres; constraints persist, supporting years of AI spend.",
+   "bear_case": "Negative FCF -$41B in 2026 and -$24B in 2027 as capex accelerates to meet demand; spending concentrated over a short period.",
+   "video_title": "Interesting News for Amazon Stock Investors | AMZN Stock Analysis",
+   "analyzed_at": "2026-12-04T14:59:43Z",
+   "collab": false
+  }
+ ]
+}
