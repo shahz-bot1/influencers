@@ -3,6 +3,24 @@
  "slug": "NU",
  "calls": [
   {
+   "video_id": "BkEyYhCJ4Y4",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "4 Stocking Stuffer Stocks Under $20 You'll Wish You Bought in 2027",
+   "published_at": "2026-12-03T23:55:07.909562+00:00",
+   "ticker": "NU",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "~$12.25; down 27% YTD; consensus analyst target $17.91 (~50% upside)",
+   "thesis": "BUY (first MarketBeat call) — guest Chris Marott: Nu Holdings is a digital bank down 27% YTD on the Brazil/emerging-markets selloff despite Q3 record net income $1.1B (+31% YoY currency-neutral), revenue +37%, 3.7M new customers and a 19.3% efficiency ratio; analysts project 26% earnings growth next year.",
+   "base_case": "Earnings growth and analyst targets close the gap to the $17.91 consensus target.",
+   "bull_case": "Mexico (870k customers added in its first licensed quarter) and US expansion compound; emerging-markets sentiment recovers.",
+   "bear_case": "Brazil political/macro risk — the October post-election selloff showed how fast it can drop on headlines alone.",
+   "analyzed_at": "2026-12-04T06:57:32Z",
+   "collab": false
+  },
+  {
    "video_id": "VMYAAk3YXxQ",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -84,8 +102,12 @@
  ],
  "byInf": [
   {
-   "channel": "Couch Investor",
+   "channel": "MarketBeat",
    "idx": 0
+  },
+  {
+   "channel": "Couch Investor",
+   "idx": 1
   }
  ]
 }
