@@ -1,0 +1,30 @@
+{
+ "ticker": "NOK",
+ "slug": "NOK",
+ "calls": [
+  {
+   "video_id": "BkEyYhCJ4Y4",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "4 Stocking Stuffer Stocks Under $20 You'll Wish You Bought in 2027",
+   "published_at": "2026-12-03T23:55:07.909562+00:00",
+   "ticker": "NOK",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Under $10; ~17x forward PE vs ~50x trailing; down 15% in 3 months, +28% YTD",
+   "thesis": "BUY (first tracked) — guest Chris Marott: Nokia is a network-infrastructure turnaround now recognised by Nvidia as an AI-buildout partner; 'this is a dip that you can buy right now' — AI/cloud orders rose 118% last quarter and it beat EPS in the last two quarters.",
+   "base_case": "AI/cloud orders convert to revenue and earnings growth makes the forward multiple look cheaper still.",
+   "bull_case": "AI buildout demand stays strong and orders keep compounding; the pullback proves a buying opportunity.",
+   "bear_case": "The AI story dries up — Nokia's appeal is tied to AI/cloud demand, so sector risk is the main threat.",
+   "analyzed_at": "2026-12-04T06:57:32Z",
+   "collab": false
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "MarketBeat",
+   "idx": 0
+  }
+ ]
+}
