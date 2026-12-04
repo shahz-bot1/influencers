@@ -4,6 +4,14 @@
  "slug": "Joseph_Carlson_After_Hours",
  "calls": [
   {
+   "ticker": "EAT",
+   "tickerSlug": "EAT",
+   "direction": "BUY",
+   "date": "2026-12-03T21:58:02.967542+00:00",
+   "price": "Fair value ~$300/share (his estimate, 20-22x forward PE); bought $20,000 today, plans another $10,000 to build a $30,000 position",
+   "video_id": "97X3RGNXi2M"
+  },
+  {
    "ticker": "TSM",
    "tickerSlug": "TSM",
    "direction": "BUY",
