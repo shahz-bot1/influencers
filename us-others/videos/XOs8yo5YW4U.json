@@ -1,0 +1,46 @@
+{
+ "video_id": "XOs8yo5YW4U",
+ "title": "Should You Panic? The New Encryption Crisis Explained",
+ "creator": "Asymmetric Investing",
+ "handle": "@asymmetricinvesting",
+ "published_at": "2026-12-03T16:55:23.368618+00:00",
+ "summary": "Travis Hoium of Asymmetric Investing explains the 3 December market scare: a late-night letter and intelligence warning that AI advances could break current encryption, urging organisations to move to post-quantum cryptography standards, backed by a joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle. Bitcoin fell about 9% in 24 hours and crypto stocks sold off hard, while cybersecurity names jumped — Palo Alto Networks up 15%, CrowdStrike up 13% — even as the Nasdaq and S&P 500 sat roughly flat. Hoium's core argument is that this is a Y2K-style panic: companies have been preparing for years (he cites a Coinbase blog post from July 2026), the work to upgrade systems is real but manageable, and long-term investors should treat the selloff as a buying opportunity in businesses whose models are unaffected. His two explicit stock ideas are Coinbase (COIN), which he owns — down 8.5% to under $100, in a ~76% drawdown, with over $2.4B of non-transaction revenue in the past 12 months mostly from stablecoins and about $2B net cash — and Figure Technology Solutions (FIGR), a ~$6B profitable blockchain lender ($240M net income) whose founders built SoFi and which just raised its buyback authorisation to $400M. He also says Microsoft, Apple and Amazon's businesses are unaffected by the scare and that Alphabet should benefit from the migration work, since it makes the AI models and the chips. Note: the captions garble one line as 'Anthropic stock is up almost 9%' — Anthropic is a private company with no public stock, so treat that as a caption error; 'post-cryptographic future' is likewise a garble of post-quantum.",
+ "calls": [
+  {
+   "video_id": "XOs8yo5YW4U",
+   "channel": "Asymmetric Investing",
+   "handle": "@asymmetricinvesting",
+   "video_title": "Should You Panic? The New Encryption Crisis Explained",
+   "published_at": "2026-12-03T16:55:23.368618+00:00",
+   "ticker": "COIN",
+   "direction": "BUY",
+   "stated_price": "under $100 per share, down ~8.5% on the day; ~76% drawdown; $26.3B market cap (no price target given)",
+   "thesis": "Post-quantum encryption scare is Y2K-style panic, not a business threat: Coinbase has prepared for years, non-transaction revenue over $2.4B in the past 12 months (mostly stablecoins) should grow with higher rates, ~$2B net cash, and risk/reward is now like the 2022-2023 entry when the stock entered the Asymmetric Portfolio.",
+   "base_case": "Stablecoin and subscription/services revenue keeps growing as businesses build on Base, offsetting weaker trading revenue.",
+   "bull_case": "Crypto trading recovers and stablecoin revenue compounds on higher rates, re-rating the stock off a ~76% drawdown.",
+   "bear_case": "Crypto trading stays weak and the Bitcoin outlook dims, dragging transaction revenue and sentiment further.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-04T05:05:00+00:00"
+  },
+  {
+   "video_id": "XOs8yo5YW4U",
+   "channel": "Asymmetric Investing",
+   "handle": "@asymmetricinvesting",
+   "video_title": "Should You Panic? The New Encryption Crisis Explained",
+   "published_at": "2026-12-03T16:55:23.368618+00:00",
+   "ticker": "FIGR",
+   "direction": "BUY",
+   "stated_price": "~$6B market cap (no price target given)",
+   "thesis": "Figure Technology Solutions is a baby-thrown-out-with-the-bathwater blockchain lender: profitable ($240M net income), strong recent earnings, buyback authorization just raised from $200M to $400M with ~1.2M shares already repurchased, founded by the team behind SoFi.",
+   "base_case": "Profitable blockchain-based lending keeps growing and the enlarged buyback supports the shares.",
+   "bull_case": "Earnings momentum plus buybacks re-rate a ~$6B profitable fintech once crypto sentiment stabilises.",
+   "bear_case": "Crypto/blockchain sentiment stays weak and lending growth slows, keeping the discount in place.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-04T05:05:00+00:00"
+  }
+ ]
+}
