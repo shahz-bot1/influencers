@@ -1,0 +1,28 @@
+{
+ "creator": "Joseph Carlson After Hours",
+ "published_at": "2026-12-03T21:58:02.967542+00:00",
+ "source_note": "Detailed summary generated from video captions",
+ "summary": "Joseph Carlson reveals he bought $20,000 of Chili's this morning and plans to add another $10,000 soon for a $30,000 position, in a portfolio of about $1.5 million that is heavily concentrated in big tech (Mastercard ~15%, Amazon, Meta, Google). He argues Chili's is a cheap, overlooked turnaround: it trades at a 14.6x forward P/E, a roughly 35% discount to Cheesecake Factory (22.5x) and 45% discount to Texas Roadhouse (26.7x), and about 80% upside would be needed just to match Texas Roadhouse's multiple. Under CEO Kevin Hochman since 2022, the chain slimmed its menu 30%, improved food and service, and has posted 22 straight quarters of positive same-store sales, with traffic up 6.4% in the latest quarter. He highlights the $10.99 '3 for Me' deal stealing share from fast food like McDonald's, the Triple Dipper doing ~$900 million a year, a new chicken sandwich, and free cash flow rising to $600 million with share count down 6% in a year. The video also covers Jensen Huang's Capitol Hill testimony, including a colourful exchange with Senator Kennedy, and a tribute to Warren Buffett, who passed away at 96. Calls: BUY Chili's, fair value around $300 per share (a 20-22x forward P/E). Other tickers discussed: Texas Roadhouse, Cheesecake Factory, Chipotle, Starbucks, McDonald's, Delta, NVIDIA, TSMC, Google, Micron, Mastercard, Amazon, Meta, Netflix, Costco, ASML, Domino's. Note: some caption text is garbled ('SMB Global', 'KSM', 'TSMR'), and the ticker for Chili's is not stated in the captions.",
+ "title": "I Just Bought $20,000 Of This NEW Stock",
+ "video_id": "97X3RGNXi2M",
+ "calls": [
+  {
+   "video_id": "97X3RGNXi2M",
+   "channel": "Joseph Carlson After Hours",
+   "handle": "@JosephCarlsonAfterHours",
+   "video_title": "I Just Bought $20,000 Of This NEW Stock",
+   "published_at": "2026-12-03T21:58:02.967542+00:00",
+   "ticker": "EAT",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Fair value ~$300/share (his estimate, 20-22x forward PE); bought $20,000 today, plans another $10,000 to build a $30,000 position",
+   "thesis": "BUY (first tracked) — Brinker International (Chili's): turnaround under CEO Kevin Hochman since 2022 is proving durable — 22 straight quarters of positive same-store sales, traffic +6.4%, menu slimmed 30%, stealing share from fast food with the $10.99 3-for-Me deal; objectively cheap at 14.6x forward PE vs Texas Roadhouse 26.7x and Cheesecake Factory 22.5x, and cheaper than Delta on trailing free cash flow.",
+   "base_case": "Multiple re-rates toward 20-22x forward PE as the turnaround keeps proving out, plus continued earnings growth; ~30 new restaurants a year from 2028.",
+   "bull_case": "Re-rates toward Texas Roadhouse's multiple — about 80% upside just to match it, before any earnings growth — as investors accept Chili's as a durable quality grower.",
+   "bear_case": "Traffic fades and the turnaround proves a one-off viral moment; hard comps then drag margins, free cash flow and earnings down with the stock.",
+   "analyzed_at": "2026-12-04T06:57:32Z",
+   "collab": false
+  }
+ ]
+}
