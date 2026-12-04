@@ -3,6 +3,50 @@
  "slug": "NVDA",
  "calls": [
   {
+   "video_id": "C8CRiAwyIiI",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "title": "My Top 4 Stocks to Buy in December for 2027",
+   "published_at": "2026-12-04T17:00:42.587562+00:00",
+   "caption_ok": true,
+   "caption_file": "captions/C8CRiAwyIiI_en.txt",
+   "detected_at": "2026-12-04T19:00:42.587562+00:00",
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "DCF fair value ~$300 (100% upside); trailing P/E 15.8, forward 10.2",
+   "thesis": "BUY reiterated — DCF fair value ~$300 at trailing P/E 15.8 despite the leadership/China overhang; Rubin brought in ~$20B in its first quarter and cloud backlog is $2.5T, up from $2T three months ago.",
+   "base_case": "FY28 revenue +73% (guided ~75%), margins peak next fiscal year then ease; 50% weight.",
+   "bull_case": "Growth reaccelerates or Rubin demand beats guidance; upside well above $300.",
+   "bear_case": "Hearings and China chip restrictions bite; estimates fall and the multiple stays depressed (25% weight).",
+   "video_title": "My Top 4 Stocks to Buy in December for 2027",
+   "analyzed_at": "2026-12-04T19:05:33Z",
+   "collab": false
+  },
+  {
+   "video_id": "5LtmpYHF4LM",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "title": "The Evidence That Proves Why Jensen Huang Is Worth $1 Trillion to Nvidia | NVDA Stock Analysis",
+   "published_at": "2026-12-04T12:56:12.307522+00:00",
+   "caption_ok": true,
+   "caption_file": "captions/5LtmpYHF4LM_en.txt",
+   "detected_at": "2026-12-04T14:56:12.307522+00:00",
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "DCF fair value $302 (up from $298 on 3 Dec); Dan Ives base case $250",
+   "thesis": "BUY reiterated — ranked a top-10 buy right now; largest position in his portfolio, interested in adding more. FV $302, more bullish than Dan Ives' $250; Jensen Huang worth ~$1T to Nvidia (market cap +$953B on his 23 Nov return).",
+   "base_case": "Demand far exceeds supply; CFO reiterated 75% revenue growth next fiscal year with supply chain scaling.",
+   "bull_case": "CUDA software moat keeps developers locked in; demand stays strong for years; $1T Huang value shows leadership premium.",
+   "bear_case": "Governance/regulatory distractions (Huang testifying to Congress) lower near-term FCF; board investigation and export-control probes continue.",
+   "video_title": "The Evidence That Proves Why Jensen Huang Is Worth $1 Trillion to Nvidia | NVDA Stock Analysis",
+   "analyzed_at": "2026-12-04T14:59:43Z",
+   "collab": false
+  },
+  {
    "video_id": "JSNayWqVVHw",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -1146,28 +1190,28 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Couch Investor",
    "idx": 0
   },
   {
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 1
+  },
+  {
    "channel": "MarketBeat",
-   "idx": 3
+   "idx": 5
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 8
-  },
-  {
-   "channel": "Couch Investor",
-   "idx": 9
+   "idx": 10
   },
   {
    "channel": "Joseph Carlson After Hours",
-   "idx": 13
+   "idx": 15
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 16
+   "idx": 18
   }
  ]
 }
