@@ -3,6 +3,28 @@
  "slug": "MU",
  "calls": [
   {
+   "video_id": "C8CRiAwyIiI",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "title": "My Top 4 Stocks to Buy in December for 2027",
+   "published_at": "2026-12-04T17:00:42.587562+00:00",
+   "caption_ok": true,
+   "caption_file": "captions/C8CRiAwyIiI_en.txt",
+   "detected_at": "2026-12-04T19:00:42.587562+00:00",
+   "ticker": "MU",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "DCF fair value ~29% above current price; bull +110%, bear -54%; forward P/E 4.2",
+   "thesis": "BUY (first explicit call; 1 Dec was UNCERTAIN) — last-minute addition; HBM demand exceeds supply, five-year customer deals have price floors with margins above past peaks; up 132.9% YTD but 40% off the high.",
+   "base_case": "FY27 growth 111%, FY28 +17%, then two down years (FY30-31) — still ~29% upside; 50% weight.",
+   "bull_case": "FY28-29 grow much faster than 17%/5% and the down years are milder; upside +110%.",
+   "bear_case": "Memory cycle turns; capex and new fabs flood supply; downside -54%.",
+   "video_title": "My Top 4 Stocks to Buy in December for 2027",
+   "analyzed_at": "2026-12-04T19:05:33Z",
+   "collab": false
+  },
+  {
    "video_id": "Az72ewVoBiU",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
@@ -561,24 +583,24 @@
  ],
  "byInf": [
   {
-   "channel": "MarketBeat",
+   "channel": "Couch Investor",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "MarketBeat",
    "idx": 1
   },
   {
-   "channel": "Couch Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 2
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 3
+   "idx": 4
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 7
+   "idx": 8
   }
  ]
 }
