@@ -1,0 +1,30 @@
+{
+ "ticker": "FIGR",
+ "slug": "FIGR",
+ "calls": [
+  {
+   "video_id": "XOs8yo5YW4U",
+   "channel": "Asymmetric Investing",
+   "handle": "@asymmetricinvesting",
+   "video_title": "Should You Panic? The New Encryption Crisis Explained",
+   "published_at": "2026-12-03T16:55:23.368618+00:00",
+   "ticker": "FIGR",
+   "direction": "BUY",
+   "stated_price": "~$6B market cap (no price target given)",
+   "thesis": "Figure Technology Solutions is a baby-thrown-out-with-the-bathwater blockchain lender: profitable ($240M net income), strong recent earnings, buyback authorization just raised from $200M to $400M with ~1.2M shares already repurchased, founded by the team behind SoFi.",
+   "base_case": "Profitable blockchain-based lending keeps growing and the enlarged buyback supports the shares.",
+   "bull_case": "Earnings momentum plus buybacks re-rate a ~$6B profitable fintech once crypto sentiment stabilises.",
+   "bear_case": "Crypto/blockchain sentiment stays weak and lending growth slows, keeping the discount in place.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-04T05:05:00+00:00"
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Asymmetric Investing",
+   "idx": 0
+  }
+ ]
+}
