@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:12:10.555892+00:00",
+ "updated": "2026-12-04T05:02:40.038489+00:00",
  "tickers": [
   {
    "ticker": "AAOI",
@@ -778,19 +778,20 @@
   {
    "ticker": "COIN",
    "slug": "COIN",
-   "lastDate": "2026-10-08T05:10:00+00:00",
+   "lastDate": "2026-12-03T16:55:23.368618+00:00",
    "chips": [
     {
      "dir": "BUY",
-     "n": 1,
+     "n": 2,
      "avg": null
     }
    ],
    "influencers": [
+    "Asymmetric Investing",
     "Joseph Hogue, CFA"
    ],
    "lastStated": "",
-   "nCalls": 1
+   "nCalls": 2
   },
   {
    "ticker": "CRDO",
@@ -1036,6 +1037,23 @@
     "Brian Feroldi"
    ],
    "lastStated": "Down ~66% from all-time high; trading at ~23x earnings (no dollar share price st",
+   "nCalls": 1
+  },
+  {
+   "ticker": "FIGR",
+   "slug": "FIGR",
+   "lastDate": "2026-12-03T16:55:23.368618+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Asymmetric Investing"
+   ],
+   "lastStated": "",
    "nCalls": 1
   },
   {
@@ -2977,8 +2995,8 @@
    "name": "Asymmetric Investing",
    "handle": "@asymmetricinvesting",
    "slug": "Asymmetric_Investing",
-   "nCalls": 38,
-   "nVideos": 19
+   "nCalls": 40,
+   "nVideos": 20
   },
   {
    "name": "Brian Feroldi",
@@ -3045,6 +3063,16 @@
   }
  ],
  "videos": [
+  {
+   "id": "XOs8yo5YW4U",
+   "title": "Should You Panic? The New Encryption Crisis Explained",
+   "creator": "Asymmetric Investing",
+   "channels": [
+    "Asymmetric Investing"
+   ],
+   "published_at": "2026-12-03T16:55:23.368618+00:00",
+   "nCalls": 2
+  },
   {
    "id": "e_ijryHh-Sw",
    "title": "Could THIS ETF Deserve a Place in Your Portfolio",
