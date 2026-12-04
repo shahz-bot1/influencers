@@ -3,6 +3,28 @@
  "slug": "AVGO",
  "calls": [
   {
+   "video_id": "C8CRiAwyIiI",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "title": "My Top 4 Stocks to Buy in December for 2027",
+   "published_at": "2026-12-04T17:00:42.587562+00:00",
+   "caption_ok": true,
+   "caption_file": "captions/C8CRiAwyIiI_en.txt",
+   "detected_at": "2026-12-04T19:00:42.587562+00:00",
+   "ticker": "AVGO",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "DCF fair value ~$505 (56% upside); forward P/E 19.6, trailing 43.4",
+   "thesis": "BUY (first explicit call; 2 Dec was a passing mention) — the 'anti-Nvidia trade': big tech builds custom chips with Broadcom; AI revenue $115B in FY27 doubling to $230B in FY28. Start with 25-30% of a position now, ahead of earnings next week.",
+   "base_case": "AI revenue $115B FY27, $230B FY28; EBIT margin to 55.5%; 50% weight.",
+   "bull_case": "Customer demand exceeds the outlook; mid-term EPS ~$30 reaffirmed at earnings.",
+   "bear_case": "Gross margin guided down to ~73% as custom chips carry more memory; concentration in a few giant customers.",
+   "video_title": "My Top 4 Stocks to Buy in December for 2027",
+   "analyzed_at": "2026-12-04T19:05:33Z",
+   "collab": false
+  },
+  {
    "video_id": "VMYAAk3YXxQ",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -533,19 +555,19 @@
   },
   {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 1
+   "idx": 2
   },
   {
    "channel": "MarketBeat",
-   "idx": 3
-  },
-  {
-   "channel": "BWB - Business With Brian",
    "idx": 4
   },
   {
+   "channel": "BWB - Business With Brian",
+   "idx": 5
+  },
+  {
    "channel": "Mark Roussin CPA",
-   "idx": 13
+   "idx": 14
   }
  ]
 }
