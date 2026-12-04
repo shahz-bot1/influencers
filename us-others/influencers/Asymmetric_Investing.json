@@ -4,6 +4,22 @@
  "slug": "Asymmetric_Investing",
  "calls": [
   {
+   "ticker": "COIN",
+   "tickerSlug": "COIN",
+   "direction": "BUY",
+   "date": "2026-12-03T16:55:23.368618+00:00",
+   "price": null,
+   "video_id": "XOs8yo5YW4U"
+  },
+  {
+   "ticker": "FIGR",
+   "tickerSlug": "FIGR",
+   "direction": "BUY",
+   "date": "2026-12-03T16:55:23.368618+00:00",
+   "price": null,
+   "video_id": "XOs8yo5YW4U"
+  },
+  {
    "ticker": "SOFI",
    "tickerSlug": "SOFI",
    "direction": "BUY",
