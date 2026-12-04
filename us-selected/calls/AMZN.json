@@ -3,6 +3,28 @@
  "slug": "AMZN",
  "calls": [
   {
+   "video_id": "7j9j5O6PJ1g",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "title": "Interesting News for Amazon Stock Investors | AMZN Stock Analysis",
+   "published_at": "2026-12-04T14:46:12.307522+00:00",
+   "caption_ok": true,
+   "caption_file": "captions/7j9j5O6PJ1g_en.txt",
+   "detected_at": "2026-12-04T14:56:12.307522+00:00",
+   "ticker": "AMZN",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Forward P/E 24; EPS growth est. 26-28%/yr vs Wall St 23.6%; new DCF fair value not stated clearly in captions (prior FV $354 on 2 Dec)",
+   "thesis": "BUY reiterated — ranked one of his top 9 stocks to buy in December; owns it, interested in adding. AWS CEO Garman: AI demand far exceeds supply, broad-based constraints; AMZN undervalued on DCF and forward P/E.",
+   "base_case": "AWS (most lucrative segment) accelerates faster than Wall St expects; EPS growth 26-28%/yr vs forward P/E 24.",
+   "bull_case": "AI demand far exceeds supply across energy, chips, memory and data centres; constraints persist, supporting years of AI spend.",
+   "bear_case": "Negative FCF -$41B in 2026 and -$24B in 2027 as capex accelerates to meet demand; spending concentrated over a short period.",
+   "video_title": "Interesting News for Amazon Stock Investors | AMZN Stock Analysis",
+   "analyzed_at": "2026-12-04T14:59:43Z",
+   "collab": false
+  },
+  {
    "video_id": "9nTjfbR9dMM",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -491,19 +513,19 @@
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 1
+   "idx": 2
   },
   {
    "channel": "Joseph Carlson After Hours",
-   "idx": 5
+   "idx": 6
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 7
+   "idx": 8
   },
   {
    "channel": "Couch Investor",
-   "idx": 9
+   "idx": 10
   }
  ]
 }
