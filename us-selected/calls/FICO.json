@@ -3,6 +3,28 @@
  "slug": "FICO",
  "calls": [
   {
+   "video_id": "NdFwZC9wMBA",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "title": "Why Is FICO Stock Falling, and is it a Buying Opportunity Right Now in December?",
+   "published_at": "2026-12-04T16:00:42.587562+00:00",
+   "caption_ok": true,
+   "caption_file": "captions/NdFwZC9wMBA_en.txt",
+   "detected_at": "2026-12-04T19:00:42.587562+00:00",
+   "ticker": "FICO",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "DCF fair value $835 vs ~$700 (~20% upside); forward P/E 13.9",
+   "thesis": "BUY reiterated — still a great buying opportunity; down 58% YTD at the cheapest valuation in years, FY revenue +27% to $2.5B, EPS +44% to $42.99; scores revenue +33% on pricing despite lower mortgage volumes. No FY27 guidance yet as pricing negotiations run to January.",
+   "base_case": "EPS grows ~16.4%/yr with a 51% operating margin; pricing transition completes and guidance resumes.",
+   "bull_case": "Pricing negotiations land well and the market re-rates the cheaper, still-dominant franchise.",
+   "bear_case": "VantageScore/regulatory competition erodes the moat further; no guidance means less transparency and more risk.",
+   "video_title": "Why Is FICO Stock Falling, and is it a Buying Opportunity Right Now in December?",
+   "analyzed_at": "2026-12-04T19:05:33Z",
+   "collab": false
+  },
+  {
    "video_id": "p2fpLPGrA5c",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -44,11 +66,11 @@
  ],
  "byInf": [
   {
-   "channel": "Couch Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Couch Investor",
    "idx": 1
   }
  ]
