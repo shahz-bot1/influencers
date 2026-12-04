@@ -3,6 +3,24 @@
  "slug": "COIN",
  "calls": [
   {
+   "video_id": "XOs8yo5YW4U",
+   "channel": "Asymmetric Investing",
+   "handle": "@asymmetricinvesting",
+   "video_title": "Should You Panic? The New Encryption Crisis Explained",
+   "published_at": "2026-12-03T16:55:23.368618+00:00",
+   "ticker": "COIN",
+   "direction": "BUY",
+   "stated_price": "under $100 per share, down ~8.5% on the day; ~76% drawdown; $26.3B market cap (no price target given)",
+   "thesis": "Post-quantum encryption scare is Y2K-style panic, not a business threat: Coinbase has prepared for years, non-transaction revenue over $2.4B in the past 12 months (mostly stablecoins) should grow with higher rates, ~$2B net cash, and risk/reward is now like the 2022-2023 entry when the stock entered the Asymmetric Portfolio.",
+   "base_case": "Stablecoin and subscription/services revenue keeps growing as businesses build on Base, offsetting weaker trading revenue.",
+   "bull_case": "Crypto trading recovers and stablecoin revenue compounds on higher rates, re-rating the stock off a ~76% drawdown.",
+   "bear_case": "Crypto trading stays weak and the Bitcoin outlook dims, dragging transaction revenue and sentiment further.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-04T05:05:00+00:00"
+  },
+  {
    "video_id": "czgmVfoNao4",
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
@@ -18,8 +36,12 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Hogue, CFA",
+   "channel": "Asymmetric Investing",
    "idx": 0
+  },
+  {
+   "channel": "Joseph Hogue, CFA",
+   "idx": 1
   }
  ]
 }
