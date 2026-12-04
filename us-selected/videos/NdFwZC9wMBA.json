@@ -1,0 +1,32 @@
+{
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-04T16:00:42.587562+00:00",
+ "source_note": "Detailed summary generated from video captions",
+ "summary": "The creator revisits Fair Isaac (FICO), down 58% year to date in 2026 on regulatory headwinds and growing competition from VantageScore, which has eroded its perceived monopoly. The stock has caught momentum in the past month and a half, up about $100 from its October 2026 low; he notes his September 29 call that it was a strong buying opportunity worked, with the stock rising from about $590 at its September 30 bottom to about $700. Fiscal 2026 results were strong: revenue up 27% to $2.5 billion, earnings per share up 44% to $42.99, and Scores segment revenue up 33%, driven by a 72% rise in mortgage originations revenue despite lower origination volumes, as higher prices and a richer mix (HELOCs generate less revenue than refinances or new mortgages) offset the volume decline. The key concern is management declining to give fiscal 2027 revenue or profit guidance because customized pricing negotiations with specific companies run until January; management says this is timing, not a fundamental problem, and guidance should follow once programs finalize. The creator argues less transparency means more risk and a lower price, but at a forward P/E of 13.9 — near its cheapest in years — with Wall Street forecasting about 16.4% annual EPS growth and a 51% trailing operating margin among the best outside semiconductors, the setup is attractive. His DCF fair value is $835 per share versus a price just over $700, about 20% upside, so he reiterates FICO as a great buying opportunity. Note: some caption lines are garbled, including a truncated sentence about FICO's monopoly and a self-corrected 72%/33% segment figure.",
+ "title": "Why Is FICO Stock Falling, and is it a Buying Opportunity Right Now in December?",
+ "video_id": "NdFwZC9wMBA",
+ "calls": [
+  {
+   "video_id": "NdFwZC9wMBA",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "title": "Why Is FICO Stock Falling, and is it a Buying Opportunity Right Now in December?",
+   "published_at": "2026-12-04T16:00:42.587562+00:00",
+   "caption_ok": true,
+   "caption_file": "captions/NdFwZC9wMBA_en.txt",
+   "detected_at": "2026-12-04T19:00:42.587562+00:00",
+   "ticker": "FICO",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "DCF fair value $835 vs ~$700 (~20% upside); forward P/E 13.9",
+   "thesis": "BUY reiterated — still a great buying opportunity; down 58% YTD at the cheapest valuation in years, FY revenue +27% to $2.5B, EPS +44% to $42.99; scores revenue +33% on pricing despite lower mortgage volumes. No FY27 guidance yet as pricing negotiations run to January.",
+   "base_case": "EPS grows ~16.4%/yr with a 51% operating margin; pricing transition completes and guidance resumes.",
+   "bull_case": "Pricing negotiations land well and the market re-rates the cheaper, still-dominant franchise.",
+   "bear_case": "VantageScore/regulatory competition erodes the moat further; no guidance means less transparency and more risk.",
+   "video_title": "Why Is FICO Stock Falling, and is it a Buying Opportunity Right Now in December?",
+   "analyzed_at": "2026-12-04T19:05:33Z",
+   "collab": false
+  }
+ ]
+}
