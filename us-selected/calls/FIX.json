@@ -3,6 +3,29 @@
  "slug": "FIX",
  "calls": [
   {
+   "video_id": "PcNt52XPUvc",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "title": "3 Overlooked AI Stocks With Massive Backlogs",
+   "published_at": "2026-12-04T18:00:42.587562+00:00",
+   "caption_ok": true,
+   "caption_file": "captions/PcNt52XPUvc_en.txt",
+   "detected_at": "2026-12-04T19:00:42.587562+00:00",
+   "ticker": "FIX",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Forward P/E ~18; EPS expected +30% next year; market cap ~$40-50B",
+   "thesis": "BUY (first explicit call; 2 Dec was UNCERTAIN) — Comfort Systems, the cooling/wiring/plumbing inside data centres, chip plants and hospitals; record backlog $17.8B (+90% YoY, 8th straight quarterly rise), EPS +69%; down ~40% from the June high on AI fears.",
+   "base_case": "Backlog converts; 2027 gross margins stay in the recent strong range.",
+   "bull_case": "AI capex keeps growing and the backlog keeps compounding.",
+   "bear_case": "Data-centre builds get cancelled or paused post-midterms, hitting the order book.",
+   "video_title": "3 Overlooked AI Stocks With Massive Backlogs",
+   "analyzed_at": "2026-12-04T19:05:33Z",
+   "collab": true,
+   "collab_byline": "The Motley Fool and Couch Investor"
+  },
+  {
    "video_id": "JnSUQqufpGk",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
@@ -40,12 +63,16 @@
  ],
  "byInf": [
   {
-   "channel": "MarketBeat",
+   "channel": "Couch Investor",
    "idx": 0
   },
   {
-   "channel": "BWB - Business With Brian",
+   "channel": "MarketBeat",
    "idx": 1
+  },
+  {
+   "channel": "BWB - Business With Brian",
+   "idx": 2
   }
  ]
 }
