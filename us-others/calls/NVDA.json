@@ -3,6 +3,24 @@
  "slug": "NVDA",
  "calls": [
   {
+   "video_id": "FggBS9iZeA8",
+   "channel": "Asymmetric Investing",
+   "handle": "@asymmetricinvesting",
+   "video_title": "Everything You Need To Know About The AI Stock Slide",
+   "published_at": "2026-12-04T20:55:21.254476+00:00",
+   "ticker": "NVDA",
+   "direction": "AVOID",
+   "stated_price": "Trailing PE ~15, forward PE under 10; in a deep drawdown (caption garbles the exact drawdown figure)",
+   "thesis": "Not buying semiconductor stocks: Nvidia's cheap-looking multiple is misleading. If AI capex pulls back, growth could slow or turn negative, and the 66% operating margin could compress toward its historical 15-30% range (at 30% it would be ~30x earnings, not 15x). His AI build-out model shows only a ~0.9% return on $7.6T of capex from 2026-2032 at modelled revenue growth.",
+   "base_case": "Capex pullback lifts ROI but revenue still falls short of the hurdle rate.",
+   "bull_case": "AI-lab revenue growth holds and capex continues, so chip demand keeps growing.",
+   "bear_case": "OpenAI/Anthropic revenue stalls, capex is cut, and Nvidia growth goes negative with margin compression.",
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-05T05:05:00+00:00"
+  },
+  {
    "video_id": "S_sE7Fc3wPI",
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
@@ -335,24 +353,24 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Hogue, CFA",
+   "channel": "Asymmetric Investing",
    "idx": 0
   },
   {
-   "channel": "Daniel Pronk",
+   "channel": "Joseph Hogue, CFA",
    "idx": 1
   },
   {
-   "channel": "Jose Najarro Stocks",
+   "channel": "Daniel Pronk",
    "idx": 2
   },
   {
-   "channel": "Tom Nash",
-   "idx": 4
+   "channel": "Jose Najarro Stocks",
+   "idx": 3
   },
   {
-   "channel": "Asymmetric Investing",
-   "idx": 10
+   "channel": "Tom Nash",
+   "idx": 5
   }
  ]
 }
