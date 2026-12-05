@@ -3,6 +3,24 @@
  "slug": "CRWV",
  "calls": [
   {
+   "video_id": "qG7er3nW3Dc",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "The AI Bubble Burst Is Just Getting Started",
+   "published_at": "2026-12-05T00:55:06.194090+00:00",
+   "flip": false,
+   "stance_flip": null,
+   "analyzed_at": "2026-12-05T06:58:08Z",
+   "collab": false,
+   "ticker": "CRWV",
+   "direction": "AVOID",
+   "price_at_call": "Below $55 (IPO $40, peaked ~$180 weeks after IPO last year)",
+   "thesis": "AVOID reiterated (7th MarketBeat AVOID) — guest Whitney Tilson (Stansberry): largest 'neo cloud', squeezed by Nvidia on both sides, burns cash on a debt-funded build-out that is not viable with bonds yielding ~15%; long-term contracts could vanish if the bubble deflates, as Cisco's orders did in the internet bust.",
+   "base_case": "The bubble muddles along over the next couple of years and CRWV stays a leveraged proxy for it.",
+   "bull_case": "If the AI bubble rips again, CRWV leads the rally.",
+   "bear_case": "If Huang is forced out or OpenAI cannot go public, another big leg down; contracts evaporate and the stock could go to zero."
+  },
+  {
    "video_id": "L345hS2EtKQ",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -344,20 +362,20 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "MarketBeat",
    "idx": 0
   },
   {
-   "channel": "Couch Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 1
   },
   {
-   "channel": "BWB - Business With Brian",
-   "idx": 7
+   "channel": "Couch Investor",
+   "idx": 2
   },
   {
-   "channel": "MarketBeat",
-   "idx": 12
+   "channel": "BWB - Business With Brian",
+   "idx": 8
   }
  ]
 }
