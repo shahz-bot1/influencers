@@ -3,6 +3,24 @@
  "slug": "NFLX",
  "calls": [
   {
+   "video_id": "qG7er3nW3Dc",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "The AI Bubble Burst Is Just Getting Started",
+   "published_at": "2026-12-05T00:55:06.194090+00:00",
+   "flip": false,
+   "stance_flip": null,
+   "analyzed_at": "2026-12-05T06:58:08Z",
+   "collab": false,
+   "ticker": "NFLX",
+   "direction": "BUY",
+   "price_at_call": "High-teens forward P/E, lowest in a long time (last this cheap in the 2022 tech sell-off)",
+   "thesis": "BUY (first tracked) — guest Whitney Tilson (Stansberry): leading global streamer, now a moderate-growth cash cow returning capital via buybacks; AI cannot make premium series like The Diplomat or Fauda, and the growth-to-value shareholder transition mirrors Apple's a few years ago.",
+   "base_case": "Steady moderate growth with buybacks; growth sellers hand over to value buyers.",
+   "bull_case": "The multiple re-rates as value buyers take over, like Apple after its growth slowdown.",
+   "bear_case": "YouTube keeps taking viewing hours and AI-generated video draws eyeballs away, capping growth."
+  },
+  {
    "video_id": "C8CRiAwyIiI",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -437,20 +455,24 @@
  ],
  "byInf": [
   {
-   "channel": "Couch Investor",
+   "channel": "MarketBeat",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Couch Investor",
    "idx": 1
   },
   {
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 2
+  },
+  {
    "channel": "Joseph Carlson After Hours",
-   "idx": 3
+   "idx": 4
   },
   {
    "channel": "The German Value Investor",
-   "idx": 4
+   "idx": 5
   }
  ]
 }
