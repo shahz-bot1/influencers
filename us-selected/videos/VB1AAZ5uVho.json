@@ -1,0 +1,26 @@
+{
+ "video_id": "VB1AAZ5uVho",
+ "title": "Should You Buy Symbotic Stock Right Now? SYM Stock Analysis",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-05T17:00:10.415022+00:00",
+ "source_note": "Detailed summary generated from video captions",
+ "summary": "Symbotic automates warehouses with robotics and artificial intelligence, and its biggest customer and strategic investor, Walmart, has expanded orders and extended the relationship, lifting the backlog past $22.3 billion with revenue visibility well past 2030. The creator makes his first tracked call on the stock: BUY, for high-risk-tolerance investors only. Management guides Q1 revenue of $805-825 million against $778 million in Q4, up 26% year over year, and the company is sustainably cash-flow positive, with cash flow from operations at 24.25% of sales over the trailing twelve months. The balance sheet holds over $2 billion in cash against just $16 million of debt. The new-customer pipeline has at least doubled year over year, with management targeting three to five new customer wins a year, each with multi-site potential. Online shopping is still under 25% of total shopping in the US, and he expects it to rise toward 50-75% over decades, driving warehouse automation. Forward P/E is 39, near its cheapest in years, and he revised his discounted cash flow fair value higher, though the exact figure was not captured in the captions. Note: the captions garble the fair-value and market-price figures at the point he states them.",
+ "calls": [
+  {
+   "video_id": "VB1AAZ5uVho",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "ticker": "SYM",
+   "direction": "BUY",
+   "price_at_call": null,
+   "thesis": "First tracked call on Symbotic: buying opportunity for high-risk-tolerance investors. $22.3B backlog (Walmart expanded orders, visibility past 2030), Q1 revenue guided $805-825M vs $778M Q4 (+26% YoY), sustainably cash-flow positive (24.25% CFO/sales TTM), $2B+ cash vs $16M debt, forward P/E 39 near multi-year cheapest; DCF fair value revised higher (figure not captured in captions).",
+   "base_case": "Execute on the backlog cost- and time-efficiently; customer wins 3-5/year, each multi-site.",
+   "bull_case": "Online share of shopping rises from <25% toward 50-75% over decades, driving warehouse automation demand; valuation near cheapest on forward P/E.",
+   "bear_case": "High-risk/high-reward; execution risk on a multi-year backlog; risk appetite falling as rates stay higher and AI-trade concerns bite.",
+   "published_at": "2026-12-05T17:00:10.415022+00:00",
+   "analyzed_at": "2026-12-05T19:05:00+00:00",
+   "stance_flip": null,
+   "video_title": "Should You Buy Symbotic Stock Right Now? SYM Stock Analysis"
+  }
+ ]
+}
