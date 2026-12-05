@@ -1,0 +1,30 @@
+{
+ "ticker": "COST",
+ "slug": "COST",
+ "calls": [
+  {
+   "video_id": "p4kKV0VEMks",
+   "channel": "Daniel Pronk",
+   "handle": "@danielpronk",
+   "video_title": "What I'm Doing While AI Stocks Keep Crashing",
+   "published_at": "2026-12-04T21:55:21.254476+00:00",
+   "ticker": "COST",
+   "direction": "AVOID",
+   "stated_price": "PE 53.4, forward PE 47.4",
+   "thesis": "Great business but far too expensive at 47x next year's earnings; stocks growing significantly faster trade for much lower multiples. Not a buyer.",
+   "base_case": "Growth continues but the multiple limits returns.",
+   "bull_case": "The market keeps paying a premium for perceived safety.",
+   "bear_case": "Multiple compresses and returns disappoint.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-05T05:05:00+00:00"
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Daniel Pronk",
+   "idx": 0
+  }
+ ]
+}
