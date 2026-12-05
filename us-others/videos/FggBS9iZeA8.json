@@ -1,0 +1,28 @@
+{
+ "video_id": "FggBS9iZeA8",
+ "title": "Everything You Need To Know About The AI Stock Slide",
+ "creator": "Asymmetric Investing",
+ "handle": "@asymmetricinvesting",
+ "published_at": "2026-12-04T20:55:21.254476+00:00",
+ "summary": "Travis Hoium of Asymmetric Investing explains why AI stocks fell on 4 December (Nasdaq 100 down just over 2% at recording; Nvidia, Broadcom and Micron leading the drop): the Wall Street Journal reported OpenAI's revenue flat over the past two months, and Anthropic's growth has also slowed, up only 7.2% in October after very fast growth early in 2026 as coding adoption went near-100% overnight. His core point is that OpenAI and Anthropic have each committed roughly a trillion dollars of future infrastructure spending, and if their revenue does not keep growing they cannot pay for it, which would cut demand for data centres, chips and equipment across the S&P 500 and Nasdaq 100. He walks through his own AI build-out model: $600 billion of capex in 2026, $1 trillion in 2027, $1.2 trillion a year flat through 2032, $7.6 trillion in total, with Anthropic growing 45% a year, OpenAI about 34% and Gemini 40%, and finds only a ~0.9% return on that capital, well short of the hurdle rate. Pulling capex back improves the return but still leaves it short. Using Nvidia as the example, he warns its trailing PE of about 15 and forward PE under 10 are misleading: it is a cyclical company whose growth could slow or turn negative, and its 66% operating margin could compress toward the historical 15-30% range, which at 30% would make it a ~30x-earnings stock. That is why he is not buying semiconductor stocks, while Alphabet is the only AI-trade name he still holds, because it is diversified. Note: the caption garbles one figure, rendering Nvidia as 'down four in a 42% drawdown'.",
+ "calls": [
+  {
+   "video_id": "FggBS9iZeA8",
+   "channel": "Asymmetric Investing",
+   "handle": "@asymmetricinvesting",
+   "video_title": "Everything You Need To Know About The AI Stock Slide",
+   "published_at": "2026-12-04T20:55:21.254476+00:00",
+   "ticker": "NVDA",
+   "direction": "AVOID",
+   "stated_price": "Trailing PE ~15, forward PE under 10; in a deep drawdown (caption garbles the exact drawdown figure)",
+   "thesis": "Not buying semiconductor stocks: Nvidia's cheap-looking multiple is misleading. If AI capex pulls back, growth could slow or turn negative, and the 66% operating margin could compress toward its historical 15-30% range (at 30% it would be ~30x earnings, not 15x). His AI build-out model shows only a ~0.9% return on $7.6T of capex from 2026-2032 at modelled revenue growth.",
+   "base_case": "Capex pullback lifts ROI but revenue still falls short of the hurdle rate.",
+   "bull_case": "AI-lab revenue growth holds and capex continues, so chip demand keeps growing.",
+   "bear_case": "OpenAI/Anthropic revenue stalls, capex is cut, and Nvidia growth goes negative with margin compression.",
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-05T05:05:00+00:00"
+  }
+ ]
+}
