@@ -4,6 +4,30 @@
  "slug": "MarketBeat",
  "calls": [
   {
+   "ticker": "BRK.B",
+   "tickerSlug": "BRK_B",
+   "direction": "BUY",
+   "date": "2026-12-05T00:55:06.194090+00:00",
+   "price": "Trading right about intrinsic value (was ~11% discount a month and a half ago); up ~14% YTD",
+   "video_id": "qG7er3nW3Dc"
+  },
+  {
+   "ticker": "NFLX",
+   "tickerSlug": "NFLX",
+   "direction": "BUY",
+   "date": "2026-12-05T00:55:06.194090+00:00",
+   "price": "High-teens forward P/E, lowest in a long time (last this cheap in the 2022 tech sell-off)",
+   "video_id": "qG7er3nW3Dc"
+  },
+  {
+   "ticker": "CRWV",
+   "tickerSlug": "CRWV",
+   "direction": "AVOID",
+   "date": "2026-12-05T00:55:06.194090+00:00",
+   "price": "Below $55 (IPO $40, peaked ~$180 weeks after IPO last year)",
+   "video_id": "qG7er3nW3Dc"
+  },
+  {
    "ticker": "NOK",
    "tickerSlug": "NOK",
    "direction": "BUY",
