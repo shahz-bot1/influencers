@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T23:12:24.203030+00:00",
+ "updated": "2026-12-05T23:08:35.826455+00:00",
  "tickers": [
   {
    "ticker": "AAPL",
@@ -695,6 +695,23 @@
    "nCalls": 2
   },
   {
+   "ticker": "BRK.B",
+   "slug": "BRK_B",
+   "lastDate": "2026-12-05T00:55:06.194090+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": "$11"
+    }
+   ],
+   "influencers": [
+    "MarketBeat"
+   ],
+   "lastStated": "Trading right about intrinsic value (was ~11% discount a month and a half ago); ",
+   "nCalls": 1
+  },
+  {
    "ticker": "BROS",
    "slug": "BROS",
    "lastDate": "2026-11-10T18:00:03.267303+00:00",
@@ -1093,12 +1110,12 @@
   {
    "ticker": "CRM",
    "slug": "CRM",
-   "lastDate": "2026-11-25T17:00:02.158578+00:00",
+   "lastDate": "2026-12-05T12:55:50.745243+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 2,
-     "avg": "$183"
+     "avg": "$252"
     },
     {
      "dir": "CONDITIONAL_BUY",
@@ -1111,8 +1128,8 @@
     "MarketBeat",
     "BWB - Business With Brian"
    ],
-   "lastStated": "$183 (stated); DCF fair value $278",
-   "nCalls": 7
+   "lastStated": "DCF fair value $252 vs ~$179 (~41% upside); forward P/E 11.2, near multi-year lo",
+   "nCalls": 8
   },
   {
    "ticker": "CRWD",
@@ -1146,7 +1163,7 @@
   {
    "ticker": "CRWV",
    "slug": "CRWV",
-   "lastDate": "2026-12-03T13:56:07.483267+00:00",
+   "lastDate": "2026-12-05T00:55:06.194090+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -1156,17 +1173,17 @@
     {
      "dir": "AVOID",
      "n": 2,
-     "avg": "$132"
+     "avg": "$93.5"
     }
    ],
    "influencers": [
+    "MarketBeat",
     "Parkevtate Vosianc CFA",
     "Couch Investor",
-    "BWB - Business With Brian",
-    "MarketBeat"
+    "BWB - Business With Brian"
    ],
-   "lastStated": "Market $51; DCF fair value $79",
-   "nCalls": 19
+   "lastStated": "Below $55 (IPO $40, peaked ~$180 weeks after IPO last year)",
+   "nCalls": 20
   },
   {
    "ticker": "CSCO",
@@ -2303,21 +2320,21 @@
   {
    "ticker": "IONQ",
    "slug": "IONQ",
-   "lastDate": "2026-11-27T23:55:12.499388+00:00",
+   "lastDate": "2026-12-05T14:45:50.745243+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 3,
-     "avg": "$28.17"
+     "avg": "$40"
     }
    ],
    "influencers": [
-    "MarketBeat",
     "Parkevtate Vosianc CFA",
+    "MarketBeat",
     "BWB - Business With Brian"
    ],
-   "lastStated": "down ~60% from watch-list add (stated)",
-   "nCalls": 7
+   "lastStated": "DCF fair value $49 vs ~$34 after ~20% jump (~44% upside); ~$1B cash, ~$140M long",
+   "nCalls": 8
   },
   {
    "ticker": "IREN",
@@ -3104,22 +3121,23 @@
   {
    "ticker": "NFLX",
    "slug": "NFLX",
-   "lastDate": "2026-12-04T17:00:42.587562+00:00",
+   "lastDate": "2026-12-05T00:55:06.194090+00:00",
    "chips": [
     {
      "dir": "BUY",
-     "n": 4,
-     "avg": "$76"
+     "n": 5,
+     "avg": "$465.2"
     }
    ],
    "influencers": [
+    "MarketBeat",
     "Couch Investor",
     "Parkevtate Vosianc CFA",
     "Joseph Carlson After Hours",
     "The German Value Investor"
    ],
-   "lastStated": "DCF fair value ~$83, ~36% upside from ~$60; trailing P/E 17, forward 16.5",
-   "nCalls": 26
+   "lastStated": "High-teens forward P/E, lowest in a long time (last this cheap in the 2022 tech ",
+   "nCalls": 27
   },
   {
    "ticker": "NICE",
@@ -3141,12 +3159,12 @@
   {
    "ticker": "NKE",
    "slug": "NKE",
-   "lastDate": "2026-11-12T11:55:40.914585+00:00",
+   "lastDate": "2026-12-05T16:00:10.415022+00:00",
    "chips": [
     {
      "dir": "HOLD",
      "n": 2,
-     "avg": "$35"
+     "avg": "$35.36"
     },
     {
      "dir": "AVOID",
@@ -3155,12 +3173,12 @@
     }
    ],
    "influencers": [
-    "The German Value Investor",
     "Parkevtate Vosianc CFA",
+    "The German Value Investor",
     "Joseph Carlson After Hours"
    ],
-   "lastStated": "~$34 (stated 'almost $34'; his buy limit ~$21)",
-   "nCalls": 5
+   "lastStated": "$35.36 (stated market); fair value $29",
+   "nCalls": 6
   },
   {
    "ticker": "NN",
@@ -4499,6 +4517,23 @@
    "nCalls": 1
   },
   {
+   "ticker": "SYM",
+   "slug": "SYM",
+   "lastDate": "2026-12-05T17:00:10.415022+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "lastStated": "",
+   "nCalls": 1
+  },
+  {
    "ticker": "T",
    "slug": "T",
    "lastDate": "2026-11-20T16:00:08.790688+00:00",
@@ -5341,15 +5376,15 @@
    "name": "MarketBeat",
    "handle": "@marketbeatmedia",
    "slug": "MarketBeat",
-   "nCalls": 183,
-   "nVideos": 61
+   "nCalls": 186,
+   "nVideos": 62
   },
   {
    "name": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
    "slug": "Parkevtate_Vosianc_CFA",
-   "nCalls": 384,
-   "nVideos": 317
+   "nCalls": 388,
+   "nVideos": 321
   },
   {
    "name": "The German Value Investor",
@@ -5360,6 +5395,56 @@
   }
  ],
  "videos": [
+  {
+   "id": "VB1AAZ5uVho",
+   "title": "Should You Buy Symbotic Stock Right Now? SYM Stock Analysis",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-05T17:00:10.415022+00:00",
+   "nCalls": 1
+  },
+  {
+   "id": "gSxCKOCzdOw",
+   "title": "Why Is Nike Stock Crashing, and is it a Generational Buying Opportunity? | NKE Stock Analysis",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-05T16:00:10.415022+00:00",
+   "nCalls": 1
+  },
+  {
+   "id": "mDHCk5a9B58",
+   "title": "Massive News for IonQ Stock Investors!",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-05T14:45:50.745243+00:00",
+   "nCalls": 1
+  },
+  {
+   "id": "DC8du_ksgNE",
+   "title": "Why Is Salesforce Stock Falling and Is It a Buy Right Now in December? | CRM Stock Analysis",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-05T12:55:50.745243+00:00",
+   "nCalls": 1
+  },
+  {
+   "id": "qG7er3nW3Dc",
+   "title": "The AI Bubble Burst Is Just Getting Started",
+   "creator": "MarketBeat",
+   "channels": [
+    "MarketBeat"
+   ],
+   "published_at": "2026-12-05T00:55:06.194090+00:00",
+   "nCalls": 3
+  },
   {
    "id": "PcNt52XPUvc",
    "title": "3 Overlooked AI Stocks With Massive Backlogs",
