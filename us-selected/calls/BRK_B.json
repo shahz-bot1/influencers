@@ -1,0 +1,30 @@
+{
+ "ticker": "BRK.B",
+ "slug": "BRK_B",
+ "calls": [
+  {
+   "video_id": "qG7er3nW3Dc",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "The AI Bubble Burst Is Just Getting Started",
+   "published_at": "2026-12-05T00:55:06.194090+00:00",
+   "flip": false,
+   "stance_flip": null,
+   "analyzed_at": "2026-12-05T06:58:08Z",
+   "collab": false,
+   "ticker": "BRK.B",
+   "direction": "BUY",
+   "price_at_call": "Trading right about intrinsic value (was ~11% discount a month and a half ago); up ~14% YTD",
+   "thesis": "BUY (first tracked) — guest Whitney Tilson (Stansberry): Berkshire is the place to look outside the AI space; was a strong buy at an ~11% discount to his intrinsic-value calc a month and a half ago, now at about intrinsic value so no longer pounding the table, but should slightly beat the S&P 500 over time; keep it on the radar for the next 10%+ discount sell-off.",
+   "base_case": "At intrinsic value, modest outperformance vs the S&P 500 through compounding.",
+   "bull_case": "Another sell-off to a 10%+ discount to intrinsic value gives a strong-buy entry.",
+   "bear_case": "Capital keeps rotating into AI names and Berkshire's returns stay pedestrian by comparison."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "MarketBeat",
+   "idx": 0
+  }
+ ]
+}
