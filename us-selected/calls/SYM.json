@@ -1,0 +1,28 @@
+{
+ "ticker": "SYM",
+ "slug": "SYM",
+ "calls": [
+  {
+   "video_id": "VB1AAZ5uVho",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "ticker": "SYM",
+   "direction": "BUY",
+   "price_at_call": null,
+   "thesis": "First tracked call on Symbotic: buying opportunity for high-risk-tolerance investors. $22.3B backlog (Walmart expanded orders, visibility past 2030), Q1 revenue guided $805-825M vs $778M Q4 (+26% YoY), sustainably cash-flow positive (24.25% CFO/sales TTM), $2B+ cash vs $16M debt, forward P/E 39 near multi-year cheapest; DCF fair value revised higher (figure not captured in captions).",
+   "base_case": "Execute on the backlog cost- and time-efficiently; customer wins 3-5/year, each multi-site.",
+   "bull_case": "Online share of shopping rises from <25% toward 50-75% over decades, driving warehouse automation demand; valuation near cheapest on forward P/E.",
+   "bear_case": "High-risk/high-reward; execution risk on a multi-year backlog; risk appetite falling as rates stay higher and AI-trade concerns bite.",
+   "published_at": "2026-12-05T17:00:10.415022+00:00",
+   "analyzed_at": "2026-12-05T19:05:00+00:00",
+   "stance_flip": null,
+   "video_title": "Should You Buy Symbotic Stock Right Now? SYM Stock Analysis"
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 0
+  }
+ ]
+}
