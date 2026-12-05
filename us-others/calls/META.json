@@ -3,6 +3,24 @@
  "slug": "META",
  "calls": [
   {
+   "video_id": "p4kKV0VEMks",
+   "channel": "Daniel Pronk",
+   "handle": "@danielpronk",
+   "video_title": "What I'm Doing While AI Stocks Keep Crashing",
+   "published_at": "2026-12-04T21:55:21.254476+00:00",
+   "ticker": "META",
+   "direction": "BUY",
+   "stated_price": null,
+   "thesis": "Actively buying this week; allocation to Meta keeps growing. A clear AI beneficiary that keeps growing regardless of what OpenAI does, at an attractive price in the dip.",
+   "base_case": "Meta keeps compounding as AI demand grows, independent of the frontier-model shakeout.",
+   "bull_case": "Dip buying pays off as the market refocuses on Meta's own AI monetisation.",
+   "bear_case": "A broader AI-spending slowdown drags all AI-exposed names lower for longer.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-05T05:05:00+00:00"
+  },
+  {
    "channel": "Daniel Pronk",
    "handle": "@danielpronk",
    "video_id": "FUPKwHArq54",
@@ -90,11 +108,11 @@
   },
   {
    "channel": "Jose Najarro Stocks",
-   "idx": 4
+   "idx": 5
   },
   {
    "channel": "Joseph Hogue, CFA",
-   "idx": 6
+   "idx": 7
   }
  ]
 }
