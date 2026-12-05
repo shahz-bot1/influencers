@@ -1,0 +1,32 @@
+{
+ "video_id": "DC8du_ksgNE",
+ "title": "Why Is Salesforce Stock Falling and Is It a Buy Right Now in December? | CRM Stock Analysis",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-05T12:55:50.745243+00:00",
+ "source_note": "Detailed summary generated from video captions",
+ "summary": "Salesforce beat expectations on revenue, profit, cash flow and remaining performance obligations, yet the stock fell almost 7% after results, dropping below $192 after recovering from $150 to near $275 earlier in 2026. Revenue rose 13% to $11.6 billion, re-accelerating after several quarters of slowing, and current remaining performance obligations grew 15%, ahead of revenue, which the creator reads as evidence the growth trajectory is sustainable. AI bookings rose 180% year over year, though the AI business is still small. He argues the agentic-AI substitution threat has not materialised so far, citing healthy renewals and extended contract durations for a second straight quarter, plus Salesforce working with OpenAI and Anthropic rather than against them, with Sam Altman appearing on the latest call. He estimates EPS growth near 20% a year versus Wall Street's 18%, but flags debt jumping to $41.8 billion from about $15 billion at the start of 2026. With a forward P/E of 11.2, near a multi-year low, and a discounted cash flow fair value of $252 against a market price of about $179, he reiterates BUY with medium conviction. Note: some caption lines break mid-sentence where the transcript drops words.",
+ "calls": [
+  {
+   "video_id": "DC8du_ksgNE",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "title": "Why Is Salesforce Stock Falling and Is It a Buy Right Now in December? | CRM Stock Analysis",
+   "published_at": "2026-12-05T12:55:50.745243+00:00",
+   "caption_ok": true,
+   "caption_file": "captions/DC8du_ksgNE_en.txt",
+   "detected_at": "2026-12-05T14:55:50.745243+00:00",
+   "ticker": "CRM",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "DCF fair value $252 vs ~$179 (~41% upside); forward P/E 11.2, near multi-year low; medium conviction",
+   "thesis": "BUY reiterated — the dip is a buying opportunity: Q3 beat on revenue (+13% to $11.6B), profit, cash flow and CRPO (+15%, ahead of revenue), yet the stock fell ~7% and is below $192 after recovering from $150 to near $275 earlier in 2026. AI bookings +180% YoY; EPS growth seen ~20%/yr vs Wall Street ~18%. Agentic-AI substitution risk remains but renewals and longer contracts show it holding so far; debt jumped to $41.8B from ~$15B at the start of 2026.",
+   "base_case": "Revenue stays double-digit, CRPO keeps outpacing revenue, and Salesforce's own AI tools offset substitution risk.",
+   "bull_case": "EPS compounds ~20%/yr and the 11.2x forward P/E re-rates toward historical levels.",
+   "bear_case": "Agentic AI displaces Salesforce in enterprises; the $41.8B debt load limits flexibility.",
+   "video_title": "Why Is Salesforce Stock Falling and Is It a Buy Right Now in December? | CRM Stock Analysis",
+   "analyzed_at": "2026-12-05T15:00:03Z",
+   "collab": false
+  }
+ ]
+}
