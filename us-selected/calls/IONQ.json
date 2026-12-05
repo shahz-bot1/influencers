@@ -3,6 +3,28 @@
  "slug": "IONQ",
  "calls": [
   {
+   "video_id": "mDHCk5a9B58",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "title": "Massive News for IonQ Stock Investors!",
+   "published_at": "2026-12-05T14:45:50.745243+00:00",
+   "caption_ok": true,
+   "caption_file": "captions/mDHCk5a9B58_en.txt",
+   "detected_at": "2026-12-05T14:55:50.745243+00:00",
+   "ticker": "IONQ",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "DCF fair value $49 vs ~$34 after ~20% jump (~44% upside); ~$1B cash, ~$140M long-term debt",
+   "thesis": "BUY reiterated — still a buying opportunity even after today's ~20% jump: NSA urging US businesses to upgrade encryption against AI-driven threats (prompted by Anthropic's Claude advances) lifts all quantum names and hits Bitcoin (~13% down); IonQ also signed an MOU with India, but that wasn't the driver. Fair value $49 vs ~$34. High risk tolerance only — still loss-making for several more years and will need to raise capital.",
+   "base_case": "Quantum threats to encryption keep rising; IonQ sells protection against the very advances it is building, and higher prices ease capital raises.",
+   "bull_case": "Commercially viable product arrives sooner; the NSA-driven urgency accelerates government and enterprise spending.",
+   "bear_case": "Cash (~$1B, down from ~$2.5B early 2026) runs short before a viable product; further dilution at lower prices.",
+   "video_title": "Massive News for IonQ Stock Investors!",
+   "analyzed_at": "2026-12-05T15:00:03Z",
+   "collab": false
+  },
+  {
    "video_id": "Az72ewVoBiU",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
@@ -118,16 +140,16 @@
  ],
  "byInf": [
   {
-   "channel": "MarketBeat",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "MarketBeat",
    "idx": 1
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 3
+   "idx": 4
   }
  ]
 }
