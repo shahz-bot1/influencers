@@ -4,6 +4,38 @@
  "slug": "Parkevtate_Vosianc_CFA",
  "calls": [
   {
+   "ticker": "SYM",
+   "tickerSlug": "SYM",
+   "direction": "BUY",
+   "date": "2026-12-05T17:00:10.415022+00:00",
+   "price": null,
+   "video_id": "VB1AAZ5uVho"
+  },
+  {
+   "ticker": "NKE",
+   "tickerSlug": "NKE",
+   "direction": "HOLD",
+   "date": "2026-12-05T16:00:10.415022+00:00",
+   "price": "$35.36 (stated market); fair value $29",
+   "video_id": "gSxCKOCzdOw"
+  },
+  {
+   "ticker": "IONQ",
+   "tickerSlug": "IONQ",
+   "direction": "BUY",
+   "date": "2026-12-05T14:45:50.745243+00:00",
+   "price": "DCF fair value $49 vs ~$34 after ~20% jump (~44% upside); ~$1B cash, ~$140M long-term debt",
+   "video_id": "mDHCk5a9B58"
+  },
+  {
+   "ticker": "CRM",
+   "tickerSlug": "CRM",
+   "direction": "BUY",
+   "date": "2026-12-05T12:55:50.745243+00:00",
+   "price": "DCF fair value $252 vs ~$179 (~41% upside); forward P/E 11.2, near multi-year low; medium conviction",
+   "video_id": "DC8du_ksgNE"
+  },
+  {
    "ticker": "MCD",
    "tickerSlug": "MCD",
    "direction": "BUY",
