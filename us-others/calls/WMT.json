@@ -1,0 +1,30 @@
+{
+ "ticker": "WMT",
+ "slug": "WMT",
+ "calls": [
+  {
+   "video_id": "p4kKV0VEMks",
+   "channel": "Daniel Pronk",
+   "handle": "@danielpronk",
+   "video_title": "What I'm Doing While AI Stocks Keep Crashing",
+   "published_at": "2026-12-04T21:55:21.254476+00:00",
+   "ticker": "WMT",
+   "direction": "AVOID",
+   "stated_price": "PE 48.1, forward PE 43; ~6% annual top-line growth",
+   "thesis": "A business growing ~6% a year trading at 43x forward earnings makes no sense to him; future returns are likely to be very low. Not a buyer.",
+   "base_case": "Growth continues but the multiple limits returns.",
+   "bull_case": "The market keeps paying a premium for perceived safety.",
+   "bear_case": "Multiple compresses and returns disappoint.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-05T05:05:00+00:00"
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Daniel Pronk",
+   "idx": 0
+  }
+ ]
+}
