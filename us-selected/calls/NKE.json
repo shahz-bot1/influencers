@@ -3,6 +3,22 @@
  "slug": "NKE",
  "calls": [
   {
+   "video_id": "gSxCKOCzdOw",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "ticker": "NKE",
+   "direction": "HOLD",
+   "price_at_call": "$35.36 (stated market); fair value $29",
+   "thesis": "Still NOT a buying opportunity: down 79% over 5 years to $35.36, but FY27/FY28 are investment years with revenue likely to decline, margins not back to historical 12-14% until FY31, no inflection until FY29; DCF fair value cut to $29 vs $35 market (~20% overvalued). Watching closely; would consider buying near fair value if performance improves sooner than guided.",
+   "base_case": "Revenue declines again in FY28 (slower than FY27), margins stay below 10% for years; EPS growth ~8.8%/yr vs ~20% in 2010-19.",
+   "bull_case": "Approaches $29 fair value and performance inflects sooner than FY29 guidance; decades of innovation, strong franchises (Jordan, Air Force 1).",
+   "bear_case": "Competitive position worst in a decade, China sales worsening, wholesaler relationships damaged; turnaround taking far longer than expected.",
+   "published_at": "2026-12-05T16:00:10.415022+00:00",
+   "analyzed_at": "2026-12-05T19:05:00+00:00",
+   "stance_flip": null,
+   "video_title": "Why Is Nike Stock Crashing, and is it a Generational Buying Opportunity? | NKE Stock Analysis"
+  },
+  {
    "video_id": "ZYeZiDarwGw",
    "channel": "The German Value Investor",
    "handle": "@TheGermanValueInvestor",
@@ -82,16 +98,16 @@
  ],
  "byInf": [
   {
-   "channel": "The German Value Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
-   "idx": 2
+   "channel": "The German Value Investor",
+   "idx": 1
   },
   {
    "channel": "Joseph Carlson After Hours",
-   "idx": 3
+   "idx": 4
   }
  ]
 }
