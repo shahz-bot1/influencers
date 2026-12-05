@@ -1,0 +1,30 @@
+{
+ "ticker": "AAPL",
+ "slug": "AAPL",
+ "calls": [
+  {
+   "video_id": "p4kKV0VEMks",
+   "channel": "Daniel Pronk",
+   "handle": "@danielpronk",
+   "video_title": "What I'm Doing While AI Stocks Keep Crashing",
+   "published_at": "2026-12-04T21:55:21.254476+00:00",
+   "ticker": "AAPL",
+   "direction": "AVOID",
+   "stated_price": "PE 38.2, forward PE 36.3; ~$5T market cap",
+   "thesis": "Overvalued and not a buyer. Revenue grew ~15% over the trailing 12 months and net income ~10% a year since 2016, but the PE has compounded ~13% a year over the same period, so multiple expansion drove roughly half the stock's returns. His DCF: 12% annual earnings growth for 5 years with the PE back to its 25 long-term average gives only ~5.6% a year including buybacks and dividends.",
+   "base_case": "Multiple stops expanding and returns turn poor from here.",
+   "bull_case": "Earnings growth beats 12% a year and the market keeps paying ~36x.",
+   "bear_case": "Multiple compresses toward the 25 average and returns go near-flat or negative.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-05T05:05:00+00:00"
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Daniel Pronk",
+   "idx": 0
+  }
+ ]
+}
