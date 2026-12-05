@@ -4,6 +4,46 @@
  "slug": "Daniel_Pronk",
  "calls": [
   {
+   "ticker": "AMZN",
+   "tickerSlug": "AMZN",
+   "direction": "BUY",
+   "date": "2026-12-04T21:55:21.254476+00:00",
+   "price": null,
+   "video_id": "p4kKV0VEMks"
+  },
+  {
+   "ticker": "META",
+   "tickerSlug": "META",
+   "direction": "BUY",
+   "date": "2026-12-04T21:55:21.254476+00:00",
+   "price": null,
+   "video_id": "p4kKV0VEMks"
+  },
+  {
+   "ticker": "AAPL",
+   "tickerSlug": "AAPL",
+   "direction": "AVOID",
+   "date": "2026-12-04T21:55:21.254476+00:00",
+   "price": null,
+   "video_id": "p4kKV0VEMks"
+  },
+  {
+   "ticker": "COST",
+   "tickerSlug": "COST",
+   "direction": "AVOID",
+   "date": "2026-12-04T21:55:21.254476+00:00",
+   "price": null,
+   "video_id": "p4kKV0VEMks"
+  },
+  {
+   "ticker": "WMT",
+   "tickerSlug": "WMT",
+   "direction": "AVOID",
+   "date": "2026-12-04T21:55:21.254476+00:00",
+   "price": null,
+   "video_id": "p4kKV0VEMks"
+  },
+  {
    "ticker": "IESC",
    "tickerSlug": "IESC",
    "direction": "CONDITIONAL_BUY",
