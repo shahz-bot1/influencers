@@ -3,6 +3,24 @@
  "slug": "AMZN",
  "calls": [
   {
+   "video_id": "p4kKV0VEMks",
+   "channel": "Daniel Pronk",
+   "handle": "@danielpronk",
+   "video_title": "What I'm Doing While AI Stocks Keep Crashing",
+   "published_at": "2026-12-04T21:55:21.254476+00:00",
+   "ticker": "AMZN",
+   "direction": "BUY",
+   "stated_price": null,
+   "thesis": "Actively buying this week and added more today; sees the AI sell-off as a buying opportunity. Amazon is a clear AI beneficiary: its Ergo model is the #1 open-weight model, Trainium chips beat Nvidia/AMD on inference price-performance, and hyperscalers win regardless of which models get used.",
+   "base_case": "AI demand keeps accelerating and hyperscalers benefit as the compute providers, whatever happens to OpenAI.",
+   "bull_case": "Trainium chip sales to third parties from 2027 plus Ergo leadership accelerate AWS growth.",
+   "bear_case": "An OpenAI spending air pocket if its revenue stalls, though compute constraints mean another customer fills it quickly.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-05T05:05:00+00:00"
+  },
+  {
    "channel": "Tom Nash",
    "handle": "@TomNashTV",
    "video_id": "xMXKZM2CRuQ",
@@ -134,20 +152,20 @@
  ],
  "byInf": [
   {
-   "channel": "Tom Nash",
+   "channel": "Daniel Pronk",
    "idx": 0
   },
   {
-   "channel": "Daniel Pronk",
+   "channel": "Tom Nash",
    "idx": 1
   },
   {
    "channel": "Joseph Hogue, CFA",
-   "idx": 3
+   "idx": 4
   },
   {
    "channel": "Asymmetric Investing",
-   "idx": 9
+   "idx": 10
   }
  ]
 }
