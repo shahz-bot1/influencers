@@ -4,6 +4,14 @@
  "slug": "Asymmetric_Investing",
  "calls": [
   {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "AVOID",
+   "date": "2026-12-04T20:55:21.254476+00:00",
+   "price": null,
+   "video_id": "FggBS9iZeA8"
+  },
+  {
    "ticker": "COIN",
    "tickerSlug": "COIN",
    "direction": "BUY",
