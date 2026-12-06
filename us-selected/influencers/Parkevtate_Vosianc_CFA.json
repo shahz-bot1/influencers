@@ -4,6 +4,22 @@
  "slug": "Parkevtate_Vosianc_CFA",
  "calls": [
   {
+   "ticker": "MU",
+   "tickerSlug": "MU",
+   "direction": "BUY",
+   "date": "2026-12-06T12:55:24.876512+00:00",
+   "price": "$731 (stated current market price); forward PE 3.6",
+   "video_id": "38YE-6wiC2Y"
+  },
+  {
+   "ticker": "SNDK",
+   "tickerSlug": "SNDK",
+   "direction": "BUY",
+   "date": "2026-12-06T12:55:24.876512+00:00",
+   "price": "$91 (stated current market price); DCF fair value $163; forward PE 2.5",
+   "video_id": "38YE-6wiC2Y"
+  },
+  {
    "ticker": "SYM",
    "tickerSlug": "SYM",
    "direction": "BUY",
