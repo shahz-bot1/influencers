@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:08:35.826455+00:00",
+ "updated": "2026-12-06T23:09:17.018604+00:00",
  "tickers": [
   {
    "ticker": "AAPL",
@@ -605,19 +605,20 @@
   {
    "ticker": "BABA",
    "slug": "BABA",
-   "lastDate": "2026-11-15T14:45:40.546128+00:00",
+   "lastDate": "2026-12-06T08:57:42.740251+00:00",
    "chips": [
     {
      "dir": "BUY",
-     "n": 1,
-     "avg": "$94"
+     "n": 2,
+     "avg": "$87"
     }
    ],
    "influencers": [
+    "The German Value Investor",
     "Parkevtate Vosianc CFA"
    ],
-   "lastStated": "~$94 (stated); DCF fair value $122 (stated)",
-   "nCalls": 1
+   "lastStated": "~$80 (stated); no buy limit given in video",
+   "nCalls": 2
   },
   {
    "ticker": "BBAI",
@@ -678,21 +679,38 @@
    "nCalls": 1
   },
   {
-   "ticker": "BKNG",
-   "slug": "BKNG",
-   "lastDate": "2026-10-28T16:00:02.303782+00:00",
+   "ticker": "BIDU",
+   "slug": "BIDU",
+   "lastDate": "2026-12-06T08:57:42.740251+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 1,
-     "avg": "$158"
+     "avg": "$63"
+    }
+   ],
+   "influencers": [
+    "The German Value Investor"
+   ],
+   "lastStated": "~$63 (stated; Nov 25 price $63.49, now ~$60); buy limit $83",
+   "nCalls": 1
+  },
+  {
+   "ticker": "BKNG",
+   "slug": "BKNG",
+   "lastDate": "2026-12-06T08:57:42.740251+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": "$149"
     }
    ],
    "influencers": [
     "The German Value Investor"
    ],
    "lastStated": "~$158 (stated); buy limit $130 for a larger entry (stated)",
-   "nCalls": 2
+   "nCalls": 3
   },
   {
    "ticker": "BRK.B",
@@ -3036,23 +3054,23 @@
   {
    "ticker": "MU",
    "slug": "MU",
-   "lastDate": "2026-12-04T17:00:42.587562+00:00",
+   "lastDate": "2026-12-06T12:55:24.876512+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 5,
-     "avg": "$18.5"
+     "avg": "$256"
     }
    ],
    "influencers": [
+    "Parkevtate Vosianc CFA",
     "Couch Investor",
     "MarketBeat",
-    "Parkevtate Vosianc CFA",
     "BWB - Business With Brian",
     "Mark Roussin CPA"
    ],
-   "lastStated": "DCF fair value ~29% above current price; bull +110%, bear -54%; forward P/E 4.2",
-   "nCalls": 34
+   "lastStated": "$731 (stated current market price); forward PE 3.6",
+   "nCalls": 35
   },
   {
    "ticker": "NBIS",
@@ -3121,23 +3139,23 @@
   {
    "ticker": "NFLX",
    "slug": "NFLX",
-   "lastDate": "2026-12-05T00:55:06.194090+00:00",
+   "lastDate": "2026-12-06T08:57:42.740251+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 5,
-     "avg": "$465.2"
+     "avg": "$464.4"
     }
    ],
    "influencers": [
+    "The German Value Investor",
     "MarketBeat",
     "Couch Investor",
     "Parkevtate Vosianc CFA",
-    "Joseph Carlson After Hours",
-    "The German Value Investor"
+    "Joseph Carlson After Hours"
    ],
-   "lastStated": "High-teens forward P/E, lowest in a long time (last this cheap in the 2022 tech ",
-   "nCalls": 27
+   "lastStated": "~$59 (stated); buy limit $57",
+   "nCalls": 28
   },
   {
    "ticker": "NICE",
@@ -4346,12 +4364,12 @@
   {
    "ticker": "SNDK",
    "slug": "SNDK",
-   "lastDate": "2026-11-28T16:00:07.836617+00:00",
+   "lastDate": "2026-12-06T12:55:24.876512+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 1,
-     "avg": "$78"
+     "avg": "$91"
     },
     {
      "dir": "HOLD",
@@ -4363,8 +4381,8 @@
     "Parkevtate Vosianc CFA",
     "BWB - Business With Brian"
    ],
-   "lastStated": "~$78 (stated, after an 11% drop; down over 58% in 3 months)",
-   "nCalls": 8
+   "lastStated": "$91 (stated current market price); DCF fair value $163; forward PE 2.5",
+   "nCalls": 9
   },
   {
    "ticker": "SOFI",
@@ -5383,18 +5401,48 @@
    "name": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
    "slug": "Parkevtate_Vosianc_CFA",
-   "nCalls": 388,
-   "nVideos": 321
+   "nCalls": 390,
+   "nVideos": 323
   },
   {
    "name": "The German Value Investor",
    "handle": "@TheGermanValueInvestor",
    "slug": "The_German_Value_Investor",
-   "nCalls": 20,
-   "nVideos": 13
+   "nCalls": 24,
+   "nVideos": 14
   }
  ],
  "videos": [
+  {
+   "id": "-ZLQXr-XLA8",
+   "title": "Jamie Dimon Delivers Massive News for Stock Market Investors",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-06T14:45:24.876512+00:00",
+   "nCalls": 0
+  },
+  {
+   "id": "38YE-6wiC2Y",
+   "title": "Should You Buy SanDisk Stock Instead of Micron Stock? | MU Stock Analysis | SNDK Stock Analysis",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-06T12:55:24.876512+00:00",
+   "nCalls": 2
+  },
+  {
+   "id": "Tf5RLDGvZ4k",
+   "title": "I Just Invested €1,000 in THESE 4 Stocks! (November 2026)",
+   "creator": "The German Value Investor",
+   "channels": [
+    "The German Value Investor"
+   ],
+   "published_at": "2026-12-06T08:57:42.740251+00:00",
+   "nCalls": 4
+  },
   {
    "id": "VB1AAZ5uVho",
    "title": "Should You Buy Symbotic Stock Right Now? SYM Stock Analysis",
