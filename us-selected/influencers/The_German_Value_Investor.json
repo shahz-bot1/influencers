@@ -4,6 +4,38 @@
  "slug": "The_German_Value_Investor",
  "calls": [
   {
+   "ticker": "BIDU",
+   "tickerSlug": "BIDU",
+   "direction": "BUY",
+   "date": "2026-12-06T08:57:42.740251+00:00",
+   "price": "~$63 (stated; Nov 25 price $63.49, now ~$60); buy limit $83",
+   "video_id": "Tf5RLDGvZ4k"
+  },
+  {
+   "ticker": "BABA",
+   "tickerSlug": "BABA",
+   "direction": "BUY",
+   "date": "2026-12-06T08:57:42.740251+00:00",
+   "price": "~$80 (stated); no buy limit given in video",
+   "video_id": "Tf5RLDGvZ4k"
+  },
+  {
+   "ticker": "NFLX",
+   "tickerSlug": "NFLX",
+   "direction": "BUY",
+   "date": "2026-12-06T08:57:42.740251+00:00",
+   "price": "~$59 (stated); buy limit $57",
+   "video_id": "Tf5RLDGvZ4k"
+  },
+  {
+   "ticker": "BKNG",
+   "tickerSlug": "BKNG",
+   "direction": "BUY",
+   "date": "2026-12-06T08:57:42.740251+00:00",
+   "price": "~$149 (stated); just below his buy limit (limit figure garbled in captions, not stated)",
+   "video_id": "Tf5RLDGvZ4k"
+  },
+  {
    "ticker": "GOOGL",
    "tickerSlug": "GOOGL",
    "direction": "CONDITIONAL_BUY",
