@@ -3,6 +3,23 @@
  "slug": "BKNG",
  "calls": [
   {
+   "video_id": "Tf5RLDGvZ4k",
+   "channel": "The German Value Investor",
+   "handle": "@TheGermanValueInvestor",
+   "video_title": "I Just Invested €1,000 in THESE 4 Stocks! (November 2026)",
+   "published_at": "2026-12-06T08:57:42.740251+00:00",
+   "ticker": "BKNG",
+   "direction": "BUY",
+   "flip": false,
+   "price_at_call": "~$149 (stated); just below his buy limit (limit figure garbled in captions, not stated)",
+   "thesis": "BUY reiterated (prior BUY 28 Oct at ~$158): adj. P/E 15, atypically low; AI-booking fears overblown (AI-assisted bookings <1% of travel); Q3 overnight stays +6.7%, booking volume +9.6% to $54.5B. Biggest purchase of the day: 3 more shares (EUR 411), now holds 5.",
+   "base_case": "Normal scenario: 56% upside; positive scenario nearly +180%.",
+   "bull_case": "Positive scenario: almost +180% if AI fears stay overblown and growth holds.",
+   "bear_case": "Negative scenario (growth to 0%, then shrinking, fair PE 10): -55% downside; FTC lawsuit vs Priceline with $1B set aside; AI assistants could demand commission (1% of booking value = ~20% profit hit).",
+   "analyzed_at": "2026-12-06T11:00:50Z",
+   "collab": false
+  },
+  {
    "video_id": "dqg544n9xKo",
    "channel": "The German Value Investor",
    "handle": "@TheGermanValueInvestor",
