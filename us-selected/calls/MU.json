@@ -3,6 +3,23 @@
  "slug": "MU",
  "calls": [
   {
+   "video_id": "38YE-6wiC2Y",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Should You Buy SanDisk Stock Instead of Micron Stock? | MU Stock Analysis | SNDK Stock Analysis",
+   "published_at": "2026-12-06T12:55:24.876512+00:00",
+   "ticker": "MU",
+   "direction": "BUY",
+   "flip": false,
+   "price_at_call": "$731 (stated current market price); forward PE 3.6",
+   "thesis": "BUY reiterated (prior BUY 26 Nov): both MU and SNDK are great buying opportunities at current prices; picks Micron as the better of the two head-to-head; owns MU and wants to add more. Memory prices up triple digits YoY, margins near record, EPS forecast +66%/yr.",
+   "base_case": "Cycle longer and drawdown less extreme than past cycles: long-term contracts with hyperscalers (2027-2030) with floor prices above prior peak-cycle margins.",
+   "bull_case": "Supply constraints persist for years; floor prices lock in above-prior-peak margins even if demand cools.",
+   "bear_case": "Eventual demand slowdown and lower average selling prices; market expects EPS to collapse back to cyclical bottoms; data-center power/build constraints delay component deliveries.",
+   "analyzed_at": "2026-12-06T14:56:45Z",
+   "collab": false
+  },
+  {
    "video_id": "C8CRiAwyIiI",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -583,24 +600,24 @@
  ],
  "byInf": [
   {
-   "channel": "Couch Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "MarketBeat",
+   "channel": "Couch Investor",
    "idx": 1
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "MarketBeat",
    "idx": 2
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 4
+   "idx": 5
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 8
+   "idx": 9
   }
  ]
 }
