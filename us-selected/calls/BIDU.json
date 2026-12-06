@@ -1,0 +1,29 @@
+{
+ "ticker": "BIDU",
+ "slug": "BIDU",
+ "calls": [
+  {
+   "video_id": "Tf5RLDGvZ4k",
+   "channel": "The German Value Investor",
+   "handle": "@TheGermanValueInvestor",
+   "video_title": "I Just Invested €1,000 in THESE 4 Stocks! (November 2026)",
+   "published_at": "2026-12-06T08:57:42.740251+00:00",
+   "ticker": "BIDU",
+   "direction": "BUY",
+   "flip": false,
+   "price_at_call": "~$63 (stated; Nov 25 price $63.49, now ~$60); buy limit $83",
+   "thesis": "BUY (first tracked call): net cash ~$94/share covers the whole market cap, so the operating business (search, cloud, AI, robotaxis) is essentially free; AI cloud +38% already offsets the -22% ad decline. He bought 2 more shares (EUR 116), now holds 18.",
+   "base_case": "Negative scenario (profits -6%/yr 5y, fair PE 5.5): fair price $70 (+11%); normal scenario +45%; positive +90%.",
+   "bull_case": "Positive scenario: growth returns, fair price ~90% above current; Baidu stays a market leader in China thanks to AI investment.",
+   "bear_case": "Net cash shrinking 13% YTD as AI data-center capex eats 21% of revenue; operating margin down to ~2%; restructuring drags on and the cash cushion melts away.",
+   "analyzed_at": "2026-12-06T11:00:50Z",
+   "collab": false
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "The German Value Investor",
+   "idx": 0
+  }
+ ]
+}
