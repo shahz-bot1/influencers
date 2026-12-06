@@ -3,6 +3,23 @@
  "slug": "SNDK",
  "calls": [
   {
+   "video_id": "38YE-6wiC2Y",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Should You Buy SanDisk Stock Instead of Micron Stock? | MU Stock Analysis | SNDK Stock Analysis",
+   "published_at": "2026-12-06T12:55:24.876512+00:00",
+   "ticker": "SNDK",
+   "direction": "BUY",
+   "flip": false,
+   "price_at_call": "$91 (stated current market price); DCF fair value $163; forward PE 2.5",
+   "thesis": "BUY reiterated (prior BUY 28 Nov): great buying opportunity at current prices; interested in adding SanDisk to his portfolio. EPS forecast +40%/yr, margins near record highs, forward PE 2.5.",
+   "base_case": "Same long-cycle thesis as Micron: long-term hyperscaler contracts with floor prices above prior peak margins.",
+   "bull_case": "DCF fair value $163 vs $91 current price (~79% upside) if earnings hold near current levels.",
+   "bear_case": "Eventual demand slowdown and lower average selling prices; market expects EPS to collapse back to cyclical bottoms.",
+   "analyzed_at": "2026-12-06T14:56:45Z",
+   "collab": false
+  },
+  {
    "video_id": "mwyQCRhesqU",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -140,7 +157,7 @@
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 2
+   "idx": 3
   }
  ]
 }
