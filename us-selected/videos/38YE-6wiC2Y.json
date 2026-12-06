@@ -1,0 +1,43 @@
+{
+ "video_id": "38YE-6wiC2Y",
+ "title": "Should You Buy SanDisk Stock Instead of Micron Stock? | MU Stock Analysis | SNDK Stock Analysis",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-06T12:55:24.876512+00:00",
+ "summary": "Parkevtate Vosianc compares Micron and SanDisk head-to-head, asking whether both are buying opportunities and which he would pick. Agentic AI is driving demand for memory and storage in data centres, and he argues this cycle is longer and its drawdown less extreme than past ones because hyperscalers — Microsoft, Alphabet, Amazon, Meta and Oracle — are signing long-term contracts for 2027–2030 with floor prices above prior peak-cycle margins. Memory prices have risen triple digits year over year, margins are near record highs, and Wall Street forecasts EPS growth of 66% a year for Micron and 40% a year for SanDisk. Headwinds: data-centre build and power constraints, plus the Jensen Huang/Nvidia headlines, have moderated optimism. On productivity, Micron leads with $2.5 million of revenue per employee against $1.84 million for SanDisk. On valuation, Micron trades at a forward P/E of 3.6 and SanDisk at 2.5 — the market expects record EPS to collapse back to cyclical bottoms, but he disagrees, pointing to the contracted floor prices. His discounted-cash-flow fair value for SanDisk is $163 against a $91 market price, about 79% upside; the Micron fair-value figure is garbled in the captions, with the market price stated at $731. Both are great buying opportunities at current prices, he says, and if forced to pick one he would choose Micron. He owns Micron and wants to add more. Micron reports quarterly results after the close on 17 December. Calls: MU BUY reiterated (was BUY 26 Nov), SNDK BUY reiterated (was BUY 28 Nov).",
+ "calls": [
+  {
+   "video_id": "38YE-6wiC2Y",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Should You Buy SanDisk Stock Instead of Micron Stock? | MU Stock Analysis | SNDK Stock Analysis",
+   "published_at": "2026-12-06T12:55:24.876512+00:00",
+   "ticker": "MU",
+   "direction": "BUY",
+   "flip": false,
+   "price_at_call": "$731 (stated current market price); forward PE 3.6",
+   "thesis": "BUY reiterated (prior BUY 26 Nov): both MU and SNDK are great buying opportunities at current prices; picks Micron as the better of the two head-to-head; owns MU and wants to add more. Memory prices up triple digits YoY, margins near record, EPS forecast +66%/yr.",
+   "base_case": "Cycle longer and drawdown less extreme than past cycles: long-term contracts with hyperscalers (2027-2030) with floor prices above prior peak-cycle margins.",
+   "bull_case": "Supply constraints persist for years; floor prices lock in above-prior-peak margins even if demand cools.",
+   "bear_case": "Eventual demand slowdown and lower average selling prices; market expects EPS to collapse back to cyclical bottoms; data-center power/build constraints delay component deliveries.",
+   "analyzed_at": "2026-12-06T14:56:45Z",
+   "collab": false
+  },
+  {
+   "video_id": "38YE-6wiC2Y",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Should You Buy SanDisk Stock Instead of Micron Stock? | MU Stock Analysis | SNDK Stock Analysis",
+   "published_at": "2026-12-06T12:55:24.876512+00:00",
+   "ticker": "SNDK",
+   "direction": "BUY",
+   "flip": false,
+   "price_at_call": "$91 (stated current market price); DCF fair value $163; forward PE 2.5",
+   "thesis": "BUY reiterated (prior BUY 28 Nov): great buying opportunity at current prices; interested in adding SanDisk to his portfolio. EPS forecast +40%/yr, margins near record highs, forward PE 2.5.",
+   "base_case": "Same long-cycle thesis as Micron: long-term hyperscaler contracts with floor prices above prior peak margins.",
+   "bull_case": "DCF fair value $163 vs $91 current price (~79% upside) if earnings hold near current levels.",
+   "bear_case": "Eventual demand slowdown and lower average selling prices; market expects EPS to collapse back to cyclical bottoms.",
+   "analyzed_at": "2026-12-06T14:56:45Z",
+   "collab": false
+  }
+ ]
+}
