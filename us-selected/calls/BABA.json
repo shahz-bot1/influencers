@@ -3,6 +3,23 @@
  "slug": "BABA",
  "calls": [
   {
+   "video_id": "Tf5RLDGvZ4k",
+   "channel": "The German Value Investor",
+   "handle": "@TheGermanValueInvestor",
+   "video_title": "I Just Invested €1,000 in THESE 4 Stocks! (November 2026)",
+   "published_at": "2026-12-06T08:57:42.740251+00:00",
+   "ticker": "BABA",
+   "direction": "BUY",
+   "flip": false,
+   "price_at_call": "~$80 (stated); no buy limit given in video",
+   "thesis": "BUY (first tracked call): cloud revenue +53% (AI products CNY 17.9B in the quarter), margins stabilized after the delivery price war, net cash 35% of market cap, adj. P/E 8.4. He bought 2 more shares (EUR 155), now holds 7.",
+   "base_case": "Normal scenario: fair price 40% above current; positive scenario +140% if AI investments normalize and profits recover.",
+   "bull_case": "Positive scenario: earnings grow strongly again, fair price ~140% higher; Hillhouse increased its position 13-fold in Q3.",
+   "bear_case": "Negative scenario (business -10%/yr 5y, fair PE 7.5): fair price $56 (~-33%); AI app division lost CNY 10.5B in the quarter (3x YoY); US chip restrictions bite.",
+   "analyzed_at": "2026-12-06T11:00:50Z",
+   "collab": false
+  },
+  {
    "video_id": "PMW3UhgWlHw",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -23,8 +40,12 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "The German Value Investor",
    "idx": 0
+  },
+  {
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 1
   }
  ]
 }
