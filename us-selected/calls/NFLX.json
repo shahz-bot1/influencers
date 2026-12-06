@@ -3,6 +3,23 @@
  "slug": "NFLX",
  "calls": [
   {
+   "video_id": "Tf5RLDGvZ4k",
+   "channel": "The German Value Investor",
+   "handle": "@TheGermanValueInvestor",
+   "video_title": "I Just Invested €1,000 in THESE 4 Stocks! (November 2026)",
+   "published_at": "2026-12-06T08:57:42.740251+00:00",
+   "ticker": "NFLX",
+   "direction": "BUY",
+   "flip": false,
+   "price_at_call": "~$59 (stated); buy limit $57",
+   "thesis": "BUY reiterated (prior BUY 12 Nov at ~$63): operating margin 29.5% in 2025, guided 31.5% for 2026; pricing power (+29% prices since 2022, only ~2% churn); adj. P/E ~20 for a double-digit grower. He doubled his position, buying 6 more shares (EUR 324), now holds 12.",
+   "base_case": "Base case (14% earnings growth 5y, then 9%, fair PE ~20 incl. buybacks): fair value 50% above today.",
+   "bull_case": "Positive scenario: fair value roughly doubles.",
+   "bear_case": "Negative scenario (growth collapses, fair PE 11): fair price ~40% lower; growth slowing (Q3 revenue +11.8%), Q4 guide 67c vs 73c expected, subscribers lost on balance.",
+   "analyzed_at": "2026-12-06T11:00:50Z",
+   "collab": false
+  },
+  {
    "video_id": "qG7er3nW3Dc",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
@@ -455,23 +472,23 @@
  ],
  "byInf": [
   {
-   "channel": "MarketBeat",
+   "channel": "The German Value Investor",
    "idx": 0
   },
   {
-   "channel": "Couch Investor",
+   "channel": "MarketBeat",
    "idx": 1
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Couch Investor",
    "idx": 2
   },
   {
-   "channel": "Joseph Carlson After Hours",
-   "idx": 4
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 3
   },
   {
-   "channel": "The German Value Investor",
+   "channel": "Joseph Carlson After Hours",
    "idx": 5
   }
  ]
