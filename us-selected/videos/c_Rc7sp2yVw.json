@@ -1,0 +1,26 @@
+{
+ "creator": "Mark Roussin CPA",
+ "published_at": "2026-12-06T14:59:57.852786+00:00",
+ "summary": "In this week's Investor Weekly Playbook, Mark Roussin CPA reviews a flat week for markets — the S&P 500 finished down 0.01% and the Nasdaq up about 0.2% after Friday wiped out the week's gains — and walks through the economic data ahead of the Federal Reserve decision on Wednesday 9 December. Manufacturing PMI came in at 55.4, JOLTS job openings at 7.74 million, and initial jobless claims at a record low, all pointing to a hot economy, but the November jobs report then showed 6,000 jobs lost versus 90,000 expected, with September and October revised down by a combined 78,000. He still expects a 25 basis point hike, with the press conference and Thursday's CPI the real tests. The main event is Nvidia: he sold half his position on 12 November at around $165, and the stock has since fallen roughly 20%, closing Friday around $139 and down more than 40% from its 52-week high. He recounts the board's 8 November investigation into Jensen Huang's relationship with a former MegaSpeed executive, Huang's resignation, the House and Senate hearings, and Nvidia missing its 10-Q deadline on 4 December, filing an NT 10-Q with five extra days to around 9 December. He stresses the material weaknesses in internal controls and that PwC's earlier report should no longer be relied upon, while noting CFO Colette Kress reaffirmed a 75% revenue growth target. His call is NVDA HOLD — a flip from UNCERTAIN on 29 November — for new money, and he is close to selling the rest if the 10-Q is not filed within the extension window. He prefers owning Nvidia through ETFs such as the QQQ, S&P 500 and SOXX instead. Note: the captions garble Jensen Huang's surname as 'Wong' throughout, and some figures in the 10-year Treasury passage are garbled.",
+ "title": "Time to SELL Nvidia Stock?",
+ "video_id": "c_Rc7sp2yVw",
+ "calls": [
+  {
+   "video_id": "c_Rc7sp2yVw",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "Time to SELL Nvidia Stock?",
+   "published_at": "2026-12-06T14:59:57.852786+00:00",
+   "ticker": "NVDA",
+   "direction": "HOLD",
+   "flip": true,
+   "price_at_call": "$138-139 (stated); sold half 12 Nov at ~$165",
+   "thesis": "HOLD at best for new money (prior UNCERTAIN 29 Nov) — would not add here; very close to selling his remaining half if the 10-Q is not filed inside its extension window or shows more than control issues. Sold half on 12 Nov at ~$165 after Jensen's resignation changed his thesis; wishes he had sold it all. Stock down ~20% since the sale, >40% off 52-week high.",
+   "base_case": "Business intact: CFO reaffirmed 75% revenue growth next fiscal year, demand still exceeds supply, no sign AI spending peaks in 2027-28.",
+   "bull_case": "10-Q files clean with no restatement and the investigation wraps up clean — stock has ripped 31% in a single day on good news before.",
+   "bear_case": "Material weaknesses in internal controls disclosed in the NT 10-Q; missed 4 Dec filing deadline; SEC scrutiny reported; Congress not done (House Intelligence wants Jensen back, Senate wants answers by 14 Dec); Jensen could be out for good.",
+   "analyzed_at": "2026-12-07T06:56:51Z",
+   "collab": false
+  }
+ ]
+}
