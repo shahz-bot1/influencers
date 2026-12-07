@@ -3,6 +3,42 @@
  "slug": "NVDA",
  "calls": [
   {
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_id": "cfSSmfGZIhA",
+   "video_title": "AI Stocks Are Crashing Over OpenAI...The Market Is Wrong",
+   "published_at": "2026-12-06T22:55:25.676219+00:00",
+   "ticker": "NVDA",
+   "direction": "HOLD",
+   "stated_price": "Down 7.8% on Friday",
+   "thesis": "Still pretty much bullish and holding on through the sell-off; no fresh buying stated. Demand for compute is not going away, it shifts between model leaders, and no true long-term bearish thesis has emerged.",
+   "base_case": "Demand for compute holds and shifts between model leaders.",
+   "bull_case": "Training demand returns and pricing power holds.",
+   "bear_case": "An OpenAI/Anthropic slowdown cuts hyperscaler capex.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-07T05:05:00+00:00"
+  },
+  {
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_id": "vN_BQtriM-Q",
+   "video_title": "BUY HEAVY! These 7 Stocks Will Print Millionaires",
+   "published_at": "2026-12-06T17:55:25.676219+00:00",
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "stated_price": "Revenue growth ~96% expected; ~80% FCF margin; down 43% from peak on the CEO scandal",
+   "thesis": "Beyond GPUs, CUDA software, networking and integrated systems create an ecosystem that is expensive and difficult for customers to leave, giving pricing power AMD and Intel can't match. The crash is pure fear: 'if you can look past that fear, this is the stock to own'.",
+   "base_case": "Growth slows but the ecosystem and pricing power hold.",
+   "bull_case": "AI capex continues and the multiple re-rates from fear levels.",
+   "bear_case": "The growth slowdown deepens or the governance overhang lingers.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-07T05:05:00+00:00"
+  },
+  {
    "video_id": "FggBS9iZeA8",
    "channel": "Asymmetric Investing",
    "handle": "@asymmetricinvesting",
@@ -353,7 +389,7 @@
  ],
  "byInf": [
   {
-   "channel": "Asymmetric Investing",
+   "channel": "Jose Najarro Stocks",
    "idx": 0
   },
   {
@@ -361,16 +397,16 @@
    "idx": 1
   },
   {
-   "channel": "Daniel Pronk",
+   "channel": "Asymmetric Investing",
    "idx": 2
   },
   {
-   "channel": "Jose Najarro Stocks",
-   "idx": 3
+   "channel": "Daniel Pronk",
+   "idx": 4
   },
   {
    "channel": "Tom Nash",
-   "idx": 5
+   "idx": 7
   }
  ]
 }
