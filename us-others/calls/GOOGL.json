@@ -3,6 +3,24 @@
  "slug": "GOOGL",
  "calls": [
   {
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_id": "vN_BQtriM-Q",
+   "video_title": "BUY HEAVY! These 7 Stocks Will Print Millionaires",
+   "published_at": "2026-12-06T17:55:25.676219+00:00",
+   "ticker": "GOOGL",
+   "direction": "BUY",
+   "stated_price": null,
+   "thesis": "On his Super Accelerators chart: revenue growth accelerating and profitability improving, plus diversification (cloud, search). Full detail promised in Wednesday's video.",
+   "base_case": "Acceleration holds across cloud and search.",
+   "bull_case": "Cloud / AI monetisation lifts growth further.",
+   "bear_case": "Growth acceleration stalls.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-07T05:05:00+00:00"
+  },
+  {
    "video_id": "qCjdduDhIlQ",
    "channel": "Asymmetric Investing",
    "handle": "@asymmetricinvesting",
@@ -76,16 +94,16 @@
  ],
  "byInf": [
   {
-   "channel": "Asymmetric Investing",
+   "channel": "Joseph Hogue, CFA",
    "idx": 0
   },
   {
-   "channel": "Joseph Hogue, CFA",
-   "idx": 2
+   "channel": "Asymmetric Investing",
+   "idx": 1
   },
   {
    "channel": "Sven Carlin",
-   "idx": 5
+   "idx": 6
   }
  ]
 }
