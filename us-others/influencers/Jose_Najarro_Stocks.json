@@ -4,6 +4,30 @@
  "slug": "Jose_Najarro_Stocks",
  "calls": [
   {
+   "ticker": "CRWV",
+   "tickerSlug": "CRWV",
+   "direction": "BUY",
+   "date": "2026-12-06T22:55:25.676219+00:00",
+   "price": null,
+   "video_id": "cfSSmfGZIhA"
+  },
+  {
+   "ticker": "AMD",
+   "tickerSlug": "AMD",
+   "direction": "HOLD",
+   "date": "2026-12-06T22:55:25.676219+00:00",
+   "price": null,
+   "video_id": "cfSSmfGZIhA"
+  },
+  {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "HOLD",
+   "date": "2026-12-06T22:55:25.676219+00:00",
+   "price": null,
+   "video_id": "cfSSmfGZIhA"
+  },
+  {
    "ticker": "AMD",
    "tickerSlug": "AMD",
    "direction": "CONDITIONAL_BUY",
