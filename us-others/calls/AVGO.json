@@ -3,6 +3,24 @@
  "slug": "AVGO",
  "calls": [
   {
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_id": "vN_BQtriM-Q",
+   "video_title": "BUY HEAVY! These 7 Stocks Will Print Millionaires",
+   "published_at": "2026-12-06T17:55:25.676219+00:00",
+   "ticker": "AVGO",
+   "direction": "BUY",
+   "stated_price": "$113/share; 27x expected earnings ($11.65 EPS); 40x PE implies $466/share (+49%); reports earnings Wed after close",
+   "thesis": "Besides Nvidia, no company has as many critical components in a data centre as Broadcom (accelerators, networking, software). 65% revenue growth and 70% earnings growth expected, converting ~80% of revenue into free cash flow, with growth expected to hold this year and next despite AI-spending fear.",
+   "base_case": "Growth forecasts hold and the multiple stays compressed near 27x.",
+   "bull_case": "Re-rates toward the 41x five-year average PE (180x at the 2024 peak) on $11.65 EPS.",
+   "bear_case": "AI-spending fear persists and earnings forecasts get cut.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-07T05:05:00+00:00"
+  },
+  {
    "video_id": "S_sE7Fc3wPI",
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
@@ -95,7 +113,7 @@
   },
   {
    "channel": "Jose Najarro Stocks",
-   "idx": 3
+   "idx": 4
   }
  ]
 }
