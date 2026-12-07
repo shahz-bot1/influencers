@@ -3,6 +3,24 @@
  "slug": "PANW",
  "calls": [
   {
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_id": "vN_BQtriM-Q",
+   "video_title": "BUY HEAVY! These 7 Stocks Will Print Millionaires",
+   "published_at": "2026-12-06T17:55:25.676219+00:00",
+   "ticker": "PANW",
+   "direction": "BUY",
+   "stated_price": "Up over 210% in under two years; trading over 100x PE",
+   "thesis": "Would be adding some Palo Alto if you don't already own it — demand is not going away, so ride the wave as long as you can despite the 100x+ PE.",
+   "base_case": "Demand persists and the premium multiple holds.",
+   "bull_case": "Post-quantum / AI-threat spending accelerates growth.",
+   "bear_case": "The 100x+ PE compresses sharply on any growth disappointment.",
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-07T05:05:00+00:00"
+  },
+  {
    "video_id": "scqLPoVoRmY",
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
