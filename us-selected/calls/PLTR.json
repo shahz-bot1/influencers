@@ -3,6 +3,24 @@
  "slug": "PLTR",
  "calls": [
   {
+   "video_id": "-4IMlQIKwL8",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Massive Update for Palantir Stock Investors | PLTR Stock Analysis",
+   "published_at": "2026-12-07T13:55:25.470121+00:00",
+   "analyzed_at": "2026-12-07T15:00:00+00:00",
+   "ticker": "PLTR",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Market ~$182 (stated); DCF fair value $232 (~27% undervalued); forward PE 71 vs fair 80-85",
+   "thesis": "BUY upgraded low -> medium conviction (was BUY low conviction 4 Nov): US commercial revenue $984M (+68% YoY, now majority of US business), TTM free cash flow $4B (4x vs 2025), revenue per employee >$1.07M, demand exceeding FDE capacity.",
+   "base_case": "Trades toward $232 DCF fair value as US commercial growth (143% FY26 forecast) continues.",
+   "bull_case": "Growth keeps beating estimates and fair value keeps revising higher, as it has for years.",
+   "bear_case": "Forward PE 71 still demands near-perfect execution; if growth slows the premium compresses.",
+   "collab": false
+  },
+  {
    "video_id": "Az72ewVoBiU",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
@@ -223,19 +241,19 @@
  ],
  "byInf": [
   {
-   "channel": "MarketBeat",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
+   "channel": "MarketBeat",
+   "idx": 1
+  },
+  {
    "channel": "BWB - Business With Brian",
-   "idx": 2
+   "idx": 3
   },
   {
    "channel": "Couch Investor",
-   "idx": 4
-  },
-  {
-   "channel": "Parkevtate Vosianc CFA",
    "idx": 5
   }
  ]
