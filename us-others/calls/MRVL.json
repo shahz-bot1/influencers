@@ -3,6 +3,24 @@
  "slug": "MRVL",
  "calls": [
   {
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_id": "vN_BQtriM-Q",
+   "video_title": "BUY HEAVY! These 7 Stocks Will Print Millionaires",
+   "published_at": "2026-12-06T17:55:25.676219+00:00",
+   "ticker": "MRVL",
+   "direction": "BUY",
+   "stated_price": null,
+   "thesis": "Attacks the AI build-out's two biggest challenges: the cost of computing through custom silicon and the speed of moving data through optical connectivity and high-speed networking. Can sell multiple technologies into the same hyperscaler, creating multi-year relationships and high switching costs.",
+   "base_case": "Custom-silicon and optical demand grow as guided.",
+   "bull_case": "Hyperscaler wins accelerate and pricing power builds.",
+   "bear_case": "Connectivity commoditises or capex slows.",
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-07T05:05:00+00:00"
+  },
+  {
    "video_id": "fOe_Ck6pBsE",
    "channel": "Jose Najarro Stocks",
    "handle": "@josenajarrostocks",
@@ -58,11 +76,11 @@
  ],
  "byInf": [
   {
-   "channel": "Jose Najarro Stocks",
+   "channel": "Joseph Hogue, CFA",
    "idx": 0
   },
   {
-   "channel": "Joseph Hogue, CFA",
+   "channel": "Jose Najarro Stocks",
    "idx": 1
   }
  ]
