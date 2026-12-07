@@ -3,6 +3,23 @@
  "slug": "NBIS",
  "calls": [
   {
+   "video_id": "euEzWexD0ow",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "I Put $5,000 Into These 3 Stocks This Week",
+   "published_at": "2026-12-06T21:58:16.206658+00:00",
+   "ticker": "NBIS",
+   "direction": "BUY",
+   "flip": false,
+   "price_at_call": "~$102.50 (added 10 shares)",
+   "thesis": "BUY reiterated (prior BUY 29 Nov): added 10 shares at ~$102.50. Demand for compute is not going away; builders with large clusters online get paid a lot and can accelerate growth; prepayments shorten payback periods. Execution is key.",
+   "base_case": "Compute demand persists; deals already signed for end-2027 and in talks for early 2028.",
+   "bull_case": "Fast build-out and large clusters online accelerate growth and improve return on investment.",
+   "bear_case": "Execution risk; neo-clouds carry heavy debt and cash burn with no free cash flow yet.",
+   "analyzed_at": "2026-12-07T06:56:51Z",
+   "collab": false
+  },
+  {
    "video_id": "L345hS2EtKQ",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -539,20 +556,20 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Couch Investor",
    "idx": 0
   },
   {
-   "channel": "Couch Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 1
   },
   {
    "channel": "MarketBeat",
-   "idx": 2
+   "idx": 3
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 9
+   "idx": 10
   }
  ]
 }
