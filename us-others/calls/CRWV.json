@@ -3,6 +3,24 @@
  "slug": "CRWV",
  "calls": [
   {
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_id": "cfSSmfGZIhA",
+   "video_title": "AI Stocks Are Crashing Over OpenAI...The Market Is Wrong",
+   "published_at": "2026-12-06T22:55:25.676219+00:00",
+   "ticker": "CRWV",
+   "direction": "BUY",
+   "stated_price": null,
+   "thesis": "Still very bullish on CoreWeave: owns it, has not sold any shares, and has been buying during the downturn. High-quality networking and long-term contracts insulate it from GPU rental-price softness, and hundreds of thousands of GPUs are coming off long-term contracts that should be nearly paid off, letting it re-price onto short-term large-block contracts.",
+   "base_case": "Long-term contracts insulate it from GPU rental-price softness.",
+   "bull_case": "Large-block, high-networking pricing stays strong and the numbers are 'massive'.",
+   "bear_case": "GPU oversupply and price wars hit the neo-clouds.",
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-07T05:05:00+00:00"
+  },
+  {
    "video_id": "nzJDTRHSzFA",
    "channel": "Jose Najarro Stocks",
    "handle": "@josenajarrostocks",
@@ -122,15 +140,15 @@
   },
   {
    "channel": "Asymmetric Investing",
-   "idx": 3
+   "idx": 4
   },
   {
    "channel": "Daniel Pronk",
-   "idx": 6
+   "idx": 7
   },
   {
    "channel": "Joseph Hogue, CFA",
-   "idx": 10
+   "idx": 11
   }
  ]
 }
