@@ -3,6 +3,22 @@
  "slug": "NASDAQ_100",
  "calls": [
   {
+   "video_id": "GB9rg0Kgvpc",
+   "channel": "Akshat Shrivastava",
+   "handle": "@AkshatZayn",
+   "video_title": "We are moving to a world of 0 Recessions. Buy every dip you can! | Akshat Shrivastava",
+   "published_at": "2026-12-06T16:26:16.763066+00:00",
+   "ticker": "NASDAQ 100",
+   "direction": "BUY",
+   "price_at_call": "not stated (below 10-year average valuation)",
+   "thesis": "QQQ is a buy-the-dip market: it moves in ~20% ranges, corrected ~38% at one point, and he still expects the V-shaped recovery he called in his last video; he added a lot last week and will add more this week.",
+   "base_case": "Buy dips in QQQ/SPY while valuations sit below their 10-year average; hold quality assets through shakeouts",
+   "bull_case": "Money doubles by ~2030 (100 units become 200) as AI keeps pulling US GDP higher",
+   "bear_case": "AI capex stops, earnings slow, or the leverage unwind he describes hits the whole market",
+   "note": "Reiterates his NASDAQ 100 BUY of 23 Nov 2026.",
+   "analyzed_at": "2026-12-07T01:29:01.468288+00:00"
+  },
+  {
    "video_id": "R_GPXyQPyp8",
    "channel": "Akshat Shrivastava",
    "handle": "@AkshatZayn",
@@ -72,7 +88,7 @@
   },
   {
    "channel": "Rahul Jain",
-   "idx": 2
+   "idx": 3
   }
  ]
 }
