@@ -1,0 +1,29 @@
+{
+ "ticker": "IBKR",
+ "slug": "IBKR",
+ "calls": [
+  {
+   "video_id": "kbuQYgCosgs",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "They're About To RESET The Stock Market",
+   "published_at": "2026-12-06T23:55:06.863323+00:00",
+   "ticker": "IBKR",
+   "direction": "BUY",
+   "flip": false,
+   "price_at_call": "Not stated in this video",
+   "thesis": "BUY — first tracked call. Guest analyst's pick: a financial 'toll booth' that starts making money the second the Fed hikes. $175B in client credit balances and $91.8B in margin loans; every +25bp is ~$118M annual interest income. Buy-the-dip after a pullback; still up ~18% YTD.",
+   "base_case": "Fed hikes as expected and investors re-engage once the dot plot is out, lifting transactions plus interest income on client cash.",
+   "bull_case": "Dot plot confirms higher-for-longer; transaction volumes surge.",
+   "bear_case": "Investors stay sidelined in the 'show me the money' environment, keeping transactions suppressed.",
+   "analyzed_at": "2026-12-07T06:56:51Z",
+   "collab": false
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "MarketBeat",
+   "idx": 0
+  }
+ ]
+}
