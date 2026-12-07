@@ -1,0 +1,27 @@
+{
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-07T12:55:25.470121+00:00",
+ "summary": "Parkevtate Vosianc CFA weighs one negative and one positive development for Micron and concludes the balance still favours holders. The bad news is the Wall Street Journal report that OpenAI's revenue has stalled at roughly a $50 billion annual run rate for two months running, with zero month-over-month growth — a threat to the sustainability of a business that has committed around $750 billion of computing spend through 2030 while burning cash. He contrasts this with Anthropic's successful IPO at roughly a $1.5 trillion valuation, which raised over $100 billion, but notes OpenAI's planned 2027 IPO is now in question. He argues overall AI demand is not falling, only shifting between OpenAI, Anthropic and Google's Gemini, and that Micron benefits whichever lab wins. The good news is Tesla scrapping its intermediate AI 4.5 self-driving chip after memory-bandwidth problems — Musk had already cut its planned RAM from 32GB to 24GB in November — which he says confirms Micron and Bank of America's view that memory supply stays tight through 2027 and 2028. He argues the memory cycle is stretching out rather than ending: supply is exceptionally hard to expand, only a few companies can manufacture at scale, and Micron is signing long-term contracts out to 2031 with floor prices above previous peak-cycle levels. Micron trades at a forward PE of just 3.6, and his discounted cash flow model values it at $1,362 per share versus a market price of about $731, implying over 86% upside. His call is MU BUY reiterated (previously BUY on 6 December); he owns the stock, wants to add more, and notes his cash position is at record lows. Micron reports earnings on 17 December after the close.",
+ "title": "Huge News for Micron Stock Investors | MU Stock Analysis",
+ "video_id": "Uiaf3ps9Hac",
+ "calls": [
+  {
+   "video_id": "Uiaf3ps9Hac",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Huge News for Micron Stock Investors | MU Stock Analysis",
+   "published_at": "2026-12-07T12:55:25.470121+00:00",
+   "analyzed_at": "2026-12-07T15:00:00+00:00",
+   "ticker": "MU",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Market ~$731 (implied); DCF fair value $1,362 (stated, >86% upside); forward PE 3.6",
+   "thesis": "BUY reiterated (was BUY 6 Dec): memory supply stays tight through 2027-28 - Tesla scrapped its AI 4.5 chip on memory-bandwidth limits, Micron's long-term contracts run to 2031 with floor prices above prior peak-cycle levels. OpenAI revenue stalled (~$50B run rate, flat 2 months) is the key risk, but overall AI spend still booming.",
+   "base_case": "2027 nearly sold out, 2028 another near-peak year; contracts to 2031 give multi-year earnings visibility.",
+   "bull_case": "Shortages persist and pricing holds at record levels; DCF $1,362 implies >86% upside.",
+   "bear_case": "OpenAI's stalled growth threatens AI-spend sustainability; memory cycle eventually turns and margins compress.",
+   "collab": false
+  }
+ ]
+}
