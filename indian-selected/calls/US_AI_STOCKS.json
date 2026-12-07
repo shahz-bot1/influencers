@@ -3,6 +3,22 @@
  "slug": "US_AI_STOCKS",
  "calls": [
   {
+   "video_id": "GB9rg0Kgvpc",
+   "channel": "Akshat Shrivastava",
+   "handle": "@AkshatZayn",
+   "video_title": "We are moving to a world of 0 Recessions. Buy every dip you can! | Akshat Shrivastava",
+   "published_at": "2026-12-06T16:26:16.763066+00:00",
+   "ticker": "US AI STOCKS",
+   "direction": "BUY",
+   "price_at_call": "not stated",
+   "thesis": "He is a bull: money doubles by ~2030, AI is the puller of US GDP (ex-AI/tech, US GDP turns negative), and 'this is where I'm putting my money. I see value in it.' Buy every dip.",
+   "base_case": "Buy the dip in quality AI names; indices first, individual stocks after consolidation",
+   "bull_case": "V-shaped recovery as AI earnings keep growing",
+   "bear_case": "AI capex stops, GDP turns negative, or earnings slow",
+   "note": "Reiterates his US AI STOCKS BUY of 5 Nov and 23 Nov 2026.",
+   "analyzed_at": "2026-12-07T01:29:01.468288+00:00"
+  },
+  {
    "video_id": "R_GPXyQPyp8",
    "channel": "Akshat Shrivastava",
    "handle": "@AkshatZayn",
@@ -57,7 +73,7 @@
   },
   {
    "channel": "Rahul Jain",
-   "idx": 2
+   "idx": 3
   }
  ]
 }
