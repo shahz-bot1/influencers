@@ -3,6 +3,24 @@
  "slug": "TSM",
  "calls": [
   {
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_id": "vN_BQtriM-Q",
+   "video_title": "BUY HEAVY! These 7 Stocks Will Print Millionaires",
+   "published_at": "2026-12-06T17:55:25.676219+00:00",
+   "ticker": "TSM",
+   "direction": "BUY",
+   "stated_price": null,
+   "thesis": "The closest thing to a monopoly in AI: manufactures over 55% of all global semiconductors and ~90% of the high-performance chips used in AI. Whether Nvidia, AMD or Broadcom wins the next generation of AI computing, TSM manufactures it.",
+   "base_case": "AI chip demand continues at the guided pace.",
+   "bull_case": "Next-generation AI compute volumes surge across customers.",
+   "bear_case": "An AI capex pullback hits volumes.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-07T05:05:00+00:00"
+  },
+  {
    "video_id": "S_sE7Fc3wPI",
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
