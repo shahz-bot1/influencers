@@ -5,6 +5,42 @@
   {
    "channel": "Jose Najarro Stocks",
    "handle": "@josenajarrostocks",
+   "video_id": "cfSSmfGZIhA",
+   "video_title": "AI Stocks Are Crashing Over OpenAI...The Market Is Wrong",
+   "published_at": "2026-12-06T22:55:25.676219+00:00",
+   "ticker": "AMD",
+   "direction": "HOLD",
+   "stated_price": "Down 8% on Friday",
+   "thesis": "Still pretty much bullish and holding on: has ridden 50%+ drawdowns in AMD before, the long-term AI thesis is intact, and no fresh buying was stated in this video. Prior CONDITIONAL_BUY moves to a hold.",
+   "base_case": "The AI demand thesis plays out over a multi-year horizon.",
+   "bull_case": "Compute demand shifts to whoever has the best model and AMD benefits.",
+   "bear_case": "An OpenAI slowdown cascades into chip demand.",
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-07T05:05:00+00:00"
+  },
+  {
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_id": "vN_BQtriM-Q",
+   "video_title": "BUY HEAVY! These 7 Stocks Will Print Millionaires",
+   "published_at": "2026-12-06T17:55:25.676219+00:00",
+   "ticker": "AMD",
+   "direction": "BUY",
+   "stated_price": "Revenue-growth acceleration 35%+; operating-margin improvement ~5%",
+   "thesis": "Weaker GPU technology than Nvidia, but posting better growth AND margin acceleration than Nvidia on his Super Accelerators chart. EPYC chips and a bigger role in AI inference as models shift from training to inference could be the catalyst for better returns.",
+   "base_case": "Inference share grows steadily and acceleration holds.",
+   "bull_case": "The acceleration surprises the market and AMD out-returns Nvidia.",
+   "bear_case": "The GPU gap versus Nvidia persists and growth disappoints.",
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-07T05:05:00+00:00"
+  },
+  {
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
    "video_id": "CoBWpQcrtFg",
    "video_title": "If You Own AMD Stock ... GET READY!!",
    "published_at": "2026-11-26T20:55:35.742448+00:00",
@@ -119,8 +155,12 @@
    "idx": 0
   },
   {
-   "channel": "Daniel Pronk",
+   "channel": "Joseph Hogue, CFA",
    "idx": 1
+  },
+  {
+   "channel": "Daniel Pronk",
+   "idx": 3
   }
  ]
 }
