@@ -1,0 +1,27 @@
+{
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-07T13:55:25.470121+00:00",
+ "summary": "Parkevtate Vosianc CFA gives a major update on Palantir, arguing its US commercial business — long the growth opportunity he highlighted — is now proving him right. Management forecasts 143% growth in the US commercial segment for fiscal 2026, and US commercial revenue reached $984 million, up 68% year over year from $587 million, now surpassing US government revenue as the majority of its US business. Average trailing 12-month revenue per US commercial customer grew 88%, retention is excellent, and management says demand is insatiable, with the constraint being bandwidth — specifically forward deployed engineers, which he argues competitors such as Amazon, Microsoft and IBM cannot replicate with what Palantir dismisses as 'fancy salespeople'. Wall Street analysts expect roughly 59% annual earnings per share growth over the next several years. Trailing 12-month free cash flow surpassed $4 billion, up nearly fourfold from about $1 billion in 2025, revenue per employee has more than doubled since 2021 to over $1.07 million, and the balance sheet is among the strongest in US enterprise software. On valuation, Palantir trades at a forward PE of 71, which he calls below a fair 80–85, and his discounted cash flow model values it at $232 per share versus a market price of about $182, implying roughly 27% upside. His call is PLTR BUY, upgraded from low to medium conviction (previously BUY low conviction on 4 November), and he notes he bought shares near the 52-week low at about $106.",
+ "title": "Massive Update for Palantir Stock Investors | PLTR Stock Analysis",
+ "video_id": "-4IMlQIKwL8",
+ "calls": [
+  {
+   "video_id": "-4IMlQIKwL8",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Massive Update for Palantir Stock Investors | PLTR Stock Analysis",
+   "published_at": "2026-12-07T13:55:25.470121+00:00",
+   "analyzed_at": "2026-12-07T15:00:00+00:00",
+   "ticker": "PLTR",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Market ~$182 (stated); DCF fair value $232 (~27% undervalued); forward PE 71 vs fair 80-85",
+   "thesis": "BUY upgraded low -> medium conviction (was BUY low conviction 4 Nov): US commercial revenue $984M (+68% YoY, now majority of US business), TTM free cash flow $4B (4x vs 2025), revenue per employee >$1.07M, demand exceeding FDE capacity.",
+   "base_case": "Trades toward $232 DCF fair value as US commercial growth (143% FY26 forecast) continues.",
+   "bull_case": "Growth keeps beating estimates and fair value keeps revising higher, as it has for years.",
+   "bear_case": "Forward PE 71 still demands near-perfect execution; if growth slows the premium compresses.",
+   "collab": false
+  }
+ ]
+}
