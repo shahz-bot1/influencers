@@ -4,6 +4,30 @@
  "slug": "Parkevtate_Vosianc_CFA",
  "calls": [
   {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "HOLD",
+   "date": "2026-12-07T19:58:12.499689+00:00",
+   "price": "DCF fair value cut to $243 (was $277; was $303 before the saga); beta raised 2.4 to 2.65 (second rise in a week); stock ~$139",
+   "video_id": "gu8kFLDxRso"
+  },
+  {
+   "ticker": "PLTR",
+   "tickerSlug": "PLTR",
+   "direction": "BUY",
+   "date": "2026-12-07T13:55:25.470121+00:00",
+   "price": "Market ~$182 (stated); DCF fair value $232 (~27% undervalued); forward PE 71 vs fair 80-85",
+   "video_id": "-4IMlQIKwL8"
+  },
+  {
+   "ticker": "MU",
+   "tickerSlug": "MU",
+   "direction": "BUY",
+   "date": "2026-12-07T12:55:25.470121+00:00",
+   "price": "Market ~$731 (implied); DCF fair value $1,362 (stated, >86% upside); forward PE 3.6",
+   "video_id": "Uiaf3ps9Hac"
+  },
+  {
    "ticker": "MU",
    "tickerSlug": "MU",
    "direction": "BUY",
