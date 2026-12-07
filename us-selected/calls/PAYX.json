@@ -1,0 +1,29 @@
+{
+ "ticker": "PAYX",
+ "slug": "PAYX",
+ "calls": [
+  {
+   "video_id": "kbuQYgCosgs",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "They're About To RESET The Stock Market",
+   "published_at": "2026-12-06T23:55:06.863323+00:00",
+   "ticker": "PAYX",
+   "direction": "BUY",
+   "flip": false,
+   "price_at_call": "Not stated in this video",
+   "thesis": "BUY — first tracked call. Payroll/HR for small and mid-size businesses; holds client payroll and tax funds in short-term interest-bearing accounts, so higher rates lift the bottom line directly. Earnings 18 Dec will be the first to show the hike's impact and clarify the Paycor integration and guidance.",
+   "base_case": "SMB employment stays steady; float income rises with rates; 18 Dec earnings clears the air on Paycor savings.",
+   "bull_case": "18 Dec earnings shows Paycor savings landing and guidance improving.",
+   "bear_case": "Small-business macro headwinds; Paycor integration savings slower than expected.",
+   "analyzed_at": "2026-12-07T06:56:51Z",
+   "collab": false
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "MarketBeat",
+   "idx": 0
+  }
+ ]
+}
