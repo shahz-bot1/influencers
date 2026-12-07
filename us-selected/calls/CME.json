@@ -1,0 +1,29 @@
+{
+ "ticker": "CME",
+ "slug": "CME",
+ "calls": [
+  {
+   "video_id": "kbuQYgCosgs",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "They're About To RESET The Stock Market",
+   "published_at": "2026-12-06T23:55:06.863323+00:00",
+   "ticker": "CME",
+   "direction": "BUY",
+   "flip": false,
+   "price_at_call": "Not stated in this video",
+   "thesis": "BUY — first tracked call. World's largest derivatives marketplace; rate hikes force companies to hedge, pushing options volume through CME straight to the bottom line. Record 71.5M contracts in a single day on 24 Nov. Special dividend can push yield above 4%.",
+   "base_case": "Hedging volumes keep rising with rate uncertainty; prediction-market expansion adds volume.",
+   "bull_case": "Transaction volumes keep climbing and prediction markets scale.",
+   "bear_case": "Not stated in this video.",
+   "analyzed_at": "2026-12-07T06:56:51Z",
+   "collab": false
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "MarketBeat",
+   "idx": 0
+  }
+ ]
+}
