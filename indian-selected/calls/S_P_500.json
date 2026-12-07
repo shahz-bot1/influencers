@@ -3,6 +3,22 @@
  "slug": "S_P_500",
  "calls": [
   {
+   "video_id": "GB9rg0Kgvpc",
+   "channel": "Akshat Shrivastava",
+   "handle": "@AkshatZayn",
+   "video_title": "We are moving to a world of 0 Recessions. Buy every dip you can! | Akshat Shrivastava",
+   "published_at": "2026-12-06T16:26:16.763066+00:00",
+   "ticker": "S&P 500",
+   "direction": "BUY",
+   "price_at_call": "not stated (below 10-year average valuation)",
+   "thesis": "SPY, like QQQ, is below its 10-year average valuation, so you can buy and hold it; quality assets are the protection against the money-printing / inflation backdrop.",
+   "base_case": "Buy and hold SPY through shakeouts; structure stays intact",
+   "bull_case": "Money doubles by ~2030 as AI keeps pulling US GDP higher",
+   "bear_case": "AI earnings slow or the leverage unwind hits the whole market",
+   "note": "Reiterates his S&P 500 BUY of 23 Nov 2026.",
+   "analyzed_at": "2026-12-07T01:29:01.468288+00:00"
+  },
+  {
    "video_id": "R_GPXyQPyp8",
    "channel": "Akshat Shrivastava",
    "handle": "@AkshatZayn",
