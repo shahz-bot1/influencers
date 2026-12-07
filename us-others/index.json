@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T05:01:55.538678+00:00",
+ "updated": "2026-12-07T05:03:37.573954+00:00",
  "tickers": [
   {
    "ticker": "AAOI",
@@ -142,10 +142,15 @@
   {
    "ticker": "AMD",
    "slug": "AMD",
-   "lastDate": "2026-11-26T20:55:35.742448+00:00",
+   "lastDate": "2026-12-06T22:55:25.676219+00:00",
    "chips": [
     {
-     "dir": "CONDITIONAL_BUY",
+     "dir": "BUY",
+     "n": 1,
+     "avg": null
+    },
+    {
+     "dir": "HOLD",
      "n": 1,
      "avg": null
     },
@@ -157,10 +162,11 @@
    ],
    "influencers": [
     "Jose Najarro Stocks",
+    "Joseph Hogue, CFA",
     "Daniel Pronk"
    ],
    "lastStated": "Down 36% from all-time highs; no share price stated; forward P/E 27x, forward P/",
-   "nCalls": 9
+   "nCalls": 11
   },
   {
    "ticker": "AMDY",
@@ -199,7 +205,7 @@
   {
    "ticker": "AMZN",
    "slug": "AMZN",
-   "lastDate": "2026-12-04T21:55:21.254476+00:00",
+   "lastDate": "2026-12-06T17:55:25.676219+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -213,13 +219,13 @@
     }
    ],
    "influencers": [
+    "Joseph Hogue, CFA",
     "Daniel Pronk",
     "Tom Nash",
-    "Joseph Hogue, CFA",
     "Asymmetric Investing"
    ],
    "lastStated": "P/OCF lowest since 2010; AWS revenue growth approaching 40%",
-   "nCalls": 11
+   "nCalls": 12
   },
   {
    "ticker": "ANET",
@@ -300,24 +306,24 @@
   {
    "ticker": "AVAV",
    "slug": "AVAV",
-   "lastDate": "2026-11-14T04:58:11.052937+00:00",
+   "lastDate": "2026-12-06T17:55:25.676219+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 1,
-     "avg": "$210"
+     "avg": null
     }
    ],
    "influencers": [
     "Joseph Hogue, CFA"
    ],
    "lastStated": "Avg analyst target $210 (+68% upside); low target +31%",
-   "nCalls": 1
+   "nCalls": 2
   },
   {
    "ticker": "AVGO",
    "slug": "AVGO",
-   "lastDate": "2026-11-30T04:55:25.110596+00:00",
+   "lastDate": "2026-12-06T17:55:25.676219+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -330,7 +336,7 @@
     "Jose Najarro Stocks"
    ],
    "lastStated": "no price stated",
-   "nCalls": 6
+   "nCalls": 7
   },
   {
    "ticker": "AXON",
@@ -352,7 +358,7 @@
   {
    "ticker": "BABA",
    "slug": "BABA",
-   "lastDate": "2026-11-27T16:55:26.285315+00:00",
+   "lastDate": "2026-12-06T17:55:25.676219+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -364,7 +370,7 @@
     "Joseph Hogue, CFA"
    ],
    "lastStated": "$109 per share",
-   "nCalls": 3
+   "nCalls": 4
   },
   {
    "ticker": "BAC",
@@ -847,7 +853,7 @@
   {
    "ticker": "CRWD",
    "slug": "CRWD",
-   "lastDate": "2026-11-19T04:57:50.440891+00:00",
+   "lastDate": "2026-12-06T17:55:25.676219+00:00",
    "chips": [
     {
      "dir": "HOLD",
@@ -859,12 +865,12 @@
     "Joseph Hogue, CFA"
    ],
    "lastStated": "5.9x PEG",
-   "nCalls": 4
+   "nCalls": 5
   },
   {
    "ticker": "CRWV",
    "slug": "CRWV",
-   "lastDate": "2026-11-23T04:57:30.925161+00:00",
+   "lastDate": "2026-12-06T22:55:25.676219+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -884,7 +890,7 @@
     "Joseph Hogue, CFA"
    ],
    "lastStated": "Latest buys in the $44-48 range",
-   "nCalls": 11
+   "nCalls": 12
   },
   {
    "ticker": "DHI",
@@ -1110,7 +1116,7 @@
   {
    "ticker": "FTNT",
    "slug": "FTNT",
-   "lastDate": "2026-11-27T16:55:26.285315+00:00",
+   "lastDate": "2026-12-06T17:55:25.676219+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -1128,7 +1134,7 @@
     "Daniel Pronk"
    ],
    "lastStated": "27x free cash flow (was ~40x before earnings); no share price stated; down 35% f",
-   "nCalls": 9
+   "nCalls": 10
   },
   {
    "ticker": "GDS",
@@ -1201,12 +1207,12 @@
   {
    "ticker": "GOOGL",
    "slug": "GOOGL",
-   "lastDate": "2026-12-01T04:55:25.110596+00:00",
+   "lastDate": "2026-12-06T17:55:25.676219+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 2,
-     "avg": "$20"
+     "avg": null
     },
     {
      "dir": "AVOID",
@@ -1215,12 +1221,12 @@
     }
    ],
    "influencers": [
-    "Asymmetric Investing",
     "Joseph Hogue, CFA",
+    "Asymmetric Investing",
     "Sven Carlin"
    ],
    "lastStated": "Down ~7-8% after hours; ~22x forward earnings; $265bn cash vs $125bn debt",
-   "nCalls": 6
+   "nCalls": 7
   },
   {
    "ticker": "GRAB",
@@ -1739,7 +1745,7 @@
   {
    "ticker": "MRVL",
    "slug": "MRVL",
-   "lastDate": "2026-10-19T04:01:40.277005+00:00",
+   "lastDate": "2026-12-06T17:55:25.676219+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -1748,28 +1754,29 @@
     }
    ],
    "influencers": [
-    "Jose Najarro Stocks",
-    "Joseph Hogue, CFA"
+    "Joseph Hogue, CFA",
+    "Jose Najarro Stocks"
    ],
    "lastStated": "No price stated",
-   "nCalls": 5
+   "nCalls": 6
   },
   {
    "ticker": "MSFT",
    "slug": "MSFT",
-   "lastDate": "2026-11-09T05:10:39.474328+00:00",
+   "lastDate": "2026-12-06T17:55:25.676219+00:00",
    "chips": [
     {
      "dir": "BUY",
-     "n": 1,
+     "n": 2,
      "avg": "$1,800"
     }
    ],
    "influencers": [
+    "Joseph Hogue, CFA",
     "Tom Nash"
    ],
    "lastStated": "+1,800% over 15 years; dropped 30% twice, 20% twice, 10% nine times",
-   "nCalls": 1
+   "nCalls": 2
   },
   {
    "ticker": "MTCH",
@@ -1959,7 +1966,7 @@
   {
    "ticker": "NVDA",
    "slug": "NVDA",
-   "lastDate": "2026-12-04T20:55:21.254476+00:00",
+   "lastDate": "2026-12-06T22:55:25.676219+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -1974,7 +1981,7 @@
     {
      "dir": "HOLD",
      "n": 1,
-     "avg": "$166"
+     "avg": null
     },
     {
      "dir": "AVOID",
@@ -1983,14 +1990,14 @@
     }
    ],
    "influencers": [
-    "Asymmetric Investing",
-    "Joseph Hogue, CFA",
-    "Daniel Pronk",
     "Jose Najarro Stocks",
+    "Joseph Hogue, CFA",
+    "Asymmetric Investing",
+    "Daniel Pronk",
     "Tom Nash"
    ],
    "lastStated": "No share price stated; ~$3.6T market cap; forward P/E ~9 per others he cites, fo",
-   "nCalls": 27
+   "nCalls": 29
   },
   {
    "ticker": "NVDY",
@@ -2064,10 +2071,10 @@
   {
    "ticker": "PANW",
    "slug": "PANW",
-   "lastDate": "2026-11-19T04:57:50.440891+00:00",
+   "lastDate": "2026-12-06T17:55:25.676219+00:00",
    "chips": [
     {
-     "dir": "HOLD",
+     "dir": "BUY",
      "n": 1,
      "avg": null
     }
@@ -2076,7 +2083,7 @@
     "Joseph Hogue, CFA"
    ],
    "lastStated": "4.0x PEG",
-   "nCalls": 5
+   "nCalls": 6
   },
   {
    "ticker": "PATH",
@@ -2200,7 +2207,7 @@
   {
    "ticker": "PLTR",
    "slug": "PLTR",
-   "lastDate": "2026-11-19T04:57:50.440891+00:00",
+   "lastDate": "2026-12-06T17:55:25.676219+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -2219,7 +2226,7 @@
     "Tom Nash"
    ],
    "lastStated": "101x free cash flow; no share price stated; down ~19% over the past month",
-   "nCalls": 7
+   "nCalls": 8
   },
   {
    "ticker": "PTON",
@@ -2809,7 +2816,7 @@
   {
    "ticker": "TSM",
    "slug": "TSM",
-   "lastDate": "2026-11-30T04:55:25.110596+00:00",
+   "lastDate": "2026-12-06T17:55:25.676219+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -2821,7 +2828,7 @@
     "Joseph Hogue, CFA"
    ],
    "lastStated": "",
-   "nCalls": 2
+   "nCalls": 3
   },
   {
    "ticker": "UBER",
@@ -3026,19 +3033,19 @@
   {
    "ticker": "ZS",
    "slug": "ZS",
-   "lastDate": "2026-11-25T16:55:38.246952+00:00",
+   "lastDate": "2026-12-06T17:55:25.676219+00:00",
    "chips": [
     {
-     "dir": "BUY",
+     "dir": "HOLD",
      "n": 1,
-     "avg": "$260"
+     "avg": null
     }
    ],
    "influencers": [
     "Joseph Hogue, CFA"
    ],
    "lastStated": "Buyout ~$260/share (33% premium, $43.9B)",
-   "nCalls": 7
+   "nCalls": 8
   }
  ],
  "influencers": [
@@ -3074,15 +3081,15 @@
    "name": "Jose Najarro Stocks",
    "handle": "@josenajarrostocks",
    "slug": "Jose_Najarro_Stocks",
-   "nCalls": 51,
-   "nVideos": 26
+   "nCalls": 54,
+   "nVideos": 27
   },
   {
    "name": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
    "slug": "Joseph_Hogue_CFA",
-   "nCalls": 204,
-   "nVideos": 28
+   "nCalls": 219,
+   "nVideos": 29
   },
   {
    "name": "Patient Investor",
@@ -3114,6 +3121,26 @@
   }
  ],
  "videos": [
+  {
+   "id": "cfSSmfGZIhA",
+   "title": "AI Stocks Are Crashing Over OpenAI...The Market Is Wrong",
+   "creator": "Jose Najarro Stocks",
+   "channels": [
+    "Jose Najarro Stocks"
+   ],
+   "published_at": "2026-12-06T22:55:25.676219+00:00",
+   "nCalls": 3
+  },
+  {
+   "id": "vN_BQtriM-Q",
+   "title": "BUY HEAVY! These 7 Stocks Will Print Millionaires",
+   "creator": "Joseph Hogue, CFA",
+   "channels": [
+    "Joseph Hogue, CFA"
+   ],
+   "published_at": "2026-12-06T17:55:25.676219+00:00",
+   "nCalls": 15
+  },
   {
    "id": "p4kKV0VEMks",
    "title": "What I'm Doing While AI Stocks Keep Crashing",
