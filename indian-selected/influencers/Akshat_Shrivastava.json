@@ -4,6 +4,46 @@
  "slug": "Akshat_Shrivastava",
  "calls": [
   {
+   "ticker": "NASDAQ 100",
+   "tickerSlug": "NASDAQ_100",
+   "direction": "BUY",
+   "date": "2026-12-06T16:26:16.763066+00:00",
+   "price": "not stated (below 10-year average valuation)",
+   "video_id": "GB9rg0Kgvpc"
+  },
+  {
+   "ticker": "S&P 500",
+   "tickerSlug": "S_P_500",
+   "direction": "BUY",
+   "date": "2026-12-06T16:26:16.763066+00:00",
+   "price": "not stated (below 10-year average valuation)",
+   "video_id": "GB9rg0Kgvpc"
+  },
+  {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-06T16:26:16.763066+00:00",
+   "price": "$100 (via selling a put)",
+   "video_id": "GB9rg0Kgvpc"
+  },
+  {
+   "ticker": "META",
+   "tickerSlug": "META",
+   "direction": "HOLD",
+   "date": "2026-12-06T16:26:16.763066+00:00",
+   "price": "$750 (his trim level)",
+   "video_id": "GB9rg0Kgvpc"
+  },
+  {
+   "ticker": "US AI STOCKS",
+   "tickerSlug": "US_AI_STOCKS",
+   "direction": "BUY",
+   "date": "2026-12-06T16:26:16.763066+00:00",
+   "price": "not stated",
+   "video_id": "GB9rg0Kgvpc"
+  },
+  {
    "ticker": "META",
    "tickerSlug": "META",
    "direction": "BUY",
