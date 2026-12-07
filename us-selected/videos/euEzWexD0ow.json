@@ -1,0 +1,60 @@
+{
+ "creator": "Couch Investor",
+ "published_at": "2026-12-06T21:58:16.206658+00:00",
+ "summary": "Couch Investor gives his weekly portfolio update after a second straight green week: the portfolio rose 2.45%, versus a flat S&P 500 and QQQ up 0.53%, and is now up 5.66% year to date, trailing the Nasdaq at 6.53% and the S&P at 6.77%. He runs through the names he follows on a technical basis — Amazon holding above its $254 floor, AMD reclaiming its daily 200-day average at $451, Google needing to retake $322, Nebius bouncing off $100 but facing resistance at $110, Broadcom at $317 after the OpenAI news, Nu needing $14, Meta needing to hold $700, and CoreWeave as the only falling knife at $47.90, far below its moving averages. He also tallies a hypothetical $10,000 invested at the start of the year: Apple up $2,722, Amazon up just over $1,000, Micron up $15,475 and AMD up $11,000, while Nvidia is down 25.6% and Oracle has roughly halved. He includes a clip from Michael Mauboussin arguing negative free cash flow is not always bad if investments earn above the cost of capital, and argues 2027 could be the year profitable names such as Google and Meta re-rate as spending growth slows. The week's buys, totalling about $5,000, were 10 shares of Nebius (NBIS) at around $102.50, a BUY reiterated; 3 shares of Micron (MU), a BUY reiterated, a 9.6% increase in that position; and an approximately 11% increase in Broadcom (AVGO), a BUY reiterated, ahead of its Wednesday earnings. He says this may be his last purchase of the year, and flags the Fed meeting on Wednesday, with a 25 basis point hike nearly fully priced. Note: some caption passages are garbled, including the names 'Nevius' for Nebius and 'local' for dLocal.",
+ "title": "I Put $5,000 Into These 3 Stocks This Week",
+ "video_id": "euEzWexD0ow",
+ "calls": [
+  {
+   "video_id": "euEzWexD0ow",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "I Put $5,000 Into These 3 Stocks This Week",
+   "published_at": "2026-12-06T21:58:16.206658+00:00",
+   "ticker": "NBIS",
+   "direction": "BUY",
+   "flip": false,
+   "price_at_call": "~$102.50 (added 10 shares)",
+   "thesis": "BUY reiterated (prior BUY 29 Nov): added 10 shares at ~$102.50. Demand for compute is not going away; builders with large clusters online get paid a lot and can accelerate growth; prepayments shorten payback periods. Execution is key.",
+   "base_case": "Compute demand persists; deals already signed for end-2027 and in talks for early 2028.",
+   "bull_case": "Fast build-out and large clusters online accelerate growth and improve return on investment.",
+   "bear_case": "Execution risk; neo-clouds carry heavy debt and cash burn with no free cash flow yet.",
+   "analyzed_at": "2026-12-07T06:56:51Z",
+   "collab": false
+  },
+  {
+   "video_id": "euEzWexD0ow",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "I Put $5,000 Into These 3 Stocks This Week",
+   "published_at": "2026-12-06T21:58:16.206658+00:00",
+   "ticker": "MU",
+   "direction": "BUY",
+   "flip": false,
+   "price_at_call": "Not stated in this video (added 3 shares, +9.6% to position, now 5.24% of portfolio)",
+   "thesis": "BUY reiterated (prior BUY 4 Dec): added 3 shares after selling a lot at higher prices; valuation 'more and more ridiculous' as prices fall; risk/reward favors the reward. Long-term agreements in place for 2027-28 through 2030-31.",
+   "base_case": "Long-term hyperscaler agreements support pricing and earnings.",
+   "bull_case": "Agreements hold and memory pricing stays strong into 2027-28.",
+   "bear_case": "Not stated in this video; prior coverage flagged memory cyclicality.",
+   "analyzed_at": "2026-12-07T06:56:51Z",
+   "collab": false
+  },
+  {
+   "video_id": "euEzWexD0ow",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "I Put $5,000 Into These 3 Stocks This Week",
+   "published_at": "2026-12-06T21:58:16.206658+00:00",
+   "ticker": "AVGO",
+   "direction": "BUY",
+   "flip": false,
+   "price_at_call": "~$317 (stated); resistance $342, floor above $300",
+   "thesis": "BUY reiterated (prior BUY 4 Dec): added ~11% to the position, still down ~9% on it; valuation very attractive. Reports Wed after close — key questions: does AI revenue still double from $115B to $230B, and does FY28 EPS stay at $30?",
+   "base_case": "AI revenue growth continues; company becomes very profitable and generates a ton of free cash flow over the next couple of years.",
+   "bull_case": "AI revenue guide raised above $230B and/or FY28 EPS above $30.",
+   "bear_case": "Fears OpenAI/Anthropic may not meet commitments; earnings move can be violent.",
+   "analyzed_at": "2026-12-07T06:56:51Z",
+   "collab": false
+  }
+ ]
+}
