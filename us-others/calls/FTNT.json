@@ -5,6 +5,24 @@
   {
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
+   "video_id": "vN_BQtriM-Q",
+   "video_title": "BUY HEAVY! These 7 Stocks Will Print Millionaires",
+   "published_at": "2026-12-06T17:55:25.676219+00:00",
+   "ticker": "FTNT",
+   "direction": "BUY",
+   "stated_price": "Up 88%",
+   "thesis": "Still likes Fortinet at this valuation and would be adding some; cybersecurity demand is durable and the stock is the cheaper of his five cyber picks.",
+   "base_case": "Steady compounding on persistent security demand.",
+   "bull_case": "AI-threat and post-quantum spending lifts growth and the multiple.",
+   "bear_case": "Valuation compresses with the rest of the expensive cyber group.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-07T05:05:00+00:00"
+  },
+  {
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
    "video_id": "yREsOM2y6io",
    "video_title": "PROOF These 5 Stocks Will Make Millionaires",
    "published_at": "2026-11-27T16:55:26.285315+00:00",
@@ -118,7 +136,7 @@
   },
   {
    "channel": "Daniel Pronk",
-   "idx": 3
+   "idx": 4
   }
  ]
 }
