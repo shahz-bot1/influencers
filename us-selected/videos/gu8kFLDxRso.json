@@ -1,0 +1,31 @@
+{
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-07T19:58:12.499689+00:00",
+ "summary": "Parkevtate Vosianc CFA explains why Nvidia's delayed 10-Q has flipped his stance on the stock. Nvidia filed Form 12b-25, delaying its quarterly report for the period ending 25 October, because on 8 November the board began an independent investigation into CEO Jensen Huang's relationship with a former MegaSpeed executive, Alice Huang, and whether it violated US law or company policy, including the code of conduct and conflict-of-interest policy. The investigation also covers Huang's relationships with Nvidia employees and former EVP AJ Puri's relationship with a former Supermicro sales leader. Crucially, Nvidia identified material weaknesses in internal control over financial reporting — senior management failed to set the appropriate tone at the top, relationships were not disclosed as policy requires, and hotline reports were not properly escalated — and said PwC's report in the 2026 10-K should no longer be relied upon. Nvidia is also re-evaluating certain Taiwan shipments of controlled products for export-control compliance, and new details emerged in congressional testimony that the board was unaware of. He raised Nvidia's beta from 2.4 to 2.65, the second increase in a week, cutting his discounted cash flow fair value from $277 to $243, down from $303 before the saga — roughly a 20% cut overall. He is less worried about demand, citing uniformly strong AI demand from Alphabet, Meta, Amazon, Microsoft, Oracle, Broadcom, TSMC, ASML, Anthropic and Salesforce. His call is NVDA HOLD, a flip from BUY on 4 December: he is not selling at this price and not adding more until there is more clarity, and he wants the board and CFO given more authority over financial decisions while Huang keeps leading innovation and vision. Nvidia is his largest position.",
+ "title": "Am I Selling Nvidia Stock After it Delays Filing its 10Q Statement? | NVDA Stock Analysis",
+ "video_id": "gu8kFLDxRso",
+ "calls": [
+  {
+   "video_id": "gu8kFLDxRso",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "title": "Am I Selling Nvidia Stock After it Delays Filing its 10Q Statement? | NVDA Stock Analysis",
+   "published_at": "2026-12-07T19:58:12.499689+00:00",
+   "caption_ok": true,
+   "caption_file": "captions/gu8kFLDxRso_en.txt",
+   "detected_at": "2026-12-07T22:58:12.499689+00:00",
+   "ticker": "NVDA",
+   "direction": "HOLD",
+   "flip": true,
+   "stance_flip": "BUY -> HOLD",
+   "price_at_call": "DCF fair value cut to $243 (was $277; was $303 before the saga); beta raised 2.4 to 2.65 (second rise in a week); stock ~$139",
+   "thesis": "HOLD - flip from BUY (4 Dec). Not selling at this price (stock well below even the cut fair value) and not adding more until the investigation brings clarity. NVDA is still his largest position, but the delayed 10-Q, material weaknesses in internal controls and the Huang investigation cut his assessment of the CEO and the fair value ~20%.",
+   "base_case": "Demand picture intact: Alphabet, Meta, Amazon, Microsoft, Oracle, Broadcom, TSMC, ASML and Anthropic all confirm AI demand exceeds supply, so the business is not the problem - governance and reporting are.",
+   "bull_case": "Investigation wraps up clean, 10-Q files inside the extension window with no restatement, and stronger board/CFO oversight restores trust - stock trades far below the $243 fair value.",
+   "bear_case": "Investigation drags past the extension, financials are restated, or more details Jensen kept from the board surface; PwC's 2026 10-K sign-off already withdrawn, so reported numbers may not be reliable.",
+   "video_title": "Am I Selling Nvidia Stock After it Delays Filing its 10Q Statement? | NVDA Stock Analysis",
+   "analyzed_at": "2026-12-07T23:00:54Z",
+   "collab": false
+  }
+ ]
+}
