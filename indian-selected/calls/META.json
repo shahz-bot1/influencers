@@ -3,6 +3,23 @@
  "slug": "META",
  "calls": [
   {
+   "video_id": "GB9rg0Kgvpc",
+   "channel": "Akshat Shrivastava",
+   "handle": "@AkshatZayn",
+   "video_title": "We are moving to a world of 0 Recessions. Buy every dip you can! | Akshat Shrivastava",
+   "published_at": "2026-12-06T16:26:16.763066+00:00",
+   "ticker": "META",
+   "direction": "HOLD",
+   "price_at_call": "$750 (his trim level)",
+   "thesis": "Meta hit his $750 call and he cut at least a third of his position there, booking profits per his risk-management framework; he still holds the rest.",
+   "base_case": "Holds the remaining two-thirds; books profits into strength and re-adds on dips",
+   "bull_case": "AI keeps pulling GDP and mega-cap earnings higher",
+   "bear_case": "AI bubble bursts and the whole mega-cap complex halves",
+   "note": "FLIP: was BUY on META on 26 Nov 2026; now HOLD after trimming ~a third at $750. Profit-booking at his target, not a view change — he still holds the rest.",
+   "flip": true,
+   "analyzed_at": "2026-12-07T01:29:01.468288+00:00"
+  },
+  {
    "video_id": "lCGW1FX7KTE",
    "channel": "Akshat Shrivastava",
    "handle": "@AkshatZayn",
