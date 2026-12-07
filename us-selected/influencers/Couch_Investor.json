@@ -4,6 +4,30 @@
  "slug": "Couch_Investor",
  "calls": [
   {
+   "ticker": "NBIS",
+   "tickerSlug": "NBIS",
+   "direction": "BUY",
+   "date": "2026-12-06T21:58:16.206658+00:00",
+   "price": "~$102.50 (added 10 shares)",
+   "video_id": "euEzWexD0ow"
+  },
+  {
+   "ticker": "MU",
+   "tickerSlug": "MU",
+   "direction": "BUY",
+   "date": "2026-12-06T21:58:16.206658+00:00",
+   "price": "Not stated in this video (added 3 shares, +9.6% to position, now 5.24% of portfolio)",
+   "video_id": "euEzWexD0ow"
+  },
+  {
+   "ticker": "AVGO",
+   "tickerSlug": "AVGO",
+   "direction": "BUY",
+   "date": "2026-12-06T21:58:16.206658+00:00",
+   "price": "~$317 (stated); resistance $342, floor above $300",
+   "video_id": "euEzWexD0ow"
+  },
+  {
    "ticker": "FIX",
    "tickerSlug": "FIX",
    "direction": "BUY",
