@@ -3,6 +3,23 @@
  "slug": "NVDA",
  "calls": [
   {
+   "video_id": "GB9rg0Kgvpc",
+   "channel": "Akshat Shrivastava",
+   "handle": "@AkshatZayn",
+   "video_title": "We are moving to a world of 0 Recessions. Buy every dip you can! | Akshat Shrivastava",
+   "published_at": "2026-12-06T16:26:16.763066+00:00",
+   "ticker": "NVDA",
+   "direction": "CONDITIONAL_BUY",
+   "price_at_call": "$100 (via selling a put)",
+   "thesis": "Uses NVDA at $150 as his put-selling example: he would sell a put to buy NVDA at $100, i.e. he is a buyer at $100, not at current levels.",
+   "base_case": "Gets assigned at $100 and holds as AI keeps compounding",
+   "bull_case": "AI stays the market's growth engine and NVDA recovers toward its peak (now 40-45% down)",
+   "bear_case": "AI capex stops or earnings slow and the dip keeps dipping",
+   "note": "FLIP (softening): was BUY on NVDA on 26 Nov 2026; now a buyer only at $100 via put-selling. The $100 level comes from his put-option explainer, framed as his own approach.",
+   "flip": true,
+   "analyzed_at": "2026-12-07T01:29:01.468288+00:00"
+  },
+  {
    "video_id": "lCGW1FX7KTE",
    "channel": "Akshat Shrivastava",
    "handle": "@AkshatZayn",
