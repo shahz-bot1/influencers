@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T01:31:58.366243+00:00",
+ "updated": "2026-12-07T01:31:49.416358+00:00",
  "tickers": [
   {
    "ticker": "AVGO",
@@ -163,29 +163,29 @@
   {
    "ticker": "META",
    "slug": "META",
-   "lastDate": "2026-11-26T15:26:11.567901+00:00",
+   "lastDate": "2026-12-06T16:26:16.763066+00:00",
    "chips": [
     {
-     "dir": "BUY",
+     "dir": "HOLD",
      "n": 1,
-     "avg": null
+     "avg": "₹750"
     }
    ],
    "influencers": [
     "Akshat Shrivastava"
    ],
-   "lastStated": "",
-   "nCalls": 1
+   "lastStated": "$750 (his trim level)",
+   "nCalls": 2
   },
   {
    "ticker": "NASDAQ 100",
    "slug": "NASDAQ_100",
-   "lastDate": "2026-11-23T15:26:20.312551+00:00",
+   "lastDate": "2026-12-06T16:26:16.763066+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 1,
-     "avg": null
+     "avg": "₹10"
     },
     {
      "dir": "HOLD",
@@ -198,7 +198,7 @@
     "Rahul Jain"
    ],
    "lastStated": "",
-   "nCalls": 4
+   "nCalls": 5
   },
   {
    "ticker": "NIFTY 100",
@@ -373,36 +373,36 @@
   {
    "ticker": "NVDA",
    "slug": "NVDA",
-   "lastDate": "2026-11-26T15:26:11.567901+00:00",
+   "lastDate": "2026-12-06T16:26:16.763066+00:00",
    "chips": [
     {
-     "dir": "BUY",
+     "dir": "CONDITIONAL_BUY",
      "n": 1,
-     "avg": "₹40"
+     "avg": "₹100"
     }
    ],
    "influencers": [
     "Akshat Shrivastava"
    ],
-   "lastStated": "",
-   "nCalls": 1
+   "lastStated": "$100 (via selling a put)",
+   "nCalls": 2
   },
   {
    "ticker": "S&P 500",
    "slug": "S_P_500",
-   "lastDate": "2026-11-23T15:26:20.312551+00:00",
+   "lastDate": "2026-12-06T16:26:16.763066+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 1,
-     "avg": null
+     "avg": "₹10"
     }
    ],
    "influencers": [
     "Akshat Shrivastava"
    ],
    "lastStated": "",
-   "nCalls": 1
+   "nCalls": 2
   },
   {
    "ticker": "SOXX",
@@ -441,7 +441,7 @@
   {
    "ticker": "US AI STOCKS",
    "slug": "US_AI_STOCKS",
-   "lastDate": "2026-11-23T15:26:20.312551+00:00",
+   "lastDate": "2026-12-06T16:26:16.763066+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -459,7 +459,7 @@
     "Rahul Jain"
    ],
    "lastStated": "",
-   "nCalls": 3
+   "nCalls": 4
   },
   {
    "ticker": "WEALTH MANAGEMENT / CAPITAL MARKET STOCKS",
@@ -484,15 +484,15 @@
    "name": "Akshat Shrivastava",
    "handle": "@AkshatZayn",
    "slug": "Akshat_Shrivastava",
-   "nCalls": 14,
-   "nVideos": 14
+   "nCalls": 19,
+   "nVideos": 15
   },
   {
    "name": "Rahul Jain",
    "handle": "@torahulj",
    "slug": "Rahul_Jain",
    "nCalls": 27,
-   "nVideos": 31
+   "nVideos": 32
   },
   {
    "name": "Rahul Jain - Hindi",
@@ -503,6 +503,26 @@
   }
  ],
  "videos": [
+  {
+   "id": "oQcFsiTRukw",
+   "title": "WORST Use of Your Money: Vacations vs Mutual Funds vs EMIs vs Car - Winner will shock u | Rahul Jain",
+   "creator": "Rahul Jain",
+   "channels": [
+    "Rahul Jain"
+   ],
+   "published_at": "2026-12-06",
+   "nCalls": 0
+  },
+  {
+   "id": "GB9rg0Kgvpc",
+   "title": "We are moving to a world of 0 Recessions. Buy every dip you can! | Akshat Shrivastava",
+   "creator": "Akshat Shrivastava",
+   "channels": [
+    "Akshat Shrivastava"
+   ],
+   "published_at": "2026-12-06",
+   "nCalls": 5
+  },
   {
    "id": "Sdc-tRTgCxg",
    "title": "How I pay 0% tax on my income (As an Indian) | Akshat Shrivastava",
