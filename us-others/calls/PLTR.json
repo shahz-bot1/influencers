@@ -3,6 +3,24 @@
  "slug": "PLTR",
  "calls": [
   {
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_id": "vN_BQtriM-Q",
+   "video_title": "BUY HEAVY! These 7 Stocks Will Print Millionaires",
+   "published_at": "2026-12-06T17:55:25.676219+00:00",
+   "ticker": "PLTR",
+   "direction": "BUY",
+   "stated_price": "Revenue growth 90%+ expected; ~100% free cash flow margin (trailing FCF / last year's revenue)",
+   "thesis": "Palantir's AIP connects AI models with a company's proprietary data and real-world decisions; once embedded, the software is extremely hard to replace, and the asset-light model converts growth into cash. Sticky government contracts plus explosive commercial AI adoption.",
+   "base_case": "Growth and cash conversion continue at the guided pace.",
+   "bull_case": "Commercial adoption accelerates and the FCF margin stays near 100%.",
+   "bear_case": "Valuation or growth disappoints after the run.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-07T05:05:00+00:00"
+  },
+  {
    "video_id": "scqLPoVoRmY",
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
@@ -85,11 +103,11 @@
   },
   {
    "channel": "Daniel Pronk",
-   "idx": 1
+   "idx": 2
   },
   {
    "channel": "Tom Nash",
-   "idx": 2
+   "idx": 3
   }
  ]
 }
