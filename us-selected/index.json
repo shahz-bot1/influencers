@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T23:09:17.018604+00:00",
+ "updated": "2026-12-07T23:06:04.798973+00:00",
  "tickers": [
   {
    "ticker": "AAPL",
@@ -544,12 +544,12 @@
   {
    "ticker": "AVGO",
    "slug": "AVGO",
-   "lastDate": "2026-12-04T17:00:42.587562+00:00",
+   "lastDate": "2026-12-06T21:58:16.206658+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 5,
-     "avg": "$272.33"
+     "avg": "$209.67"
     }
    ],
    "influencers": [
@@ -559,8 +559,8 @@
     "BWB - Business With Brian",
     "Mark Roussin CPA"
    ],
-   "lastStated": "DCF fair value ~$505 (56% upside); forward P/E 19.6, trailing 43.4",
-   "nCalls": 33
+   "lastStated": "~$317 (stated); resistance $342, floor above $300",
+   "nCalls": 34
   },
   {
    "ticker": "AXON",
@@ -1024,6 +1024,23 @@
    ],
    "lastStated": "trading $87 (stated); DCF $100 (stated, revised slightly lower)",
    "nCalls": 2
+  },
+  {
+   "ticker": "CME",
+   "slug": "CME",
+   "lastDate": "2026-12-06T23:55:06.863323+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "MarketBeat"
+   ],
+   "lastStated": "",
+   "nCalls": 1
   },
   {
    "ticker": "CMG",
@@ -2211,6 +2228,23 @@
    "nCalls": 1
   },
   {
+   "ticker": "IBKR",
+   "slug": "IBKR",
+   "lastDate": "2026-12-06T23:55:06.863323+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "MarketBeat"
+   ],
+   "lastStated": "",
+   "nCalls": 1
+  },
+  {
    "ticker": "IBM",
    "slug": "IBM",
    "lastDate": "2026-10-02T17:00:45.184344+00:00",
@@ -3054,12 +3088,12 @@
   {
    "ticker": "MU",
    "slug": "MU",
-   "lastDate": "2026-12-06T12:55:24.876512+00:00",
+   "lastDate": "2026-12-07T12:55:25.470121+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 5,
-     "avg": "$256"
+     "avg": "$247.33"
     }
    ],
    "influencers": [
@@ -3069,18 +3103,18 @@
     "BWB - Business With Brian",
     "Mark Roussin CPA"
    ],
-   "lastStated": "$731 (stated current market price); forward PE 3.6",
-   "nCalls": 35
+   "lastStated": "Market ~$731 (implied); DCF fair value $1,362 (stated, >86% upside); forward PE ",
+   "nCalls": 37
   },
   {
    "ticker": "NBIS",
    "slug": "NBIS",
-   "lastDate": "2026-12-03T13:56:07.483267+00:00",
+   "lastDate": "2026-12-06T21:58:16.206658+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 2,
-     "avg": "$156.69"
+     "avg": "$165.25"
     },
     {
      "dir": "CONDITIONAL_BUY",
@@ -3094,13 +3128,13 @@
     }
    ],
    "influencers": [
-    "Parkevtate Vosianc CFA",
     "Couch Investor",
+    "Parkevtate Vosianc CFA",
     "MarketBeat",
     "BWB - Business With Brian"
    ],
-   "lastStated": "DCF fair value $228; caption garbles the market price as '$14' (NBIS was trading",
-   "nCalls": 31
+   "lastStated": "~$102.50 (added 10 shares)",
+   "nCalls": 32
   },
   {
    "ticker": "NEM",
@@ -3312,29 +3346,29 @@
   {
    "ticker": "NVDA",
    "slug": "NVDA",
-   "lastDate": "2026-12-04T17:00:42.587562+00:00",
+   "lastDate": "2026-12-07T19:58:12.499689+00:00",
    "chips": [
     {
      "dir": "BUY",
-     "n": 5,
-     "avg": "$205.67"
+     "n": 4,
+     "avg": "$157.5"
     },
     {
      "dir": "HOLD",
-     "n": 1,
-     "avg": null
+     "n": 2,
+     "avg": "$190.5"
     }
    ],
    "influencers": [
-    "Couch Investor",
     "Parkevtate Vosianc CFA",
+    "Mark Roussin CPA",
+    "Couch Investor",
     "MarketBeat",
     "BWB - Business With Brian",
-    "Joseph Carlson After Hours",
-    "Mark Roussin CPA"
+    "Joseph Carlson After Hours"
    ],
-   "lastStated": "DCF fair value ~$300 (100% upside); trailing P/E 15.8, forward 10.2",
-   "nCalls": 70
+   "lastStated": "DCF fair value cut to $243 (was $277; was $303 before the saga); beta raised 2.4",
+   "nCalls": 72
   },
   {
    "ticker": "NVO",
@@ -3585,6 +3619,23 @@
    "nCalls": 7
   },
   {
+   "ticker": "PAYX",
+   "slug": "PAYX",
+   "lastDate": "2026-12-06T23:55:06.863323+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "MarketBeat"
+   ],
+   "lastStated": "",
+   "nCalls": 1
+  },
+  {
    "ticker": "PEP",
    "slug": "PEP",
    "lastDate": "2026-12-03T15:59:59.348896+00:00",
@@ -3679,12 +3730,12 @@
   {
    "ticker": "PLTR",
    "slug": "PLTR",
-   "lastDate": "2026-11-27T23:55:12.499388+00:00",
+   "lastDate": "2026-12-07T13:55:25.470121+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 3,
-     "avg": "$194"
+     "avg": "$182"
     },
     {
      "dir": "HOLD",
@@ -3693,13 +3744,13 @@
     }
    ],
    "influencers": [
+    "Parkevtate Vosianc CFA",
     "MarketBeat",
     "BWB - Business With Brian",
-    "Couch Investor",
-    "Parkevtate Vosianc CFA"
+    "Couch Investor"
    ],
-   "lastStated": "DCF fair value just over $194 vs $173 after-hours ($178 into earnings)",
-   "nCalls": 13
+   "lastStated": "Market ~$182 (stated); DCF fair value $232 (~27% undervalued); forward PE 71 vs ",
+   "nCalls": 14
   },
   {
    "ticker": "PLUG",
@@ -5373,8 +5424,8 @@
    "name": "Couch Investor",
    "handle": "@CouchInvestor",
    "slug": "Couch_Investor",
-   "nCalls": 162,
-   "nVideos": 88
+   "nCalls": 165,
+   "nVideos": 90
   },
   {
    "name": "Joseph Carlson After Hours",
@@ -5387,22 +5438,22 @@
    "name": "Mark Roussin CPA",
    "handle": "@markroussincpa",
    "slug": "Mark_Roussin_CPA",
-   "nCalls": 105,
-   "nVideos": 34
+   "nCalls": 106,
+   "nVideos": 35
   },
   {
    "name": "MarketBeat",
    "handle": "@marketbeatmedia",
    "slug": "MarketBeat",
-   "nCalls": 186,
-   "nVideos": 62
+   "nCalls": 189,
+   "nVideos": 63
   },
   {
    "name": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
    "slug": "Parkevtate_Vosianc_CFA",
-   "nCalls": 390,
-   "nVideos": 323
+   "nCalls": 393,
+   "nVideos": 326
   },
   {
    "name": "The German Value Investor",
@@ -5413,6 +5464,76 @@
   }
  ],
  "videos": [
+  {
+   "id": "l_FcIK6byD8",
+   "title": "Broadcom Stock: Can AI Demand Revive This Rally?",
+   "creator": "Couch Investor",
+   "channels": [
+    "Couch Investor"
+   ],
+   "published_at": "2026-12-07T22:18:12.499689+00:00",
+   "nCalls": 0
+  },
+  {
+   "id": "gu8kFLDxRso",
+   "title": "Am I Selling Nvidia Stock After it Delays Filing its 10Q Statement? | NVDA Stock Analysis",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-07T19:58:12.499689+00:00",
+   "nCalls": 1
+  },
+  {
+   "id": "-4IMlQIKwL8",
+   "title": "Massive Update for Palantir Stock Investors | PLTR Stock Analysis",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-07T13:55:25.470121+00:00",
+   "nCalls": 1
+  },
+  {
+   "id": "Uiaf3ps9Hac",
+   "title": "Huge News for Micron Stock Investors | MU Stock Analysis",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-07T12:55:25.470121+00:00",
+   "nCalls": 1
+  },
+  {
+   "id": "kbuQYgCosgs",
+   "title": "They're About To RESET The Stock Market",
+   "creator": "MarketBeat",
+   "channels": [
+    "MarketBeat"
+   ],
+   "published_at": "2026-12-06T23:55:06.863323+00:00",
+   "nCalls": 3
+  },
+  {
+   "id": "euEzWexD0ow",
+   "title": "I Put $5,000 Into These 3 Stocks This Week",
+   "creator": "Couch Investor",
+   "channels": [
+    "Couch Investor"
+   ],
+   "published_at": "2026-12-06T21:58:16.206658+00:00",
+   "nCalls": 3
+  },
+  {
+   "id": "c_Rc7sp2yVw",
+   "title": "Time to SELL Nvidia Stock?",
+   "creator": "Mark Roussin CPA",
+   "channels": [
+    "Mark Roussin CPA"
+   ],
+   "published_at": "2026-12-06T14:59:57.852786+00:00",
+   "nCalls": 1
+  },
   {
    "id": "-ZLQXr-XLA8",
    "title": "Jamie Dimon Delivers Massive News for Stock Market Investors",
