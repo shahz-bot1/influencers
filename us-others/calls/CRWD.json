@@ -3,6 +3,24 @@
  "slug": "CRWD",
  "calls": [
   {
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_id": "vN_BQtriM-Q",
+   "video_title": "BUY HEAVY! These 7 Stocks Will Print Millionaires",
+   "published_at": "2026-12-06T17:55:25.676219+00:00",
+   "ticker": "CRWD",
+   "direction": "HOLD",
+   "stated_price": "Up 140%; trading over 100x PE",
+   "thesis": "Cybersecurity demand is not going away, but CrowdStrike is too expensive to add to at this valuation — he is not adding much to his position at this point.",
+   "base_case": "Demand persists and the stock holds its gains at a premium multiple.",
+   "bull_case": "AI-threat spending re-accelerates and the multiple holds.",
+   "bear_case": "The 100x+ PE compresses sharply on any growth wobble.",
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-07T05:05:00+00:00"
+  },
+  {
    "video_id": "scqLPoVoRmY",
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
