@@ -1,0 +1,60 @@
+{
+ "creator": "MarketBeat",
+ "published_at": "2026-12-06T23:55:06.863323+00:00",
+ "summary": "MarketBeat hosts analyst Jeffrey Neil Johnson ahead of the Federal Reserve meeting on 8–9 December, arguing that while the 25 basis point hike is about 94–95% priced in, the real market-moving event is the 2027 dot plot and summary of economic projections. Johnson expects a 'higher for longer' signal, which would push hedge funds to rework risk models, punish debt-heavy speculative tech, EV and quantum names, and reward companies that profit from higher rates — a 'show me the money now' environment, with the 10-year Treasury near 5% making risk-free yield a genuine alternative to volatile growth stocks. He also notes the jobs report on 4 December and CPI on 10 December could change the picture if they come in cooler. His three picks are all financial 'toll booths' that start earning more the moment rates rise. First, Interactive Brokers (IBKR), a BUY and first tracked call, holds $175 billion in client credit balances and $91.8 billion in margin loans, worth about $118 million in annual interest income per 25 basis points; daily average revenue trades rose 20% last quarter, though the stock is still up about 18% on the year after a summer pullback. Second, CME Group (CME), a BUY and first tracked call, the world's largest derivatives marketplace, which benefits as firms hedge more through options; it hit a single-day volume record of 71.5 million contracts on 24 November and pays a 1.63% yield plus a special dividend that can lift the total above 4%. Third, Paychex (PAYX), a BUY and first tracked call, which earns interest on client payroll and tax funds held before distribution and reports earnings on 18 December, nine days after the hike — its first chance to quantify the benefit and update guidance after last year's Paycor integration disappointment.",
+ "title": "They're About To RESET The Stock Market",
+ "video_id": "kbuQYgCosgs",
+ "calls": [
+  {
+   "video_id": "kbuQYgCosgs",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "They're About To RESET The Stock Market",
+   "published_at": "2026-12-06T23:55:06.863323+00:00",
+   "ticker": "IBKR",
+   "direction": "BUY",
+   "flip": false,
+   "price_at_call": "Not stated in this video",
+   "thesis": "BUY — first tracked call. Guest analyst's pick: a financial 'toll booth' that starts making money the second the Fed hikes. $175B in client credit balances and $91.8B in margin loans; every +25bp is ~$118M annual interest income. Buy-the-dip after a pullback; still up ~18% YTD.",
+   "base_case": "Fed hikes as expected and investors re-engage once the dot plot is out, lifting transactions plus interest income on client cash.",
+   "bull_case": "Dot plot confirms higher-for-longer; transaction volumes surge.",
+   "bear_case": "Investors stay sidelined in the 'show me the money' environment, keeping transactions suppressed.",
+   "analyzed_at": "2026-12-07T06:56:51Z",
+   "collab": false
+  },
+  {
+   "video_id": "kbuQYgCosgs",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "They're About To RESET The Stock Market",
+   "published_at": "2026-12-06T23:55:06.863323+00:00",
+   "ticker": "CME",
+   "direction": "BUY",
+   "flip": false,
+   "price_at_call": "Not stated in this video",
+   "thesis": "BUY — first tracked call. World's largest derivatives marketplace; rate hikes force companies to hedge, pushing options volume through CME straight to the bottom line. Record 71.5M contracts in a single day on 24 Nov. Special dividend can push yield above 4%.",
+   "base_case": "Hedging volumes keep rising with rate uncertainty; prediction-market expansion adds volume.",
+   "bull_case": "Transaction volumes keep climbing and prediction markets scale.",
+   "bear_case": "Not stated in this video.",
+   "analyzed_at": "2026-12-07T06:56:51Z",
+   "collab": false
+  },
+  {
+   "video_id": "kbuQYgCosgs",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "They're About To RESET The Stock Market",
+   "published_at": "2026-12-06T23:55:06.863323+00:00",
+   "ticker": "PAYX",
+   "direction": "BUY",
+   "flip": false,
+   "price_at_call": "Not stated in this video",
+   "thesis": "BUY — first tracked call. Payroll/HR for small and mid-size businesses; holds client payroll and tax funds in short-term interest-bearing accounts, so higher rates lift the bottom line directly. Earnings 18 Dec will be the first to show the hike's impact and clarify the Paycor integration and guidance.",
+   "base_case": "SMB employment stays steady; float income rises with rates; 18 Dec earnings clears the air on Paycor savings.",
+   "bull_case": "18 Dec earnings shows Paycor savings landing and guidance improving.",
+   "bear_case": "Small-business macro headwinds; Paycor integration savings slower than expected.",
+   "analyzed_at": "2026-12-07T06:56:51Z",
+   "collab": false
+  }
+ ]
+}
