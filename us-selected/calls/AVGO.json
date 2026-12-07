@@ -3,6 +3,23 @@
  "slug": "AVGO",
  "calls": [
   {
+   "video_id": "euEzWexD0ow",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "I Put $5,000 Into These 3 Stocks This Week",
+   "published_at": "2026-12-06T21:58:16.206658+00:00",
+   "ticker": "AVGO",
+   "direction": "BUY",
+   "flip": false,
+   "price_at_call": "~$317 (stated); resistance $342, floor above $300",
+   "thesis": "BUY reiterated (prior BUY 4 Dec): added ~11% to the position, still down ~9% on it; valuation very attractive. Reports Wed after close — key questions: does AI revenue still double from $115B to $230B, and does FY28 EPS stay at $30?",
+   "base_case": "AI revenue growth continues; company becomes very profitable and generates a ton of free cash flow over the next couple of years.",
+   "bull_case": "AI revenue guide raised above $230B and/or FY28 EPS above $30.",
+   "bear_case": "Fears OpenAI/Anthropic may not meet commitments; earnings move can be violent.",
+   "analyzed_at": "2026-12-07T06:56:51Z",
+   "collab": false
+  },
+  {
    "video_id": "C8CRiAwyIiI",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -555,19 +572,19 @@
   },
   {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 2
+   "idx": 3
   },
   {
    "channel": "MarketBeat",
-   "idx": 4
-  },
-  {
-   "channel": "BWB - Business With Brian",
    "idx": 5
   },
   {
+   "channel": "BWB - Business With Brian",
+   "idx": 6
+  },
+  {
    "channel": "Mark Roussin CPA",
-   "idx": 14
+   "idx": 15
   }
  ]
 }
