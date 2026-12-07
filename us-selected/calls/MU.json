@@ -3,6 +3,41 @@
  "slug": "MU",
  "calls": [
   {
+   "video_id": "Uiaf3ps9Hac",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Huge News for Micron Stock Investors | MU Stock Analysis",
+   "published_at": "2026-12-07T12:55:25.470121+00:00",
+   "analyzed_at": "2026-12-07T15:00:00+00:00",
+   "ticker": "MU",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Market ~$731 (implied); DCF fair value $1,362 (stated, >86% upside); forward PE 3.6",
+   "thesis": "BUY reiterated (was BUY 6 Dec): memory supply stays tight through 2027-28 - Tesla scrapped its AI 4.5 chip on memory-bandwidth limits, Micron's long-term contracts run to 2031 with floor prices above prior peak-cycle levels. OpenAI revenue stalled (~$50B run rate, flat 2 months) is the key risk, but overall AI spend still booming.",
+   "base_case": "2027 nearly sold out, 2028 another near-peak year; contracts to 2031 give multi-year earnings visibility.",
+   "bull_case": "Shortages persist and pricing holds at record levels; DCF $1,362 implies >86% upside.",
+   "bear_case": "OpenAI's stalled growth threatens AI-spend sustainability; memory cycle eventually turns and margins compress.",
+   "collab": false
+  },
+  {
+   "video_id": "euEzWexD0ow",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "I Put $5,000 Into These 3 Stocks This Week",
+   "published_at": "2026-12-06T21:58:16.206658+00:00",
+   "ticker": "MU",
+   "direction": "BUY",
+   "flip": false,
+   "price_at_call": "Not stated in this video (added 3 shares, +9.6% to position, now 5.24% of portfolio)",
+   "thesis": "BUY reiterated (prior BUY 4 Dec): added 3 shares after selling a lot at higher prices; valuation 'more and more ridiculous' as prices fall; risk/reward favors the reward. Long-term agreements in place for 2027-28 through 2030-31.",
+   "base_case": "Long-term hyperscaler agreements support pricing and earnings.",
+   "bull_case": "Agreements hold and memory pricing stays strong into 2027-28.",
+   "bear_case": "Not stated in this video; prior coverage flagged memory cyclicality.",
+   "analyzed_at": "2026-12-07T06:56:51Z",
+   "collab": false
+  },
+  {
    "video_id": "38YE-6wiC2Y",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -609,15 +644,15 @@
   },
   {
    "channel": "MarketBeat",
-   "idx": 2
+   "idx": 4
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 5
+   "idx": 7
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 9
+   "idx": 11
   }
  ]
 }
