@@ -4,6 +4,30 @@
  "slug": "MarketBeat",
  "calls": [
   {
+   "ticker": "IBKR",
+   "tickerSlug": "IBKR",
+   "direction": "BUY",
+   "date": "2026-12-06T23:55:06.863323+00:00",
+   "price": "Not stated in this video",
+   "video_id": "kbuQYgCosgs"
+  },
+  {
+   "ticker": "CME",
+   "tickerSlug": "CME",
+   "direction": "BUY",
+   "date": "2026-12-06T23:55:06.863323+00:00",
+   "price": "Not stated in this video",
+   "video_id": "kbuQYgCosgs"
+  },
+  {
+   "ticker": "PAYX",
+   "tickerSlug": "PAYX",
+   "direction": "BUY",
+   "date": "2026-12-06T23:55:06.863323+00:00",
+   "price": "Not stated in this video",
+   "video_id": "kbuQYgCosgs"
+  },
+  {
    "ticker": "BRK.B",
    "tickerSlug": "BRK_B",
    "direction": "BUY",
