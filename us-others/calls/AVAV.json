@@ -3,6 +3,24 @@
  "slug": "AVAV",
  "calls": [
   {
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_id": "vN_BQtriM-Q",
+   "video_title": "BUY HEAVY! These 7 Stocks Will Print Millionaires",
+   "published_at": "2026-12-06T17:55:25.676219+00:00",
+   "ticker": "AVAV",
+   "direction": "BUY",
+   "stated_price": "$172/share fair value (~63% above current price); reports earnings Tue after close; 2.7x sales vs 5.2x 5-yr avg",
+   "thesis": "Drone warfare is the shift: FPV drones now account for ~60% of Russian losses in Ukraine and Ukraine plans 4.5M drones in 2025. AVAV grows revenue 45% (vs 24% for KTOS) with EBITDA set to more than double (+133%); Switchblade combat-proven (42,000+ platforms fielded) and the Blue Halo buy adds counter-drone / directed-energy (Locust laser). Pure-play drone stocks are down 53-70% into value territory, and AVAV diversifies the portfolio away from AI.",
+   "base_case": "Back to just 3.5x sales on $2.5B expected sales gives an $8.75B market value, $172/share.",
+   "bull_case": "Valuation re-rates toward the 5.2x five-year average as drone demand compounds.",
+   "bear_case": "Drone hype stays deflated or defence budgets shift away from loitering munitions.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-07T05:05:00+00:00"
+  },
+  {
    "video_id": "WmjFbYz-RYA",
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
