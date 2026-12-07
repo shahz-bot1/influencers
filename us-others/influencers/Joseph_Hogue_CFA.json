@@ -4,6 +4,126 @@
  "slug": "Joseph_Hogue_CFA",
  "calls": [
   {
+   "ticker": "AVAV",
+   "tickerSlug": "AVAV",
+   "direction": "BUY",
+   "date": "2026-12-06T17:55:25.676219+00:00",
+   "price": null,
+   "video_id": "vN_BQtriM-Q"
+  },
+  {
+   "ticker": "AVGO",
+   "tickerSlug": "AVGO",
+   "direction": "BUY",
+   "date": "2026-12-06T17:55:25.676219+00:00",
+   "price": null,
+   "video_id": "vN_BQtriM-Q"
+  },
+  {
+   "ticker": "CRWD",
+   "tickerSlug": "CRWD",
+   "direction": "HOLD",
+   "date": "2026-12-06T17:55:25.676219+00:00",
+   "price": null,
+   "video_id": "vN_BQtriM-Q"
+  },
+  {
+   "ticker": "FTNT",
+   "tickerSlug": "FTNT",
+   "direction": "BUY",
+   "date": "2026-12-06T17:55:25.676219+00:00",
+   "price": null,
+   "video_id": "vN_BQtriM-Q"
+  },
+  {
+   "ticker": "PANW",
+   "tickerSlug": "PANW",
+   "direction": "BUY",
+   "date": "2026-12-06T17:55:25.676219+00:00",
+   "price": null,
+   "video_id": "vN_BQtriM-Q"
+  },
+  {
+   "ticker": "ZS",
+   "tickerSlug": "ZS",
+   "direction": "HOLD",
+   "date": "2026-12-06T17:55:25.676219+00:00",
+   "price": null,
+   "video_id": "vN_BQtriM-Q"
+  },
+  {
+   "ticker": "PLTR",
+   "tickerSlug": "PLTR",
+   "direction": "BUY",
+   "date": "2026-12-06T17:55:25.676219+00:00",
+   "price": null,
+   "video_id": "vN_BQtriM-Q"
+  },
+  {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "BUY",
+   "date": "2026-12-06T17:55:25.676219+00:00",
+   "price": null,
+   "video_id": "vN_BQtriM-Q"
+  },
+  {
+   "ticker": "TSM",
+   "tickerSlug": "TSM",
+   "direction": "BUY",
+   "date": "2026-12-06T17:55:25.676219+00:00",
+   "price": null,
+   "video_id": "vN_BQtriM-Q"
+  },
+  {
+   "ticker": "MRVL",
+   "tickerSlug": "MRVL",
+   "direction": "BUY",
+   "date": "2026-12-06T17:55:25.676219+00:00",
+   "price": null,
+   "video_id": "vN_BQtriM-Q"
+  },
+  {
+   "ticker": "AMD",
+   "tickerSlug": "AMD",
+   "direction": "BUY",
+   "date": "2026-12-06T17:55:25.676219+00:00",
+   "price": null,
+   "video_id": "vN_BQtriM-Q"
+  },
+  {
+   "ticker": "BABA",
+   "tickerSlug": "BABA",
+   "direction": "BUY",
+   "date": "2026-12-06T17:55:25.676219+00:00",
+   "price": null,
+   "video_id": "vN_BQtriM-Q"
+  },
+  {
+   "ticker": "AMZN",
+   "tickerSlug": "AMZN",
+   "direction": "BUY",
+   "date": "2026-12-06T17:55:25.676219+00:00",
+   "price": null,
+   "video_id": "vN_BQtriM-Q"
+  },
+  {
+   "ticker": "GOOGL",
+   "tickerSlug": "GOOGL",
+   "direction": "BUY",
+   "date": "2026-12-06T17:55:25.676219+00:00",
+   "price": null,
+   "video_id": "vN_BQtriM-Q"
+  },
+  {
+   "ticker": "MSFT",
+   "tickerSlug": "MSFT",
+   "direction": "BUY",
+   "date": "2026-12-06T17:55:25.676219+00:00",
+   "price": null,
+   "video_id": "vN_BQtriM-Q"
+  },
+  {
    "ticker": "ICAP",
    "tickerSlug": "ICAP",
    "direction": "BUY",
