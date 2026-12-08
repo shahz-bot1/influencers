@@ -4,6 +4,22 @@
  "slug": "The_German_Value_Investor",
  "calls": [
   {
+   "ticker": "Anthropic",
+   "tickerSlug": "Anthropic",
+   "direction": "SELL",
+   "date": "2026-12-08T15:59:59.147154+00:00",
+   "price": "Not stated in captions; buy limit ~$32 (base case), ~$40 (improved-profitability case)",
+   "video_id": "vECveJvRI6o"
+  },
+  {
+   "ticker": "SAP",
+   "tickerSlug": "SAP",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-07T15:59:59.083529+00:00",
+   "price": "buy limit €165 (current ~€195); fair value just under €250",
+   "video_id": "WFGwi7vBFiM"
+  },
+  {
    "ticker": "BIDU",
    "tickerSlug": "BIDU",
    "direction": "BUY",
