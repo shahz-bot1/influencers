@@ -1,0 +1,29 @@
+{
+ "ticker": "Anthropic",
+ "slug": "Anthropic",
+ "calls": [
+  {
+   "video_id": "vECveJvRI6o",
+   "channel": "The German Value Investor",
+   "handle": "@TheGermanValueInvestor",
+   "video_title": "Anthropic Stock After the IPO: Still a Buy?",
+   "published_at": "2026-12-08T15:59:59.147154+00:00",
+   "ticker": "Anthropic",
+   "direction": "SELL",
+   "flip": false,
+   "price_at_call": "Not stated in captions; buy limit ~$32 (base case), ~$40 (improved-profitability case)",
+   "thesis": "First tracked Anthropic call — SELL at current valuation: ~$2T fully-diluted market cap (37% potential dilution from convertibles/options), 25x sales on $81B annualized revenue, still loss-making; only fairly valued in his positive scenario. No ticker stated in captions.",
+   "base_case": "46% profit growth for 5 yrs then 8%, 20% target margin: fair P/E only ~17; >50% downside vs current price; buy only ~$32.",
+   "bull_case": "87% growth for 5 yrs reaching ~40% margins (Microsoft-level): fairly valued ~$137; buy limit ~$40 even with improved ratings.",
+   "bear_case": "$900B compute commitments ($450B due by end-2030, only ~1/5 cancelable) vs ~$245B cash; >80% of revenue from models released in recent weeks/months; US export restrictions shut its two most powerful models in June; DoD supply-chain-risk classification, no US govt business; copyright suits ($1.5B authors settled, ~$3B music publishers at risk); 4.1B shares unlock after 2026 figures (~3x current float); founders hold 12.5% of capital but >60% of votes.",
+   "analyzed_at": "2026-12-08T19:01:36Z",
+   "collab": false
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "The German Value Investor",
+   "idx": 0
+  }
+ ]
+}
