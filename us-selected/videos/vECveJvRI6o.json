@@ -1,0 +1,26 @@
+{
+ "video_id": "vECveJvRI6o",
+ "title": "Anthropic Stock After the IPO: Still a Buy?",
+ "creator": "The German Value Investor",
+ "published_at": "2026-12-08T16:00:00+00:00",
+ "summary": "After Anthropic's IPO — shares up 35% within days before a sharp drop — The German Value Investor recalculates its fair value in negative, base and positive scenarios. He puts fully diluted value near $2 trillion, warning convertibles, options and employee stock options could add 37% to the share count. With no profitable year yet, he values it on revenue: Anthropic says annualised recent revenue implies $81 billion, a price-to-sales ratio of 25. Revenue grew from $4.6 billion in 2025 to $35.3 billion in the 12 months to September, driven by existing customers spending about nine times more in Q3, though growth slowed from 144% in Q2 to 47% in Q3. Anthropic earned about $1 billion operating profit in Q2 but lost just under $600 million in Q3 after spending about $5 billion on extra computing power; R&D fell from 138% of revenue in 2025 to about 58%. He flags $900 billion of off-balance-sheet compute commitments ($450 billion due by end-2030, only about a fifth cancellable) against roughly $245 billion cash, plus risks from model obsolescence, cheaper Chinese and open models, US export restrictions, a Department of Defense supply-chain-risk designation, and copyright cases (a $1.5 billion book-author settlement; up to $3 billion music exposure). His calculator gives a 3.64 average rating, with the worst grades for margins, ROE and free cash flow, and a fair P/E of 17 in the base case: a SELL at current levels, with a buy only around $32 — or around $40 even with improved ratings. Only an optimistic case (87% growth, ~40% margins) makes ~$137 fair. Microsoft, Alphabet and Meta are the comparators; Amazon and Google together hold about 28% of capital without voting rights, founders hold 12.5% of capital but over 60% of votes, and 4.1 billion more shares become tradable after the 2026 results. SAP teased next. Note: the captions repeatedly render 'Anthropic' as 'Entropic' and 'P/E' as 'AP E'; no current share price is stated in the captions, so the SELL is relative to an unstated current price. Call: Anthropic SELL, first tracked.",
+ "calls": [
+  {
+   "video_id": "vECveJvRI6o",
+   "channel": "The German Value Investor",
+   "handle": "@TheGermanValueInvestor",
+   "video_title": "Anthropic Stock After the IPO: Still a Buy?",
+   "published_at": "2026-12-08T15:59:59.147154+00:00",
+   "ticker": "Anthropic",
+   "direction": "SELL",
+   "flip": false,
+   "price_at_call": "Not stated in captions; buy limit ~$32 (base case), ~$40 (improved-profitability case)",
+   "thesis": "First tracked Anthropic call — SELL at current valuation: ~$2T fully-diluted market cap (37% potential dilution from convertibles/options), 25x sales on $81B annualized revenue, still loss-making; only fairly valued in his positive scenario. No ticker stated in captions.",
+   "base_case": "46% profit growth for 5 yrs then 8%, 20% target margin: fair P/E only ~17; >50% downside vs current price; buy only ~$32.",
+   "bull_case": "87% growth for 5 yrs reaching ~40% margins (Microsoft-level): fairly valued ~$137; buy limit ~$40 even with improved ratings.",
+   "bear_case": "$900B compute commitments ($450B due by end-2030, only ~1/5 cancelable) vs ~$245B cash; >80% of revenue from models released in recent weeks/months; US export restrictions shut its two most powerful models in June; DoD supply-chain-risk classification, no US govt business; copyright suits ($1.5B authors settled, ~$3B music publishers at risk); 4.1B shares unlock after 2026 figures (~3x current float); founders hold 12.5% of capital but >60% of votes.",
+   "analyzed_at": "2026-12-08T19:01:36Z",
+   "collab": false
+  }
+ ]
+}
