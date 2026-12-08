@@ -3,6 +3,25 @@
  "slug": "SPCX",
  "calls": [
   {
+   "video_id": "UzcgntiClCs",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "SpaceX + Tesla Talks Ended | Should Investors Buy SpaceX Stock Instead of Tesla?",
+   "published_at": "2026-12-07T17:59:59.083529+00:00",
+   "analyzed_at": "2026-12-08T11:00:43Z",
+   "collab": false,
+   "ticker": "SPCX",
+   "direction": "BUY",
+   "flip": true,
+   "stance_flip": "HOLD (2026-11-25) -> BUY",
+   "price_at_call": "~$140 (stated); DCF fair value $143",
+   "fair_value": "$143",
+   "thesis": "BUY — FLIP from HOLD (25 Nov, FV then $95 vs ~$128). SpaceX is 'the much better' play vs Tesla going into the merger situation: fairly valued at ~$140 vs his $143 FV (just 2% away), while Tesla is 'one of the most overvalued stocks in the market' at $427 vs his $115 FV. Note: video published as Tesla–SpaceX talks ended, but his recorded analysis still prices the merger as >50% likely.",
+   "base_case": "Merger likely (>50%): SpaceX overpays for Tesla in an all-stock deal (~$2T), but combining the companies makes management sense and raises the odds of hitting the ambitious targets; FV $143.",
+   "bull_case": "Merger delayed or cancelled: no dilution, no overpay — SPCX could jump, and Tesla could fall 10–20%.",
+   "bear_case": "Merger proceeds: ~14bn new shares nearly doubles the share count; both companies burn cash in 2026–28 (negative FCF), testing investors' patience."
+  },
+  {
    "video_id": "AlioqRh9oWM",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
