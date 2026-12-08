@@ -4166,10 +4166,9 @@
  "uxuIBxI3-ZU": {
   "channel": "Parkevtate Vosianc CFA",
   "title": "3 Undervalued Dividend Stocks With Strong Momentum | Trading Near 52-Week Highs but Undervalued HOW?",
-  "published_at": "2026-12-04T10:57:42.607495+00:00",
-  "analyzed_at": "2026-12-07T10:58:42Z",
-  "alerted": false,
-  "skipped": "Join this channel to get access to members-only content like this video, and other exclusive perks."
+  "published_at": "2026-12-07T15:59:59.083529+00:00",
+  "analyzed_at": "2026-12-08T11:00:43Z",
+  "alerted": true
  },
  "97X3RGNXi2M": {
   "channel": "Joseph Carlson After Hours",
@@ -4202,10 +4201,10 @@
  "6G-Oa6_YK8Q": {
   "channel": "Parkevtate Vosianc CFA",
   "title": "Why Is AST SpaceMobile Stock Crashing, and is it a Buying Opportunity? | ASTS Stock Analysis",
-  "published_at": "2026-12-05T18:59:59.083529+00:00",
-  "analyzed_at": "2026-12-07T23:00:54Z",
-  "alerted": false,
-  "skipped": "Join this channel to get access to members-only content like this video, and other exclusive perks."
+  "published_at": "2026-12-08T14:45:41.921509+00:00",
+  "analyzed_at": "2026-12-08T23:02:52Z",
+  "alerted": true,
+  "caption_retries": 1
  },
  "mDHCk5a9B58": {
   "channel": "Parkevtate Vosianc CFA",
@@ -4224,10 +4223,9 @@
  "2tFCGCgsaYs": {
   "channel": "Parkevtate Vosianc CFA",
   "title": "Why Is Credo Stock Crashing, and is it a Buying Opportunity Right Now?",
-  "published_at": "2026-12-05T10:57:42.607495+00:00",
-  "analyzed_at": "2026-12-07T10:58:42Z",
-  "alerted": false,
-  "skipped": "Join this channel to get access to members-only content like this video, and other exclusive perks."
+  "published_at": "2026-12-07T16:59:59.083529+00:00",
+  "analyzed_at": "2026-12-08T11:00:43Z",
+  "alerted": true
  },
  "DC8du_ksgNE": {
   "channel": "Parkevtate Vosianc CFA",
@@ -4238,11 +4236,10 @@
  },
  "UzcgntiClCs": {
   "channel": "Parkevtate Vosianc CFA",
-  "title": "SpaceX + Tesla Coming Soon? | Should Investors Buy SpaceX Stock Instead of Tesla?",
-  "published_at": "2026-12-05T14:55:25.470121+00:00",
-  "analyzed_at": "2026-12-07T15:00:00+00:00",
-  "alerted": false,
-  "skipped": "Join this channel to get access to members-only content like this video, and other exclusive perks."
+  "title": "SpaceX + Tesla Talks Ended | Should Investors Buy SpaceX Stock Instead of Tesla?",
+  "published_at": "2026-12-07T17:59:59.083529+00:00",
+  "analyzed_at": "2026-12-08T11:00:43Z",
+  "alerted": true
  },
  "qG7er3nW3Dc": {
   "channel": "MarketBeat",
@@ -4254,10 +4251,10 @@
  "jd7piVcyq5M": {
   "channel": "Parkevtate Vosianc CFA",
   "title": "Is Microsoft Stock an Undervalued AI Stock to Buy in December? | MSFT Stock Analysis",
-  "published_at": "2026-12-06T18:59:59.083529+00:00",
-  "analyzed_at": "2026-12-07T23:00:54Z",
-  "alerted": false,
-  "skipped": "Join this channel to get access to members-only content like this video, and other exclusive perks."
+  "published_at": "2026-12-08T12:55:41.921509+00:00",
+  "analyzed_at": "2026-12-08T23:02:52Z",
+  "alerted": true,
+  "caption_retries": 1
  },
  "Uiaf3ps9Hac": {
   "channel": "Parkevtate Vosianc CFA",
@@ -4328,5 +4325,56 @@
   "published_at": "2026-12-07T19:58:12.499689+00:00",
   "analyzed_at": "2026-12-07T23:00:54Z",
   "alerted": true
+ },
+ "WFGwi7vBFiM": {
+  "channel": "The German Value Investor",
+  "title": "SAP Stock Down 14% in One Week: Time to Buy?",
+  "published_at": "2026-12-07T15:59:59.083529+00:00",
+  "analyzed_at": "2026-12-08T11:00:43Z",
+  "alerted": true
+ },
+ "5LMkN0q2Vnc": {
+  "channel": "Couch Investor",
+  "title": "Wednesday Could Be the Most Important Day of the Year for Stocks",
+  "published_at": "2026-12-08T18:01:59.147154+00:00",
+  "analyzed_at": "2026-12-08T19:01:36Z",
+  "alerted": false
+ },
+ "-NLt7LLeXQw": {
+  "channel": "Mark Roussin CPA",
+  "title": "The Stock Market is about to RESET",
+  "published_at": "2026-12-08T14:59:59.147154+00:00",
+  "analyzed_at": "2026-12-08T19:01:36Z",
+  "alerted": false
+ },
+ "vECveJvRI6o": {
+  "channel": "The German Value Investor",
+  "title": "Anthropic Stock After the IPO: Still a Buy?",
+  "published_at": "2026-12-08T15:59:59.147154+00:00",
+  "analyzed_at": "2026-12-08T19:01:36Z",
+  "alerted": true
+ },
+ "qcjslzoflGs": {
+  "channel": "Parkevtate Vosianc CFA",
+  "title": "Unfortunate News for Micron Stock Investors | MU Stock Analysis",
+  "published_at": "2026-12-08T20:58:05.906580+00:00",
+  "analyzed_at": "2026-12-08T23:02:52Z",
+  "alerted": true
+ },
+ "pMys6XptLRs": {
+  "channel": "Parkevtate Vosianc CFA",
+  "title": "Massive News for SpaceX Stock Invesetors | SPCX Stock Analysis",
+  "published_at": "2026-12-08T19:58:05.906580+00:00",
+  "analyzed_at": "2026-12-08T23:02:52Z",
+  "alerted": false,
+  "skipped": "Join this channel to get access to members-only content like this video, and other exclusive perks."
+ },
+ "yvI8XZPXep4": {
+  "channel": "Parkevtate Vosianc CFA",
+  "title": "Is Anthropic Stock an Undervalued AI Stock to Buy Right Now in December? | ANT Stock DCF",
+  "published_at": "2026-12-08T19:58:05.906580+00:00",
+  "analyzed_at": "2026-12-08T23:02:52Z",
+  "alerted": false,
+  "skipped": "Join this channel to get access to members-only content like this video, and other exclusive perks."
  }
 }
