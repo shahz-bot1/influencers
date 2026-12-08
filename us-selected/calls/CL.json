@@ -3,6 +3,25 @@
  "slug": "CL",
  "calls": [
   {
+   "video_id": "uxuIBxI3-ZU",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "3 Undervalued Dividend Stocks With Strong Momentum | Trading Near 52-Week Highs but Undervalued HOW?",
+   "published_at": "2026-12-07T15:59:59.083529+00:00",
+   "analyzed_at": "2026-12-08T11:00:43Z",
+   "collab": false,
+   "ticker": "CL",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "$98.60 (stated); DCF fair value $114.50",
+   "fair_value": "$114.50",
+   "thesis": "BUY reiterated (prior BUY 10 Nov) — 'attractive buying opportunity', recommended 'all year long'. ~16% undervalued despite trading near its $101.81 52-week high; business improved more than the price.",
+   "base_case": "Decades of distribution/logistics scale generating substantial cash flow.",
+   "bull_case": null,
+   "bear_case": "Dividend yield modest (~2%); income case rests on long-term dividend growth, not today's payout."
+  },
+  {
    "video_id": "14b4SyffbD4",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
