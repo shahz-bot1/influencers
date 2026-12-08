@@ -21,6 +21,24 @@
    "analyzed_at": "2026-12-07T05:05:00+00:00"
   },
   {
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_id": "un8tQD4HKKE",
+   "video_title": "BUY HEAVY! These 7 Stocks Will Make Millionaires in 2027",
+   "published_at": "2026-12-02T16:55:26.704229+00:00",
+   "ticker": "TSM",
+   "direction": "BUY",
+   "stated_price": null,
+   "thesis": "46% revenue growth, 41% free cash flow margin; makes over 55% of all semiconductors and over 90% of high-performance AI chips, so it keeps pricing power while GPU shortages last.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null,
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-08T05:05:00+00:00"
+  },
+  {
    "video_id": "S_sE7Fc3wPI",
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
