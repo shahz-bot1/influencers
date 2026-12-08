@@ -1,0 +1,28 @@
+{
+ "video_id": "Ymv42LTcuXQ",
+ "title": "The Truth About Robinhood Stock (It's Not Just Crypto)",
+ "creator": "Asymmetric Investing",
+ "handle": "@asymmetricinvesting",
+ "published_at": "2026-12-07T16:55:33.896766+00:00",
+ "summary": "Asymmetric Investing argues Robinhood has been unfairly crushed by the crypto sell-off, because crypto is not actually a big part of the business. Crypto revenue peaked in late 2024 and has fallen since, but stripping it out, the remaining business does about $4.5 billion of trailing-twelve-month revenue and is growing steadily: options revenue keeps growing, event contracts are now $534 million over twelve months, and net interest — margin lending, cash sweep, credit cards — is the biggest segment, plus $466 million of other products. The company is about a $67 billion market cap (captions give $67B early, $66B later), trading at 34x trailing earnings and 22x free cash flow, with a three-year growth rate of 42% — reasonable, not cheap. The concerns: overall growth has slowed from 75% a year ago to 21% in the latest quarter, funded customers are growing slowly (up 1.9 million year-on-year to nearly 30 million), platform assets are up only 19%, and price-to-sales near 14 is rich. The positives: depth of relationship is improving — 5.18 million Robinhood Gold subscribers (18% of customers), retirement assets under custody of $37 billion with a $16,000 average account, 14 product lines over $100 million annualised, and costs held in check with revenue up 12% against expenses up 8% and a 57% adjusted EBITDA margin. His call is CONDITIONAL_BUY: it is on his short list and in the asymmetric portfolio (cost basis in the $20s), he is much more interested at $74, and below $60 or $50 would be a phenomenal opportunity — but it is not a no-brainer buy today. He wants user growth over 30 million and 10-20% annual user growth in 2027.",
+ "calls": [
+  {
+   "channel": "Asymmetric Investing",
+   "handle": "@asymmetricinvesting",
+   "video_id": "Ymv42LTcuXQ",
+   "video_title": "The Truth About Robinhood Stock (It's Not Just Crypto)",
+   "published_at": "2026-12-07T16:55:33.896766+00:00",
+   "ticker": "HOOD",
+   "direction": "CONDITIONAL_BUY",
+   "stated_price": "$74 (more interested); below $60/$50 a phenomenal opportunity",
+   "thesis": "Crypto is a small part of the business; ex-crypto revenue is $4.5B TTM and growing steadily, P/E 34 and P/FCF 22 are reasonable, but user growth is slow (~30M funded customers) and P/S near 14 is rich — on his short list, not a no-brainer buy today; his cost basis is in the $20s. Prior BUY (10 Oct) softened to a price-conditional stance.",
+   "base_case": "Holds in the asymmetric portfolio at a $20s cost basis; buys more only on weakness.",
+   "bull_case": "A 20-30% drop to $50-60 would be a phenomenal opportunity as the business matures away from YOLO trading.",
+   "bear_case": "User growth stays slow and crypto drag continues; P/S near 14 leaves little room for disappointment.",
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-08T05:05:00+00:00"
+  }
+ ]
+}
