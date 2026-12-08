@@ -4,6 +4,14 @@
  "slug": "Asymmetric_Investing",
  "calls": [
   {
+   "ticker": "HOOD",
+   "tickerSlug": "HOOD",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-07T16:55:33.896766+00:00",
+   "price": null,
+   "video_id": "Ymv42LTcuXQ"
+  },
+  {
    "ticker": "NVDA",
    "tickerSlug": "NVDA",
    "direction": "AVOID",
