@@ -3,6 +3,24 @@
  "slug": "MSFT",
  "calls": [
   {
+   "video_id": "jd7piVcyq5M",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Is Microsoft Stock an Undervalued AI Stock to Buy in December? | MSFT Stock Analysis",
+   "published_at": "2026-12-08T12:55:41.921509+00:00",
+   "analyzed_at": "2026-12-08T23:02:52Z",
+   "collab": false,
+   "ticker": "MSFT",
+   "direction": "BUY",
+   "flip": false,
+   "price_at_call": "Current price not stated clearly in captions (garbled); forward PE 18.5; DCF fair value $615",
+   "fair_value": "$615",
+   "thesis": "BUY reiterated at medium conviction — first tracked calls.json entry (he says he has ranked it a buy for several months and owns it, bought on the early-year dip). DCF FV $615; forward PE 18.5 vs his ~20%/yr EPS growth estimate (Wall Street ~16.4%).",
+   "base_case": "AI capex ~$170B in calendar 2026 (cut from the prior estimate) is funded below operating cash flow, so no borrowing or share sales are needed — unlike Amazon, Meta and Alphabet, which have all borrowed tens of billions.",
+   "bull_case": "Cash flow from operations to sales jumped to 56.5% since the ChatGPT launch (from 41-47%); revenue per employee up ~50% since 2023 to $1.47M; new AI capacity converts immediately to revenue at lucrative margins.",
+   "bear_case": "Software must shift from per-seat to consumption-based pricing as agentic AI spreads; conviction only medium — risks with every investment, and the reward must justify them."
+  },
+  {
    "video_id": "dtBhkmbO8ME",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -195,19 +213,19 @@
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 1
-  },
-  {
-   "channel": "BWB - Business With Brian",
    "idx": 2
   },
   {
+   "channel": "BWB - Business With Brian",
+   "idx": 3
+  },
+  {
    "channel": "MarketBeat",
-   "idx": 4
+   "idx": 5
   },
   {
    "channel": "Joseph Carlson After Hours",
-   "idx": 11
+   "idx": 12
   }
  ]
 }
