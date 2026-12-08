@@ -3,6 +3,25 @@
  "slug": "LLY",
  "calls": [
   {
+   "video_id": "uxuIBxI3-ZU",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "3 Undervalued Dividend Stocks With Strong Momentum | Trading Near 52-Week Highs but Undervalued HOW?",
+   "published_at": "2026-12-07T15:59:59.083529+00:00",
+   "analyzed_at": "2026-12-08T11:00:43Z",
+   "collab": false,
+   "ticker": "LLY",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "$1,410 (stated); DCF fair value $1,655",
+   "fair_value": "$1,655",
+   "thesis": "BUY reiterated (prior BUY 3 Dec) — recommended 'for several years', holds it himself. ~17% undervalued near its $1,475 52-week high; weight-loss treatments driving soaring demand.",
+   "base_case": "Decades of R&D; latest weight-loss breakthrough creating soaring global demand.",
+   "bull_case": null,
+   "bear_case": "Dividend yield just 0.49%; case is capital gain plus long-term dividend growth."
+  },
+  {
    "video_id": "U_OFMD9vhBc",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -117,7 +136,7 @@
   },
   {
    "channel": "MarketBeat",
-   "idx": 3
+   "idx": 4
   }
  ]
 }
