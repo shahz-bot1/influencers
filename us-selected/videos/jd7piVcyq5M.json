@@ -1,0 +1,27 @@
+{
+ "video_id": "jd7piVcyq5M",
+ "title": "Is Microsoft Stock an Undervalued AI Stock to Buy in December? | MSFT Stock Analysis",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-08T12:55:41.921509+00:00",
+ "summary": "Parkevtate asks whether Microsoft is still a buying opportunity after its share price recovered from the early-year dip — he bought on that dip and owns the stock. He says the early-year weakness came from the software business, which must shift from per-seat to consumption-based pricing as agentic AI lets one account do far more work, and that shift is now under way across software. His central argument is prudence: of the big hyperscalers, Microsoft is the most disciplined AI spender, with calendar-2026 capex of about $170B (down from its prior estimate) funded below operating cash flow, so it needs neither borrowing nor share sales — unlike Amazon, Meta and Alphabet, which have all borrowed tens of billions and sold tens of billions of stock. Wall Street expects EPS growth of about 16.4% a year; his own estimates put it closer to 20%. AI investment is already paying off: cash flow from operations to sales jumped to 56.5% after the ChatGPT launch (from 41-47%), and revenue per employee has risen roughly 50% since 2023 to $1.47M, because new data-centre capacity converts immediately into revenue at lucrative margins. On valuation, the forward PE of 18.5 sits at or below his expected EPS growth rate, and his DCF values the business at $615 per share — the captions garble the exact current market price, so the implied discount is not precisely stated, but he says the stock looks undervalued on every method he uses. He reiterates his BUY ranking at medium conviction, held for several months. Other tickers discussed for comparison: Amazon, Alphabet and Meta Platforms.",
+ "calls": [
+  {
+   "video_id": "jd7piVcyq5M",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Is Microsoft Stock an Undervalued AI Stock to Buy in December? | MSFT Stock Analysis",
+   "published_at": "2026-12-08T12:55:41.921509+00:00",
+   "analyzed_at": "2026-12-08T23:02:52Z",
+   "collab": false,
+   "ticker": "MSFT",
+   "direction": "BUY",
+   "flip": false,
+   "price_at_call": "Current price not stated clearly in captions (garbled); forward PE 18.5; DCF fair value $615",
+   "fair_value": "$615",
+   "thesis": "BUY reiterated at medium conviction — first tracked calls.json entry (he says he has ranked it a buy for several months and owns it, bought on the early-year dip). DCF FV $615; forward PE 18.5 vs his ~20%/yr EPS growth estimate (Wall Street ~16.4%).",
+   "base_case": "AI capex ~$170B in calendar 2026 (cut from the prior estimate) is funded below operating cash flow, so no borrowing or share sales are needed — unlike Amazon, Meta and Alphabet, which have all borrowed tens of billions.",
+   "bull_case": "Cash flow from operations to sales jumped to 56.5% since the ChatGPT launch (from 41-47%); revenue per employee up ~50% since 2023 to $1.47M; new AI capacity converts immediately to revenue at lucrative margins.",
+   "bear_case": "Software must shift from per-seat to consumption-based pricing as agentic AI spreads; conviction only medium — risks with every investment, and the reward must justify them."
+  }
+ ]
+}
