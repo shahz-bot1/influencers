@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:06:04.798973+00:00",
+ "updated": "2026-12-08T23:10:35.558629+00:00",
  "tickers": [
   {
    "ticker": "AAPL",
@@ -493,19 +493,19 @@
   {
    "ticker": "ASTS",
    "slug": "ASTS",
-   "lastDate": "2026-10-11T18:04:45.730459+00:00",
+   "lastDate": "2026-12-08T14:45:41.921509+00:00",
    "chips": [
     {
-     "dir": "AVOID",
+     "dir": "BUY",
      "n": 1,
-     "avg": "$50"
+     "avg": "$30"
     }
    ],
    "influencers": [
     "Parkevtate Vosianc CFA"
    ],
-   "lastStated": "~$50",
-   "nCalls": 1
+   "lastStated": "~$30 (stated); DCF fair value $40",
+   "nCalls": 2
   },
   {
    "ticker": "ATEN",
@@ -578,6 +578,23 @@
    ],
    "lastStated": "$312 (stated; added, +18.42% position)",
    "nCalls": 5
+  },
+  {
+   "ticker": "Anthropic",
+   "slug": "Anthropic",
+   "lastDate": "2026-12-08T15:59:59.147154+00:00",
+   "chips": [
+    {
+     "dir": "SELL",
+     "n": 1,
+     "avg": "$32"
+    }
+   ],
+   "influencers": [
+    "The German Value Investor"
+   ],
+   "lastStated": "",
+   "nCalls": 1
   },
   {
    "ticker": "BA",
@@ -994,19 +1011,19 @@
   {
    "ticker": "CL",
    "slug": "CL",
-   "lastDate": "2026-11-10T12:00:03.267303+00:00",
+   "lastDate": "2026-12-07T15:59:59.083529+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 1,
-     "avg": "$97"
+     "avg": "$98.6"
     }
    ],
    "influencers": [
     "Parkevtate Vosianc CFA"
    ],
-   "lastStated": "$97 (stated market; DCF fair value over $120)",
-   "nCalls": 1
+   "lastStated": "$98.60 (stated); DCF fair value $114.50",
+   "nCalls": 2
   },
   {
    "ticker": "CLX",
@@ -1120,12 +1137,12 @@
   {
    "ticker": "CRDO",
    "slug": "CRDO",
-   "lastDate": "2026-12-02T16:59:46.879047+00:00",
+   "lastDate": "2026-12-07T16:59:59.083529+00:00",
    "chips": [
     {
      "dir": "BUY",
-     "n": 2,
-     "avg": "$41.5"
+     "n": 3,
+     "avg": "$64.67"
     },
     {
      "dir": "CONDITIONAL_BUY",
@@ -1134,13 +1151,14 @@
     }
    ],
    "influencers": [
+    "Parkevtate Vosianc CFA",
     "Couch Investor",
     "MarketBeat",
     "BWB - Business With Brian",
     "Mark Roussin CPA"
    ],
-   "lastStated": "Down ~65% from 52-week high; ~$20B market cap; forward PE ~14.4x; YTD -26.4%",
-   "nCalls": 8
+   "lastStated": "$111 (stated); DCF fair value $109",
+   "nCalls": 9
   },
   {
    "ticker": "CRM",
@@ -2603,20 +2621,20 @@
   {
    "ticker": "LLY",
    "slug": "LLY",
-   "lastDate": "2026-12-03T16:59:59.348896+00:00",
+   "lastDate": "2026-12-07T15:59:59.083529+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 2,
-     "avg": "$1,386"
+     "avg": "$1,410"
     }
    ],
    "influencers": [
     "Parkevtate Vosianc CFA",
     "MarketBeat"
    ],
-   "lastStated": "Market $1,386; DCF fair value $1,657 (~20% below FV); forward P/E 27; EPS foreca",
-   "nCalls": 7
+   "lastStated": "$1,410 (stated); DCF fair value $1,655",
+   "nCalls": 8
   },
   {
    "ticker": "LNC",
@@ -3045,12 +3063,12 @@
   {
    "ticker": "MSFT",
    "slug": "MSFT",
-   "lastDate": "2026-11-24T14:45:36.653040+00:00",
+   "lastDate": "2026-12-08T12:55:41.921509+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 3,
-     "avg": "$490"
+     "avg": "$18.5"
     },
     {
      "dir": "HOLD",
@@ -3066,7 +3084,7 @@
     "Joseph Carlson After Hours"
    ],
    "lastStated": "$490 (stated)",
-   "nCalls": 12
+   "nCalls": 13
   },
   {
    "ticker": "MTZ",
@@ -3679,19 +3697,19 @@
   {
    "ticker": "PG",
    "slug": "PG",
-   "lastDate": "2026-10-27T16:00:06.191687+00:00",
+   "lastDate": "2026-12-07T15:59:59.083529+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 1,
-     "avg": "$166"
+     "avg": "$174.32"
     }
    ],
    "influencers": [
     "Parkevtate Vosianc CFA"
    ],
-   "lastStated": "$166 per share (stated); updated DCF fair value $163 per share (stated)",
-   "nCalls": 2
+   "lastStated": "$174.32 (stated); DCF fair value $204",
+   "nCalls": 3
   },
   {
    "ticker": "PINS",
@@ -4184,6 +4202,23 @@
    "nCalls": 1
   },
   {
+   "ticker": "SAP",
+   "slug": "SAP",
+   "lastDate": "2026-12-07T15:59:59.083529+00:00",
+   "chips": [
+    {
+     "dir": "CONDITIONAL_BUY",
+     "n": 1,
+     "avg": "$165"
+    }
+   ],
+   "influencers": [
+    "The German Value Investor"
+   ],
+   "lastStated": "buy limit €165 (current ~€195); fair value just under €250",
+   "nCalls": 1
+  },
+  {
    "ticker": "SBUX",
    "slug": "SBUX",
    "lastDate": "2026-09-27T13:56:51.947282+00:00",
@@ -4497,19 +4532,19 @@
   {
    "ticker": "SPCX",
    "slug": "SPCX",
-   "lastDate": "2026-11-25T16:00:02.158578+00:00",
+   "lastDate": "2026-12-07T17:59:59.083529+00:00",
    "chips": [
     {
-     "dir": "HOLD",
+     "dir": "BUY",
      "n": 1,
-     "avg": "$128"
+     "avg": "$140"
     }
    ],
    "influencers": [
     "Parkevtate Vosianc CFA"
    ],
-   "lastStated": "~$128 (stated, below $135 IPO price); DCF fair value $95",
-   "nCalls": 3
+   "lastStated": "~$140 (stated); DCF fair value $143",
+   "nCalls": 4
   },
   {
    "ticker": "SPGI",
@@ -5425,7 +5460,7 @@
    "handle": "@CouchInvestor",
    "slug": "Couch_Investor",
    "nCalls": 165,
-   "nVideos": 90
+   "nVideos": 91
   },
   {
    "name": "Joseph Carlson After Hours",
@@ -5439,7 +5474,7 @@
    "handle": "@markroussincpa",
    "slug": "Mark_Roussin_CPA",
    "nCalls": 106,
-   "nVideos": 35
+   "nVideos": 36
   },
   {
    "name": "MarketBeat",
@@ -5452,18 +5487,78 @@
    "name": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
    "slug": "Parkevtate_Vosianc_CFA",
-   "nCalls": 393,
-   "nVideos": 326
+   "nCalls": 400,
+   "nVideos": 332
   },
   {
    "name": "The German Value Investor",
    "handle": "@TheGermanValueInvestor",
    "slug": "The_German_Value_Investor",
-   "nCalls": 24,
-   "nVideos": 14
+   "nCalls": 26,
+   "nVideos": 16
   }
  ],
  "videos": [
+  {
+   "id": "qcjslzoflGs",
+   "title": "Unfortunate News for Micron Stock Investors | MU Stock Analysis",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-08T20:58:05.906580+00:00",
+   "nCalls": 0
+  },
+  {
+   "id": "5LMkN0q2Vnc",
+   "title": "Wednesday Could Be the Most Important Day of the Year for Stocks",
+   "creator": "Couch Investor",
+   "channels": [
+    "Couch Investor"
+   ],
+   "published_at": "2026-12-08T18:02:00+00:00",
+   "nCalls": 0
+  },
+  {
+   "id": "vECveJvRI6o",
+   "title": "Anthropic Stock After the IPO: Still a Buy?",
+   "creator": "The German Value Investor",
+   "channels": [
+    "The German Value Investor"
+   ],
+   "published_at": "2026-12-08T16:00:00+00:00",
+   "nCalls": 1
+  },
+  {
+   "id": "-NLt7LLeXQw",
+   "title": "The Stock Market is about to RESET",
+   "creator": "Mark Roussin CPA",
+   "channels": [
+    "Mark Roussin CPA"
+   ],
+   "published_at": "2026-12-08T14:59:59.147154+00:00",
+   "nCalls": 0
+  },
+  {
+   "id": "6G-Oa6_YK8Q",
+   "title": "Why Is AST SpaceMobile Stock Crashing, and is it a Buying Opportunity? | ASTS Stock Analysis",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-08T14:45:41.921509+00:00",
+   "nCalls": 1
+  },
+  {
+   "id": "jd7piVcyq5M",
+   "title": "Is Microsoft Stock an Undervalued AI Stock to Buy in December? | MSFT Stock Analysis",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-08T12:55:41.921509+00:00",
+   "nCalls": 1
+  },
   {
    "id": "l_FcIK6byD8",
    "title": "Broadcom Stock: Can AI Demand Revive This Rally?",
@@ -5482,6 +5577,46 @@
     "Parkevtate Vosianc CFA"
    ],
    "published_at": "2026-12-07T19:58:12.499689+00:00",
+   "nCalls": 1
+  },
+  {
+   "id": "UzcgntiClCs",
+   "title": "SpaceX + Tesla Talks Ended | Should Investors Buy SpaceX Stock Instead of Tesla?",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-07T17:59:59.083529+00:00",
+   "nCalls": 1
+  },
+  {
+   "id": "2tFCGCgsaYs",
+   "title": "Why Is Credo Stock Crashing, and is it a Buying Opportunity Right Now?",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-07T17:59:59.083529+00:00",
+   "nCalls": 1
+  },
+  {
+   "id": "uxuIBxI3-ZU",
+   "title": "3 Undervalued Dividend Stocks With Strong Momentum | Trading Near 52-Week Highs but Undervalued HOW?",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-07T17:59:59.083529+00:00",
+   "nCalls": 3
+  },
+  {
+   "id": "WFGwi7vBFiM",
+   "title": "SAP Stock Down 14% in One Week: Time to Buy?",
+   "creator": "The German Value Investor",
+   "channels": [
+    "The German Value Investor"
+   ],
+   "published_at": "2026-12-07T17:59:59.083529+00:00",
    "nCalls": 1
   },
   {
