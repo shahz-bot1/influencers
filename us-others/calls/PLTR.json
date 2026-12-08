@@ -21,6 +21,24 @@
    "analyzed_at": "2026-12-07T05:05:00+00:00"
   },
   {
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_id": "un8tQD4HKKE",
+   "video_title": "BUY HEAVY! These 7 Stocks Will Make Millionaires in 2027",
+   "published_at": "2026-12-02T16:55:26.704229+00:00",
+   "ticker": "PLTR",
+   "direction": "BUY",
+   "stated_price": null,
+   "thesis": "Revenue expected to nearly double this year with a free cash flow margin over 100% (TTM free cash flow vs last year's revenue); asset-light AIP platform helps enterprises use AI on their own data; government contracts add stickiness.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null,
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-08T05:05:00+00:00"
+  },
+  {
    "video_id": "scqLPoVoRmY",
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
@@ -103,11 +121,11 @@
   },
   {
    "channel": "Daniel Pronk",
-   "idx": 2
+   "idx": 3
   },
   {
    "channel": "Tom Nash",
-   "idx": 3
+   "idx": 4
   }
  ]
 }
