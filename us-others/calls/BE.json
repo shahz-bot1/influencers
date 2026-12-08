@@ -3,6 +3,24 @@
  "slug": "BE",
  "calls": [
   {
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_id": "un8tQD4HKKE",
+   "video_title": "BUY HEAVY! These 7 Stocks Will Make Millionaires in 2027",
+   "published_at": "2026-12-02T16:55:26.704229+00:00",
+   "ticker": "BE",
+   "direction": "BUY",
+   "stated_price": null,
+   "thesis": "Honourable mention, not one of the seven: likes it and valuations look good after the sell-off, with a lock on co-located data-centre power generation, but more volatile than the seven picks.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null,
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-08T05:05:00+00:00"
+  },
+  {
    "video_id": "S_sE7Fc3wPI",
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
