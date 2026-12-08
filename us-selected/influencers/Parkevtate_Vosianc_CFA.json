@@ -4,12 +4,68 @@
  "slug": "Parkevtate_Vosianc_CFA",
  "calls": [
   {
+   "ticker": "ASTS",
+   "tickerSlug": "ASTS",
+   "direction": "BUY",
+   "date": "2026-12-08T14:45:41.921509+00:00",
+   "price": "~$30 (stated); DCF fair value $40",
+   "video_id": "6G-Oa6_YK8Q"
+  },
+  {
+   "ticker": "MSFT",
+   "tickerSlug": "MSFT",
+   "direction": "BUY",
+   "date": "2026-12-08T12:55:41.921509+00:00",
+   "price": "Current price not stated clearly in captions (garbled); forward PE 18.5; DCF fair value $615",
+   "video_id": "jd7piVcyq5M"
+  },
+  {
    "ticker": "NVDA",
    "tickerSlug": "NVDA",
    "direction": "HOLD",
    "date": "2026-12-07T19:58:12.499689+00:00",
    "price": "DCF fair value cut to $243 (was $277; was $303 before the saga); beta raised 2.4 to 2.65 (second rise in a week); stock ~$139",
    "video_id": "gu8kFLDxRso"
+  },
+  {
+   "ticker": "SPCX",
+   "tickerSlug": "SPCX",
+   "direction": "BUY",
+   "date": "2026-12-07T17:59:59.083529+00:00",
+   "price": "~$140 (stated); DCF fair value $143",
+   "video_id": "UzcgntiClCs"
+  },
+  {
+   "ticker": "CRDO",
+   "tickerSlug": "CRDO",
+   "direction": "BUY",
+   "date": "2026-12-07T16:59:59.083529+00:00",
+   "price": "$111 (stated); DCF fair value $109",
+   "video_id": "2tFCGCgsaYs"
+  },
+  {
+   "ticker": "CL",
+   "tickerSlug": "CL",
+   "direction": "BUY",
+   "date": "2026-12-07T15:59:59.083529+00:00",
+   "price": "$98.60 (stated); DCF fair value $114.50",
+   "video_id": "uxuIBxI3-ZU"
+  },
+  {
+   "ticker": "LLY",
+   "tickerSlug": "LLY",
+   "direction": "BUY",
+   "date": "2026-12-07T15:59:59.083529+00:00",
+   "price": "$1,410 (stated); DCF fair value $1,655",
+   "video_id": "uxuIBxI3-ZU"
+  },
+  {
+   "ticker": "PG",
+   "tickerSlug": "PG",
+   "direction": "BUY",
+   "date": "2026-12-07T15:59:59.083529+00:00",
+   "price": "$174.32 (stated); DCF fair value $204",
+   "video_id": "uxuIBxI3-ZU"
   },
   {
    "ticker": "PLTR",
