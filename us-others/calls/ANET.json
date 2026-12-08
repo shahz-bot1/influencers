@@ -3,6 +3,24 @@
  "slug": "ANET",
  "calls": [
   {
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_id": "un8tQD4HKKE",
+   "video_title": "BUY HEAVY! These 7 Stocks Will Make Millionaires in 2027",
+   "published_at": "2026-12-02T16:55:26.704229+00:00",
+   "ticker": "ANET",
+   "direction": "BUY",
+   "stated_price": null,
+   "thesis": "49% revenue growth, 58% free cash flow margin; asset-light networking leader — with Broadcom and Astera Labs it controls data-centre networking; previously recommended and still a top neglected AI name. Prior AVOID (30 Nov) reversed.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null,
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-08T05:05:00+00:00"
+  },
+  {
    "video_id": "S_sE7Fc3wPI",
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
