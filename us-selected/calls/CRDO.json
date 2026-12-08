@@ -3,6 +3,25 @@
  "slug": "CRDO",
  "calls": [
   {
+   "video_id": "2tFCGCgsaYs",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Why Is Credo Stock Crashing, and is it a Buying Opportunity Right Now?",
+   "published_at": "2026-12-07T16:59:59.083529+00:00",
+   "analyzed_at": "2026-12-08T11:00:43Z",
+   "collab": false,
+   "ticker": "CRDO",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "$111 (stated); DCF fair value $109",
+   "fair_value": "$109",
+   "thesis": "BUY with low confidence — first tracked Parkevtate CRDO call; he says he upgraded it (recorded 3 Dec) after judging it not a buying opportunity on 17 Nov. Down ~two-thirds from ~$300; DCF says fairly valued ($109 vs $111) but forward PE 11.3 looks undervalued vs the S&P mid-20s.",
+   "base_case": "OmniConnect to $1B annualised run rate FY28; operating margin 31% TTM (from ~-30% in 2024); $873M cash, ~$19M debt; Wall Street sees EPS +51%/yr.",
+   "bull_case": "Data-centre build-out keeps connectivity demand rising; margins expand with scale.",
+   "bear_case": "One customer ~50% of revenue; gross margin guided down to ~66% next quarter; grouped with all AI semis facing an earnings collapse after the build-out."
+  },
+  {
    "video_id": "cRAhLgo60Xw",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -135,20 +154,24 @@
  ],
  "byInf": [
   {
-   "channel": "Couch Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "MarketBeat",
+   "channel": "Couch Investor",
    "idx": 1
   },
   {
-   "channel": "BWB - Business With Brian",
+   "channel": "MarketBeat",
    "idx": 2
   },
   {
+   "channel": "BWB - Business With Brian",
+   "idx": 3
+  },
+  {
    "channel": "Mark Roussin CPA",
-   "idx": 4
+   "idx": 5
   }
  ]
 }
