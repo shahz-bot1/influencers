@@ -21,6 +21,24 @@
    "analyzed_at": "2026-12-07T05:05:00+00:00"
   },
   {
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_id": "un8tQD4HKKE",
+   "video_title": "BUY HEAVY! These 7 Stocks Will Make Millionaires in 2027",
+   "published_at": "2026-12-02T16:55:26.704229+00:00",
+   "ticker": "MRVL",
+   "direction": "BUY",
+   "stated_price": null,
+   "thesis": "47% revenue growth, 40% free cash flow margin; custom silicon plus optical connectivity and high-speed networking, a key data-centre bottleneck.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null,
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-08T05:05:00+00:00"
+  },
+  {
    "video_id": "fOe_Ck6pBsE",
    "channel": "Jose Najarro Stocks",
    "handle": "@josenajarrostocks",
@@ -81,7 +99,7 @@
   },
   {
    "channel": "Jose Najarro Stocks",
-   "idx": 1
+   "idx": 2
   }
  ]
 }
