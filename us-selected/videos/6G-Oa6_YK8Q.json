@@ -1,0 +1,27 @@
+{
+ "video_id": "6G-Oa6_YK8Q",
+ "title": "Why Is AST SpaceMobile Stock Crashing, and is it a Buying Opportunity? | ASTS Stock Analysis",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-08T14:45:41.921509+00:00",
+ "summary": "Parkevtate asks whether AST SpaceMobile's 64% year-to-date crash in 2026 is a buying opportunity for high-risk long-term investors. Management reaffirmed plans for intermittent nationwide service in the US, Canada, Japan and Saudi Arabia by end-2026, with beta trials in early 2027 once about 25 satellites are deployed, and six ASIC-enabled satellites launching per month by December 2026 — though he warns these schedules have often slipped. ASTS also announced it will buy Firefly's Miranda and Vera engine IP and build its own 20-ton reusable rocket, with first launches planned for late 2028, at $400M upfront in cash and stock plus three years of payments. He frames this as 'owner's economics' but flags heavy capital and execution risk in a field where only SpaceX and China have shown full reusability at scale. On the positive side, ASTS secured $1B in Japanese subsidies for mid-band satellite manufacturing plus a $1.2B pipeline of quasi-government financing for 2027, and management targets approaching $1B of revenue in the 12 months after commercial launch, backed by government wins including a $100M Space Force award. Financially, trailing revenue is $143M (up from ~$20M in late 2022) but free cash flow is -$1.9B and long-term debt of $4.1B exceeds $2.8B of cash. His updated DCF values the stock at $40 versus ~$30 now, and forward price-to-sales of 16.4 is about 10% of its 2025 peak of 160. He upgrades ASTS to a BUY for the first time ever — high risk tolerance only — after warning against it since at least 9 October. Note: the captions garble a few words (e.g. 'AST & S SpaceMobile', 'AST & Mobile'), but the figures and the call are clear.",
+ "calls": [
+  {
+   "video_id": "6G-Oa6_YK8Q",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Why Is AST SpaceMobile Stock Crashing, and is it a Buying Opportunity? | ASTS Stock Analysis",
+   "published_at": "2026-12-08T14:45:41.921509+00:00",
+   "analyzed_at": "2026-12-08T23:02:52Z",
+   "collab": false,
+   "ticker": "ASTS",
+   "direction": "BUY",
+   "flip": false,
+   "price_at_call": "~$30 (stated); DCF fair value $40",
+   "fair_value": "$40",
+   "thesis": "BUY — first tracked Parkevtate call on ASTS, upgraded for the first time ever after warning against buying since at least 9 Oct. FV $40 vs ~$30 after a 64% YTD fall; forward price-to-sales 16.4 vs ~160 in 2025. Only for high-risk-tolerance investors.",
+   "base_case": "Intermittent nationwide service in US, Canada, Japan and Saudi Arabia by end-2026, beta trials early 2027 after ~25 satellites deployed; 6 ASIC-enabled satellites per month by Dec 2026; approaching $1B revenue in the 12 months after commercial launch.",
+   "bull_case": "Vertical integration (Firefly Miranda/Vera engine IP, own 20-ton reusable rocket from late 2028) brings launch costs in-house; $1B Japan subsidy plus a $1.2B quasi-government financing pipeline for 2027; government wins including a $100M Space Force award.",
+   "bear_case": "Free cash flow -$1.9B trailing 12 months; long-term debt $4.1B (up ~10x in 18 months) vs $2.8B cash and short-term investments; launch schedules have repeatedly slipped; vertical integration makes the business more capital-intensive with big execution risk."
+  }
+ ]
+}
