@@ -1,0 +1,28 @@
+{
+ "video_id": "WFGwi7vBFiM",
+ "title": "SAP Stock Down 14% in One Week: Time to Buy?",
+ "creator": "The German Value Investor",
+ "published_at": "2026-12-07T17:59:59.083529+00:00",
+ "summary": "The German Value Investor examines SAP after a 14% share-price drop between 16 and 20 November, asking whether it is time to buy. He covers the departure of board member Christian Sewing — the captions later garble the name as 'Thomas Sewing' — the fifth board exit since 2024, and a Bloomberg report of 10,000 job cuts on 26 November that SAP has not confirmed, noting the cuts were reported after the fall and could lower future costs. SAP's cloud business grew 23% in the first nine months and 26% in Q3 to €6.7bn, with total revenue up 13% to €10.3bn; secured cloud revenue of €24.1bn is up 26% year on year. The biggest opportunity is the 54% of users still on the old ECC system, whose maintenance ends at the end of 2027, forcing a move to cloud — though an EU commitment lets customers use cheaper third-party maintenance. The biggest risk is AI: 77% of AI-using customers rely on other providers and only 3% on SAP, threatening its per-user licensing model. His scenario calculator grades SAP 2.07, with a fair price of just under €250, nearly 30% above the current price, and a weighted expected return of 9%; in a negative scenario the downside exceeds 50%. His verdict is fairly to slightly cheap, with a buy limit of €165, about €30 below the current price. One quoted figure looks garbled: the Sequoia-linked firm's SAP ADR position is given a value of about $240 billion. Call: SAP CONDITIONAL_BUY @ €165, first tracked.",
+ "calls": [
+  {
+   "video_id": "WFGwi7vBFiM",
+   "channel": "The German Value Investor",
+   "handle": "@TheGermanValueInvestor",
+   "video_title": "SAP Stock Down 14% in One Week: Time to Buy?",
+   "published_at": "2026-12-07T15:59:59.083529+00:00",
+   "analyzed_at": "2026-12-08T11:00:43Z",
+   "collab": false,
+   "ticker": "SAP",
+   "direction": "CONDITIONAL_BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "buy limit €165 (current ~€195); fair value just under €250",
+   "fair_value": "just under €250",
+   "thesis": "CONDITIONAL_BUY — first tracked SAP call. Fairly to slightly cheap (fair ~€250 vs ~€195, ~30% gap) but without a large margin of safety, so buy limit €165, €30 below current; 'closer to the buy limit than to the hold limit'. Weighted expected return ~9%.",
+   "base_case": "12% earnings growth/yr for 5 yrs then 8% → fair PE ~25; cloud +26% in Q3, backlog €24.1B (+26%); 54% of users still on old ECC, forced cloud migration by 2027–30.",
+   "bull_case": "+90% upside in the positive scenario.",
+   "bear_case": "Downside >50% if growth collapses to 3% then 1%; AI agents could cut licence counts (77% of AI users rely on other providers, only 3% on SAP); fifth board departure since 2024."
+  }
+ ]
+}
