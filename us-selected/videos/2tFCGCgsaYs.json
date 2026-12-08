@@ -1,0 +1,28 @@
+{
+ "video_id": "2tFCGCgsaYs",
+ "title": "Why Is Credo Stock Crashing, and is it a Buying Opportunity Right Now?",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-07T17:59:59.083529+00:00",
+ "summary": "Parkevtate explains why Credo Technology Group (CRDO) has fallen roughly two-thirds from about $300 per share earlier in the year and whether it is now a buying opportunity. The main drags are customer concentration — a single customer accounted for roughly 50% of revenue in the most recently completed quarter, the highest concentration among the companies he follows — and management guiding gross margins down sequentially to about 66% at the midpoint next quarter, disappointing investors who expected margins to expand with surging revenue, compounded by the broader semiconductor and AI-stock downturn. On the positive side, management reaffirmed guidance for its OmniConnect product to reach a $1 billion annualised run rate in fiscal 2028, Wall Street expects earnings per share to grow 51% per year over the next several years, operating margins reached 31% over the trailing twelve months versus around negative 30% as recently as 2024, and the balance sheet is pristine with $873 million in cash and short-term investments against just $19.4 million of long-term debt. Valuation is mixed: the forward P/E of 11.3 looks cheap versus the S&P 500's mid-20s, but his DCF model gives a $109 fair value versus a $111 market price, so fairly valued on DCF and undervalued on the P/E multiple. He upgrades Credo to a BUY with low confidence, noting he last evaluated it on 17 November and did not then consider it a buying opportunity. Other tickers discussed: Micron, SanDisk and Nvidia, all cited as semiconductor names trading at single-digit forward P/E ratios. Note: the caption says the upgrade was made 'today, December 3rd, 2026', which differs from the 7 December publication date — the video appears to have been recorded on 3 December. Call: CRDO BUY (low confidence) — DCF fair value $109 vs $111 market price; forward P/E 11.3.",
+ "calls": [
+  {
+   "video_id": "2tFCGCgsaYs",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Why Is Credo Stock Crashing, and is it a Buying Opportunity Right Now?",
+   "published_at": "2026-12-07T16:59:59.083529+00:00",
+   "analyzed_at": "2026-12-08T11:00:43Z",
+   "collab": false,
+   "ticker": "CRDO",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "$111 (stated); DCF fair value $109",
+   "fair_value": "$109",
+   "thesis": "BUY with low confidence — first tracked Parkevtate CRDO call; he says he upgraded it (recorded 3 Dec) after judging it not a buying opportunity on 17 Nov. Down ~two-thirds from ~$300; DCF says fairly valued ($109 vs $111) but forward PE 11.3 looks undervalued vs the S&P mid-20s.",
+   "base_case": "OmniConnect to $1B annualised run rate FY28; operating margin 31% TTM (from ~-30% in 2024); $873M cash, ~$19M debt; Wall Street sees EPS +51%/yr.",
+   "bull_case": "Data-centre build-out keeps connectivity demand rising; margins expand with scale.",
+   "bear_case": "One customer ~50% of revenue; gross margin guided down to ~66% next quarter; grouped with all AI semis facing an earnings collapse after the build-out."
+  }
+ ]
+}
