@@ -3,6 +3,25 @@
  "slug": "PG",
  "calls": [
   {
+   "video_id": "uxuIBxI3-ZU",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "3 Undervalued Dividend Stocks With Strong Momentum | Trading Near 52-Week Highs but Undervalued HOW?",
+   "published_at": "2026-12-07T15:59:59.083529+00:00",
+   "analyzed_at": "2026-12-08T11:00:43Z",
+   "collab": false,
+   "ticker": "PG",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "$174.32 (stated); DCF fair value $204",
+   "fair_value": "$204",
+   "thesis": "BUY reiterated (prior BUY 27 Oct) — ~17% undervalued while sitting $0.24 below its $174.56 52-week high; 'arguably the best managed company in the world' in its category, an 'excellent inclusion' for diversification away from tech/AI.",
+   "base_case": "Business improved substantially over 3–5 years; management reinvigorated growth despite trade barriers and higher costs.",
+   "bull_case": null,
+   "bear_case": "Trade barriers, higher oil and transport costs are headwinds; dividend yield 2.48% is the best of the three but still modest."
+  },
+  {
    "video_id": "os1bRgXotuY",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
