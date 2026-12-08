@@ -39,6 +39,24 @@
    "analyzed_at": "2026-12-07T05:05:00+00:00"
   },
   {
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_id": "un8tQD4HKKE",
+   "video_title": "BUY HEAVY! These 7 Stocks Will Make Millionaires in 2027",
+   "published_at": "2026-12-02T16:55:26.704229+00:00",
+   "ticker": "AMD",
+   "direction": "HOLD",
+   "stated_price": null,
+   "thesis": "Recommended near $100, now over $400 even after the sell-off; go back to the fundamentals and be picky — no fresh buying urged at this level. Prior BUY (6 Dec) softened.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null,
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-08T05:05:00+00:00"
+  },
+  {
    "channel": "Jose Najarro Stocks",
    "handle": "@josenajarrostocks",
    "video_id": "CoBWpQcrtFg",
@@ -160,7 +178,7 @@
   },
   {
    "channel": "Daniel Pronk",
-   "idx": 3
+   "idx": 4
   }
  ]
 }
