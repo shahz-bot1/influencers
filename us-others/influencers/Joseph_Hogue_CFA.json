@@ -124,6 +124,86 @@
    "video_id": "vN_BQtriM-Q"
   },
   {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "BUY",
+   "date": "2026-12-02T16:55:26.704229+00:00",
+   "price": null,
+   "video_id": "un8tQD4HKKE"
+  },
+  {
+   "ticker": "AVGO",
+   "tickerSlug": "AVGO",
+   "direction": "BUY",
+   "date": "2026-12-02T16:55:26.704229+00:00",
+   "price": null,
+   "video_id": "un8tQD4HKKE"
+  },
+  {
+   "ticker": "MRVL",
+   "tickerSlug": "MRVL",
+   "direction": "BUY",
+   "date": "2026-12-02T16:55:26.704229+00:00",
+   "price": null,
+   "video_id": "un8tQD4HKKE"
+  },
+  {
+   "ticker": "ANET",
+   "tickerSlug": "ANET",
+   "direction": "BUY",
+   "date": "2026-12-02T16:55:26.704229+00:00",
+   "price": null,
+   "video_id": "un8tQD4HKKE"
+  },
+  {
+   "ticker": "TSM",
+   "tickerSlug": "TSM",
+   "direction": "BUY",
+   "date": "2026-12-02T16:55:26.704229+00:00",
+   "price": null,
+   "video_id": "un8tQD4HKKE"
+  },
+  {
+   "ticker": "PLTR",
+   "tickerSlug": "PLTR",
+   "direction": "BUY",
+   "date": "2026-12-02T16:55:26.704229+00:00",
+   "price": null,
+   "video_id": "un8tQD4HKKE"
+  },
+  {
+   "ticker": "FTNT",
+   "tickerSlug": "FTNT",
+   "direction": "BUY",
+   "date": "2026-12-02T16:55:26.704229+00:00",
+   "price": null,
+   "video_id": "un8tQD4HKKE"
+  },
+  {
+   "ticker": "MU",
+   "tickerSlug": "MU",
+   "direction": "BUY",
+   "date": "2026-12-02T16:55:26.704229+00:00",
+   "price": null,
+   "video_id": "un8tQD4HKKE"
+  },
+  {
+   "ticker": "BE",
+   "tickerSlug": "BE",
+   "direction": "BUY",
+   "date": "2026-12-02T16:55:26.704229+00:00",
+   "price": null,
+   "video_id": "un8tQD4HKKE"
+  },
+  {
+   "ticker": "AMD",
+   "tickerSlug": "AMD",
+   "direction": "HOLD",
+   "date": "2026-12-02T16:55:26.704229+00:00",
+   "price": null,
+   "video_id": "un8tQD4HKKE"
+  },
+  {
    "ticker": "ICAP",
    "tickerSlug": "ICAP",
    "direction": "BUY",
