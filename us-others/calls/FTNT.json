@@ -23,6 +23,24 @@
   {
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
+   "video_id": "un8tQD4HKKE",
+   "video_title": "BUY HEAVY! These 7 Stocks Will Make Millionaires in 2027",
+   "published_at": "2026-12-02T16:55:26.704229+00:00",
+   "ticker": "FTNT",
+   "direction": "BUY",
+   "stated_price": null,
+   "thesis": "Best growth-plus-cash pick in cybersecurity: 20% revenue growth converting 41% into free cash flow, ahead of PANW and CRWD on cash conversion; established platform, recurring services revenue, best cost control in the industry.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null,
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-08T05:05:00+00:00"
+  },
+  {
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
    "video_id": "yREsOM2y6io",
    "video_title": "PROOF These 5 Stocks Will Make Millionaires",
    "published_at": "2026-11-27T16:55:26.285315+00:00",
@@ -136,7 +154,7 @@
   },
   {
    "channel": "Daniel Pronk",
-   "idx": 4
+   "idx": 5
   }
  ]
 }
