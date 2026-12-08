@@ -21,6 +21,24 @@
    "analyzed_at": "2026-12-07T05:05:00+00:00"
   },
   {
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_id": "un8tQD4HKKE",
+   "video_title": "BUY HEAVY! These 7 Stocks Will Make Millionaires in 2027",
+   "published_at": "2026-12-02T16:55:26.704229+00:00",
+   "ticker": "AVGO",
+   "direction": "BUY",
+   "stated_price": null,
+   "thesis": "66% revenue growth with an 84% free cash flow margin — even higher cash conversion than Nvidia; custom TPU accelerators challenge Nvidia's GPUs, plus chips, networking and software breadth.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null,
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-08T05:05:00+00:00"
+  },
+  {
    "video_id": "S_sE7Fc3wPI",
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
@@ -113,7 +131,7 @@
   },
   {
    "channel": "Jose Najarro Stocks",
-   "idx": 4
+   "idx": 5
   }
  ]
 }
