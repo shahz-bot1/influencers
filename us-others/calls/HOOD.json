@@ -3,6 +3,24 @@
  "slug": "HOOD",
  "calls": [
   {
+   "channel": "Asymmetric Investing",
+   "handle": "@asymmetricinvesting",
+   "video_id": "Ymv42LTcuXQ",
+   "video_title": "The Truth About Robinhood Stock (It's Not Just Crypto)",
+   "published_at": "2026-12-07T16:55:33.896766+00:00",
+   "ticker": "HOOD",
+   "direction": "CONDITIONAL_BUY",
+   "stated_price": "$74 (more interested); below $60/$50 a phenomenal opportunity",
+   "thesis": "Crypto is a small part of the business; ex-crypto revenue is $4.5B TTM and growing steadily, P/E 34 and P/FCF 22 are reasonable, but user growth is slow (~30M funded customers) and P/S near 14 is rich — on his short list, not a no-brainer buy today; his cost basis is in the $20s. Prior BUY (10 Oct) softened to a price-conditional stance.",
+   "base_case": "Holds in the asymmetric portfolio at a $20s cost basis; buys more only on weakness.",
+   "bull_case": "A 20-30% drop to $50-60 would be a phenomenal opportunity as the business matures away from YOLO trading.",
+   "bear_case": "User growth stays slow and crypto drag continues; P/S near 14 leaves little room for disappointment.",
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-08T05:05:00+00:00"
+  },
+  {
    "video_id": "scqLPoVoRmY",
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
@@ -47,12 +65,12 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Hogue, CFA",
+   "channel": "Asymmetric Investing",
    "idx": 0
   },
   {
-   "channel": "Asymmetric Investing",
-   "idx": 2
+   "channel": "Joseph Hogue, CFA",
+   "idx": 1
   }
  ]
 }
