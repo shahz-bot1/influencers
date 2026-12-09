@@ -3,6 +3,25 @@
  "slug": "BA",
  "calls": [
   {
+   "video_id": "VXljUB4f0vE",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "Mark Roussin's Top 4 Stocks for 2027!",
+   "published_at": "2026-12-09T21:58:01.153717+00:00",
+   "analyzed_at": "2026-12-09T23:05:00Z",
+   "collab": true,
+   "ticker": "BA",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": null,
+   "fair_value": null,
+   "thesis": "BUY reiterated (was BUY 15 Nov; no flip). A turnaround pick for 2027 and beyond: record order backlog, FAA allowing deliveries to rise slowly, and free cash flow swinging from negative to strongly positive - with a dividend possibly returning around 2028-30. Build slowly and be patient.",
+   "base_case": "Two-horse race with Airbus; a rising backlog shows customers have not lost confidence.",
+   "bull_case": "Deliveries keep rising and cash flow flips positive.",
+   "bear_case": "The turnaround stalls and the pullback of the past month deepens."
+  },
+  {
    "video_id": "_10-UkM-akU",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -62,7 +81,7 @@
   },
   {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 1
+   "idx": 2
   }
  ]
 }
