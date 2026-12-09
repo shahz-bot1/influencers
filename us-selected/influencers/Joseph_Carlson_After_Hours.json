@@ -4,6 +4,46 @@
  "slug": "Joseph_Carlson_After_Hours",
  "calls": [
   {
+   "ticker": "AMZN",
+   "tickerSlug": "AMZN",
+   "direction": "BUY",
+   "date": "2026-12-08T20:55:06.874436+00:00",
+   "price": "$350 target",
+   "video_id": "KjdFzs39LVM"
+  },
+  {
+   "ticker": "META",
+   "tickerSlug": "META",
+   "direction": "BUY",
+   "date": "2026-12-08T20:55:06.874436+00:00",
+   "price": "$664; 19.4x forward PE",
+   "video_id": "KjdFzs39LVM"
+  },
+  {
+   "ticker": "EAT",
+   "tickerSlug": "EAT",
+   "direction": "BUY",
+   "date": "2026-12-08T20:55:06.874436+00:00",
+   "price": "15x forward PE; ~7% free-cash-flow yield",
+   "video_id": "KjdFzs39LVM"
+  },
+  {
+   "ticker": "TSM",
+   "tickerSlug": "TSM",
+   "direction": "BUY",
+   "date": "2026-12-08T20:55:06.874436+00:00",
+   "price": null,
+   "video_id": "KjdFzs39LVM"
+  },
+  {
+   "ticker": "IEP",
+   "tickerSlug": "IEP",
+   "direction": "AVOID",
+   "date": "2026-12-08T20:55:06.874436+00:00",
+   "price": null,
+   "video_id": "KjdFzs39LVM"
+  },
+  {
    "ticker": "EAT",
    "tickerSlug": "EAT",
    "direction": "BUY",
