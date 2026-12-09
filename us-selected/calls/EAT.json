@@ -3,6 +3,24 @@
  "slug": "EAT",
  "calls": [
   {
+   "video_id": "KjdFzs39LVM",
+   "channel": "Joseph Carlson After Hours",
+   "handle": "@JosephCarlsonAfterHours",
+   "video_title": "These Are My Favorite Stocks",
+   "published_at": "2026-12-08T20:55:06.874436+00:00",
+   "analyzed_at": "2026-12-09T06:57:00Z",
+   "collab": false,
+   "ticker": "EAT",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "15x forward PE; ~7% free-cash-flow yield",
+   "thesis": "BUY reiterated — Chili's/Brinker turnaround. The $10.99 '3 for Me' undercuts fast-food pricing ($11.20 In-N-Out combo) with a bigger meal, and the multiple should expand toward peers. Caveat: normal restaurant risk; he would not put all his money in it.",
+   "base_case": null,
+   "bull_case": "If Chili's re-rates from 15x forward PE to Cheesecake Factory's multiple, a 30-40% gain; to Texas Roadhouse's 26x, around 80%.",
+   "bear_case": null
+  },
+  {
    "video_id": "97X3RGNXi2M",
    "channel": "Joseph Carlson After Hours",
    "handle": "@JosephCarlsonAfterHours",
