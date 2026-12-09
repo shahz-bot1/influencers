@@ -3,6 +3,25 @@
  "slug": "ANT",
  "calls": [
   {
+   "video_id": "yvI8XZPXep4",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Is Anthropic Stock an Undervalued AI Stock to Buy Right Now in December? | ANT Stock DCF",
+   "published_at": "2026-12-09T12:55:38.949671+00:00",
+   "analyzed_at": "2026-12-09T14:57:40Z",
+   "collab": false,
+   "ticker": "ANT",
+   "direction": "BUY",
+   "flip": true,
+   "stance_flip": "CONDITIONAL_BUY (2026-11-19) -> BUY",
+   "price_at_call": "$115.68 (stated)",
+   "fair_value": "Not stated in captions (figure garbled/missing)",
+   "thesis": "BUY — FLIP from CONDITIONAL_BUY (19 Nov, when he waited for shares to settle after the $83 IPO). First DCF on Anthropic: WACC 17.4% (beta 2.5, cost of equity 20%), FCF from $4.86B in 2026 to $204B in the outer years; at $115.68 the stock still looks undervalued despite being up 18%+ since the November IPO and a $1.7T market cap. Low conviction — limited data, only ~1 month public — and high-risk-tolerance only.",
+   "base_case": "Agentic AI adoption broadens, enterprises use its services more, R&D as a share of revenue falls as revenue scales; FCF turns positive again in 2028 at $8.5B after -$14B in 2027.",
+   "bull_case": "Growth stays extraordinary and the platform becomes an enterprise/consumer software platform — 'significant growth ahead'.",
+   "bear_case": "Open-weight and cheaper Chinese models threaten its edge, falling token prices squeeze revenue, compute supply constrains growth, and regulation is an open question."
+  },
+  {
    "video_id": "pIj2206VQMc",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -66,11 +85,11 @@
   },
   {
    "channel": "Couch Investor",
-   "idx": 1
+   "idx": 2
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 2
+   "idx": 3
   }
  ]
 }
