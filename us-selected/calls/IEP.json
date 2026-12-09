@@ -1,0 +1,30 @@
+{
+ "ticker": "IEP",
+ "slug": "IEP",
+ "calls": [
+  {
+   "video_id": "KjdFzs39LVM",
+   "channel": "Joseph Carlson After Hours",
+   "handle": "@JosephCarlsonAfterHours",
+   "video_title": "These Are My Favorite Stocks",
+   "published_at": "2026-12-08T20:55:06.874436+00:00",
+   "analyzed_at": "2026-12-09T06:57:00Z",
+   "collab": false,
+   "ticker": "IEP",
+   "direction": "AVOID",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": null,
+   "thesis": "AVOID — first tracked call (fail-of-the-week segment on Carl Icahn, who has lost 93% of his wealth). Icahn Enterprises is a collection of declining, low-quality businesses funding unsustainable dividends by issuing shares, with far more debt than cash and no cash or net income coming in. 'The worst investment you could possibly make... this thing is going under.'",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Joseph Carlson After Hours",
+   "idx": 0
+  }
+ ]
+}
