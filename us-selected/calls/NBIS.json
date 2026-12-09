@@ -3,6 +3,25 @@
  "slug": "NBIS",
  "calls": [
   {
+   "video_id": "6J5aTS68EXc",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Huge News for CoreWeave Stock, Nebius Stock, and IREN Stock Investors | CRWV Stock, NBIS Stock",
+   "published_at": "2026-12-09T14:45:38.949671+00:00",
+   "analyzed_at": "2026-12-09T14:57:40Z",
+   "collab": false,
+   "ticker": "NBIS",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "$93 (stated)",
+   "fair_value": "$235 (his DCF)",
+   "thesis": "BUY reiterated (prior BUY) — same Bloomberg Intelligence neo-cloud capex cut; at $93 vs his $235 fair value Nebius looks 'extremely undervalued', with the elevated risk already reflected in the valuation; attractive for high-risk-tolerance long-term investors.",
+   "base_case": "Funding strain eased by customer prepayments and GPU-collateralised borrowing; permitting/construction delays remain the binding constraint.",
+   "bull_case": "Capex near Bloomberg's estimates makes the whole AI ecosystem, neo-clouds included, an incredible value.",
+   "bear_case": "Permitting and construction delays persist and capex peaks around 2029."
+  },
+  {
    "video_id": "euEzWexD0ow",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -556,20 +575,20 @@
  ],
  "byInf": [
   {
-   "channel": "Couch Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Couch Investor",
    "idx": 1
   },
   {
    "channel": "MarketBeat",
-   "idx": 3
+   "idx": 4
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 10
+   "idx": 11
   }
  ]
 }
