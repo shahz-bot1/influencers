@@ -3,6 +3,23 @@
  "slug": "AMZN",
  "calls": [
   {
+   "video_id": "JixT1xs_uuk",
+   "video_title": "I'm Buying As Much Of These Stocks As I Can - Here's Why",
+   "channel": "Daniel Pronk",
+   "handle": "@danielpronk",
+   "ticker": "AMZN",
+   "direction": "BUY",
+   "thesis": "Reiterated BUY (last BUY 5 Dec). Bought more shares today before recording; Amazon is his second-largest position and he keeps adding. Most data-centre capacity under construction (18.6 GW, 23.7 GW permitted/planned); Tranium 3 now beats Nvidia GB 300 on inference price-performance and could become a big third-party revenue stream. Declining ROIC (18.5% Q3 2026 vs 27.5% Q1 2025; AWS 32% in 2020 to 19% TTM) is a denominator effect of the AI build-out, as with stores in 2022 — profits should follow once assets come online. P/OCF ~16.7 vs ~25 long-term median, revenue growth accelerating, gross and operating margins at all-time highs; AWS could grow 40%+ over the next two years.",
+   "base_case": "Assets come online and get monetised; operating income accelerates with the asset base and ROIC recovers, as stores did after 2022.",
+   "bull_case": "Tranium sold to third parties becomes a massive new revenue stream; AWS growth 40%+ and margins stay at all-time highs.",
+   "bear_case": "Capex keeps outrunning operating income and the ROIC decline proves structural rather than a build-out lag.",
+   "stance_flip": false,
+   "price_at_call": "P/OCF ~16.7 vs ~25 long-term median; no share price or target stated",
+   "price": null,
+   "published_at": "2026-12-08T21:55:20.942170+00:00",
+   "analyzed_at": "2026-12-09T04:56:38.691777+00:00"
+  },
+  {
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
    "video_id": "vN_BQtriM-Q",
@@ -170,20 +187,20 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Hogue, CFA",
+   "channel": "Daniel Pronk",
    "idx": 0
   },
   {
-   "channel": "Daniel Pronk",
+   "channel": "Joseph Hogue, CFA",
    "idx": 1
   },
   {
    "channel": "Tom Nash",
-   "idx": 2
+   "idx": 3
   },
   {
    "channel": "Asymmetric Investing",
-   "idx": 11
+   "idx": 12
   }
  ]
 }
