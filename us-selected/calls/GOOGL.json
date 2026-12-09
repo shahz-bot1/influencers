@@ -3,6 +3,25 @@
  "slug": "GOOGL",
  "calls": [
   {
+   "video_id": "VXljUB4f0vE",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "Mark Roussin's Top 4 Stocks for 2027!",
+   "published_at": "2026-12-09T21:58:01.153717+00:00",
+   "analyzed_at": "2026-12-09T23:05:00Z",
+   "collab": true,
+   "ticker": "GOOGL",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": null,
+   "fair_value": null,
+   "thesis": "BUY reiterated (was BUY 2 Dec; no flip). His largest holding until Amazon passed it this month; still one of his highest-conviction names and a top-5 position.",
+   "base_case": "Gemini built in-house, search plus cloud, strong balance sheet.",
+   "bull_case": "Capex converts to growth as it has at Amazon.",
+   "bear_case": "Customer concentration and peak-capex risk across the hyperscalers."
+  },
+  {
    "video_id": "iuuPVjc-Txo",
    "channel": "The German Value Investor",
    "handle": "@TheGermanValueInvestor",
@@ -700,32 +719,32 @@
  ],
  "byInf": [
   {
-   "channel": "The German Value Investor",
+   "channel": "Mark Roussin CPA",
    "idx": 0
   },
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "The German Value Investor",
    "idx": 1
   },
   {
    "channel": "Couch Investor",
-   "idx": 2
+   "idx": 3
   },
   {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 5
+   "idx": 6
   },
   {
    "channel": "Joseph Carlson After Hours",
-   "idx": 9
+   "idx": 10
   },
   {
    "channel": "MarketBeat",
-   "idx": 12
+   "idx": 13
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 25
+   "idx": 26
   }
  ]
 }
