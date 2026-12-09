@@ -3,6 +3,25 @@
  "slug": "IREN",
  "calls": [
   {
+   "video_id": "6J5aTS68EXc",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Huge News for CoreWeave Stock, Nebius Stock, and IREN Stock Investors | CRWV Stock, NBIS Stock",
+   "published_at": "2026-12-09T14:45:38.949671+00:00",
+   "analyzed_at": "2026-12-09T14:57:40Z",
+   "collab": false,
+   "ticker": "IREN",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "$13 (stated)",
+   "fair_value": "$32 (his DCF)",
+   "thesis": "BUY reiterated (prior BUY) — same Bloomberg Intelligence neo-cloud capex cut; at $13 vs his $32 fair value IREN looks 'incredibly undervalued' for high-risk-tolerance long-term investors.",
+   "base_case": "Funding strain eased by prepayments and collateralised borrowing; permitting/construction delays persist.",
+   "bull_case": "Capex near Bloomberg's estimates lifts the whole AI ecosystem.",
+   "bear_case": "Permitting and construction delays drag on; capex peaks around 2029."
+  },
+  {
    "video_id": "gCNCotLkBYc",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -148,7 +167,7 @@
   },
   {
    "channel": "MarketBeat",
-   "idx": 3
+   "idx": 4
   }
  ]
 }
