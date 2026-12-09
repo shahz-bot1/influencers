@@ -3,6 +3,24 @@
  "slug": "META",
  "calls": [
   {
+   "video_id": "KjdFzs39LVM",
+   "channel": "Joseph Carlson After Hours",
+   "handle": "@JosephCarlsonAfterHours",
+   "video_title": "These Are My Favorite Stocks",
+   "published_at": "2026-12-08T20:55:06.874436+00:00",
+   "analyzed_at": "2026-12-09T06:57:00Z",
+   "collab": false,
+   "ticker": "META",
+   "direction": "BUY",
+   "flip": true,
+   "stance_flip": "HOLD (2026-11-18) -> BUY",
+   "price_at_call": "$664; 19.4x forward PE",
+   "thesis": "BUY — FLIP from HOLD. Founder-led pivot from metaverse to AI/supercomputing; revenue growing ~27.5% TTM, 3.64bn daily active people, Muse adoption accelerating (first 10m downloads in 40 days, next 10m in 28 days) — yet the stock has not repriced and at 19.4x forward PE is exceptionally cheap. Now a top pick for 2027 and a 12% position.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null
+  },
+  {
    "video_id": "9nTjfbR9dMM",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -558,24 +576,24 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Joseph Carlson After Hours",
    "idx": 0
   },
   {
-   "channel": "Couch Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 1
   },
   {
-   "channel": "Mark Roussin CPA",
-   "idx": 5
+   "channel": "Couch Investor",
+   "idx": 2
   },
   {
-   "channel": "Joseph Carlson After Hours",
+   "channel": "Mark Roussin CPA",
    "idx": 6
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 7
+   "idx": 8
   }
  ]
 }
