@@ -3,6 +3,25 @@
  "slug": "SCHD",
  "calls": [
   {
+   "video_id": "VXljUB4f0vE",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "Mark Roussin's Top 4 Stocks for 2027!",
+   "published_at": "2026-12-09T21:58:01.153717+00:00",
+   "analyzed_at": "2026-12-09T23:05:00Z",
+   "collab": true,
+   "ticker": "SCHD",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": null,
+   "fair_value": null,
+   "thesis": "BUY reiterated (was BUY 3 Dec; no flip). A top-5 holding and the pillar of his portfolio: high-quality cash-flowing businesses, no human element - the annual reconstitution acts as a valuation and dividend-yield reset. Outperformed QQQ and the S&P 500 in the 2026 AI drawdown; down years are mild (2022: -3% vs market -18%).",
+   "base_case": "Quality dividend ETF that holds the portfolio up when tech-heavy positions fall, and lags only when tech is flying.",
+   "bull_case": "Value keeps working and the reconstitution keeps rotating into cheaper, higher-yielding names.",
+   "bear_case": "Value stocks are expensive here (Coca-Cola ~30x, Costco ~50x, Walmart ~40x) and a value unwind would drag SCHD too."
+  },
+  {
    "video_id": "9Y6HI34Z0ZA",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -139,7 +158,7 @@
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 3
+   "idx": 4
   }
  ]
 }
