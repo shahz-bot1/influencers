@@ -3,6 +3,43 @@
  "slug": "AMZN",
  "calls": [
   {
+   "video_id": "VXljUB4f0vE",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "Mark Roussin's Top 4 Stocks for 2027!",
+   "published_at": "2026-12-09T21:58:01.153717+00:00",
+   "analyzed_at": "2026-12-09T23:05:00Z",
+   "collab": true,
+   "ticker": "AMZN",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": null,
+   "fair_value": null,
+   "thesis": "BUY reiterated (was BUY 29 Nov; no flip). A top-5 holding and his #1 2027 pick: diversified across cloud, e-commerce and advertising (now the world's third-largest ad business); AWS grew 39% this year with 40%+ guided. Keeps layering in and would buy it first if everything fell 30% overnight.",
+   "base_case": "Management's capex track record (Prime logistics build-out) shows the spending converts into margin later.",
+   "bull_case": "AWS growth compounds and the ad business keeps scaling.",
+   "bear_case": "Free cash flow stays negative for too long and the capex return never shows."
+  },
+  {
+   "video_id": "KjdFzs39LVM",
+   "channel": "Joseph Carlson After Hours",
+   "handle": "@JosephCarlsonAfterHours",
+   "video_title": "These Are My Favorite Stocks",
+   "published_at": "2026-12-08T20:55:06.874436+00:00",
+   "analyzed_at": "2026-12-09T06:57:00Z",
+   "collab": false,
+   "ticker": "AMZN",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "$350 target",
+   "thesis": "BUY reiterated — his top pick for 2027. One of the best combinations of fast growth, dominant market share and low downside, with asymmetric upside: AI/robotics will expand margins on a huge low-margin, labour-heavy operation. He holds $187,000 (12% of his portfolio) and expects earnings to grow 20-25% per year for many years.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null
+  },
+  {
    "video_id": "7j9j5O6PJ1g",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -508,24 +545,24 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Mark Roussin CPA",
    "idx": 0
   },
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Joseph Carlson After Hours",
+   "idx": 1
+  },
+  {
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 2
   },
   {
-   "channel": "Joseph Carlson After Hours",
-   "idx": 6
-  },
-  {
    "channel": "BWB - Business With Brian",
-   "idx": 8
+   "idx": 10
   },
   {
    "channel": "Couch Investor",
-   "idx": 10
+   "idx": 12
   }
  ]
 }
