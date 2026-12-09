@@ -3,6 +3,24 @@
  "slug": "TSM",
  "calls": [
   {
+   "video_id": "KjdFzs39LVM",
+   "channel": "Joseph Carlson After Hours",
+   "handle": "@JosephCarlsonAfterHours",
+   "video_title": "These Are My Favorite Stocks",
+   "published_at": "2026-12-08T20:55:06.874436+00:00",
+   "analyzed_at": "2026-12-09T06:57:00Z",
+   "collab": false,
+   "ticker": "TSM",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": null,
+   "thesis": "BUY reiterated — his other most recent buy and a 'no-brainer' pick for 2027. Growing ~40% per year; while NVIDIA, AMD, Google, hyperscalers and OpenAI fight over chip design, TSM will make all of those chips. Valuation attractive.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null
+  },
+  {
    "video_id": "9nTjfbR9dMM",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -248,20 +266,20 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Joseph Carlson After Hours",
    "idx": 0
   },
   {
-   "channel": "MarketBeat",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 1
   },
   {
-   "channel": "BWB - Business With Brian",
+   "channel": "MarketBeat",
    "idx": 2
   },
   {
-   "channel": "Joseph Carlson After Hours",
-   "idx": 4
+   "channel": "BWB - Business With Brian",
+   "idx": 3
   }
  ]
 }
