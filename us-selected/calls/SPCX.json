@@ -3,6 +3,25 @@
  "slug": "SPCX",
  "calls": [
   {
+   "video_id": "pMys6XptLRs",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Massive News for SpaceX Stock Invesetors | SPCX Stock Analysis",
+   "published_at": "2026-12-09T13:55:38.949671+00:00",
+   "analyzed_at": "2026-12-09T14:57:40Z",
+   "collab": false,
+   "ticker": "SPCX",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "$128 (stated)",
+   "fair_value": "$141 (his DCF)",
+   "thesis": "BUY reiterated (prior BUY on 2026-12-07, FV then $143 vs ~$140) — Tesla-SpaceX merger talks ended over valuation; he presents it as a first-time upgrade, but the Dec 7 video already recorded the BUY, so no flip. SpaceX at $128 trades below his $141 fair value — the first time he has seen any Musk company below his intrinsic value — and Musk's unmatched ability to market a stock to retail at premium valuations is the upside kicker. He is adding it to his watchlist and would buy more on further weakness.",
+   "base_case": "Core value (Starlink plus renting data-centre compute) alone justifies the current price; Musk marketing is pure upside.",
+   "bull_case": "The right Musk tweets/interviews could double the stock 'in a relatively short amount of time' as retail piles in on Mars/space-data-centre stories.",
+   "bear_case": "High-risk, high-reward: the story leans on Musk's marketing premium, which could evaporate; no explicit bear case quantified in the video."
+  },
+  {
    "video_id": "UzcgntiClCs",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
