@@ -3,6 +3,25 @@
  "slug": "ORCL",
  "calls": [
   {
+   "video_id": "VXljUB4f0vE",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "Mark Roussin's Top 4 Stocks for 2027!",
+   "published_at": "2026-12-09T21:58:01.153717+00:00",
+   "analyzed_at": "2026-12-09T23:05:00Z",
+   "collab": true,
+   "ticker": "ORCL",
+   "direction": "AVOID",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": null,
+   "fair_value": null,
+   "thesis": "AVOID, first tracked Roussin call on Oracle. Not a company he would touch: way too much debt and customer-concentration risk, in a sector where he is already wary of peak capex and concentrated hyperscaler backlogs.",
+   "base_case": "AI infrastructure demand is real.",
+   "bull_case": "Leverage and concentration prove manageable.",
+   "bear_case": "Debt load and concentrated customers turn into a balance-sheet problem."
+  },
+  {
    "video_id": "j0KBL2vYb6w",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
@@ -134,20 +153,20 @@
  ],
  "byInf": [
   {
-   "channel": "MarketBeat",
+   "channel": "Mark Roussin CPA",
    "idx": 0
   },
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "MarketBeat",
    "idx": 1
   },
   {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 2
+   "idx": 3
   },
   {
    "channel": "Couch Investor",
-   "idx": 7
+   "idx": 8
   }
  ]
 }
