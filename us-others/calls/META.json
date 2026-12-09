@@ -3,6 +3,23 @@
  "slug": "META",
  "calls": [
   {
+   "video_id": "JixT1xs_uuk",
+   "video_title": "I'm Buying As Much Of These Stocks As I Can - Here's Why",
+   "channel": "Daniel Pronk",
+   "handle": "@danielpronk",
+   "ticker": "META",
+   "direction": "BUY",
+   "thesis": "Reiterated BUY (last BUY 5 Dec). Actively buying more; now his third-largest position at ~10% of the portfolio and he will keep dollar-cost averaging if it stays in this range. Meta Muse launched in the EU (27 new countries, 35 total), #1 most-downloaded app in the UK, Spain, Japan, Canada and Australia, 750k global downloads on 1 Dec (510k/day avg vs 260k prior month) with day-7 retention up 15% and day-14 up 14%. New Muse Ember 1.1 model pushes the intelligence-efficiency frontier at roughly half the cost per token, improving Muse profitability. At ~$660 the forward P/E is only ~20, near the COVID-crash low of ~17.6, while revenue grows 26% YoY with more optionality (Muse monetisation, WhatsApp, Muse charm) ahead. Skeptical of the Muse charm hardware; Grokbot is deeper for business/coding but pricier, Muse better for everyday consumers.",
+   "base_case": "Muse adoption and retention keep compounding; ad revenue grows 25%+ and forward P/E ~20 proves cheap for the growth.",
+   "bull_case": "Muse monetisation plus WhatsApp and hardware optionality re-rate the stock well above the ~20x forward P/E.",
+   "bear_case": "AI capex keeps rising faster than the monetisation payoff, or Muse retention gains fade once the launch wave passes.",
+   "stance_flip": false,
+   "price_at_call": "~$660 at recording; forward P/E ~20 (COVID-crash low ~17.6); no target stated",
+   "price": null,
+   "published_at": "2026-12-08T21:55:20.942170+00:00",
+   "analyzed_at": "2026-12-09T04:56:38.691777+00:00"
+  },
+  {
    "video_id": "p4kKV0VEMks",
    "channel": "Daniel Pronk",
    "handle": "@danielpronk",
@@ -108,11 +125,11 @@
   },
   {
    "channel": "Jose Najarro Stocks",
-   "idx": 5
+   "idx": 6
   },
   {
    "channel": "Joseph Hogue, CFA",
-   "idx": 7
+   "idx": 8
   }
  ]
 }
