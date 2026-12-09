@@ -7,6 +7,22 @@
    "ticker": "AMZN",
    "tickerSlug": "AMZN",
    "direction": "BUY",
+   "date": "2026-12-08T21:55:20.942170+00:00",
+   "price": "P/OCF ~16.7 vs ~25 long-term median; no share price or target stated",
+   "video_id": "JixT1xs_uuk"
+  },
+  {
+   "ticker": "META",
+   "tickerSlug": "META",
+   "direction": "BUY",
+   "date": "2026-12-08T21:55:20.942170+00:00",
+   "price": "~$660 at recording; forward P/E ~20 (COVID-crash low ~17.6); no target stated",
+   "video_id": "JixT1xs_uuk"
+  },
+  {
+   "ticker": "AMZN",
+   "tickerSlug": "AMZN",
+   "direction": "BUY",
    "date": "2026-12-04T21:55:21.254476+00:00",
    "price": null,
    "video_id": "p4kKV0VEMks"
