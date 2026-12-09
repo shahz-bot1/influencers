@@ -4,6 +4,54 @@
  "slug": "Parkevtate_Vosianc_CFA",
  "calls": [
   {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-09T19:58:01.153717+00:00",
+   "price": "~$130 (stated)",
+   "video_id": "Tx_d5zRT5ZM"
+  },
+  {
+   "ticker": "CRWV",
+   "tickerSlug": "CRWV",
+   "direction": "BUY",
+   "date": "2026-12-09T14:45:38.949671+00:00",
+   "price": "$45 (stated)",
+   "video_id": "6J5aTS68EXc"
+  },
+  {
+   "ticker": "NBIS",
+   "tickerSlug": "NBIS",
+   "direction": "BUY",
+   "date": "2026-12-09T14:45:38.949671+00:00",
+   "price": "$93 (stated)",
+   "video_id": "6J5aTS68EXc"
+  },
+  {
+   "ticker": "IREN",
+   "tickerSlug": "IREN",
+   "direction": "BUY",
+   "date": "2026-12-09T14:45:38.949671+00:00",
+   "price": "$13 (stated)",
+   "video_id": "6J5aTS68EXc"
+  },
+  {
+   "ticker": "SPCX",
+   "tickerSlug": "SPCX",
+   "direction": "BUY",
+   "date": "2026-12-09T13:55:38.949671+00:00",
+   "price": "$128 (stated)",
+   "video_id": "pMys6XptLRs"
+  },
+  {
+   "ticker": "ANT",
+   "tickerSlug": "ANT",
+   "direction": "BUY",
+   "date": "2026-12-09T12:55:38.949671+00:00",
+   "price": "$115.68 (stated)",
+   "video_id": "yvI8XZPXep4"
+  },
+  {
    "ticker": "ASTS",
    "tickerSlug": "ASTS",
    "direction": "BUY",
