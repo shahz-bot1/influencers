@@ -3,6 +3,25 @@
  "slug": "AMD",
  "calls": [
   {
+   "video_id": "VXljUB4f0vE",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "Mark Roussin's Top 4 Stocks for 2027!",
+   "published_at": "2026-12-09T21:58:01.153717+00:00",
+   "analyzed_at": "2026-12-09T23:05:00Z",
+   "collab": true,
+   "ticker": "AMD",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "~$420-425 (stated); layer in around/below $400",
+   "fair_value": null,
+   "thesis": "BUY reiterated (was BUY 2 Dec; no flip). A top 2027 pick: ~117% earnings growth expected next year, and even at 80% growth the valuation works on PE/PEG. He was picking up shares under $400 and calls around $400 a decent level to layer in.",
+   "base_case": "MI400/Helios ramp plus a solid balance sheet and Lisa Su's leadership.",
+   "bull_case": "Earnings grow ~117% next year as forecast.",
+   "bear_case": "China issues bite or the growth forecast proves optimistic."
+  },
+  {
    "video_id": "B1mYfYiB8UU",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -480,24 +499,24 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Mark Roussin CPA",
    "idx": 0
   },
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 1
   },
   {
    "channel": "Couch Investor",
-   "idx": 2
+   "idx": 3
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 7
+   "idx": 8
   },
   {
    "channel": "MarketBeat",
-   "idx": 10
+   "idx": 11
   }
  ]
 }
