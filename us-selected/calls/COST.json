@@ -3,6 +3,25 @@
  "slug": "COST",
  "calls": [
   {
+   "video_id": "VXljUB4f0vE",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "Mark Roussin's Top 4 Stocks for 2027!",
+   "published_at": "2026-12-09T21:58:01.153717+00:00",
+   "analyzed_at": "2026-12-09T23:05:00Z",
+   "collab": true,
+   "ticker": "COST",
+   "direction": "AVOID",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "~50x earnings (stated)",
+   "fair_value": null,
+   "thesis": "AVOID, first tracked Roussin call on Costco. Never been a fan at 50x earnings for a low-margin business: the multiple went from the 20s to ~50x, so future returns would need earnings growth alone with multiple contraction likely. High-quality business he would love to own at the right price, but not here.",
+   "base_case": "Excellent operator; earnings grow ~9-10% a year.",
+   "bull_case": "Multiple holds and earnings compound.",
+   "bear_case": "Multiple contracts from 50x toward its old 20s range, wiping out years of earnings growth."
+  },
+  {
    "video_id": "79nNZtk2cPY",
    "channel": "Joseph Carlson After Hours",
    "handle": "@JosephCarlsonAfterHours",
@@ -158,16 +177,20 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Carlson After Hours",
+   "channel": "Mark Roussin CPA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Joseph Carlson After Hours",
    "idx": 1
   },
   {
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 2
+  },
+  {
    "channel": "BWB - Business With Brian",
-   "idx": 7
+   "idx": 8
   }
  ]
 }
