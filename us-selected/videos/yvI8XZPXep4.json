@@ -1,0 +1,28 @@
+{
+ "video_id": "yvI8XZPXep4",
+ "title": "Is Anthropic Stock an Undervalued AI Stock to Buy Right Now in December? | ANT Stock DCF",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-09T12:55:38.949671+00:00",
+ "summary": "Parkevtate runs his first discounted cash flow valuation on Anthropic, now a $1.7T company up over 18% since its November IPO, and asks whether it is still a buying opportunity. His model uses a 17.4% weighted average cost of capital (beta 2.5, 20% cost of equity, 25% debt / 75% equity) and forecasts free cash flow of $4.86B in 2026, negative $14B in 2027 as it invests heavily, then $8.5B in 2028 growing to $53B, $91B, $137B and $204B in the outer years, driven by broadening agentic-AI adoption and R&D falling as a share of revenue. At the $115.68 market price he concludes the stock still looks undervalued. He is explicit about the risks: open-weight and cheaper Chinese models, falling token prices, difficulty securing compute, and an open regulatory question - and says the stock is only for high-risk-tolerance investors, with low conviction because the company has been public for about a month. Call: ANT BUY, a flip from his 19 November CONDITIONAL_BUY, low conviction and high-risk only. Note: the fair-value figure itself is garbled or missing in the captions and is not stated. He also flags Micron's 17 December earnings for members-only live coverage.",
+ "calls": [
+  {
+   "video_id": "yvI8XZPXep4",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Is Anthropic Stock an Undervalued AI Stock to Buy Right Now in December? | ANT Stock DCF",
+   "published_at": "2026-12-09T12:55:38.949671+00:00",
+   "analyzed_at": "2026-12-09T14:57:40Z",
+   "collab": false,
+   "ticker": "ANT",
+   "direction": "BUY",
+   "flip": true,
+   "stance_flip": "CONDITIONAL_BUY (2026-11-19) -> BUY",
+   "price_at_call": "$115.68 (stated)",
+   "fair_value": "Not stated in captions (figure garbled/missing)",
+   "thesis": "BUY — FLIP from CONDITIONAL_BUY (19 Nov, when he waited for shares to settle after the $83 IPO). First DCF on Anthropic: WACC 17.4% (beta 2.5, cost of equity 20%), FCF from $4.86B in 2026 to $204B in the outer years; at $115.68 the stock still looks undervalued despite being up 18%+ since the November IPO and a $1.7T market cap. Low conviction — limited data, only ~1 month public — and high-risk-tolerance only.",
+   "base_case": "Agentic AI adoption broadens, enterprises use its services more, R&D as a share of revenue falls as revenue scales; FCF turns positive again in 2028 at $8.5B after -$14B in 2027.",
+   "bull_case": "Growth stays extraordinary and the platform becomes an enterprise/consumer software platform — 'significant growth ahead'.",
+   "bear_case": "Open-weight and cheaper Chinese models threaten its edge, falling token prices squeeze revenue, compute supply constrains growth, and regulation is an open question."
+  }
+ ]
+}
