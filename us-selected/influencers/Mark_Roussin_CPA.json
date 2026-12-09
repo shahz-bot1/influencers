@@ -4,6 +4,86 @@
  "slug": "Mark_Roussin_CPA",
  "calls": [
   {
+   "ticker": "SCHD",
+   "tickerSlug": "SCHD",
+   "direction": "BUY",
+   "date": "2026-12-09T21:58:01.153717+00:00",
+   "price": null,
+   "video_id": "VXljUB4f0vE"
+  },
+  {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "HOLD",
+   "date": "2026-12-09T21:58:01.153717+00:00",
+   "price": "Sold half earlier; ~46% off all-time high (stated)",
+   "video_id": "VXljUB4f0vE"
+  },
+  {
+   "ticker": "MRVL",
+   "tickerSlug": "MRVL",
+   "direction": "SELL",
+   "date": "2026-12-09T21:58:01.153717+00:00",
+   "price": "Sold entire position earlier; down 20%+ since (stated)",
+   "video_id": "VXljUB4f0vE"
+  },
+  {
+   "ticker": "VRT",
+   "tickerSlug": "VRT",
+   "direction": "BUY",
+   "date": "2026-12-09T21:58:01.153717+00:00",
+   "price": null,
+   "video_id": "VXljUB4f0vE"
+  },
+  {
+   "ticker": "AMZN",
+   "tickerSlug": "AMZN",
+   "direction": "BUY",
+   "date": "2026-12-09T21:58:01.153717+00:00",
+   "price": null,
+   "video_id": "VXljUB4f0vE"
+  },
+  {
+   "ticker": "GOOGL",
+   "tickerSlug": "GOOGL",
+   "direction": "BUY",
+   "date": "2026-12-09T21:58:01.153717+00:00",
+   "price": null,
+   "video_id": "VXljUB4f0vE"
+  },
+  {
+   "ticker": "AMD",
+   "tickerSlug": "AMD",
+   "direction": "BUY",
+   "date": "2026-12-09T21:58:01.153717+00:00",
+   "price": "~$420-425 (stated); layer in around/below $400",
+   "video_id": "VXljUB4f0vE"
+  },
+  {
+   "ticker": "BA",
+   "tickerSlug": "BA",
+   "direction": "BUY",
+   "date": "2026-12-09T21:58:01.153717+00:00",
+   "price": null,
+   "video_id": "VXljUB4f0vE"
+  },
+  {
+   "ticker": "COST",
+   "tickerSlug": "COST",
+   "direction": "AVOID",
+   "date": "2026-12-09T21:58:01.153717+00:00",
+   "price": "~50x earnings (stated)",
+   "video_id": "VXljUB4f0vE"
+  },
+  {
+   "ticker": "ORCL",
+   "tickerSlug": "ORCL",
+   "direction": "AVOID",
+   "date": "2026-12-09T21:58:01.153717+00:00",
+   "price": null,
+   "video_id": "VXljUB4f0vE"
+  },
+  {
    "ticker": "NVDA",
    "tickerSlug": "NVDA",
    "direction": "HOLD",
