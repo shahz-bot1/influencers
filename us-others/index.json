@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T05:01:58.065777+00:00",
+ "updated": "2026-12-09T04:57:15.242084+00:00",
  "tickers": [
   {
    "ticker": "AAOI",
@@ -205,12 +205,12 @@
   {
    "ticker": "AMZN",
    "slug": "AMZN",
-   "lastDate": "2026-12-06T17:55:25.676219+00:00",
+   "lastDate": "2026-12-08T21:55:20.942170+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 3,
-     "avg": null
+     "avg": "$16.7"
     },
     {
      "dir": "SELL",
@@ -219,13 +219,13 @@
     }
    ],
    "influencers": [
-    "Joseph Hogue, CFA",
     "Daniel Pronk",
+    "Joseph Hogue, CFA",
     "Tom Nash",
     "Asymmetric Investing"
    ],
-   "lastStated": "P/OCF lowest since 2010; AWS revenue growth approaching 40%",
-   "nCalls": 12
+   "lastStated": "P/OCF ~16.7 vs ~25 long-term median; no share price or target stated",
+   "nCalls": 13
   },
   {
    "ticker": "ANET",
@@ -1682,12 +1682,12 @@
   {
    "ticker": "META",
    "slug": "META",
-   "lastDate": "2026-12-04T21:55:21.254476+00:00",
+   "lastDate": "2026-12-08T21:55:20.942170+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 2,
-     "avg": null
+     "avg": "$660"
     },
     {
      "dir": "HOLD",
@@ -1700,8 +1700,8 @@
     "Jose Najarro Stocks",
     "Joseph Hogue, CFA"
    ],
-   "lastStated": "TTM revenue $242B, +26% for 3 straight quarters",
-   "nCalls": 8
+   "lastStated": "~$660 at recording; forward P/E ~20 (COVID-crash low ~17.6); no target stated",
+   "nCalls": 9
   },
   {
    "ticker": "MGM",
@@ -3062,8 +3062,8 @@
    "name": "Daniel Pronk",
    "handle": "@danielpronk",
    "slug": "Daniel_Pronk",
-   "nCalls": 47,
-   "nVideos": 21
+   "nCalls": 49,
+   "nVideos": 22
   },
   {
    "name": "Everything Money",
@@ -3116,6 +3116,16 @@
   }
  ],
  "videos": [
+  {
+   "id": "JixT1xs_uuk",
+   "title": "I'm Buying As Much Of These Stocks As I Can - Here's Why",
+   "creator": "Daniel Pronk",
+   "channels": [
+    "Daniel Pronk"
+   ],
+   "published_at": "2026-12-08T21:55:20.942170+00:00",
+   "nCalls": 2
+  },
   {
    "id": "Ymv42LTcuXQ",
    "title": "The Truth About Robinhood Stock (It's Not Just Crypto)",
