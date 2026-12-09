@@ -1,0 +1,28 @@
+{
+ "video_id": "Tx_d5zRT5ZM",
+ "title": "Jensen Huang Is Still in the Hot Seat at Nvidia! | NVDA Stock Analysis",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-09T19:58:01.153717+00:00",
+ "summary": "Parkevtate walks through the Nvidia CEO saga: Polymarket now puts roughly 47% odds on Jensen Huang not being CEO by end-2027, up from about 20% when he returned and peaking near 57% on Friday before the DOJ said it has no evidence of a crime. He reads Nvidia's own filing, which cites material weaknesses in internal controls and says senior management failed to set an appropriate tone at the top - Huang's fault, in his reading - and stresses that a material weakness means reported numbers may be unreliable in either direction, not that Nvidia overstated profits. He charts more than a dozen investigations, hearings and lawsuits, notes the 10-Q is due Wednesday 9 December and a closed House Intelligence session follows on Thursday, and argues the stock has overreacted: his DCF fair value is $244 against a ~$130 price, the worst case is a fine of up to ~$25B rather than trillions, and the company stays an industry leader even without Huang. Call: NVDA CONDITIONAL_BUY, a soft flip from his 7 December HOLD - he owns it, will not sell, and is interested in adding more but is collecting more information first. He also flags Micron's 17 December earnings as the next big AI read-through.",
+ "calls": [
+  {
+   "video_id": "Tx_d5zRT5ZM",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Jensen Huang Is Still in the Hot Seat at Nvidia! | NVDA Stock Analysis",
+   "published_at": "2026-12-09T19:58:01.153717+00:00",
+   "analyzed_at": "2026-12-09T23:05:00Z",
+   "collab": false,
+   "ticker": "NVDA",
+   "direction": "CONDITIONAL_BUY",
+   "flip": true,
+   "stance_flip": "HOLD (2026-12-07) -> CONDITIONAL_BUY",
+   "price_at_call": "~$130 (stated)",
+   "fair_value": "$244 (DCF)",
+   "thesis": "CONDITIONAL_BUY - FLIP from HOLD (7 Dec). Stock has given up the whole ~30% reinstatement premium and trades near its 52-week low; he calls the sell-off an overreaction and a buying opportunity for long-term investors, and says he is interested in adding more but is collecting more information first (10-Q due Wed 9 Dec, House Intelligence hearing Thu). Polymarket puts ~47% odds Huang is out by end-2027 (peaked ~57% Fri, eased after the DOJ said it has no evidence of a crime).",
+   "base_case": "DCF fair value $244 vs ~$130. Nvidia stays the industry leader for at least a couple of years even without Huang, and the replacement would not be the downgrade feared weeks ago.",
+   "bull_case": "10-Q files clean with no restatement and the investigation wraps up with a fine - he puts the worst case at ~$25B, not the trillions the market has priced in - and the stock pops a few percent.",
+   "bear_case": "Investigations drag on for weeks with more negative developments; the material weaknesses mean reported numbers may be unreliable in either direction; Huang is forced out again."
+  }
+ ]
+}
