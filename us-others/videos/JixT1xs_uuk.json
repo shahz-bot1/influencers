@@ -1,0 +1,44 @@
+{
+ "video_id": "JixT1xs_uuk",
+ "title": "I'm Buying As Much Of These Stocks As I Can - Here's Why",
+ "creator": "Daniel Pronk",
+ "handle": "@danielpronk",
+ "published_at": "2026-12-08T21:55:20.942170+00:00",
+ "summary": "Daniel Pronk gives an update on his two largest conviction holdings, Amazon and Meta, and says he is buying as much of both as he can. On Amazon, he argues the stock is too cheap: it has the most data-centre capacity under construction (18.6 GW, 23.7 GW permitted and planned, ahead of Google), and its Tranium 3 chips now beat Nvidia's GB 300 on inference price-performance, with third-party chip sales a potential new revenue stream. He addresses the falling return on invested capital (18.5% in Q3 2026 versus 27.5% in Q1 2025; AWS down from 32% in 2020 to 19%) as a denominator effect of the AI build-out, like the stores business in 2022, and expects profits to follow once assets come online. Amazon trades at about 16.7x price to operating cash flow versus a ~25x long-term median, with margins at all-time highs and AWS possibly growing 40%+ over two years; he bought more shares the same day. He also flags same-day fresh grocery in 3,000+ cities and $27B of cumulative e-commerce exports from India on track for $80B by 2030. On Meta, he covers the Muse EU launch (27 new countries, 35 total, #1 app in the UK, Spain, Japan, Canada and Australia), record 750k downloads on 1 December with retention up 15% by day 7 and 14% by day 14, and the new Muse Ember 1.1 model at roughly half the cost per token. At ~$660 the forward P/E is only ~20, near the COVID-crash low, while revenue grows 26% year over year; he keeps buying and dollar-cost averaging. He is sceptical of the Muse charm hardware and, after testing Grokbot, finds it deeper but pricier than Muse, which he sees as better for everyday consumers. The video closes with two viral clips: he rejects Chamath Palihapitiya's claim that Buffett will be forgotten, while agreeing money beyond a point does not add happiness, and he uses Jim Cramer's emotional outburst over Jensen Huang's Senate appearance as a lesson in not letting emotions drive investing — adding that Cramer's fear makes him more attracted to Nvidia, though he says he is probably not going to buy it. No Nvidia call is recorded. Caption note: the sponsor segment is Hamilton ETFs' new CGOV/UGOV.U T-bill ETFs (0.05% fee).",
+ "calls": [
+  {
+   "video_id": "JixT1xs_uuk",
+   "video_title": "I'm Buying As Much Of These Stocks As I Can - Here's Why",
+   "channel": "Daniel Pronk",
+   "handle": "@danielpronk",
+   "ticker": "AMZN",
+   "direction": "BUY",
+   "thesis": "Reiterated BUY (last BUY 5 Dec). Bought more shares today before recording; Amazon is his second-largest position and he keeps adding. Most data-centre capacity under construction (18.6 GW, 23.7 GW permitted/planned); Tranium 3 now beats Nvidia GB 300 on inference price-performance and could become a big third-party revenue stream. Declining ROIC (18.5% Q3 2026 vs 27.5% Q1 2025; AWS 32% in 2020 to 19% TTM) is a denominator effect of the AI build-out, as with stores in 2022 — profits should follow once assets come online. P/OCF ~16.7 vs ~25 long-term median, revenue growth accelerating, gross and operating margins at all-time highs; AWS could grow 40%+ over the next two years.",
+   "base_case": "Assets come online and get monetised; operating income accelerates with the asset base and ROIC recovers, as stores did after 2022.",
+   "bull_case": "Tranium sold to third parties becomes a massive new revenue stream; AWS growth 40%+ and margins stay at all-time highs.",
+   "bear_case": "Capex keeps outrunning operating income and the ROIC decline proves structural rather than a build-out lag.",
+   "stance_flip": false,
+   "price_at_call": "P/OCF ~16.7 vs ~25 long-term median; no share price or target stated",
+   "price": null,
+   "published_at": "2026-12-08T21:55:20.942170+00:00",
+   "analyzed_at": "2026-12-09T04:56:38.691777+00:00"
+  },
+  {
+   "video_id": "JixT1xs_uuk",
+   "video_title": "I'm Buying As Much Of These Stocks As I Can - Here's Why",
+   "channel": "Daniel Pronk",
+   "handle": "@danielpronk",
+   "ticker": "META",
+   "direction": "BUY",
+   "thesis": "Reiterated BUY (last BUY 5 Dec). Actively buying more; now his third-largest position at ~10% of the portfolio and he will keep dollar-cost averaging if it stays in this range. Meta Muse launched in the EU (27 new countries, 35 total), #1 most-downloaded app in the UK, Spain, Japan, Canada and Australia, 750k global downloads on 1 Dec (510k/day avg vs 260k prior month) with day-7 retention up 15% and day-14 up 14%. New Muse Ember 1.1 model pushes the intelligence-efficiency frontier at roughly half the cost per token, improving Muse profitability. At ~$660 the forward P/E is only ~20, near the COVID-crash low of ~17.6, while revenue grows 26% YoY with more optionality (Muse monetisation, WhatsApp, Muse charm) ahead. Skeptical of the Muse charm hardware; Grokbot is deeper for business/coding but pricier, Muse better for everyday consumers.",
+   "base_case": "Muse adoption and retention keep compounding; ad revenue grows 25%+ and forward P/E ~20 proves cheap for the growth.",
+   "bull_case": "Muse monetisation plus WhatsApp and hardware optionality re-rate the stock well above the ~20x forward P/E.",
+   "bear_case": "AI capex keeps rising faster than the monetisation payoff, or Muse retention gains fade once the launch wave passes.",
+   "stance_flip": false,
+   "price_at_call": "~$660 at recording; forward P/E ~20 (COVID-crash low ~17.6); no target stated",
+   "price": null,
+   "published_at": "2026-12-08T21:55:20.942170+00:00",
+   "analyzed_at": "2026-12-09T04:56:38.691777+00:00"
+  }
+ ]
+}
