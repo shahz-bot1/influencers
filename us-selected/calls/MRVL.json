@@ -3,6 +3,25 @@
  "slug": "MRVL",
  "calls": [
   {
+   "video_id": "VXljUB4f0vE",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "Mark Roussin's Top 4 Stocks for 2027!",
+   "published_at": "2026-12-09T21:58:01.153717+00:00",
+   "analyzed_at": "2026-12-09T23:05:00Z",
+   "collab": true,
+   "ticker": "MRVL",
+   "direction": "SELL",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Sold entire position earlier; down 20%+ since (stated)",
+   "fair_value": null,
+   "thesis": "SELL reiterated (was SELL 10 Nov; no flip). He sold the whole position over the acquisition overhang - a deal that will not close for 12-18 months at the earliest - and the stock is down 20%+ since. Not market timing, just refusing to hold a business with that distraction.",
+   "base_case": "Marvell's markets are fine; the issue is the deal overhang, not the business.",
+   "bull_case": "The acquisition closes cleanly and the overhang lifts.",
+   "bear_case": "The deal drags and the overhang keeps weighing on the shares."
+  },
+  {
    "video_id": "NhbV7Md0_Gw",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -189,16 +208,16 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Mark Roussin CPA",
    "idx": 0
   },
   {
-   "channel": "Mark Roussin CPA",
-   "idx": 3
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 1
   },
   {
    "channel": "MarketBeat",
-   "idx": 8
+   "idx": 9
   }
  ]
 }
