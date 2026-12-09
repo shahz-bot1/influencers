@@ -3,6 +3,25 @@
  "slug": "CRWV",
  "calls": [
   {
+   "video_id": "6J5aTS68EXc",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Huge News for CoreWeave Stock, Nebius Stock, and IREN Stock Investors | CRWV Stock, NBIS Stock",
+   "published_at": "2026-12-09T14:45:38.949671+00:00",
+   "analyzed_at": "2026-12-09T14:57:40Z",
+   "collab": false,
+   "ticker": "CRWV",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "$45 (stated)",
+   "fair_value": "$79 (his DCF)",
+   "thesis": "BUY reiterated (prior BUY) — Bloomberg Intelligence cut neo-cloud capex outlook ~40% to $755B for 2027-2030 on higher capital costs, permitting and construction delays; he confirms the headwinds are real but says customer prepayments already ease the funding strain, and at $45 vs his $79 fair value the drop is a buying opportunity for high-risk-tolerance long-term investors.",
+   "base_case": "Permitting and construction delays persist, especially with Democrats in office and local opposition to new data centres, but prepayments plus GPU-collateralised borrowing keep funding workable.",
+   "bull_case": "If capex lands anywhere near Bloomberg's $1.87T (2027) to $2.28T+ (2029-30) estimates, semiconductor and neo-cloud stocks are 'ridiculously cheap' — his own capex forecast is 10-20% below Bloomberg's.",
+   "bear_case": "Permitting/construction headwinds drag on for weeks; capex peaks around 2029 with little growth into 2030 on his forecast."
+  },
+  {
    "video_id": "qG7er3nW3Dc",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
@@ -362,20 +381,20 @@
  ],
  "byInf": [
   {
-   "channel": "MarketBeat",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "MarketBeat",
    "idx": 1
   },
   {
    "channel": "Couch Investor",
-   "idx": 2
+   "idx": 3
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 8
+   "idx": 9
   }
  ]
 }
