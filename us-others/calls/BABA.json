@@ -3,6 +3,16 @@
  "slug": "BABA",
  "calls": [
   {
+   "video_id": "hHfRmmHuGyg",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "ticker": "BABA",
+   "direction": "BUY",
+   "thesis": "Cheapest stock on the list at <1.4x sales (Amazon ~3.5x); Qwen open-source model dominates Hugging Face downloads and Chinese open-source token volumes surged 1,700% since April; growth acceleration underestimated, cross-sells into cloud/services.",
+   "analyzed_at": "2026-12-10T04:58:21.494667+00:00",
+   "price_at_call": "Fair value ~$142/share, +67% (1.9x sales on 2027E $186bn revenue; $353bn market cap)"
+  },
+  {
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
    "video_id": "vN_BQtriM-Q",
