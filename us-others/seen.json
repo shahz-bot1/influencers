@@ -67,8 +67,8 @@
  "Of4_80Z_cvY": {
   "channel": "Asymmetric Investing",
   "title": "Asymmetric Portfolio: October Stock Buys",
-  "published_at": "2026-10-10T04:55:20.942170+00:00",
-  "analyzed_at": "2026-12-09T04:56:38.691777+00:00",
+  "published_at": "2026-10-11T04:55:26.414020+00:00",
+  "analyzed_at": "2026-12-10T04:58:21.494667+00:00",
   "alerted": false,
   "skipped": "This video is available to this channel's members on level: Billionaire (or any higher priced level)."
  },
@@ -493,8 +493,8 @@
  "A8juPdhm1aM": {
   "channel": "Asymmetric Investing",
   "title": "Asymmetric Portfolio Buys - November 2026",
-  "published_at": "2026-11-09T04:55:20.942170+00:00",
-  "analyzed_at": "2026-12-09T04:56:38.691777+00:00",
+  "published_at": "2026-11-10T04:55:26.414020+00:00",
+  "analyzed_at": "2026-12-10T04:58:21.494667+00:00",
   "alerted": false,
   "skipped": "This video is available to this channel's members on level: Billionaire (or any higher priced level)."
  },
@@ -888,6 +888,13 @@
   "title": "I'm Buying As Much Of These Stocks As I Can - Here's Why",
   "published_at": "2026-12-08T21:55:20.942170+00:00",
   "analyzed_at": "2026-12-09T04:56:38.691777+00:00",
+  "alerted": true
+ },
+ "hHfRmmHuGyg": {
+  "channel": "Joseph Hogue, CFA",
+  "title": "5 Stocks I'm Buying Now with Explosive Return Potential",
+  "published_at": "2026-12-09T16:55:26.414020+00:00",
+  "analyzed_at": "2026-12-10T04:58:21.494667+00:00",
   "alerted": true
  }
 }
