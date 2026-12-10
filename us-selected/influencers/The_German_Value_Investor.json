@@ -4,6 +4,46 @@
  "slug": "The_German_Value_Investor",
  "calls": [
   {
+   "ticker": "NESN",
+   "tickerSlug": "NESN",
+   "direction": "SELL",
+   "date": "2026-12-10T20:58:07.427211+00:00",
+   "price": "~CHF 90 (stated)",
+   "video_id": "nzOEoBjkZlI"
+  },
+  {
+   "ticker": "NVO",
+   "tickerSlug": "NVO",
+   "direction": "HOLD",
+   "date": "2026-12-10T20:58:07.427211+00:00",
+   "price": "~DKK 280 (stated)",
+   "video_id": "nzOEoBjkZlI"
+  },
+  {
+   "ticker": "RMS",
+   "tickerSlug": "RMS",
+   "direction": "HOLD",
+   "date": "2026-12-10T20:58:07.427211+00:00",
+   "price": "not stated (buy limit garbled in captions)",
+   "video_id": "nzOEoBjkZlI"
+  },
+  {
+   "ticker": "MC",
+   "tickerSlug": "MC",
+   "direction": "HOLD",
+   "date": "2026-12-10T20:58:07.427211+00:00",
+   "price": "~EUR 400 (stated)",
+   "video_id": "nzOEoBjkZlI"
+  },
+  {
+   "ticker": "SAP",
+   "tickerSlug": "SAP",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-10T20:58:07.427211+00:00",
+   "price": "~EUR 190 (stated)",
+   "video_id": "nzOEoBjkZlI"
+  },
+  {
    "ticker": "Anthropic",
    "tickerSlug": "Anthropic",
    "direction": "SELL",
