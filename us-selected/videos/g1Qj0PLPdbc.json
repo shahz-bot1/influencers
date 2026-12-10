@@ -1,0 +1,27 @@
+{
+ "video_id": "g1Qj0PLPdbc",
+ "title": "What Just Happened?",
+ "creator": "Joseph Carlson After Hours",
+ "published_at": "2026-12-10T21:59:07.427211+00:00",
+ "summary": "Joseph Carlson opens on a broad market sell-off — Dow down almost 3%, S&P 500 down 2.6%, Nasdaq down 2.7% — driven by the Fed raising rates with more hikes signalled, and by news that the AI data-centre build-out is hitting a financing wall. He traces the AI trade from the 2023 Microsoft-OpenAI deal and Nvidia's chip boom through the euphoric phase to today's tightening: Meta's Q3 capex ($34.9bn) exceeded operating cash flow ($32.8bn) for its first negative free-cash-flow quarter in at least ten years, its bond premium over Treasuries more than doubled in under a year, and neo-cloud Enscale (rendered 'Endscale'/'Enphase' in the garbled captions) paused construction at its Monarch campus for Anthropic, citing project financing. Elon Musk is quoted warning that if even cash-rich Meta struggles to raise debt, smaller borrowers have little hope. Carlson's key argument is that this tightening favours Big Tech: borrowing costs rose only ~0.15% in three months for Apple, Amazon, Meta and Microsoft, versus +1.78% for Oracle and +5.57% for CoreWeave, so cash-rich giants keep building while neo-clouds stall and demand consolidates to them. He also calls Adobe an AVOID — 'a trap' at ~7x forward P/E with a 13% free-cash-flow yield, since AI is disrupting every Adobe product and 2027 revenue growth is expected at just 3%. The episode closes with a viral 'lobster salad gate' story about Nicky Hilton and her nanny.",
+ "calls": [
+  {
+   "video_id": "g1Qj0PLPdbc",
+   "channel": "Joseph Carlson After Hours",
+   "handle": "@JosephCarlsonAfterHours",
+   "ticker": "ADBE",
+   "direction": "AVOID",
+   "price_at_call": "not stated",
+   "thesis": "Adobe is 'a trap': looks cheap at ~7x forward P/E and a 13% free cash flow yield, but every product is being disrupted by AI and revenue is expected to grow only 3% in 2027.",
+   "base_case": "Stock down 70% over 5 years and 40% year to date; there will be a bottom, but it may be much lower than investors think.",
+   "bull_case": null,
+   "bear_case": "AI keeps displacing Adobe's core image/video editing use cases; the bottom is lower than investors expect.",
+   "fair_value": null,
+   "published_at": "2026-12-10T21:59:07.427211+00:00",
+   "analyzed_at": "2026-12-10T23:05:00+00:00",
+   "alerted": true,
+   "slot": "daily",
+   "title": "What Just Happened?"
+  }
+ ]
+}
