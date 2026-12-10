@@ -1,0 +1,30 @@
+{
+ "ticker": "MC",
+ "slug": "MC",
+ "calls": [
+  {
+   "video_id": "nzOEoBjkZlI",
+   "channel": "The German Value Investor",
+   "handle": "@TheGermanValueInvestor",
+   "ticker": "MC",
+   "direction": "HOLD",
+   "price_at_call": "~EUR 400 (stated)",
+   "thesis": "Very good company (score 2.2) and he started a small position a few weeks ago, but fashion & leather goods shrank 5% last quarter, luxury buyers fell from 400m (2022) to 315m, and China is weak; mid-hold-zone, buy zone EUR 320.",
+   "base_case": "Normal scenario: fair value ~18% above current; expected return 9.4% weighted across scenarios.",
+   "bull_case": "Positive scenario: upside potential of almost 90%.",
+   "bear_case": "Negative scenario: downside potential of 50%.",
+   "fair_value": "Buy zone EUR 320; normal-scenario fair value ~18% above current.",
+   "published_at": "2026-12-10T20:58:07.427211+00:00",
+   "analyzed_at": "2026-12-10T23:05:00+00:00",
+   "alerted": true,
+   "slot": "daily",
+   "title": "5 Top European Stocks After the Crash: Which One Is Worth the Price?"
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "The German Value Investor",
+   "idx": 0
+  }
+ ]
+}
