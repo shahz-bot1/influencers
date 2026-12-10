@@ -1,0 +1,31 @@
+{
+ "ticker": "XMAG",
+ "slug": "XMAG",
+ "calls": [
+  {
+   "video_id": "YiGTlYV3B78",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "The ONLY 5 ETFs I'd Own for 2027",
+   "published_at": "2026-12-10T15:59:50.463457+00:00",
+   "analyzed_at": "2026-12-10T19:03:25Z",
+   "collab": false,
+   "ticker": "XMAG",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": null,
+   "fair_value": null,
+   "thesis": "BUY, first tracked Roussin call on XMAG. Defiance Large Cap ex-Mag 7 ETF (S&P 500 minus the Mag 7): the other 493 were +17% YTD through mid-August vs Mag 7 ETF -4%. Diversifies away from Mag 7 exposure he already holds heavily; core complement.",
+   "base_case": "Broadening into healthcare, financials and industrials continues into H1 2027.",
+   "bull_case": "The other 493 keep beating the Mag 7.",
+   "bear_case": "Mag 7 rips again in 2027 and XMAG lags the S&P 500."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Mark Roussin CPA",
+   "idx": 0
+  }
+ ]
+}
