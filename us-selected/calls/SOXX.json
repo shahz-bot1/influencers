@@ -3,6 +3,25 @@
  "slug": "SOXX",
  "calls": [
   {
+   "video_id": "YiGTlYV3B78",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "The ONLY 5 ETFs I'd Own for 2027",
+   "published_at": "2026-12-10T15:59:50.463457+00:00",
+   "analyzed_at": "2026-12-10T19:03:25Z",
+   "collab": false,
+   "ticker": "SOXX",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": null,
+   "fair_value": null,
+   "thesis": "BUY reiterated (was BUY 26 Nov, bought then). iShares Semiconductor ETF: chips fell 10%+ in both Oct and Nov, ~35% below the June high — first back-to-back double-digit monthly declines since 2008 — yet still +37% YTD through Nov. He is layering in and will continue adding; AMD his favourite chip holding.",
+   "base_case": "Chip demand has not disappeared; layering in during fear pays off over 12–36 months as in 2018 and 2022.",
+   "bull_case": "The sector rebounds from the reset with memory, networking and custom silicon leading.",
+   "bear_case": "Earnings expectations fall and the most volatile fund on his list drops another 30%."
+  },
+  {
    "video_id": "16ecnTnGG0g",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
