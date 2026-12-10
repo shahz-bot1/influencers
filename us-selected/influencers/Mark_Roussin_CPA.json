@@ -4,6 +4,46 @@
  "slug": "Mark_Roussin_CPA",
  "calls": [
   {
+   "ticker": "AIPO",
+   "tickerSlug": "AIPO",
+   "direction": "BUY",
+   "date": "2026-12-10T15:59:50.463457+00:00",
+   "price": null,
+   "video_id": "YiGTlYV3B78"
+  },
+  {
+   "ticker": "XMAG",
+   "tickerSlug": "XMAG",
+   "direction": "BUY",
+   "date": "2026-12-10T15:59:50.463457+00:00",
+   "price": null,
+   "video_id": "YiGTlYV3B78"
+  },
+  {
+   "ticker": "RWL",
+   "tickerSlug": "RWL",
+   "direction": "BUY",
+   "date": "2026-12-10T15:59:50.463457+00:00",
+   "price": null,
+   "video_id": "YiGTlYV3B78"
+  },
+  {
+   "ticker": "SOXX",
+   "tickerSlug": "SOXX",
+   "direction": "BUY",
+   "date": "2026-12-10T15:59:50.463457+00:00",
+   "price": null,
+   "video_id": "YiGTlYV3B78"
+  },
+  {
+   "ticker": "GDX",
+   "tickerSlug": "GDX",
+   "direction": "BUY",
+   "date": "2026-12-10T15:59:50.463457+00:00",
+   "price": null,
+   "video_id": "YiGTlYV3B78"
+  },
+  {
    "ticker": "SCHD",
    "tickerSlug": "SCHD",
    "direction": "BUY",
