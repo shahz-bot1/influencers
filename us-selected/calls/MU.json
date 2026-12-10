@@ -3,6 +3,25 @@
  "slug": "MU",
  "calls": [
   {
+   "video_id": "D58_BjNcqpI",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "The Best Semiconductor Stocks to Buy: Micron vs. SK Hynix vs. SanDisk vs. Intel | MU, INTC, SNDK",
+   "published_at": "2026-12-10T12:55:26.808622+00:00",
+   "analyzed_at": "2026-12-10T14:57:26Z",
+   "collab": false,
+   "ticker": "MU",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "~$672 (stated)",
+   "fair_value": "$1,363 (DCF)",
+   "thesis": "BUY reiterated (was BUY 7 Dec). His pick as the best semiconductor stock to buy now - he owns Micron and no others of the four. Extremely undervalued: DCF fair value $1,363 vs ~$672, forward P/E 3.3, 75% operating margin, EPS forecast +65%/yr, revenue/employee $2.5m (best of the four).",
+   "base_case": "Memory supply/demand stays tight with higher prices locked in on longer-term contracts; EPS growth stays strong.",
+   "bull_case": "Shortages persist and prices keep rising - 'extremely undervalued' at ~half his fair value.",
+   "bear_case": "Hyperscaler capex revised lower by hundreds of billions for 2027-30 (Bloomberg) cuts data-centre component demand; he concedes some selling in semis was justified."
+  },
+  {
    "video_id": "Uiaf3ps9Hac",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -640,19 +659,19 @@
   },
   {
    "channel": "Couch Investor",
-   "idx": 1
+   "idx": 2
   },
   {
    "channel": "MarketBeat",
-   "idx": 4
+   "idx": 5
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 7
+   "idx": 8
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 11
+   "idx": 12
   }
  ]
 }
