@@ -3,6 +3,24 @@
  "slug": "NVO",
  "calls": [
   {
+   "video_id": "nzOEoBjkZlI",
+   "channel": "The German Value Investor",
+   "handle": "@TheGermanValueInvestor",
+   "ticker": "NVO",
+   "direction": "HOLD",
+   "price_at_call": "~DKK 280 (stated)",
+   "thesis": "Invested in his community portfolio but not adding and might sell at some point; Wegovy US prices down 30-35% but volumes (3.6m prescriptions) offset it, revenue +4%; weighted expected return only ~5%.",
+   "base_case": "Normal scenario fair value ~26% above current (caption garble: a second figure says 20% below, likely the negative scenario).",
+   "bull_case": null,
+   "bear_case": null,
+   "fair_value": "Buy limit DKK 167; in the 'consider selling' zone.",
+   "published_at": "2026-12-10T20:58:07.427211+00:00",
+   "analyzed_at": "2026-12-10T23:05:00+00:00",
+   "alerted": true,
+   "slot": "daily",
+   "title": "5 Top European Stocks After the Crash: Which One Is Worth the Price?"
+  },
+  {
    "video_id": "jgCqtS02Rr0",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
@@ -50,16 +68,16 @@
  ],
  "byInf": [
   {
-   "channel": "MarketBeat",
+   "channel": "The German Value Investor",
    "idx": 0
   },
   {
-   "channel": "The German Value Investor",
+   "channel": "MarketBeat",
    "idx": 1
   },
   {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 2
+   "idx": 3
   }
  ]
 }
