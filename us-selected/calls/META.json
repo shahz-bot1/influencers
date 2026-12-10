@@ -3,6 +3,25 @@
  "slug": "META",
  "calls": [
   {
+   "video_id": "VPIU4RRFWG8",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "If the Market Crashes, I'm Not Selling These 4 Stocks",
+   "published_at": "2026-12-10T16:59:50.463457+00:00",
+   "analyzed_at": "2026-12-10T19:03:25Z",
+   "collab": false,
+   "ticker": "META",
+   "direction": "HOLD",
+   "flip": true,
+   "stance_flip": "was BUY (29 Nov 2026), now HOLD — named to his never-sell list",
+   "price_at_call": "DCF: 20.8% undervalued",
+   "fair_value": null,
+   "thesis": "HOLD, named to his never-sell list (was BUY 29 Nov). 3.6B people use a Meta app daily; AI strengthens the ads business rather than disrupting it; ads shown +10%, average ad price +14%; operating margin under pressure (40.1% to 20.1%) from the heavy AI investment cycle.",
+   "base_case": "Core business keeps strengthening and the AI capex cycle eventually pays off; Muse monetizes.",
+   "bull_case": "Muse rollout accelerates and AI-driven ad targeting lifts growth further.",
+   "bear_case": "Heavy spending fails to earn a return, or Zuckerberg leaves as CEO."
+  },
+  {
    "video_id": "KjdFzs39LVM",
    "channel": "Joseph Carlson After Hours",
    "handle": "@JosephCarlsonAfterHours",
@@ -576,24 +595,24 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Carlson After Hours",
+   "channel": "Couch Investor",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Joseph Carlson After Hours",
    "idx": 1
   },
   {
-   "channel": "Couch Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 2
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 6
+   "idx": 7
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 8
+   "idx": 9
   }
  ]
 }
