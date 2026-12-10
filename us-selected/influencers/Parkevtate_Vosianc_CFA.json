@@ -4,6 +4,38 @@
  "slug": "Parkevtate_Vosianc_CFA",
  "calls": [
   {
+   "ticker": "MU",
+   "tickerSlug": "MU",
+   "direction": "BUY",
+   "date": "2026-12-10T12:55:26.808622+00:00",
+   "price": "~$672 (stated)",
+   "video_id": "D58_BjNcqpI"
+  },
+  {
+   "ticker": "SNDK",
+   "tickerSlug": "SNDK",
+   "direction": "BUY",
+   "date": "2026-12-10T12:55:26.808622+00:00",
+   "price": "~$90 (stated)",
+   "video_id": "D58_BjNcqpI"
+  },
+  {
+   "ticker": "SKHY",
+   "tickerSlug": "SKHY",
+   "direction": "BUY",
+   "date": "2026-12-10T12:55:26.808622+00:00",
+   "price": "~$129 (stated)",
+   "video_id": "D58_BjNcqpI"
+  },
+  {
+   "ticker": "INTC",
+   "tickerSlug": "INTC",
+   "direction": "HOLD",
+   "date": "2026-12-10T12:55:26.808622+00:00",
+   "price": "~$55 (stated)",
+   "video_id": "D58_BjNcqpI"
+  },
+  {
    "ticker": "NVDA",
    "tickerSlug": "NVDA",
    "direction": "CONDITIONAL_BUY",
