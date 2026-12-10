@@ -1,0 +1,30 @@
+{
+ "ticker": "NESN",
+ "slug": "NESN",
+ "calls": [
+  {
+   "video_id": "nzOEoBjkZlI",
+   "channel": "The German Value Investor",
+   "handle": "@TheGermanValueInvestor",
+   "ticker": "NESN",
+   "direction": "SELL",
+   "price_at_call": "~CHF 90 (stated)",
+   "thesis": "Strong brand and good products but hardly any growth: ~3% annual profit growth over 10 years, two-thirds from buybacks which have now stopped; adjusted P/E still over 24.",
+   "base_case": "Normal scenario: ~3% earnings growth for 5 years then 2%/yr; fair value below current price.",
+   "bull_case": "Positive scenario: fair value still 13% below the current price at a justified P/E of ~17.",
+   "bear_case": null,
+   "fair_value": "Buy limit CHF 41 (over 50% below current price); even the positive-scenario fair value is 13% below current.",
+   "published_at": "2026-12-10T20:58:07.427211+00:00",
+   "analyzed_at": "2026-12-10T23:05:00+00:00",
+   "alerted": true,
+   "slot": "daily",
+   "title": "5 Top European Stocks After the Crash: Which One Is Worth the Price?"
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "The German Value Investor",
+   "idx": 0
+  }
+ ]
+}
