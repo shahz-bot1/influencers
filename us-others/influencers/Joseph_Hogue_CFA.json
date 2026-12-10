@@ -4,6 +4,62 @@
  "slug": "Joseph_Hogue_CFA",
  "calls": [
   {
+   "ticker": "MRVL",
+   "tickerSlug": "MRVL",
+   "direction": "BUY",
+   "date": "2026-12-10T04:58:21.494667+00:00",
+   "price": "Fair value ~$220bn market cap, +61% upside (10x sales on 2027E $22bn revenue; currently ~12.5x sales vs ~10x avg)",
+   "video_id": "hHfRmmHuGyg"
+  },
+  {
+   "ticker": "AMD",
+   "tickerSlug": "AMD",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-10T04:58:21.494667+00:00",
+   "price": "Fair value ~$687/share, +53% (12x sales on 2027E $95bn revenue; $1.1T market cap)",
+   "video_id": "hHfRmmHuGyg"
+  },
+  {
+   "ticker": "ORCL",
+   "tickerSlug": "ORCL",
+   "direction": "BUY",
+   "date": "2026-12-10T04:58:21.494667+00:00",
+   "price": "Fair value ~$250/share, +158% (6x sales on 2027E $131bn revenue; $786bn market cap)",
+   "video_id": "hHfRmmHuGyg"
+  },
+  {
+   "ticker": "GOOG",
+   "tickerSlug": "GOOG",
+   "direction": "BUY",
+   "date": "2026-12-10T04:58:21.494667+00:00",
+   "price": "Fair value ~$360/share, +29% (7x sales on 2027E $636bn revenue; $4.5T market cap)",
+   "video_id": "hHfRmmHuGyg"
+  },
+  {
+   "ticker": "BABA",
+   "tickerSlug": "BABA",
+   "direction": "BUY",
+   "date": "2026-12-10T04:58:21.494667+00:00",
+   "price": "Fair value ~$142/share, +67% (1.9x sales on 2027E $186bn revenue; $353bn market cap)",
+   "video_id": "hHfRmmHuGyg"
+  },
+  {
+   "ticker": "AMZN",
+   "tickerSlug": "AMZN",
+   "direction": "BUY",
+   "date": "2026-12-10T04:58:21.494667+00:00",
+   "price": "No stated price",
+   "video_id": "hHfRmmHuGyg"
+  },
+  {
+   "ticker": "AVGO",
+   "tickerSlug": "AVGO",
+   "direction": "BUY",
+   "date": "2026-12-10T04:58:21.494667+00:00",
+   "price": "No stated price",
+   "video_id": "hHfRmmHuGyg"
+  },
+  {
    "ticker": "AVAV",
    "tickerSlug": "AVAV",
    "direction": "BUY",
