@@ -3,6 +3,16 @@
  "slug": "AMZN",
  "calls": [
   {
+   "video_id": "hHfRmmHuGyg",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "ticker": "AMZN",
+   "direction": "BUY",
+   "thesis": "Near-identical business model to Alibaba but ~3.5x sales; cheap at that level on the same open-source/cloud growth read-through.",
+   "analyzed_at": "2026-12-10T04:58:21.494667+00:00",
+   "price_at_call": "No stated price"
+  },
+  {
    "video_id": "JixT1xs_uuk",
    "video_title": "I'm Buying As Much Of These Stocks As I Can - Here's Why",
    "channel": "Daniel Pronk",
@@ -187,20 +197,20 @@
  ],
  "byInf": [
   {
-   "channel": "Daniel Pronk",
+   "channel": "Joseph Hogue, CFA",
    "idx": 0
   },
   {
-   "channel": "Joseph Hogue, CFA",
+   "channel": "Daniel Pronk",
    "idx": 1
   },
   {
    "channel": "Tom Nash",
-   "idx": 3
+   "idx": 4
   },
   {
    "channel": "Asymmetric Investing",
-   "idx": 12
+   "idx": 13
   }
  ]
 }
