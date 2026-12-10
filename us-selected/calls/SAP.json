@@ -3,6 +3,24 @@
  "slug": "SAP",
  "calls": [
   {
+   "video_id": "nzOEoBjkZlI",
+   "channel": "The German Value Investor",
+   "handle": "@TheGermanValueInvestor",
+   "ticker": "SAP",
+   "direction": "CONDITIONAL_BUY",
+   "price_at_call": "~EUR 190 (stated)",
+   "thesis": "First candidate for purchase among the five: cloud backlog +26% at constant FX, legacy users forced onto cloud as support ends 2027 (extendable to 2030), EUR 10bn buybacks; AI agents are the big risk to licence counts, but he expects pricing to be restructured so revenue holds.",
+   "base_case": "Normal scenario: fair value ~30% above current; expected return just under 10%/yr.",
+   "bull_case": "Positive scenario: fair value almost a doubling.",
+   "bear_case": null,
+   "fair_value": "Buy limit EUR 165 (current ~EUR 190); not a strong buy yet as no stock is below its buy limit.",
+   "published_at": "2026-12-10T20:58:07.427211+00:00",
+   "analyzed_at": "2026-12-10T23:05:00+00:00",
+   "alerted": true,
+   "slot": "daily",
+   "title": "5 Top European Stocks After the Crash: Which One Is Worth the Price?"
+  },
+  {
    "video_id": "WFGwi7vBFiM",
    "channel": "The German Value Investor",
    "handle": "@TheGermanValueInvestor",
