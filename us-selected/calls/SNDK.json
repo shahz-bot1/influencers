@@ -3,6 +3,25 @@
  "slug": "SNDK",
  "calls": [
   {
+   "video_id": "D58_BjNcqpI",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "The Best Semiconductor Stocks to Buy: Micron vs. SK Hynix vs. SanDisk vs. Intel | MU, INTC, SNDK",
+   "published_at": "2026-12-10T12:55:26.808622+00:00",
+   "analyzed_at": "2026-12-10T14:57:26Z",
+   "collab": false,
+   "ticker": "SNDK",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "~$90 (stated)",
+   "fair_value": "Not stated clearly in captions (figure garbled/missing)",
+   "thesis": "BUY reiterated (was BUY 6 Dec). Extremely undervalued - ~83% undervalued at ~$90, forward P/E 2.5, 73% operating margin, EPS forecast +39%/yr, $1.8m revenue/employee. He is interested in adding SanDisk but does not own it yet.",
+   "base_case": "Shortage-driven higher selling prices secured on longer-term contracts; EPS growth ~39%/yr.",
+   "bull_case": "'Extremely undervalued' - the cheapest of the four on forward P/E (2.5x).",
+   "bear_case": "Hyperscaler capex cuts for 2027-30 trim data-centre demand; supply eventually rises and prices normalise."
+  },
+  {
    "video_id": "38YE-6wiC2Y",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -157,7 +176,7 @@
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 3
+   "idx": 4
   }
  ]
 }
