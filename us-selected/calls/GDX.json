@@ -3,6 +3,25 @@
  "slug": "GDX",
  "calls": [
   {
+   "video_id": "YiGTlYV3B78",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "The ONLY 5 ETFs I'd Own for 2027",
+   "published_at": "2026-12-10T15:59:50.463457+00:00",
+   "analyzed_at": "2026-12-10T19:03:25Z",
+   "collab": false,
+   "ticker": "GDX",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": null,
+   "fair_value": null,
+   "thesis": "BUY reiterated (was BUY 24 Nov). VanEck Gold Miners ETF: gold ~31% off its late-Jan record $5,478/oz, now $3,758; GDX ~$81, ~30% below its 52-week high. He expects a big gold rebound in 2027 (geopolitics, debt, dollar); miners carry operating leverage and 2026 average gold ~$4,500 vs ~$3,400 in 2025 with costs up only ~$300/oz. Tactical, not core.",
+   "base_case": "Gold rebounds in 2027 and miner margins expand on operating leverage.",
+   "bull_case": "Gold reclaims its highs and miners re-rate sharply.",
+   "bear_case": "Gold keeps falling and miners fall faster; rising costs and political risk bite."
+  },
+  {
    "video_id": "gB9A-LaKjcs",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
