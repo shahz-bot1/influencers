@@ -4,6 +4,14 @@
  "slug": "Joseph_Carlson_After_Hours",
  "calls": [
   {
+   "ticker": "ADBE",
+   "tickerSlug": "ADBE",
+   "direction": "AVOID",
+   "date": "2026-12-10T21:59:07.427211+00:00",
+   "price": "not stated",
+   "video_id": "g1Qj0PLPdbc"
+  },
+  {
    "ticker": "AMZN",
    "tickerSlug": "AMZN",
    "direction": "BUY",
