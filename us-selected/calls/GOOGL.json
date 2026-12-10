@@ -3,6 +3,25 @@
  "slug": "GOOGL",
  "calls": [
   {
+   "video_id": "VPIU4RRFWG8",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "If the Market Crashes, I'm Not Selling These 4 Stocks",
+   "published_at": "2026-12-10T16:59:50.463457+00:00",
+   "analyzed_at": "2026-12-10T19:03:25Z",
+   "collab": false,
+   "ticker": "GOOGL",
+   "direction": "HOLD",
+   "flip": true,
+   "stance_flip": "was BUY (29 Nov 2026), now HOLD — named to his never-sell list",
+   "price_at_call": "DCF: 35.8% undervalued, fair value ~$394",
+   "fair_value": "~$394",
+   "thesis": "HOLD, named to his never-sell list (was BUY 29 Nov). Search still +12%, YouTube ads +9%, Cloud revenue more than doubled YoY with operating margin 23.7% to 36.2% and backlog over $500B; Gemini 4 an excellent model; Cloud could become Google’s biggest business.",
+   "base_case": "Search holds up and Cloud, Gemini and TPUs keep growing.",
+   "bull_case": "Cloud becomes the biggest business and the stock re-rates toward his ~$394 DCF value.",
+   "bear_case": "AI destroys Search monetization or cloud growth slows sharply."
+  },
+  {
    "video_id": "VXljUB4f0vE",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -719,32 +738,32 @@
  ],
  "byInf": [
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Couch Investor",
    "idx": 0
   },
   {
-   "channel": "The German Value Investor",
+   "channel": "Mark Roussin CPA",
    "idx": 1
   },
   {
-   "channel": "Couch Investor",
-   "idx": 3
+   "channel": "The German Value Investor",
+   "idx": 2
   },
   {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 6
+   "idx": 7
   },
   {
    "channel": "Joseph Carlson After Hours",
-   "idx": 10
+   "idx": 11
   },
   {
    "channel": "MarketBeat",
-   "idx": 13
+   "idx": 14
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 26
+   "idx": 27
   }
  ]
 }
