@@ -1,0 +1,30 @@
+{
+ "ticker": "RMS",
+ "slug": "RMS",
+ "calls": [
+  {
+   "video_id": "nzOEoBjkZlI",
+   "channel": "The German Value Investor",
+   "handle": "@TheGermanValueInvestor",
+   "ticker": "RMS",
+   "direction": "HOLD",
+   "price_at_call": "not stated (buy limit garbled in captions)",
+   "thesis": "Fantastic company (41% operating margin, ~10% of market cap in net cash) but growth cooled from 21% (2023) to 5% and China is losing customers; normal-scenario fair value equals the current price.",
+   "base_case": "Normal scenario: fair value -0.4% vs current price; expected return just under 7%.",
+   "bull_case": "Positive scenario: fair value 60% above the current price at a fair P/E of 29.",
+   "bear_case": null,
+   "fair_value": "Buy limit below current price (exact figure garbled in captions); normal-scenario fair value ~ current price.",
+   "published_at": "2026-12-10T20:58:07.427211+00:00",
+   "analyzed_at": "2026-12-10T23:05:00+00:00",
+   "alerted": true,
+   "slot": "daily",
+   "title": "5 Top European Stocks After the Crash: Which One Is Worth the Price?"
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "The German Value Investor",
+   "idx": 0
+  }
+ ]
+}
