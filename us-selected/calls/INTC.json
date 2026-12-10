@@ -3,6 +3,25 @@
  "slug": "INTC",
  "calls": [
   {
+   "video_id": "D58_BjNcqpI",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "The Best Semiconductor Stocks to Buy: Micron vs. SK Hynix vs. SanDisk vs. Intel | MU, INTC, SNDK",
+   "published_at": "2026-12-10T12:55:26.808622+00:00",
+   "analyzed_at": "2026-12-10T14:57:26Z",
+   "collab": false,
+   "ticker": "INTC",
+   "direction": "HOLD",
+   "flip": true,
+   "stance_flip": "AVOID (2026-11-20) -> HOLD",
+   "price_at_call": "~$55 (stated)",
+   "fair_value": "$51 (DCF)",
+   "thesis": "HOLD - FLIP from AVOID (20 Nov; a 23 Nov mention was UNCERTAIN, no call). Fairly valued on every metric he uses: DCF fair value $51 vs ~$55, forward P/E 31 (nearly 10x the other three), 10.5% operating margin, $545k revenue/employee (under a third of the next lowest). Distant fourth of the four - not a buying opportunity.",
+   "base_case": "EPS forecast +76%/yr but from a depressed base as Intel works back from negative margins; recovery takes several years.",
+   "bull_case": "Turnaround eventually lifts margins and earnings from the low base.",
+   "bear_case": "Fairly valued at 31x forward earnings while the memory three trade at 2.5-3.3x; still 'not interested in owning Intel at anywhere near these prices' was his 20 Nov view - now softened to fairly valued, not a buy."
+  },
+  {
    "video_id": "PdXPhETtRlo",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -111,11 +130,11 @@
  ],
  "byInf": [
   {
-   "channel": "Couch Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Couch Investor",
    "idx": 1
   }
  ]
