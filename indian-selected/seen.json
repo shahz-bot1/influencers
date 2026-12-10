@@ -639,5 +639,21 @@
   "published_at": "2026-12-06T16:26:16.763066+00:00",
   "analyzed_at": "2026-12-07T01:29:01.468288+00:00",
   "alerted": true
+ },
+ "ptkAc5cNAaE": {
+  "channel": "Rahul Jain - Hindi",
+  "title": "Axis Max Life Vs HDFC Life Vs ICICI | Best Term Insurance policy | Rahul Jain",
+  "published_at": "2026-12-08T15:26:21.364286+00:00",
+  "analyzed_at": "2026-12-09T01:26:51.870331+00:00",
+  "alerted": false,
+  "skipped": "no English captions",
+  "skipped_permanent": true
+ },
+ "bifxZBW7g5E": {
+  "channel": "Rahul Jain",
+  "title": "I reviewed a LIVE Stock & Mutual Fund Portfolio. What I Found Was SHOCKING! - Know this | Rahul Jain",
+  "published_at": "2026-12-09T14:26:13.489694+00:00",
+  "analyzed_at": "2026-12-10T01:27:15.915604+00:00",
+  "alerted": false
  }
 }
