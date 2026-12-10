@@ -3,6 +3,16 @@
  "slug": "AMD",
  "calls": [
   {
+   "video_id": "hHfRmmHuGyg",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "ticker": "AMD",
+   "direction": "CONDITIONAL_BUY",
+   "thesis": "Super accelerator on the training-to-inference shift: lower-cost, energy-efficient chips + Instinct accelerators take share from Intel/NVDA; next-yr revenue growth ~71% beats NVDA, but at 15.6x sales it is expensive - buy on dips only.",
+   "analyzed_at": "2026-12-10T04:58:21.494667+00:00",
+   "price_at_call": "Fair value ~$687/share, +53% (12x sales on 2027E $95bn revenue; $1.1T market cap)"
+  },
+  {
    "channel": "Jose Najarro Stocks",
    "handle": "@josenajarrostocks",
    "video_id": "cfSSmfGZIhA",
@@ -169,16 +179,16 @@
  ],
  "byInf": [
   {
-   "channel": "Jose Najarro Stocks",
+   "channel": "Joseph Hogue, CFA",
    "idx": 0
   },
   {
-   "channel": "Joseph Hogue, CFA",
+   "channel": "Jose Najarro Stocks",
    "idx": 1
   },
   {
    "channel": "Daniel Pronk",
-   "idx": 4
+   "idx": 5
   }
  ]
 }
