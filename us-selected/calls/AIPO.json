@@ -3,6 +3,25 @@
  "slug": "AIPO",
  "calls": [
   {
+   "video_id": "YiGTlYV3B78",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "The ONLY 5 ETFs I'd Own for 2027",
+   "published_at": "2026-12-10T15:59:50.463457+00:00",
+   "analyzed_at": "2026-12-10T19:03:25Z",
+   "collab": false,
+   "ticker": "AIPO",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": null,
+   "fair_value": null,
+   "thesis": "BUY reiterated (was BUY 6 Oct). Defiance AI & Power Infrastructure ETF: power is the AI bottleneck — data-center electricity use 447 TWh in 2025, seen over 1,200 TWh by 2030. Tactical position; 0.69% expense ratio; pulled back 30%+ from June highs, which he prefers to chasing.",
+   "base_case": "Grid buildout continues on a multi-year timeline even if data-center construction is delayed.",
+   "bull_case": "No delays and AI power demand accelerates growth further.",
+   "bear_case": "AI spending slows sharply and high-valuation holdings sell off."
+  },
+  {
    "video_id": "a26sm048Tzg",
    "channel": "Mark Roussin CPA",
    "video_title": "4 ETFs to BUY for the Rest of 2026",
