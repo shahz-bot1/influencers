@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T04:57:15.242084+00:00",
+ "updated": "2026-12-10T05:05:34.198218+00:00",
  "tickers": [
   {
    "ticker": "AAOI",
@@ -142,12 +142,12 @@
   {
    "ticker": "AMD",
    "slug": "AMD",
-   "lastDate": "2026-12-06T22:55:25.676219+00:00",
+   "lastDate": "2026-12-10T04:58:21.494667+00:00",
    "chips": [
     {
-     "dir": "BUY",
+     "dir": "CONDITIONAL_BUY",
      "n": 1,
-     "avg": null
+     "avg": "$687"
     },
     {
      "dir": "HOLD",
@@ -161,12 +161,12 @@
     }
    ],
    "influencers": [
-    "Jose Najarro Stocks",
     "Joseph Hogue, CFA",
+    "Jose Najarro Stocks",
     "Daniel Pronk"
    ],
-   "lastStated": "Down 36% from all-time highs; no share price stated; forward P/E 27x, forward P/",
-   "nCalls": 12
+   "lastStated": "Fair value ~$687/share, +53% (12x sales on 2027E $95bn revenue; $1.1T market cap",
+   "nCalls": 13
   },
   {
    "ticker": "AMDY",
@@ -205,7 +205,7 @@
   {
    "ticker": "AMZN",
    "slug": "AMZN",
-   "lastDate": "2026-12-08T21:55:20.942170+00:00",
+   "lastDate": "2026-12-10T04:58:21.494667+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -219,13 +219,13 @@
     }
    ],
    "influencers": [
-    "Daniel Pronk",
     "Joseph Hogue, CFA",
+    "Daniel Pronk",
     "Tom Nash",
     "Asymmetric Investing"
    ],
-   "lastStated": "P/OCF ~16.7 vs ~25 long-term median; no share price or target stated",
-   "nCalls": 13
+   "lastStated": "No stated price",
+   "nCalls": 14
   },
   {
    "ticker": "ANET",
@@ -323,7 +323,7 @@
   {
    "ticker": "AVGO",
    "slug": "AVGO",
-   "lastDate": "2026-12-06T17:55:25.676219+00:00",
+   "lastDate": "2026-12-10T04:58:21.494667+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -335,8 +335,8 @@
     "Joseph Hogue, CFA",
     "Jose Najarro Stocks"
    ],
-   "lastStated": "no price stated",
-   "nCalls": 8
+   "lastStated": "No stated price",
+   "nCalls": 9
   },
   {
    "ticker": "AXON",
@@ -358,19 +358,19 @@
   {
    "ticker": "BABA",
    "slug": "BABA",
-   "lastDate": "2026-12-06T17:55:25.676219+00:00",
+   "lastDate": "2026-12-10T04:58:21.494667+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 1,
-     "avg": null
+     "avg": "$142"
     }
    ],
    "influencers": [
     "Joseph Hogue, CFA"
    ],
-   "lastStated": "$109 per share",
-   "nCalls": 4
+   "lastStated": "Fair value ~$142/share, +67% (1.9x sales on 2027E $186bn revenue; $353bn market ",
+   "nCalls": 5
   },
   {
    "ticker": "BAC",
@@ -1205,6 +1205,23 @@
    "nCalls": 1
   },
   {
+   "ticker": "GOOG",
+   "slug": "GOOG",
+   "lastDate": "2026-12-10T04:58:21.494667+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": "$360"
+    }
+   ],
+   "influencers": [
+    "Joseph Hogue, CFA"
+   ],
+   "lastStated": "Fair value ~$360/share, +29% (7x sales on 2027E $636bn revenue; $4.5T market cap",
+   "nCalls": 1
+  },
+  {
    "ticker": "GOOGL",
    "slug": "GOOGL",
    "lastDate": "2026-12-06T17:55:25.676219+00:00",
@@ -1740,20 +1757,20 @@
   {
    "ticker": "MRVL",
    "slug": "MRVL",
-   "lastDate": "2026-12-06T17:55:25.676219+00:00",
+   "lastDate": "2026-12-10T04:58:21.494667+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 2,
-     "avg": null
+     "avg": "$220"
     }
    ],
    "influencers": [
     "Joseph Hogue, CFA",
     "Jose Najarro Stocks"
    ],
-   "lastStated": "No price stated",
-   "nCalls": 7
+   "lastStated": "Fair value ~$220bn market cap, +61% upside (10x sales on 2027E $22bn revenue; cu",
+   "nCalls": 8
   },
   {
    "ticker": "MSFT",
@@ -2048,20 +2065,25 @@
   {
    "ticker": "ORCL",
    "slug": "ORCL",
-   "lastDate": "2026-10-21T04:00:25.111307+00:00",
+   "lastDate": "2026-12-10T04:58:21.494667+00:00",
    "chips": [
     {
+     "dir": "BUY",
+     "n": 1,
+     "avg": "$250"
+    },
+    {
      "dir": "AVOID",
-     "n": 2,
+     "n": 1,
      "avg": "$9"
     }
    ],
    "influencers": [
-    "Asymmetric Investing",
-    "Joseph Hogue, CFA"
+    "Joseph Hogue, CFA",
+    "Asymmetric Investing"
    ],
-   "lastStated": "Down about 9% over the past 5 days at Friday's recording (no share price stated)",
-   "nCalls": 4
+   "lastStated": "Fair value ~$250/share, +158% (6x sales on 2027E $131bn revenue; $786bn market c",
+   "nCalls": 5
   },
   {
    "ticker": "PANW",
@@ -3083,8 +3105,8 @@
    "name": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
    "slug": "Joseph_Hogue_CFA",
-   "nCalls": 229,
-   "nVideos": 30
+   "nCalls": 236,
+   "nVideos": 31
   },
   {
    "name": "Patient Investor",
@@ -3116,6 +3138,16 @@
   }
  ],
  "videos": [
+  {
+   "id": "hHfRmmHuGyg",
+   "title": "5 Stocks I'm Buying Now with Explosive Return Potential",
+   "creator": "Joseph Hogue, CFA",
+   "channels": [
+    "Joseph Hogue, CFA"
+   ],
+   "published_at": "2026-12-09T16:55:26.414020+00:00",
+   "nCalls": 7
+  },
   {
    "id": "JixT1xs_uuk",
    "title": "I'm Buying As Much Of These Stocks As I Can - Here's Why",
