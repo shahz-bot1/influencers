@@ -4,6 +4,38 @@
  "slug": "Couch_Investor",
  "calls": [
   {
+   "ticker": "META",
+   "tickerSlug": "META",
+   "direction": "HOLD",
+   "date": "2026-12-10T16:59:50.463457+00:00",
+   "price": "DCF: 20.8% undervalued",
+   "video_id": "VPIU4RRFWG8"
+  },
+  {
+   "ticker": "GOOGL",
+   "tickerSlug": "GOOGL",
+   "direction": "HOLD",
+   "date": "2026-12-10T16:59:50.463457+00:00",
+   "price": "DCF: 35.8% undervalued, fair value ~$394",
+   "video_id": "VPIU4RRFWG8"
+  },
+  {
+   "ticker": "AMZN",
+   "tickerSlug": "AMZN",
+   "direction": "HOLD",
+   "date": "2026-12-10T16:59:50.463457+00:00",
+   "price": "DCF: 15.1% upside",
+   "video_id": "VPIU4RRFWG8"
+  },
+  {
+   "ticker": "SOFI",
+   "tickerSlug": "SOFI",
+   "direction": "HOLD",
+   "date": "2026-12-10T16:59:50.463457+00:00",
+   "price": null,
+   "video_id": "VPIU4RRFWG8"
+  },
+  {
    "ticker": "NBIS",
    "tickerSlug": "NBIS",
    "direction": "BUY",
