@@ -3,6 +3,24 @@
  "slug": "ADBE",
  "calls": [
   {
+   "video_id": "g1Qj0PLPdbc",
+   "channel": "Joseph Carlson After Hours",
+   "handle": "@JosephCarlsonAfterHours",
+   "ticker": "ADBE",
+   "direction": "AVOID",
+   "price_at_call": "not stated",
+   "thesis": "Adobe is 'a trap': looks cheap at ~7x forward P/E and a 13% free cash flow yield, but every product is being disrupted by AI and revenue is expected to grow only 3% in 2027.",
+   "base_case": "Stock down 70% over 5 years and 40% year to date; there will be a bottom, but it may be much lower than investors think.",
+   "bull_case": null,
+   "bear_case": "AI keeps displacing Adobe's core image/video editing use cases; the bottom is lower than investors expect.",
+   "fair_value": null,
+   "published_at": "2026-12-10T21:59:07.427211+00:00",
+   "analyzed_at": "2026-12-10T23:05:00+00:00",
+   "alerted": true,
+   "slot": "daily",
+   "title": "What Just Happened?"
+  },
+  {
    "video_id": "9nTjfbR9dMM",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -143,16 +161,20 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Joseph Carlson After Hours",
    "idx": 0
   },
   {
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 1
+  },
+  {
    "channel": "The German Value Investor",
-   "idx": 2
+   "idx": 3
   },
   {
    "channel": "Couch Investor",
-   "idx": 7
+   "idx": 8
   }
  ]
 }
