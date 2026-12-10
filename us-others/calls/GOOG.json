@@ -1,0 +1,22 @@
+{
+ "ticker": "GOOG",
+ "slug": "GOOG",
+ "calls": [
+  {
+   "video_id": "hHfRmmHuGyg",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "ticker": "GOOG",
+   "direction": "BUY",
+   "thesis": "Wins the AI value chain end to end (Gemini, search, cloud, TPUs); $268bn capex yet still >$48bn free cash flow; down 30% from ATH but only ~10% on the year; the safety pick of the five.",
+   "analyzed_at": "2026-12-10T04:58:21.494667+00:00",
+   "price_at_call": "Fair value ~$360/share, +29% (7x sales on 2027E $636bn revenue; $4.5T market cap)"
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Joseph Hogue, CFA",
+   "idx": 0
+  }
+ ]
+}
