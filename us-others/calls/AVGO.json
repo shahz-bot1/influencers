@@ -3,6 +3,16 @@
  "slug": "AVGO",
  "calls": [
   {
+   "video_id": "hHfRmmHuGyg",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "ticker": "AVGO",
+   "direction": "BUY",
+   "thesis": "Broadcom has the best margin acceleration in the networking group (~8% over next year) with strong revenue growth; broad data-centre product scope gives pricing power and customer stickiness.",
+   "analyzed_at": "2026-12-10T04:58:21.494667+00:00",
+   "price_at_call": "No stated price"
+  },
+  {
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
    "video_id": "vN_BQtriM-Q",
@@ -131,7 +141,7 @@
   },
   {
    "channel": "Jose Najarro Stocks",
-   "idx": 5
+   "idx": 6
   }
  ]
 }
