@@ -3,6 +3,25 @@
  "slug": "SOFI",
  "calls": [
   {
+   "video_id": "VPIU4RRFWG8",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "If the Market Crashes, I'm Not Selling These 4 Stocks",
+   "published_at": "2026-12-10T16:59:50.463457+00:00",
+   "analyzed_at": "2026-12-10T19:03:25Z",
+   "collab": false,
+   "ticker": "SOFI",
+   "direction": "HOLD",
+   "flip": true,
+   "stance_flip": "was BUY (4 Dec 2026), now HOLD — named to his never-sell list",
+   "price_at_call": null,
+   "fair_value": null,
+   "thesis": "HOLD, named to his never-sell list (was BUY 4 Dec). No heavy AI capex cycle; revenue, profit and members all growing despite macro headwinds; management underpromises and overdelivers; stock has fallen even as the business improved. Lending and financial services doing very well; tech platform a disappointment.",
+   "base_case": "Business keeps growing and sentiment eventually flips, with a violent recovery.",
+   "bull_case": "Macro improves and fee-based revenue growth accelerates the re-rating.",
+   "bear_case": "Management starts overpromising and underdelivering."
+  },
+  {
    "video_id": "C8CRiAwyIiI",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -266,15 +285,15 @@
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 1
-  },
-  {
-   "channel": "Parkevtate Vosianc CFA",
    "idx": 2
   },
   {
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 3
+  },
+  {
    "channel": "MarketBeat",
-   "idx": 12
+   "idx": 13
   }
  ]
 }
