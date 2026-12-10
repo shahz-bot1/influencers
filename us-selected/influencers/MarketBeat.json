@@ -4,6 +4,30 @@
  "slug": "MarketBeat",
  "calls": [
   {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "BUY",
+   "date": "2026-12-09T23:55:09.087247+00:00",
+   "price": null,
+   "video_id": "HjgSoxJ7EZU"
+  },
+  {
+   "ticker": "PLTR",
+   "tickerSlug": "PLTR",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-09T23:55:09.087247+00:00",
+   "price": null,
+   "video_id": "HjgSoxJ7EZU"
+  },
+  {
+   "ticker": "AMD",
+   "tickerSlug": "AMD",
+   "direction": "BUY",
+   "date": "2026-12-09T23:55:09.087247+00:00",
+   "price": null,
+   "video_id": "HjgSoxJ7EZU"
+  },
+  {
    "ticker": "IBKR",
    "tickerSlug": "IBKR",
    "direction": "BUY",
