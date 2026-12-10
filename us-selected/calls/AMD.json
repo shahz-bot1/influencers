@@ -3,6 +3,25 @@
  "slug": "AMD",
  "calls": [
   {
+   "video_id": "HjgSoxJ7EZU",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "AI Insiders Are Selling Their Stock (Here's What You Should Do Now)",
+   "published_at": "2026-12-09T23:55:09.087247+00:00",
+   "analyzed_at": "2026-12-10T06:56:51Z",
+   "collab": false,
+   "ticker": "AMD",
+   "direction": "BUY",
+   "flip": true,
+   "stance_flip": "CONDITIONAL_BUY -> BUY",
+   "price_at_call": null,
+   "fair_value": null,
+   "thesis": "Definitely a buy: transitioned from niche GPU provider to rack-scale hyperscale provider, first hyperscale delivery quarter underway, strong results expected. Insider selling tapering, small 10b5-1 amounts.",
+   "base_case": null,
+   "bull_case": "Central to AI buildout acceleration over next few quarters; trading at pennies on the dollar vs long-term outlook.",
+   "bear_case": "Institutions selling in Q4 (window dressing) is a headwind; volatility can't be ruled out."
+  },
+  {
    "video_id": "VXljUB4f0vE",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -499,24 +518,24 @@
  ],
  "byInf": [
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "MarketBeat",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Mark Roussin CPA",
    "idx": 1
   },
   {
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 2
+  },
+  {
    "channel": "Couch Investor",
-   "idx": 3
+   "idx": 4
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 8
-  },
-  {
-   "channel": "MarketBeat",
-   "idx": 11
+   "idx": 9
   }
  ]
 }
