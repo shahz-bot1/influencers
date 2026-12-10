@@ -3,6 +3,25 @@
  "slug": "AMZN",
  "calls": [
   {
+   "video_id": "VPIU4RRFWG8",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "If the Market Crashes, I'm Not Selling These 4 Stocks",
+   "published_at": "2026-12-10T16:59:50.463457+00:00",
+   "analyzed_at": "2026-12-10T19:03:25Z",
+   "collab": false,
+   "ticker": "AMZN",
+   "direction": "HOLD",
+   "flip": true,
+   "stance_flip": "was UNCERTAIN (29 Nov 2026), now HOLD — named to his never-sell list",
+   "price_at_call": "DCF: 15.1% upside",
+   "fair_value": null,
+   "thesis": "HOLD, named to his never-sell list (was UNCERTAIN 29 Nov). AWS +39% to $46B revenue at 38.7% operating margin, backlog over $500B; retail, advertising (+11%) and third-party services still growing; overall margin profile improving as the slower retail side gets more profitable.",
+   "base_case": "AWS keeps compounding and retail margins keep improving.",
+   "bull_case": "AWS growth plus robotics and Zoox optionality re-rate the stock.",
+   "bear_case": "AWS growth slows sharply and AI agents displace shopping on amazon.com."
+  },
+  {
    "video_id": "VXljUB4f0vE",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -545,24 +564,24 @@
  ],
  "byInf": [
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Couch Investor",
    "idx": 0
   },
   {
-   "channel": "Joseph Carlson After Hours",
+   "channel": "Mark Roussin CPA",
    "idx": 1
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Joseph Carlson After Hours",
    "idx": 2
   },
   {
-   "channel": "BWB - Business With Brian",
-   "idx": 10
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 3
   },
   {
-   "channel": "Couch Investor",
-   "idx": 12
+   "channel": "BWB - Business With Brian",
+   "idx": 11
   }
  ]
 }
