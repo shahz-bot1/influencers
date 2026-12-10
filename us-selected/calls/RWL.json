@@ -1,0 +1,31 @@
+{
+ "ticker": "RWL",
+ "slug": "RWL",
+ "calls": [
+  {
+   "video_id": "YiGTlYV3B78",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "The ONLY 5 ETFs I'd Own for 2027",
+   "published_at": "2026-12-10T15:59:50.463457+00:00",
+   "analyzed_at": "2026-12-10T19:03:25Z",
+   "collab": false,
+   "ticker": "RWL",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": null,
+   "fair_value": null,
+   "thesis": "BUY, first tracked Roussin call on RWL. Invesco S&P 500 Revenue ETF: same S&P 500 companies weighted by revenue, not market cap; his favourite Mag 7 name Amazon near the top; +17% over the last year, holding up better than the S&P 500. Core complement.",
+   "base_case": "Revenue-weighted balance keeps outperforming cap-weighted in a choppy tape.",
+   "bull_case": "Real-sales weighting keeps rewarding profitable growers.",
+   "bear_case": "High-growth tech leads and the fund lags; revenue is not profit and some holdings run thin margins."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Mark Roussin CPA",
+   "idx": 0
+  }
+ ]
+}
