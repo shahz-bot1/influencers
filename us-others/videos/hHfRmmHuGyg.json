@@ -1,0 +1,79 @@
+{
+ "video_id": "hHfRmmHuGyg",
+ "title": "5 Stocks I'm Buying Now with Explosive Return Potential",
+ "creator": "Joseph Hogue, CFA",
+ "published_at": "2026-12-09T16:55:26.414020+00:00",
+ "summary": "Joseph Hogue introduces his 'super accelerator' screen: from 42 AI stocks he picks companies where revenue growth is accelerating AND operating margins are expanding, arguing the combination multiplies earnings and can make an expensive-looking stock cheap fast. He demonstrates the method on Marvell, then names five buys. Marvell (MRVL) leads on the best mix of revenue and margin acceleration in AI networking and optical connectivity: fair value about a $220bn market cap, 61% upside. AMD is a conditional buy: the training-to-inference shift favours its cheaper, efficient chips and Instinct accelerators, but at 15.6x sales it is pricey, so he would buy on dips; fair value about $687, 53% upside. Oracle (ORCL) offers the biggest potential return, 158% to $250, on the AI compute shortage and GPU rental prices still rising, though he stays sceptical of NeoCloud names. Alphabet (GOOG) is the safety pick at $360, 29% upside, winning the AI chain end to end with $48bn-plus free cash flow despite $268bn of capex. Alibaba (BABA) is the cheapest at under 1.4x sales, $142 fair value, 67% upside, driven by its Qwen open-source model dominating downloads. He also says he would buy Broadcom (AVGO) and Amazon (AMZN) at current valuations, notes Microsoft and Atlassian (TEAM) also screen as super accelerators, Palantir's growth is decelerating; Nvidia still rules on absolute growth and 65% margins. Auto-captions garble a few names ('Marvel' for Marvell) but the tickers and figures are clear.",
+ "calls": [
+  {
+   "video_id": "hHfRmmHuGyg",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "ticker": "MRVL",
+   "direction": "BUY",
+   "thesis": "Super accelerator: revenue growth accelerating (37% this yr, ~80% next) plus margin expansion; custom AI accelerators + optical connectivity capture more hyperscaler spend; multi-year chip designs moving to volume production.",
+   "analyzed_at": "2026-12-10T04:58:21.494667+00:00",
+   "price_at_call": "Fair value ~$220bn market cap, +61% upside (10x sales on 2027E $22bn revenue; currently ~12.5x sales vs ~10x avg)"
+  },
+  {
+   "video_id": "hHfRmmHuGyg",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "ticker": "AMD",
+   "direction": "CONDITIONAL_BUY",
+   "thesis": "Super accelerator on the training-to-inference shift: lower-cost, energy-efficient chips + Instinct accelerators take share from Intel/NVDA; next-yr revenue growth ~71% beats NVDA, but at 15.6x sales it is expensive - buy on dips only.",
+   "analyzed_at": "2026-12-10T04:58:21.494667+00:00",
+   "price_at_call": "Fair value ~$687/share, +53% (12x sales on 2027E $95bn revenue; $1.1T market cap)"
+  },
+  {
+   "video_id": "hHfRmmHuGyg",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "ticker": "ORCL",
+   "direction": "BUY",
+   "thesis": "AI cloud / NeoCloud: GPU rental prices still rising, compute shortage drives multi-year data-centre build-out; at 3.9x sales vs 6.5x 5-yr avg and 9x peak, could be the best return on the list if confidence returns - though he stays skeptical of NeoClouds.",
+   "analyzed_at": "2026-12-10T04:58:21.494667+00:00",
+   "price_at_call": "Fair value ~$250/share, +158% (6x sales on 2027E $131bn revenue; $786bn market cap)"
+  },
+  {
+   "video_id": "hHfRmmHuGyg",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "ticker": "GOOG",
+   "direction": "BUY",
+   "thesis": "Wins the AI value chain end to end (Gemini, search, cloud, TPUs); $268bn capex yet still >$48bn free cash flow; down 30% from ATH but only ~10% on the year; the safety pick of the five.",
+   "analyzed_at": "2026-12-10T04:58:21.494667+00:00",
+   "price_at_call": "Fair value ~$360/share, +29% (7x sales on 2027E $636bn revenue; $4.5T market cap)"
+  },
+  {
+   "video_id": "hHfRmmHuGyg",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "ticker": "BABA",
+   "direction": "BUY",
+   "thesis": "Cheapest stock on the list at <1.4x sales (Amazon ~3.5x); Qwen open-source model dominates Hugging Face downloads and Chinese open-source token volumes surged 1,700% since April; growth acceleration underestimated, cross-sells into cloud/services.",
+   "analyzed_at": "2026-12-10T04:58:21.494667+00:00",
+   "price_at_call": "Fair value ~$142/share, +67% (1.9x sales on 2027E $186bn revenue; $353bn market cap)"
+  },
+  {
+   "video_id": "hHfRmmHuGyg",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "ticker": "AMZN",
+   "direction": "BUY",
+   "thesis": "Near-identical business model to Alibaba but ~3.5x sales; cheap at that level on the same open-source/cloud growth read-through.",
+   "analyzed_at": "2026-12-10T04:58:21.494667+00:00",
+   "price_at_call": "No stated price"
+  },
+  {
+   "video_id": "hHfRmmHuGyg",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "ticker": "AVGO",
+   "direction": "BUY",
+   "thesis": "Broadcom has the best margin acceleration in the networking group (~8% over next year) with strong revenue growth; broad data-centre product scope gives pricing power and customer stickiness.",
+   "analyzed_at": "2026-12-10T04:58:21.494667+00:00",
+   "price_at_call": "No stated price"
+  }
+ ]
+}
