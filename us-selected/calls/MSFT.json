@@ -3,6 +3,24 @@
  "slug": "MSFT",
  "calls": [
   {
+   "video_id": "eX8uHhSAiFQ",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "The Best Stock to Buy Now: Meta Stock vs. Alphabet Stock vs. Amazon Stock vs. Microsoft Stock",
+   "published_at": "2026-12-11T12:55:27.426763+00:00",
+   "ticker": "MSFT",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "DCF fair value $614 vs market $473 (~30% undervalued); forward P/E 19.5",
+   "thesis": "BUY reiterated (was BUY 8 Dec, FV $615) — lowest EPS growth of the four but the strongest cash-flow profile: 56.5% cash flow from operations to sales and the only one of the four forecasting positive free cash flow in 2027.",
+   "base_case": "Balanced AI investment keeps Microsoft cash-flow positive while still building AI capacity; EPS growth converts as data-centre spend earns returns.",
+   "bull_case": "EPS growth beats forecasts as AI capacity converts immediately to revenue at lucrative margins.",
+   "bear_case": "If Microsoft matches rivals' aggressive spend, its free-cash-flow advantage narrows.",
+   "analyzed_at": "2026-12-11T14:58:01.639566Z",
+   "collab": false
+  },
+  {
    "video_id": "jd7piVcyq5M",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -213,19 +231,19 @@
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 2
-  },
-  {
-   "channel": "BWB - Business With Brian",
    "idx": 3
   },
   {
+   "channel": "BWB - Business With Brian",
+   "idx": 4
+  },
+  {
    "channel": "MarketBeat",
-   "idx": 5
+   "idx": 6
   },
   {
    "channel": "Joseph Carlson After Hours",
-   "idx": 12
+   "idx": 13
   }
  ]
 }
