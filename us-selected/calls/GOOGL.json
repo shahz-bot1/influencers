@@ -3,6 +3,24 @@
  "slug": "GOOGL",
  "calls": [
   {
+   "video_id": "eX8uHhSAiFQ",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "The Best Stock to Buy Now: Meta Stock vs. Alphabet Stock vs. Amazon Stock vs. Microsoft Stock",
+   "published_at": "2026-12-11T12:55:27.426763+00:00",
+   "ticker": "GOOGL",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "DCF fair value $391 vs market $287 (~36% undervalued); forward P/E 18.4",
+   "thesis": "BUY reiterated (was BUY 1 Dec, FV $391) — cheapest of the four on forward P/E (18.4) with 17.5%/yr EPS growth forecast; ~36% undervalued on DCF.",
+   "base_case": "Data-centre and AI spend converts into earnings growth above the 17.5%/yr forecast.",
+   "bull_case": "AI capex earns above its cost of capital and EPS growth beats forecasts.",
+   "bear_case": "Alphabet will be free-cash-flow negative in 2027 as AI capex exceeds internally generated cash flow.",
+   "analyzed_at": "2026-12-11T14:58:01.639566Z",
+   "collab": false
+  },
+  {
    "video_id": "VPIU4RRFWG8",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -738,32 +756,32 @@
  ],
  "byInf": [
   {
-   "channel": "Couch Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Couch Investor",
    "idx": 1
   },
   {
-   "channel": "The German Value Investor",
+   "channel": "Mark Roussin CPA",
    "idx": 2
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
-   "idx": 7
+   "channel": "The German Value Investor",
+   "idx": 3
   },
   {
    "channel": "Joseph Carlson After Hours",
-   "idx": 11
+   "idx": 12
   },
   {
    "channel": "MarketBeat",
-   "idx": 14
+   "idx": 15
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 27
+   "idx": 28
   }
  ]
 }
