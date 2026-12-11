@@ -3,6 +3,24 @@
  "slug": "AMZN",
  "calls": [
   {
+   "video_id": "eX8uHhSAiFQ",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "The Best Stock to Buy Now: Meta Stock vs. Alphabet Stock vs. Amazon Stock vs. Microsoft Stock",
+   "published_at": "2026-12-11T12:55:27.426763+00:00",
+   "ticker": "AMZN",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Market $260, ~36% undervalued on DCF (fair-value figure garbled in captions); forward P/E 23.8",
+   "thesis": "BUY reiterated (was BUY 4 Dec) — highest EPS growth of the four at 23.6%/yr, though the most expensive on forward P/E (23.8) and the weakest on cash flow from operations to sales (21%).",
+   "base_case": "AWS growth and data-centre spend convert into earnings growth above the 23.6%/yr forecast.",
+   "bull_case": "EPS growth beats the 23.6% forecast as AI spend converts to earnings.",
+   "bear_case": "Amazon will be significantly free-cash-flow negative in 2027 — the worst of the four — as AI capex far exceeds internally generated cash flow.",
+   "analyzed_at": "2026-12-11T14:58:01.639566Z",
+   "collab": false
+  },
+  {
    "video_id": "VPIU4RRFWG8",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -564,24 +582,24 @@
  ],
  "byInf": [
   {
-   "channel": "Couch Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Couch Investor",
    "idx": 1
   },
   {
-   "channel": "Joseph Carlson After Hours",
+   "channel": "Mark Roussin CPA",
    "idx": 2
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Joseph Carlson After Hours",
    "idx": 3
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 11
+   "idx": 12
   }
  ]
 }
