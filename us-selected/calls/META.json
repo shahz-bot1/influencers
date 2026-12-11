@@ -3,6 +3,24 @@
  "slug": "META",
  "calls": [
   {
+   "video_id": "eX8uHhSAiFQ",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "The Best Stock to Buy Now: Meta Stock vs. Alphabet Stock vs. Amazon Stock vs. Microsoft Stock",
+   "published_at": "2026-12-11T12:55:27.426763+00:00",
+   "ticker": "META",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "DCF fair value $892 vs market $665 (~34% undervalued); forward P/E 18.7",
+   "thesis": "BUY reiterated (was BUY 2 Dec, FV $892) — his #1 pick of the four and the best stock to buy right now. Meta is the most effective of the four at harnessing AI; revenue per employee over $2.6M, the highest of the four; his EPS growth estimate is 4-6% above Wall Street's 19.4%/yr.",
+   "base_case": "AI-driven productivity gains and data-centre spend convert into faster earnings growth than Wall Street expects.",
+   "bull_case": "Meta stays the best of the four at turning AI into engagement and profit growth; EPS compounds above the 19.4% Street forecast.",
+   "bear_case": "Meta is one of the three that will be free-cash-flow negative in 2027 as AI capex exceeds internally generated cash flow.",
+   "analyzed_at": "2026-12-11T14:58:01.639566Z",
+   "collab": false
+  },
+  {
    "video_id": "VPIU4RRFWG8",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -595,24 +613,24 @@
  ],
  "byInf": [
   {
-   "channel": "Couch Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Joseph Carlson After Hours",
+   "channel": "Couch Investor",
    "idx": 1
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Joseph Carlson After Hours",
    "idx": 2
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 7
+   "idx": 8
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 9
+   "idx": 10
   }
  ]
 }
