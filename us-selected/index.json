@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:08:20.021468+00:00",
+ "updated": "2026-12-11T23:03:42.275684+00:00",
  "tickers": [
   {
    "ticker": "AAPL",
@@ -292,12 +292,12 @@
   {
    "ticker": "AMZN",
    "slug": "AMZN",
-   "lastDate": "2026-12-10T16:59:50.463457+00:00",
+   "lastDate": "2026-12-11T12:55:27.426763+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 4,
-     "avg": "$187"
+     "avg": "$305"
     },
     {
      "dir": "HOLD",
@@ -306,14 +306,14 @@
     }
    ],
    "influencers": [
+    "Parkevtate Vosianc CFA",
     "Couch Investor",
     "Mark Roussin CPA",
     "Joseph Carlson After Hours",
-    "Parkevtate Vosianc CFA",
     "BWB - Business With Brian"
    ],
-   "lastStated": "DCF: 15.1% upside",
-   "nCalls": 33
+   "lastStated": "Market $260, ~36% undervalued on DCF (fair-value figure garbled in captions); fo",
+   "nCalls": 34
   },
   {
    "ticker": "ANET",
@@ -2050,12 +2050,12 @@
   {
    "ticker": "GOOGL",
    "slug": "GOOGL",
-   "lastDate": "2026-12-10T16:59:50.463457+00:00",
+   "lastDate": "2026-12-11T12:55:27.426763+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 3,
-     "avg": "$150.5"
+     "avg": "$209.5"
     },
     {
      "dir": "CONDITIONAL_BUY",
@@ -2069,16 +2069,16 @@
     }
    ],
    "influencers": [
+    "Parkevtate Vosianc CFA",
     "Couch Investor",
     "Mark Roussin CPA",
     "The German Value Investor",
-    "Parkevtate Vosianc CFA",
     "Joseph Carlson After Hours",
     "MarketBeat",
     "BWB - Business With Brian"
    ],
-   "lastStated": "DCF: 35.8% undervalued, fair value ~$394",
-   "nCalls": 44
+   "lastStated": "DCF fair value $391 vs market $287 (~36% undervalued); forward P/E 18.4",
+   "nCalls": 45
   },
   {
    "ticker": "GRAL",
@@ -2928,7 +2928,7 @@
   {
    "ticker": "META",
    "slug": "META",
-   "lastDate": "2026-12-10T16:59:50.463457+00:00",
+   "lastDate": "2026-12-11T12:55:27.426763+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -2942,14 +2942,14 @@
     }
    ],
    "influencers": [
+    "Parkevtate Vosianc CFA",
     "Couch Investor",
     "Joseph Carlson After Hours",
-    "Parkevtate Vosianc CFA",
     "Mark Roussin CPA",
     "BWB - Business With Brian"
    ],
-   "lastStated": "DCF: 20.8% undervalued",
-   "nCalls": 35
+   "lastStated": "DCF fair value $892 vs market $665 (~34% undervalued); forward P/E 18.7",
+   "nCalls": 36
   },
   {
    "ticker": "MKC",
@@ -3114,12 +3114,12 @@
   {
    "ticker": "MSFT",
    "slug": "MSFT",
-   "lastDate": "2026-12-08T12:55:41.921509+00:00",
+   "lastDate": "2026-12-11T12:55:27.426763+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 3,
-     "avg": "$18.5"
+     "avg": "$614"
     },
     {
      "dir": "HOLD",
@@ -3134,8 +3134,8 @@
     "MarketBeat",
     "Joseph Carlson After Hours"
    ],
-   "lastStated": "$490 (stated)",
-   "nCalls": 13
+   "lastStated": "DCF fair value $614 vs market $473 (~30% undervalued); forward P/E 19.5",
+   "nCalls": 14
   },
   {
    "ticker": "MTZ",
@@ -5611,8 +5611,8 @@
    "name": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
    "slug": "Parkevtate_Vosianc_CFA",
-   "nCalls": 410,
-   "nVideos": 337
+   "nCalls": 414,
+   "nVideos": 338
   },
   {
    "name": "The German Value Investor",
@@ -5623,6 +5623,16 @@
   }
  ],
  "videos": [
+  {
+   "id": "eX8uHhSAiFQ",
+   "title": "The Best Stock to Buy Now: Meta Stock vs. Alphabet Stock vs. Amazon Stock vs. Microsoft Stock",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-11T12:55:27.426763+00:00",
+   "nCalls": 4
+  },
   {
    "id": "g1Qj0PLPdbc",
    "title": "What Just Happened?",
