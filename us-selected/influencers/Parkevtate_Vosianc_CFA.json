@@ -4,6 +4,38 @@
  "slug": "Parkevtate_Vosianc_CFA",
  "calls": [
   {
+   "ticker": "META",
+   "tickerSlug": "META",
+   "direction": "BUY",
+   "date": "2026-12-11T12:55:27.426763+00:00",
+   "price": "DCF fair value $892 vs market $665 (~34% undervalued); forward P/E 18.7",
+   "video_id": "eX8uHhSAiFQ"
+  },
+  {
+   "ticker": "GOOGL",
+   "tickerSlug": "GOOGL",
+   "direction": "BUY",
+   "date": "2026-12-11T12:55:27.426763+00:00",
+   "price": "DCF fair value $391 vs market $287 (~36% undervalued); forward P/E 18.4",
+   "video_id": "eX8uHhSAiFQ"
+  },
+  {
+   "ticker": "AMZN",
+   "tickerSlug": "AMZN",
+   "direction": "BUY",
+   "date": "2026-12-11T12:55:27.426763+00:00",
+   "price": "Market $260, ~36% undervalued on DCF (fair-value figure garbled in captions); forward P/E 23.8",
+   "video_id": "eX8uHhSAiFQ"
+  },
+  {
+   "ticker": "MSFT",
+   "tickerSlug": "MSFT",
+   "direction": "BUY",
+   "date": "2026-12-11T12:55:27.426763+00:00",
+   "price": "DCF fair value $614 vs market $473 (~30% undervalued); forward P/E 19.5",
+   "video_id": "eX8uHhSAiFQ"
+  },
+  {
    "ticker": "MU",
    "tickerSlug": "MU",
    "direction": "BUY",
