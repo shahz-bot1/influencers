@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:03:42.275684+00:00",
+ "updated": "2026-12-12T23:05:51.459265+00:00",
  "tickers": [
   {
    "ticker": "AAPL",
@@ -63,12 +63,12 @@
   {
    "ticker": "ADBE",
    "slug": "ADBE",
-   "lastDate": "2026-12-10T21:59:07.427211+00:00",
+   "lastDate": "2026-12-12T14:45:37.151714+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 2,
-     "avg": "$298"
+     "avg": "$260"
     },
     {
      "dir": "HOLD",
@@ -77,18 +77,19 @@
     },
     {
      "dir": "AVOID",
-     "n": 1,
-     "avg": null
+     "n": 2,
+     "avg": "$201"
     }
    ],
    "influencers": [
-    "Joseph Carlson After Hours",
     "Parkevtate Vosianc CFA",
+    "MarketBeat",
+    "Joseph Carlson After Hours",
     "The German Value Investor",
     "Couch Investor"
    ],
-   "lastStated": "Fair value $356; market $226 (~57% undervalued)",
-   "nCalls": 9
+   "lastStated": "DCF fair value $280 (cut from $356 on 2 Dec) vs market $204 (~37% undervalued); ",
+   "nCalls": 11
   },
   {
    "ticker": "AEM",
@@ -1382,6 +1383,23 @@
    "nCalls": 1
   },
   {
+   "ticker": "DIS",
+   "slug": "DIS",
+   "lastDate": "2026-12-11T23:55:14.511250+00:00",
+   "chips": [
+    {
+     "dir": "CONDITIONAL_BUY",
+     "n": 1,
+     "avg": "$23"
+    }
+   ],
+   "influencers": [
+    "Couch Investor"
+   ],
+   "lastStated": "23-24x earnings (stated)",
+   "nCalls": 1
+  },
+  {
    "ticker": "DIVO",
    "slug": "DIVO",
    "lastDate": "2026-11-10T19:57:54.236247+00:00",
@@ -1720,6 +1738,23 @@
     "Parkevtate Vosianc CFA"
    ],
    "lastStated": "~$11 (current, stated)",
+   "nCalls": 1
+  },
+  {
+   "ticker": "FBT",
+   "slug": "FBT",
+   "lastDate": "2026-12-11T23:55:14.511250+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "MarketBeat"
+   ],
+   "lastStated": "",
    "nCalls": 1
   },
   {
@@ -2655,20 +2690,26 @@
   {
    "ticker": "LLY",
    "slug": "LLY",
-   "lastDate": "2026-12-07T15:59:59.083529+00:00",
+   "lastDate": "2026-12-11T23:55:14.511250+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 2,
      "avg": "$1,410"
+    },
+    {
+     "dir": "CONDITIONAL_BUY",
+     "n": 1,
+     "avg": null
     }
    ],
    "influencers": [
+    "Couch Investor",
     "Parkevtate Vosianc CFA",
     "MarketBeat"
    ],
    "lastStated": "$1,410 (stated); DCF fair value $1,655",
-   "nCalls": 8
+   "nCalls": 9
   },
   {
    "ticker": "LNC",
@@ -3242,19 +3283,19 @@
   {
    "ticker": "NET",
    "slug": "NET",
-   "lastDate": "2026-10-30T21:58:15.075182+00:00",
+   "lastDate": "2026-12-10T23:55:24.549993+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 1,
-     "avg": null
+     "avg": "$185"
     }
    ],
    "influencers": [
     "MarketBeat"
    ],
-   "lastStated": "No price level given; trillion-dollar potential / Magnificent Seven-like force (",
-   "nCalls": 1
+   "lastStated": "185x forward earnings vs 175x 2-yr avg; up ~75% YTD; in a 10-15% pullback",
+   "nCalls": 2
   },
   {
    "ticker": "NFLX",
@@ -3432,17 +3473,12 @@
   {
    "ticker": "NVDA",
    "slug": "NVDA",
-   "lastDate": "2026-12-09T23:55:09.087247+00:00",
+   "lastDate": "2026-12-11T19:58:00.589671+00:00",
    "chips": [
     {
      "dir": "BUY",
-     "n": 4,
-     "avg": "$300"
-    },
-    {
-     "dir": "CONDITIONAL_BUY",
-     "n": 1,
-     "avg": "$130"
+     "n": 5,
+     "avg": "$281"
     },
     {
      "dir": "HOLD",
@@ -3451,15 +3487,15 @@
     }
    ],
    "influencers": [
+    "Parkevtate Vosianc CFA",
     "MarketBeat",
     "Mark Roussin CPA",
-    "Parkevtate Vosianc CFA",
     "Couch Investor",
     "BWB - Business With Brian",
     "Joseph Carlson After Hours"
    ],
-   "lastStated": "Sold half earlier; ~46% off all-time high (stated)",
-   "nCalls": 75
+   "lastStated": "DCF fair value raised to $262 (was $247); risk factor cut 2.65 to 2.5",
+   "nCalls": 76
   },
   {
    "ticker": "NVO",
@@ -4083,12 +4119,12 @@
   {
    "ticker": "RBRK",
    "slug": "RBRK",
-   "lastDate": "2026-12-01T15:59:50.601260+00:00",
+   "lastDate": "2026-12-10T23:55:24.549993+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 1,
-     "avg": null
+     "avg": "$41"
     },
     {
      "dir": "CONDITIONAL_BUY",
@@ -4097,11 +4133,11 @@
     }
    ],
    "influencers": [
-    "Couch Investor",
-    "MarketBeat"
+    "MarketBeat",
+    "Couch Investor"
    ],
-   "lastStated": "No price given; stock down ~20% after a good quarter, still up 31% YTD",
-   "nCalls": 7
+   "lastStated": "Up ~41% YTD; bouncing off its upward-sloping 100-day moving average",
+   "nCalls": 8
   },
   {
    "ticker": "RCAT",
@@ -4461,6 +4497,23 @@
     "MarketBeat"
    ],
    "lastStated": "Under $20 (as taped); PE ~8.3x; ~6.5% dividend yield; $0.31/share quarterly divi",
+   "nCalls": 1
+  },
+  {
+   "ticker": "SFM",
+   "slug": "SFM",
+   "lastDate": "2026-12-11T23:55:14.511250+00:00",
+   "chips": [
+    {
+     "dir": "CONDITIONAL_BUY",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Couch Investor"
+   ],
+   "lastStated": "",
    "nCalls": 1
   },
   {
@@ -5456,6 +5509,23 @@
    "nCalls": 1
   },
   {
+   "ticker": "XLC",
+   "slug": "XLC",
+   "lastDate": "2026-12-11T23:55:14.511250+00:00",
+   "chips": [
+    {
+     "dir": "SELL",
+     "n": 1,
+     "avg": "$117"
+    }
+   ],
+   "influencers": [
+    "MarketBeat"
+   ],
+   "lastStated": "Jan 117-strike puts, ~35 days to expiry (guest Chris Rowe, True Market Insiders)",
+   "nCalls": 1
+  },
+  {
    "ticker": "XLG",
    "slug": "XLG",
    "lastDate": "2026-11-24T14:59:49.753110+00:00",
@@ -5583,8 +5653,8 @@
    "name": "Couch Investor",
    "handle": "@CouchInvestor",
    "slug": "Couch_Investor",
-   "nCalls": 169,
-   "nVideos": 91
+   "nCalls": 172,
+   "nVideos": 92
   },
   {
    "name": "Joseph Carlson After Hours",
@@ -5604,15 +5674,15 @@
    "name": "MarketBeat",
    "handle": "@marketbeatmedia",
    "slug": "MarketBeat",
-   "nCalls": 192,
-   "nVideos": 64
+   "nCalls": 197,
+   "nVideos": 66
   },
   {
    "name": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
    "slug": "Parkevtate_Vosianc_CFA",
-   "nCalls": 414,
-   "nVideos": 338
+   "nCalls": 416,
+   "nVideos": 341
   },
   {
    "name": "The German Value Investor",
@@ -5624,6 +5694,56 @@
  ],
  "videos": [
   {
+   "id": "5XwomylsEjI",
+   "title": "Why Is Adobe Stock Crashing, and is it a Buying Opportunity? | ADBE Stock Analysis",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-12T14:45:37.151714+00:00",
+   "nCalls": 1
+  },
+  {
+   "id": "GyMOYwA8G18",
+   "title": "Great News for AI Stock and Semiconductor Stock Investors! | AI Stocks | Semiconductor Stocks",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-12T12:55:37.151714+00:00",
+   "nCalls": 0
+  },
+  {
+   "id": "UugtQA66qAo",
+   "title": "3 Profitable Stocks With Little to Fear From AI Disruption",
+   "creator": "Couch Investor",
+   "channels": [
+    "Couch Investor"
+   ],
+   "published_at": "2026-12-11T23:55:14.511250+00:00",
+   "nCalls": 3
+  },
+  {
+   "id": "9HB-P7-c6xo",
+   "title": "The Stock Market RESET Has Begun (Here's How to Profit)",
+   "creator": "MarketBeat",
+   "channels": [
+    "MarketBeat"
+   ],
+   "published_at": "2026-12-11T23:55:14.511250+00:00",
+   "nCalls": 2
+  },
+  {
+   "id": "Uge7JVpBXCU",
+   "title": "Nvidia Stock Investors: I Read Every Page of the Nvidia 10Q Statement | NVDA Stock Analysis",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-11T19:58:00.589671+00:00",
+   "nCalls": 1
+  },
+  {
    "id": "eX8uHhSAiFQ",
    "title": "The Best Stock to Buy Now: Meta Stock vs. Alphabet Stock vs. Amazon Stock vs. Microsoft Stock",
    "creator": "Parkevtate Vosianc CFA",
@@ -5632,6 +5752,16 @@
    ],
    "published_at": "2026-12-11T12:55:27.426763+00:00",
    "nCalls": 4
+  },
+  {
+   "id": "jH-xFf-KVxM",
+   "title": "AI Stocks Are Crashing. The Money Is Moving HERE Now.",
+   "creator": "MarketBeat",
+   "channels": [
+    "MarketBeat"
+   ],
+   "published_at": "2026-12-10T23:55:24.549993+00:00",
+   "nCalls": 3
   },
   {
    "id": "g1Qj0PLPdbc",
