@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T05:05:34.198218+00:00",
+ "updated": "2026-12-12T04:59:41.048895+00:00",
  "tickers": [
   {
    "ticker": "AAOI",
@@ -1978,12 +1978,12 @@
   {
    "ticker": "NVDA",
    "slug": "NVDA",
-   "lastDate": "2026-12-06T22:55:25.676219+00:00",
+   "lastDate": "2026-12-11T16:55:36.847744+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 2,
-     "avg": null
+     "avg": "$10"
     },
     {
      "dir": "CONDITIONAL_BUY",
@@ -2002,14 +2002,14 @@
     }
    ],
    "influencers": [
+    "Tom Nash",
     "Jose Najarro Stocks",
     "Joseph Hogue, CFA",
     "Asymmetric Investing",
-    "Daniel Pronk",
-    "Tom Nash"
+    "Daniel Pronk"
    ],
-   "lastStated": "No share price stated; ~$3.6T market cap; forward P/E ~9 per others he cites, fo",
-   "nCalls": 30
+   "lastStated": "No price target; stock in correction after the late 10-Q filing",
+   "nCalls": 31
   },
   {
    "ticker": "NVDY",
@@ -2646,19 +2646,19 @@
   {
    "ticker": "SPY",
    "slug": "SPY",
-   "lastDate": "2026-11-25T18:55:38.246952+00:00",
+   "lastDate": "2026-12-11T16:55:36.847744+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 1,
-     "avg": "$10"
+     "avg": "$500"
     }
    ],
    "influencers": [
     "Tom Nash"
    ],
-   "lastStated": "S&P ~10% below record; 17x forward earnings",
-   "nCalls": 4
+   "lastStated": "S&P 500 forward P/E 17 (below 5- and 10-year averages); Q3 earnings +30%",
+   "nCalls": 5
   },
   {
    "ticker": "SYM",
@@ -3078,7 +3078,7 @@
    "handle": "@BrianFeroldiYT",
    "slug": "Brian_Feroldi",
    "nCalls": 2,
-   "nVideos": 2
+   "nVideos": 3
   },
   {
    "name": "Daniel Pronk",
@@ -3126,8 +3126,8 @@
    "name": "Tom Nash",
    "handle": "@TomNashTV",
    "slug": "Tom_Nash",
-   "nCalls": 12,
-   "nVideos": 10
+   "nCalls": 14,
+   "nVideos": 11
   },
   {
    "name": "UNRIVALEDD INVESTING",
@@ -3138,6 +3138,26 @@
   }
  ],
  "videos": [
+  {
+   "id": "2FR8IZpOzDM",
+   "title": "IREN Stock Crashed: Opportunity or Value Trap? (IREN)",
+   "creator": "Brian Feroldi",
+   "channels": [
+    "Brian Feroldi"
+   ],
+   "published_at": "2026-12-11T18:55:36.847744+00:00",
+   "nCalls": 0
+  },
+  {
+   "id": "vnmaIjwdS40",
+   "title": "The UNTHINKABLE is About to Happen to Stocks (Emergency Update)",
+   "creator": "Tom Nash",
+   "channels": [
+    "Tom Nash"
+   ],
+   "published_at": "2026-12-11T16:55:36.847744+00:00",
+   "nCalls": 2
+  },
   {
    "id": "hHfRmmHuGyg",
    "title": "5 Stocks I'm Buying Now with Explosive Return Potential",
