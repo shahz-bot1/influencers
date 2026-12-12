@@ -1,0 +1,31 @@
+{
+ "ticker": "SFM",
+ "slug": "SFM",
+ "calls": [
+  {
+   "video_id": "UugtQA66qAo",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "3 Profitable Stocks With Little to Fear From AI Disruption",
+   "published_at": "2026-12-11T23:55:14.511250+00:00",
+   "analyzed_at": "2026-12-12T06:56:43Z",
+   "collab": true,
+   "collab_byline": "The Motley Fool and Couch Investor",
+   "ticker": "SFM",
+   "direction": "CONDITIONAL_BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": null,
+   "thesis": "First tracked for Couch (no prior SFM call): profitable specialty grocer on the buy watchlist — small-format ~23,000 sq ft stores, private label over 25% of sales at higher margins, 500+ stores across 25 states, ~10% annual store growth, healthy free cash flow; beaten down to a more favourable valuation.",
+   "base_case": "Disciplined pricing, digital loyalty programme lifting margins, regional distribution centres supporting new stores.",
+   "bull_case": "Expansion into the Northeast, Mid-Atlantic and Midwest plus e-commerce/delivery already over 16% of sales.",
+   "bear_case": "Food-price inflation, labour costs and near-term margin pressure as new locations roll out."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Couch Investor",
+   "idx": 0
+  }
+ ]
+}
