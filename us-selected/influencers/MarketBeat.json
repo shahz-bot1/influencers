@@ -4,6 +4,46 @@
  "slug": "MarketBeat",
  "calls": [
   {
+   "ticker": "XLC",
+   "tickerSlug": "XLC",
+   "direction": "SELL",
+   "date": "2026-12-11T23:55:14.511250+00:00",
+   "price": "Jan 117-strike puts, ~35 days to expiry (guest Chris Rowe, True Market Insiders)",
+   "video_id": "9HB-P7-c6xo"
+  },
+  {
+   "ticker": "FBT",
+   "tickerSlug": "FBT",
+   "direction": "BUY",
+   "date": "2026-12-11T23:55:14.511250+00:00",
+   "price": null,
+   "video_id": "9HB-P7-c6xo"
+  },
+  {
+   "ticker": "NET",
+   "tickerSlug": "NET",
+   "direction": "BUY",
+   "date": "2026-12-10T23:55:24.549993+00:00",
+   "price": "185x forward earnings vs 175x 2-yr avg; up ~75% YTD; in a 10-15% pullback",
+   "video_id": "jH-xFf-KVxM"
+  },
+  {
+   "ticker": "RBRK",
+   "tickerSlug": "RBRK",
+   "direction": "BUY",
+   "date": "2026-12-10T23:55:24.549993+00:00",
+   "price": "Up ~41% YTD; bouncing off its upward-sloping 100-day moving average",
+   "video_id": "jH-xFf-KVxM"
+  },
+  {
+   "ticker": "ADBE",
+   "tickerSlug": "ADBE",
+   "direction": "AVOID",
+   "date": "2026-12-10T23:55:24.549993+00:00",
+   "price": "~$201; down over 42% YTD; June 26 low ~$193",
+   "video_id": "jH-xFf-KVxM"
+  },
+  {
    "ticker": "NVDA",
    "tickerSlug": "NVDA",
    "direction": "BUY",
