@@ -1,0 +1,31 @@
+{
+ "ticker": "DIS",
+ "slug": "DIS",
+ "calls": [
+  {
+   "video_id": "UugtQA66qAo",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "3 Profitable Stocks With Little to Fear From AI Disruption",
+   "published_at": "2026-12-11T23:55:14.511250+00:00",
+   "analyzed_at": "2026-12-12T06:56:43Z",
+   "collab": true,
+   "collab_byline": "The Motley Fool and Couch Investor",
+   "ticker": "DIS",
+   "direction": "CONDITIONAL_BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "23-24x earnings (stated)",
+   "thesis": "First tracked for Couch (no prior DIS call): Lila's pick — turnaround now profitable, revenue +8% YoY and operating income +16% last quarter, free cash flow doubled since FY2023; parks full, streaming profitable, ESPN/sports a moat; AI unlikely to disrupt it, but you pay up for that.",
+   "base_case": "Entertainment operating income +92% last quarter; parks and experiences $10.1B; bundling keeps subscribers and lifts ad budgets.",
+   "bull_case": "Avengers Doomsday release in the next two weeks could reach $1B box office in record time.",
+   "bear_case": "Valuation not cheap for the growth; park prices cannot rise every year forever without pushing out the core fan base."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Couch Investor",
+   "idx": 0
+  }
+ ]
+}
