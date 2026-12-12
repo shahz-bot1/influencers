@@ -3,6 +3,23 @@
  "slug": "SPY",
  "calls": [
   {
+   "video_id": "vnmaIjwdS40",
+   "channel": "Tom Nash",
+   "handle": "@TomNashTV",
+   "video_title": "The UNTHINKABLE is About to Happen to Stocks (Emergency Update)",
+   "published_at": "2026-12-11T16:55:36.847744+00:00",
+   "ticker": "SPY",
+   "direction": "BUY",
+   "stated_price": null,
+   "price_at_call": "S&P 500 forward P/E 17 (below 5- and 10-year averages); Q3 earnings +30%",
+   "thesis": "Reiterated BUY (last BUY 25 Nov). His regular S&P 500 deployment continues at its normal measured pace and he keeps building dry powder; on individual names down 20-40% below their 52-week highs he doubles down, never all-in and never with leverage. The correction is sentiment, not fundamentals: prices are collapsing while earnings grow 30%, and two-thirds of corrections never become bear markets. Missing the 10 best days over 20 years halves total returns, so he stays invested on a fixed schedule.",
+   "base_case": "Earnings keep growing and prices follow earnings over time; the average correction runs its course in months.",
+   "bull_case": "Fear is what bottoms are made of — with bearish sentiment at yearly highs, this becomes another 2018/2022/April-2025-style buying opportunity.",
+   "bear_case": "The market drops another 20-40%; his system then deploys harder into the sale with the dry powder built over two years.",
+   "stance_flip": false,
+   "analyzed_at": "2026-12-12T04:58:08.916365+00:00"
+  },
+  {
    "channel": "Tom Nash",
    "handle": "@TomNashTV",
    "video_id": "sYNLzOQbFCc",
