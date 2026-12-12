@@ -4,6 +4,22 @@
  "slug": "Parkevtate_Vosianc_CFA",
  "calls": [
   {
+   "ticker": "ADBE",
+   "tickerSlug": "ADBE",
+   "direction": "BUY",
+   "date": "2026-12-12T14:45:37.151714+00:00",
+   "price": "DCF fair value $280 (cut from $356 on 2 Dec) vs market $204 (~37% undervalued); forward P/E 6.6",
+   "video_id": "5XwomylsEjI"
+  },
+  {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "BUY",
+   "date": "2026-12-11T19:58:00.589671+00:00",
+   "price": "DCF fair value raised to $262 (was $247); risk factor cut 2.65 to 2.5",
+   "video_id": "Uge7JVpBXCU"
+  },
+  {
    "ticker": "META",
    "tickerSlug": "META",
    "direction": "BUY",
