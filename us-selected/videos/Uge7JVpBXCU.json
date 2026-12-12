@@ -1,0 +1,28 @@
+{
+ "video_id": "Uge7JVpBXCU",
+ "title": "Nvidia Stock Investors: I Read Every Page of the Nvidia 10Q Statement | NVDA Stock Analysis",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-11T19:58:00.589671+00:00",
+ "summary": "Parkevtate reads all 63 pages of Nvidia's delayed 10-Q - filed after two missed deadlines - and says there were no disasters, making him more bullish than before. The big change: Nvidia now reports revenue by customer headquarters location rather than billing location, revealing China (incl. Hong Kong) bought $11B of $116B in the quarter to 25 Oct 2026, plus further remote-access usage, so true China exposure is larger than previously reported and at risk if export restrictions tighten. Demand still exceeds supply, with supply commitments raised to $390B and $8B prepaid to suppliers, though constraints are broadening to land, power and capital, and neo-cloud customers face tighter financing as rates rise - the Fed having just raised a quarter point with two or three more hikes signalled for 2027. He argues the financing risk is cushioned because most neo-cloud lending is now secured against data-centre collateral that is in short supply. On the filing he cut his DCF risk factor from 2.65 to 2.5, raising fair value from $247 to $262, and says he is holding and interested in adding toward a maximum about 20% position (now roughly half that) once he finishes the deep dive. Calls: NVDA BUY, a flip from CONDITIONAL_BUY on 9 Dec.",
+ "calls": [
+  {
+   "video_id": "Uge7JVpBXCU",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Nvidia Stock Investors: I Read Every Page of the Nvidia 10Q Statement | NVDA Stock Analysis",
+   "published_at": "2026-12-11T19:58:00.589671+00:00",
+   "analyzed_at": "2026-12-12T11:09:10Z",
+   "collab": false,
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "flip": true,
+   "stance_flip": "CONDITIONAL_BUY -> BUY",
+   "price_at_call": "DCF fair value raised to $262 (was $247); risk factor cut 2.65 to 2.5",
+   "fair_value": "$262 (DCF)",
+   "thesis": "BUY - FLIP from CONDITIONAL_BUY (9 Dec). The delayed 10-Q finally filed with no disasters: he read all 63 pages, cut the risk factor 2.65 to 2.5 and raised DCF fair value $247 to $262. More bullish than before the filing; holding and interested in adding more, aiming to make NVDA a maximum ~20% position (now roughly half that) once he finishes digging through the 10-Q in follow-up videos.",
+   "base_case": "China is a bigger buyer than previously reported ($11B of $116B in the quarter to 25 Oct, plus remote access) and export scrutiny is rising, but demand still exceeds supply and Nvidia is locking in capacity with $390B of supply commitments and $8B prepaid.",
+   "bull_case": "10-Q filed clean, no restatement; neo-cloud financing fears overdone because the lending is mostly secured by highly-demanded data-centre collateral; demand stays above supply.",
+   "bear_case": "Tighter export restrictions could remove Chinese demand faster than other customers replace it; neo-clouds cannot secure financing as rates rise (Fed signalled 2-3 more hikes in 2027) and data-centre build-out constraints broaden to land, power and capital."
+  }
+ ]
+}
