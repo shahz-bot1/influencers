@@ -3,6 +3,25 @@
  "slug": "RBRK",
  "calls": [
   {
+   "video_id": "jH-xFf-KVxM",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "AI Stocks Are Crashing. The Money Is Moving HERE Now.",
+   "published_at": "2026-12-10T23:55:24.549993+00:00",
+   "analyzed_at": "2026-12-12T11:09:10Z",
+   "collab": false,
+   "ticker": "RBRK",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Up ~41% YTD; bouncing off its upward-sloping 100-day moving average",
+   "fair_value": null,
+   "thesis": "BUY reiterated (was BUY 14 Nov). Guest Luke Lango: Rubrik is the recovery side of cyber - keeps a clean, safe copy of a company's data for fast post-hack recovery; spectacular revenue retention and strong margins, an earlier-stage, smaller-cap story with more torque than Cloudflare. Smashed late-Nov earnings but sold off on timing; now a long-term winner on a short-term discount, bouncing.",
+   "base_case": "Recovery demand grows as AI makes hacks faster and costlier; agent cloud differentiates it from legacy rivals.",
+   "bull_case": "Higher low at the 100-day MA sets off a fresh run; smaller-cap torque beats the bigger cyber names.",
+   "bear_case": "Highly competitive emerging market (Cohesity, Veeam, Commvault CVLT); Rubrik could lose share even if the recovery market wins."
+  },
+  {
    "video_id": "4-zzuQJnSkQ",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -125,11 +144,11 @@
  ],
  "byInf": [
   {
-   "channel": "Couch Investor",
+   "channel": "MarketBeat",
    "idx": 0
   },
   {
-   "channel": "MarketBeat",
+   "channel": "Couch Investor",
    "idx": 1
   }
  ]
