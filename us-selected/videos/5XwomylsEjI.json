@@ -1,0 +1,27 @@
+{
+ "video_id": "5XwomylsEjI",
+ "title": "Why Is Adobe Stock Crashing, and is it a Buying Opportunity? | ADBE Stock Analysis",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-12T14:45:37.151714+00:00",
+ "summary": "Adobe beat the quarter and guidance, but its 2027 outlook disappointed sharply: annual recurring revenue growth guided to just 3%, down from 9.5% in 2026, as the shift to a freemium model lengthens the path from free users to paying customers, with no price increases planned for 2027. Parkevtate likens it to Trade Desk's sharp deceleration, notes operating margins should hold at 45% and $11B of operating cash flow is expected in 2027, but says 'it's going to get worse before it gets better' - the stock is down 39% YTD, one of his worst holdings. He cut his DCF fair value to $280 (from $356) against a $204 market price (about 37% undervalued), with forward P/E of just 6.6 against Street EPS growth of about 14% a year, yet remains sceptical after repeated disappointments: Adobe must prove the freemium conversion works before earning his trust. He removed Adobe from his top-10 buy list on 10 Dec but still calls it a buying opportunity on valuation alone, with a recovery in ARR toward 10% as the bull case and AI disruption keeping ARR in low single digits as the bear case. Calls: ADBE BUY reiterated (was BUY 2 Dec), not a flip.",
+ "calls": [
+  {
+   "video_id": "5XwomylsEjI",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Why Is Adobe Stock Crashing, and is it a Buying Opportunity? | ADBE Stock Analysis",
+   "published_at": "2026-12-12T14:45:37.151714+00:00",
+   "ticker": "ADBE",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "DCF fair value $280 (cut from $356 on 2 Dec) vs market $204 (~37% undervalued); forward P/E 6.6",
+   "thesis": "BUY reiterated (was BUY 2 Dec) but DOWNGRADED: removed from his top-10 stocks to buy on 10 Dec after 2027 ARR guidance decelerated to 3% (from 9.5% in 2026) on the freemium shift and no price increases; still a buying opportunity on valuation alone, but he holds a skeptical view until Adobe proves it can convert freemium users.",
+   "base_case": "ARR growth decelerates sharply to 3% in 2027 as the freemium-to-paid journey lengthens; operating margins hold at 45% with ~$11B operating cash flow in 2027.",
+   "bull_case": "Freemium users convert to paying customers and ARR growth recovers toward 10%, re-rating a stock at 6.6x forward P/E against 14%/yr forecast EPS growth.",
+   "bear_case": "AI disruption keeps ARR in low single digits and the share price keeps falling; down 39% YTD in 2026 and one of his worst holdings.",
+   "analyzed_at": "2026-12-12T19:01:55Z",
+   "collab": false
+  }
+ ]
+}
