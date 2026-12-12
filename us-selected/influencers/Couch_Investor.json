@@ -4,6 +4,30 @@
  "slug": "Couch_Investor",
  "calls": [
   {
+   "ticker": "SFM",
+   "tickerSlug": "SFM",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-11T23:55:14.511250+00:00",
+   "price": null,
+   "video_id": "UugtQA66qAo"
+  },
+  {
+   "ticker": "DIS",
+   "tickerSlug": "DIS",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-11T23:55:14.511250+00:00",
+   "price": "23-24x earnings (stated)",
+   "video_id": "UugtQA66qAo"
+  },
+  {
+   "ticker": "LLY",
+   "tickerSlug": "LLY",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-11T23:55:14.511250+00:00",
+   "price": null,
+   "video_id": "UugtQA66qAo"
+  },
+  {
    "ticker": "META",
    "tickerSlug": "META",
    "direction": "HOLD",
