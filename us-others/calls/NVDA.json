@@ -3,6 +3,23 @@
  "slug": "NVDA",
  "calls": [
   {
+   "video_id": "vnmaIjwdS40",
+   "channel": "Tom Nash",
+   "handle": "@TomNashTV",
+   "video_title": "The UNTHINKABLE is About to Happen to Stocks (Emergency Update)",
+   "published_at": "2026-12-11T16:55:36.847744+00:00",
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "stated_price": null,
+   "price_at_call": "No price target; stock in correction after the late 10-Q filing",
+   "thesis": "Reiterated BUY (last BUY 2 Dec, same title series). 'Super duper duper super bullish' long term, with or without Jensen Huang: the late 10-Q filing was a genuine governance failure (material weaknesses in internal controls, management 'failed to set an appropriate tone at the top') but the full report filed 9 Dec inside the extension had no restatement — revenue and earnings unchanged, revenue still more than doubled year-on-year. Advice is to buy the dip slowly, not FOMO in: the next 6 months could be ugly and nobody knows the bottom; you are buying the next 10 years.",
+   "base_case": "The CUDA moat, compute demand and the $1.8tn hyperscaler cloud backlog do not change because of a filing delay; the business is still there and the pain is temporary.",
+   "bull_case": "AI compute demand outlives any single lab or company; the correction sorts strong from weak and leaves Nvidia's demand intact for years.",
+   "bear_case": "Governance/culture cleanup is real work; OpenAI's ~$700bn of commitments against ~$25bn revenue is the weak link in the backlog, and the market could fall another 20-40%.",
+   "stance_flip": false,
+   "analyzed_at": "2026-12-12T04:58:08.916365+00:00"
+  },
+  {
    "channel": "Jose Najarro Stocks",
    "handle": "@josenajarrostocks",
    "video_id": "cfSSmfGZIhA",
@@ -407,24 +424,24 @@
  ],
  "byInf": [
   {
-   "channel": "Jose Najarro Stocks",
+   "channel": "Tom Nash",
    "idx": 0
   },
   {
-   "channel": "Joseph Hogue, CFA",
+   "channel": "Jose Najarro Stocks",
    "idx": 1
   },
   {
-   "channel": "Asymmetric Investing",
+   "channel": "Joseph Hogue, CFA",
    "idx": 2
   },
   {
-   "channel": "Daniel Pronk",
-   "idx": 5
+   "channel": "Asymmetric Investing",
+   "idx": 3
   },
   {
-   "channel": "Tom Nash",
-   "idx": 8
+   "channel": "Daniel Pronk",
+   "idx": 6
   }
  ]
 }
