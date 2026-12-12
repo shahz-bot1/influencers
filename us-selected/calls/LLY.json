@@ -3,6 +3,25 @@
  "slug": "LLY",
  "calls": [
   {
+   "video_id": "UugtQA66qAo",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "3 Profitable Stocks With Little to Fear From AI Disruption",
+   "published_at": "2026-12-11T23:55:14.511250+00:00",
+   "analyzed_at": "2026-12-12T06:56:43Z",
+   "collab": true,
+   "collab_byline": "The Motley Fool and Couch Investor",
+   "ticker": "LLY",
+   "direction": "CONDITIONAL_BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": null,
+   "thesis": "First tracked for Couch (no prior LLY call): GLP-1 leader (Mounjaro/Zepbound) — oral pill orforglipron FDA-approved, retatrutide late-stage results strong, gross margins above 80%, manufacturing scale as a moat, dividend paid since the 1800s; rich valuation is the caveat. (Parkevtate and MarketBeat already BUY on LLY; flip check is per creator.)",
+   "base_case": "GLP-1 benefits expanding beyond weight loss (cardio, sleep apnoea, kidney, liver); tens of billions committed to new US/Europe plants.",
+   "bull_case": "Oral pill plus retatrutide widen the patient pool; AI is a tailwind for drug discovery, not a headwind; stock rallied 60% after being down 20% earlier this year.",
+   "bear_case": "Rich valuation — manufacturing delays, trial setbacks or rival competition would be reflected in the price."
+  },
+  {
    "video_id": "uxuIBxI3-ZU",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -131,12 +150,16 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Couch Investor",
    "idx": 0
   },
   {
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 1
+  },
+  {
    "channel": "MarketBeat",
-   "idx": 4
+   "idx": 5
   }
  ]
 }
