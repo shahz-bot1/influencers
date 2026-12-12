@@ -1,0 +1,45 @@
+{
+ "video_id": "9HB-P7-c6xo",
+ "title": "The Stock Market RESET Has Begun (Here's How to Profit)",
+ "creator": "MarketBeat",
+ "published_at": "2026-12-11T23:55:14.511250+00:00",
+ "summary": "MarketBeat hosts Chris Rowe of True Market Insiders, who called the summer top correctly, for a bearish macro view and two ways to profit. Rowe says the downturn is only beginning: the 20 Nov low looks likely to break, tech - the sector that led the bull market - is now one of the worst, and the market is nowhere near a bottom, though a sharp recovery into Q1-Q2 is likely on the presidential-cycle pattern (midterm-year low to next-year high averages about 47% for the S&P 500, about 68% for the Nasdaq). His short-term hedge: use around 5% of a portfolio to buy January XLC 117-strike puts (about 35 days to expiry), which could go to $20 or more; XLC is 42% Meta + Google, both weak, and rallied into resistance before pulling back. He prefers the ETF over single-name puts to avoid a one-day 20% spike wiping out the hedge, and urges taking profits fast since markets fall about three times faster than they rise. For longer-term money he favours healthcare/biotech as defensive with upside, and names FBT - the equally-weighted biotech ETF, strongest of about 20 he compared, broke an all-time high on 4 Dec and still up about 35% YTD - as a core holding, while warning it will still fall in a broad sell-off, just less than most. Calls: XLC SELL (hedge), FBT BUY (both first tracked for MarketBeat).",
+ "calls": [
+  {
+   "video_id": "9HB-P7-c6xo",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "The Stock Market RESET Has Begun (Here's How to Profit)",
+   "published_at": "2026-12-11T23:55:14.511250+00:00",
+   "analyzed_at": "2026-12-12T06:56:43Z",
+   "collab": false,
+   "ticker": "XLC",
+   "direction": "SELL",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Jan 117-strike puts, ~35 days to expiry (guest Chris Rowe, True Market Insiders)",
+   "thesis": "First tracked for MarketBeat (no prior XLC call): short-term bearish — guest expects the market to fall further and XLC (42% Meta + Google) just rallied into resistance and started pulling back; buy January 117-strike puts with 5% of the portfolio as a hedge, could go to $20+.",
+   "base_case": "Tech is one of the worst sectors right now; leadership turned laggard; Nov 20 low likely to break.",
+   "bull_case": "Markets fall ~3x faster than they rally — take profits fast when the puts double or triple; cash is then ready for oversold stocks.",
+   "bear_case": "If the market rallies the puts go to zero — but then the other 95% of the portfolio does very well; a single-stock put (e.g. META) risks a 20% gap-up on news, hence the diversified ETF."
+  },
+  {
+   "video_id": "9HB-P7-c6xo",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "The Stock Market RESET Has Begun (Here's How to Profit)",
+   "published_at": "2026-12-11T23:55:14.511250+00:00",
+   "analyzed_at": "2026-12-12T06:56:43Z",
+   "collab": false,
+   "ticker": "FBT",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": null,
+   "thesis": "First tracked for MarketBeat (no prior FBT call; prior biotech call was IBB, different ticker): guest Chris Rowe — equally-weighted biotech ETF, strongest of ~20 biotech sector ETFs he compared, broke an all-time high on 4 Dec and still up ~35% YTD; healthcare/biotech the strongest defensive-with-upside sector into the sell-off.",
+   "base_case": "Diversified ETF removes single-stock FDA-approval risk; sector making higher highs and higher lows since the August market top.",
+   "bull_case": "Pre-election year is the strongest of the four-year cycle — stocks that stood strong in the sell-off tend to lead the recovery; long-term investors should just buy it as a portfolio staple.",
+   "bear_case": "Virtually nothing holds value if the market gets clobbered — FBT will get taken down too, just less than the rest."
+  }
+ ]
+}
