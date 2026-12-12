@@ -3,6 +3,25 @@
  "slug": "NET",
  "calls": [
   {
+   "video_id": "jH-xFf-KVxM",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "AI Stocks Are Crashing. The Money Is Moving HERE Now.",
+   "published_at": "2026-12-10T23:55:24.549993+00:00",
+   "analyzed_at": "2026-12-12T11:09:10Z",
+   "collab": false,
+   "ticker": "NET",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "185x forward earnings vs 175x 2-yr avg; up ~75% YTD; in a 10-15% pullback",
+   "fair_value": null,
+   "thesis": "BUY reiterated (was BUY 30 Oct). Guest Luke Lango (InvestorPlace): Cloudflare is the cream of the crop in choke-point software and the single biggest beneficiary of the post-quantum cyber upgrade cycle after the NSA warning; the 'bodyguard of the internet' with post-quantum encryption by default since 2022. Multiple could expand 185x to 220-230x forward earnings, a 20-30% pop on multiple alone, on durable ~20%+ growth.",
+   "base_case": "Existing customers raise spending ~20%/yr for years; growth comes from unit revenues, driving margin and profit expansion.",
+   "bull_case": "Multiple re-rates to 220-230x forward earnings as growth investors hunt for durable, non-cyclical growth; cyber budgets jump in 2027-28.",
+   "bear_case": "Rich valuation (185x forward earnings); past breaches show even the best defender has hiccups, though none dented growth so far."
+  },
+  {
    "video_id": "dsk6IapOElU",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
