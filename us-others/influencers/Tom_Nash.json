@@ -4,6 +4,22 @@
  "slug": "Tom_Nash",
  "calls": [
   {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "BUY",
+   "date": "2026-12-11T16:55:36.847744+00:00",
+   "price": "No price target; stock in correction after the late 10-Q filing",
+   "video_id": "vnmaIjwdS40"
+  },
+  {
+   "ticker": "SPY",
+   "tickerSlug": "SPY",
+   "direction": "BUY",
+   "date": "2026-12-11T16:55:36.847744+00:00",
+   "price": "S&P 500 forward P/E 17 (below 5- and 10-year averages); Q3 earnings +30%",
+   "video_id": "vnmaIjwdS40"
+  },
+  {
    "ticker": "AMZN",
    "tickerSlug": "AMZN",
    "direction": "BUY",
