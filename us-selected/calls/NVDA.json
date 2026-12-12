@@ -3,6 +3,25 @@
  "slug": "NVDA",
  "calls": [
   {
+   "video_id": "Uge7JVpBXCU",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Nvidia Stock Investors: I Read Every Page of the Nvidia 10Q Statement | NVDA Stock Analysis",
+   "published_at": "2026-12-11T19:58:00.589671+00:00",
+   "analyzed_at": "2026-12-12T11:09:10Z",
+   "collab": false,
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "flip": true,
+   "stance_flip": "CONDITIONAL_BUY -> BUY",
+   "price_at_call": "DCF fair value raised to $262 (was $247); risk factor cut 2.65 to 2.5",
+   "fair_value": "$262 (DCF)",
+   "thesis": "BUY - FLIP from CONDITIONAL_BUY (9 Dec). The delayed 10-Q finally filed with no disasters: he read all 63 pages, cut the risk factor 2.65 to 2.5 and raised DCF fair value $247 to $262. More bullish than before the filing; holding and interested in adding more, aiming to make NVDA a maximum ~20% position (now roughly half that) once he finishes digging through the 10-Q in follow-up videos.",
+   "base_case": "China is a bigger buyer than previously reported ($11B of $116B in the quarter to 25 Oct, plus remote access) and export scrutiny is rising, but demand still exceeds supply and Nvidia is locking in capacity with $390B of supply commitments and $8B prepaid.",
+   "bull_case": "10-Q filed clean, no restatement; neo-cloud financing fears overdone because the lending is mostly secured by highly-demanded data-centre collateral; demand stays above supply.",
+   "bear_case": "Tighter export restrictions could remove Chinese demand faster than other customers replace it; neo-clouds cannot secure financing as rates rise (Fed signalled 2-3 more hikes in 2027) and data-centre build-out constraints broaden to land, power and capital."
+  },
+  {
    "video_id": "HjgSoxJ7EZU",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
@@ -1286,28 +1305,28 @@
  ],
  "byInf": [
   {
-   "channel": "MarketBeat",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "MarketBeat",
    "idx": 1
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Mark Roussin CPA",
    "idx": 2
   },
   {
    "channel": "Couch Investor",
-   "idx": 5
+   "idx": 6
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 15
+   "idx": 16
   },
   {
    "channel": "Joseph Carlson After Hours",
-   "idx": 20
+   "idx": 21
   }
  ]
 }
