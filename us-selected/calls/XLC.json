@@ -1,0 +1,30 @@
+{
+ "ticker": "XLC",
+ "slug": "XLC",
+ "calls": [
+  {
+   "video_id": "9HB-P7-c6xo",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "The Stock Market RESET Has Begun (Here's How to Profit)",
+   "published_at": "2026-12-11T23:55:14.511250+00:00",
+   "analyzed_at": "2026-12-12T06:56:43Z",
+   "collab": false,
+   "ticker": "XLC",
+   "direction": "SELL",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Jan 117-strike puts, ~35 days to expiry (guest Chris Rowe, True Market Insiders)",
+   "thesis": "First tracked for MarketBeat (no prior XLC call): short-term bearish — guest expects the market to fall further and XLC (42% Meta + Google) just rallied into resistance and started pulling back; buy January 117-strike puts with 5% of the portfolio as a hedge, could go to $20+.",
+   "base_case": "Tech is one of the worst sectors right now; leadership turned laggard; Nov 20 low likely to break.",
+   "bull_case": "Markets fall ~3x faster than they rally — take profits fast when the puts double or triple; cash is then ready for oversold stocks.",
+   "bear_case": "If the market rallies the puts go to zero — but then the other 95% of the portfolio does very well; a single-stock put (e.g. META) risks a 20% gap-up on news, hence the diversified ETF."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "MarketBeat",
+   "idx": 0
+  }
+ ]
+}
