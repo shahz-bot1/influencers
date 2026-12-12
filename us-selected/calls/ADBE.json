@@ -3,6 +3,43 @@
  "slug": "ADBE",
  "calls": [
   {
+   "video_id": "5XwomylsEjI",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Why Is Adobe Stock Crashing, and is it a Buying Opportunity? | ADBE Stock Analysis",
+   "published_at": "2026-12-12T14:45:37.151714+00:00",
+   "ticker": "ADBE",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "DCF fair value $280 (cut from $356 on 2 Dec) vs market $204 (~37% undervalued); forward P/E 6.6",
+   "thesis": "BUY reiterated (was BUY 2 Dec) but DOWNGRADED: removed from his top-10 stocks to buy on 10 Dec after 2027 ARR guidance decelerated to 3% (from 9.5% in 2026) on the freemium shift and no price increases; still a buying opportunity on valuation alone, but he holds a skeptical view until Adobe proves it can convert freemium users.",
+   "base_case": "ARR growth decelerates sharply to 3% in 2027 as the freemium-to-paid journey lengthens; operating margins hold at 45% with ~$11B operating cash flow in 2027.",
+   "bull_case": "Freemium users convert to paying customers and ARR growth recovers toward 10%, re-rating a stock at 6.6x forward P/E against 14%/yr forecast EPS growth.",
+   "bear_case": "AI disruption keeps ARR in low single digits and the share price keeps falling; down 39% YTD in 2026 and one of his worst holdings.",
+   "analyzed_at": "2026-12-12T19:01:55Z",
+   "collab": false
+  },
+  {
+   "video_id": "jH-xFf-KVxM",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "AI Stocks Are Crashing. The Money Is Moving HERE Now.",
+   "published_at": "2026-12-10T23:55:24.549993+00:00",
+   "analyzed_at": "2026-12-12T11:09:10Z",
+   "collab": false,
+   "ticker": "ADBE",
+   "direction": "AVOID",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "~$201; down over 42% YTD; June 26 low ~$193",
+   "fair_value": null,
+   "thesis": "AVOID - first tracked MarketBeat call on Adobe. Guest Luke Lango: Adobe sits squarely in commoditized software being disrupted by AI - Claude, ChatGPT and Gemini do ~90% of what most users need from it, and organic growth is now near zero once buybacks, timing and acquisitions are stripped out. Holders: look for a double bottom near $190, then sell a dead-cat bounce to $230-240; if $190 breaks, sell outright.",
+   "base_case": "Double bottom near $190, dead-cat bounce to $230-240 (downward-sloping 200-day MA), then resume the downtrend.",
+   "bull_case": "None offered - Lango says even the best management team could not turn it around; the business fights an uphill battle.",
+   "bear_case": "Breaks $190 and keeps falling; AI models keep eating its core creative tools with no convincing punch-back."
+  },
+  {
    "video_id": "g1Qj0PLPdbc",
    "channel": "Joseph Carlson After Hours",
    "handle": "@JosephCarlsonAfterHours",
@@ -161,20 +198,24 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Carlson After Hours",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "MarketBeat",
    "idx": 1
   },
   {
+   "channel": "Joseph Carlson After Hours",
+   "idx": 2
+  },
+  {
    "channel": "The German Value Investor",
-   "idx": 3
+   "idx": 5
   },
   {
    "channel": "Couch Investor",
-   "idx": 8
+   "idx": 10
   }
  ]
 }
