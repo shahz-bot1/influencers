@@ -3,6 +3,25 @@
  "slug": "AMD",
  "calls": [
   {
+   "video_id": "Ntur-NHiTLw",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "10 Top Growth Stocks to BUY for 2027",
+   "published_at": "2026-12-13T14:59:44.114649+00:00",
+   "analyzed_at": "2026-12-13T19:05:00Z",
+   "collab": false,
+   "ticker": "AMD",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "~$430 implied (down 35% from ~$660 highs; stated)",
+   "fair_value": "Analyst avg target not stated in captions (>50% upside)",
+   "thesis": "BUY reiterated (was BUY 9 Dec). Roughly doubled in 2026 but down 35% from ~$660 highs. Latest quarter revenue $13.4B (+45%), Wall Street expects growth to speed up to 80%+ next year and EPS growth over 115%; ~23x 2027 earnings. Nvidia's delayed filing / leadership questions highlight AMD as the second supplier customers want; EPS expectations for 2027 have ticked higher since the midterms.",
+   "base_case": "Customers diversify to a second supplier and AMD's 2027 EPS growth lands above 80%.",
+   "bull_case": "EPS growth beats and the stock closes the gap toward analyst targets, 50%+ upside.",
+   "bear_case": "2027 earnings expectations come under question again, as they did after the midterms."
+  },
+  {
    "video_id": "HjgSoxJ7EZU",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
@@ -518,24 +537,24 @@
  ],
  "byInf": [
   {
-   "channel": "MarketBeat",
+   "channel": "Mark Roussin CPA",
    "idx": 0
   },
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "MarketBeat",
    "idx": 1
   },
   {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 2
+   "idx": 3
   },
   {
    "channel": "Couch Investor",
-   "idx": 4
+   "idx": 5
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 9
+   "idx": 10
   }
  ]
 }
