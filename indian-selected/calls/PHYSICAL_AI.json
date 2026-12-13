@@ -1,0 +1,28 @@
+{
+ "ticker": "PHYSICAL AI",
+ "slug": "PHYSICAL_AI",
+ "calls": [
+  {
+   "video_id": "pU9L9LXgkdo",
+   "channel": "Akshat Shrivastava",
+   "handle": "@AkshatZayn",
+   "video_title": "Why is India's Stock Market NOT growing (despite 8% GDP growth?) | Akshat Shrivastava",
+   "published_at": "2026-12-12T15:26:22.089702+00:00",
+   "ticker": "PHYSICAL AI",
+   "direction": "BUY",
+   "price_at_call": "not stated (no names given)",
+   "thesis": "Physical AI has the highest prospects of expected 10-year industry growth; he is adding physical AI stocks now and will add more. India has no participation in the theme.",
+   "base_case": "Add and hold patiently - it will not grow in a straight line",
+   "bull_case": "Physical AI compounds as it plants roots and grows bigger",
+   "bear_case": "Growth is lumpy and India has no participation in the theme",
+   "note": "First tracked call on this theme.",
+   "analyzed_at": "2026-12-13T01:29:56.097842+00:00"
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Akshat Shrivastava",
+   "idx": 0
+  }
+ ]
+}
