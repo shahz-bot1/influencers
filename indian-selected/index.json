@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T01:29:47.908659+00:00",
+ "updated": "2026-12-13T01:35:42.539832+00:00",
  "tickers": [
   {
    "ticker": "AVGO",
@@ -38,7 +38,7 @@
   {
    "ticker": "GOLD",
    "slug": "GOLD",
-   "lastDate": "2026-10-30T15:26:31.859677+00:00",
+   "lastDate": "2026-12-12T15:26:22.089702+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -56,7 +56,7 @@
     "Rahul Jain"
    ],
    "lastStated": "Rs 1,50,000 (stated as current price)",
-   "nCalls": 3
+   "nCalls": 4
   },
   {
    "ticker": "GOOGL",
@@ -180,12 +180,12 @@
   {
    "ticker": "NASDAQ 100",
    "slug": "NASDAQ_100",
-   "lastDate": "2026-12-06T16:26:16.763066+00:00",
+   "lastDate": "2026-12-12T15:26:22.089702+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 1,
-     "avg": "₹10"
+     "avg": "₹18.6"
     },
     {
      "dir": "HOLD",
@@ -198,7 +198,7 @@
     "Rahul Jain"
    ],
    "lastStated": "",
-   "nCalls": 5
+   "nCalls": 6
   },
   {
    "ticker": "NIFTY 100",
@@ -388,21 +388,38 @@
    "nCalls": 2
   },
   {
-   "ticker": "S&P 500",
-   "slug": "S_P_500",
-   "lastDate": "2026-12-06T16:26:16.763066+00:00",
+   "ticker": "PHYSICAL AI",
+   "slug": "PHYSICAL_AI",
+   "lastDate": "2026-12-12T15:26:22.089702+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 1,
-     "avg": "₹10"
+     "avg": null
     }
    ],
    "influencers": [
     "Akshat Shrivastava"
    ],
    "lastStated": "",
-   "nCalls": 2
+   "nCalls": 1
+  },
+  {
+   "ticker": "S&P 500",
+   "slug": "S_P_500",
+   "lastDate": "2026-12-12T15:26:22.089702+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": "₹14"
+    }
+   ],
+   "influencers": [
+    "Akshat Shrivastava"
+   ],
+   "lastStated": "",
+   "nCalls": 3
   },
   {
    "ticker": "SOXX",
@@ -484,15 +501,15 @@
    "name": "Akshat Shrivastava",
    "handle": "@AkshatZayn",
    "slug": "Akshat_Shrivastava",
-   "nCalls": 19,
-   "nVideos": 15
+   "nCalls": 23,
+   "nVideos": 16
   },
   {
    "name": "Rahul Jain",
    "handle": "@torahulj",
    "slug": "Rahul_Jain",
    "nCalls": 27,
-   "nVideos": 33
+   "nVideos": 34
   },
   {
    "name": "Rahul Jain - Hindi",
@@ -503,6 +520,26 @@
   }
  ],
  "videos": [
+  {
+   "id": "pU9L9LXgkdo",
+   "title": "Why is India's Stock Market NOT growing (despite 8% GDP growth?) | Akshat Shrivastava",
+   "creator": "Akshat Shrivastava",
+   "channels": [
+    "Akshat Shrivastava"
+   ],
+   "published_at": "2026-12-12T15:26:22.089702+00:00",
+   "nCalls": 4
+  },
+  {
+   "id": "wa73zjsX_RI",
+   "title": "India vs Global Stock Markets - Where to Invest In 2027 ? | DON'T MISS THIS! | Rahul Jain",
+   "creator": "Rahul Jain",
+   "channels": [
+    "Rahul Jain"
+   ],
+   "published_at": "2026-12-12T14:26:22.089702+00:00",
+   "nCalls": 0
+  },
   {
    "id": "bifxZBW7g5E",
    "title": "I reviewed a LIVE Stock & Mutual Fund Portfolio. What I Found Was SHOCKING! - Know this | Rahul Jain",
