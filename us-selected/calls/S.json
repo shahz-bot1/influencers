@@ -1,0 +1,31 @@
+{
+ "ticker": "S",
+ "slug": "S",
+ "calls": [
+  {
+   "video_id": "Ntur-NHiTLw",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "10 Top Growth Stocks to BUY for 2027",
+   "published_at": "2026-12-13T14:59:44.114649+00:00",
+   "analyzed_at": "2026-12-13T19:05:00Z",
+   "collab": false,
+   "ticker": "S",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "~$31 (stated market price)",
+   "fair_value": "Analyst target expected to move toward $40",
+   "thesis": "BUY — first tracked call on the name. More than doubled in 2026 to ~$31 after a strong earnings report. Revenue $315M (+22%), adjusted operating margin 14.4% (from 6.8%), free cash flow +75%, sales & marketing down to 31% of revenue, guidance raised and a $300M buyback announced; CEO says on track for record new ARR next year. Cybersecurity 'could be bigger than AI' as every agent, data centre and app needs protection; also a potential acquisition target (Palo Alto looked last year; rumours of $8-9B vs $11B+ market cap now). Not cheap at 66x next year's earnings, but earnings expected +40% and cheaper than CrowdStrike (141x), Palo Alto (103x), Fortinet (44x) and Zscaler (53x) for the growth.",
+   "base_case": "The company keeps hitting its stride with record ARR and improving margins.",
+   "bull_case": "An acquirer pays up for the fast-growing cyber asset, or targets drift toward $40.",
+   "bear_case": "Valuation (66x next year's earnings) compresses if growth slows after the big run."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Mark Roussin CPA",
+   "idx": 0
+  }
+ ]
+}
