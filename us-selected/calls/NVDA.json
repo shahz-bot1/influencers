@@ -3,6 +3,25 @@
  "slug": "NVDA",
  "calls": [
   {
+   "video_id": "aSk1TpndFj4",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "I Was Wrong About These Stocks in 2026",
+   "published_at": "2026-12-13T17:59:44.114649+00:00",
+   "analyzed_at": "2026-12-13T19:05:00Z",
+   "collab": false,
+   "ticker": "NVDA",
+   "direction": "HOLD",
+   "flip": true,
+   "stance_flip": "UNCERTAIN -> HOLD",
+   "price_at_call": "~$130 (stated market price)",
+   "fair_value": null,
+   "thesis": "HOLD — FLIP from UNCERTAIN (10 Dec). Small position; bought a little more over the last couple of weeks to lower his average after the board investigation / Jensen resignation crash ($200 to under $125 low). Does not intend to make it a big position until there is clarity; questions whether he needs the exposure at all while already holding AMD, Broadcom, Google, Nebius and Micron. 'Is it a good company to own? Definitely.' Revenue +103% YoY and the multiple is not high, so risk/reward favours reward.",
+   "base_case": "Overhang clears and the position benefits alongside AMD, Broadcom and Micron as the whole AI complex re-rates.",
+   "bull_case": "Board/leadership clarity returns and execution continues; the stock works back toward $200.",
+   "bear_case": "The investigation/leadership overhang drags on and the AI-ecosystem sell-off deepens; he stays small by design."
+  },
+  {
    "video_id": "Uge7JVpBXCU",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -1305,28 +1324,28 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Couch Investor",
    "idx": 0
   },
   {
-   "channel": "MarketBeat",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 1
   },
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "MarketBeat",
    "idx": 2
   },
   {
-   "channel": "Couch Investor",
-   "idx": 6
+   "channel": "Mark Roussin CPA",
+   "idx": 3
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 16
+   "idx": 17
   },
   {
    "channel": "Joseph Carlson After Hours",
-   "idx": 21
+   "idx": 22
   }
  ]
 }
