@@ -3,6 +3,25 @@
  "slug": "CRDO",
  "calls": [
   {
+   "video_id": "Ntur-NHiTLw",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "10 Top Growth Stocks to BUY for 2027",
+   "published_at": "2026-12-13T14:59:44.114649+00:00",
+   "analyzed_at": "2026-12-13T19:05:00Z",
+   "collab": false,
+   "ticker": "CRDO",
+   "direction": "BUY",
+   "flip": true,
+   "stance_flip": "CONDITIONAL_BUY -> BUY",
+   "price_at_call": "Down ~70% from ~$309 highs (stated)",
+   "fair_value": "Fair value $137; analyst avg target $202 (130% upside)",
+   "thesis": "BUY — FLIP from CONDITIONAL_BUY (22 Oct). Down ~40% in 2026 and ~70% from ~$309 highs in the AI sell-off, but data centres are not going away and Credo supplies the high-speed connectivity chips that let them talk to each other. Latest quarter revenue $540M (+100% YoY), next quarter guided $645-655M (+20% in one quarter). Risk: about half of revenue comes from one customer (xAI) and margins dipped slightly last quarter.",
+   "base_case": "AI spending rebounds and Credo keeps posting triple-digit growth.",
+   "bull_case": "The AI trade bounces in 2027 and Credo benefits most as connectivity demand returns.",
+   "bear_case": "Customer concentration (xAI ~50% of revenue) or margin pressure worsens; management tone changes."
+  },
+  {
    "video_id": "2tFCGCgsaYs",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -154,24 +173,24 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Mark Roussin CPA",
    "idx": 0
   },
   {
-   "channel": "Couch Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 1
   },
   {
-   "channel": "MarketBeat",
+   "channel": "Couch Investor",
    "idx": 2
   },
   {
-   "channel": "BWB - Business With Brian",
+   "channel": "MarketBeat",
    "idx": 3
   },
   {
-   "channel": "Mark Roussin CPA",
-   "idx": 5
+   "channel": "BWB - Business With Brian",
+   "idx": 4
   }
  ]
 }
