@@ -1,0 +1,28 @@
+{
+ "video_id": "SCbU8fMlyhM",
+ "title": "Is Broadcom Stock an Undervalued Semiconductor Stock to Buy in December? | AVGO Stock Analysis",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-13T15:59:44.114649+00:00",
+ "summary": "Parkevtate reviews Broadcom's Q4 results and asks whether it is still a buy after them. Q4 AI semiconductor revenue hit $22B, up 245% year over year, and management raised fiscal 2027 AI revenue guidance by $10B to $125B; Q1 fiscal 2027 revenue is guided to $38.7B, up over 100% year over year, with non-GAAP operating margin held at 66%. Free cash flow was $13.3B, up roughly 80%, and operating income rose from $7.5B to over $19.4B. Broadcom now has three custom XPU customers in high volume (one in fiscal 2024) and expects a fourth next year. He notes the hardware-heavy mix is lowering gross margin, but operating margin stays flat because revenue growth outpaces expense growth. Despite the results, the stock trades at its cheapest valuation in years: forward P/E 10.7 while analysts expect EPS growth of 59% a year, the most bullish Wall Street has been on Broadcom since 2022. His DCF fair value is $451 against a ~$323 market price. He reiterates BUY at high conviction, owns the stock and wants to add more, and flags Micron's 17 December earnings as the next big event, which he will cover live for channel members. He also pitches channel membership tiers. Note: some figures in the auto-captions are garbled (total Q4 revenue and operating income figures partially missing).",
+ "calls": [
+  {
+   "video_id": "SCbU8fMlyhM",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Is Broadcom Stock an Undervalued Semiconductor Stock to Buy in December? | AVGO Stock Analysis",
+   "published_at": "2026-12-13T15:59:44.114649+00:00",
+   "analyzed_at": "2026-12-13T19:05:00Z",
+   "collab": false,
+   "ticker": "AVGO",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "$323 (stated market price)",
+   "fair_value": "$451 (DCF, stated)",
+   "thesis": "BUY reiterated (was BUY 28 Nov; rating re-updated 10 Dec) with high conviction — he owns it and is interested in adding more. Q4 results 'fantastic': AI semiconductor revenue +245% YoY, FY27 AI revenue guidance raised $115B to $125B, Q1 FY27 revenue guided $38.7B (+100% YoY), non-GAAP operating margin held at 66%; forward P/E 10.7 while analysts expect EPS growth of 59% per year — cheapest valuation in years despite fundamentals improving.",
+   "base_case": "Revenue keeps compounding on custom XPU demand (3 high-volume customers in FY26, a 4th expected next year) and the hardware/software mix drag on margins is offset by operating leverage.",
+   "bull_case": "Stock re-rates as the market reconnects price to fundamentals; AI revenue beats the raised $125B guide.",
+   "bear_case": "Semiconductor/AI sell-off persists and the stock stays disconnected from fundamentals despite the results; hardware mix keeps pressuring gross margin."
+  }
+ ]
+}
