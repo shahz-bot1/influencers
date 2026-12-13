@@ -3,6 +3,25 @@
  "slug": "BE",
  "calls": [
   {
+   "video_id": "Ntur-NHiTLw",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "10 Top Growth Stocks to BUY for 2027",
+   "published_at": "2026-12-13T14:59:44.114649+00:00",
+   "analyzed_at": "2026-12-13T19:05:00Z",
+   "collab": false,
+   "ticker": "BE",
+   "direction": "BUY",
+   "flip": true,
+   "stance_flip": "UNCERTAIN -> BUY",
+   "price_at_call": "Halved from $351 summer high (stated)",
+   "fair_value": "Analyst avg target $278 (~60% upside)",
+   "thesis": "BUY — FLIP from UNCERTAIN (17 Nov). Up ~100% in 2026 but sliced in half from the $351 summer high. Sells fuel cells that power data centres on site, not a neo-cloud renter. Q3 revenue $1.24B (+138% YoY), adjusted operating margin 23% (from 9%), full-year guidance raised three times this year. Big one: a Texas permit filing describes ~4.3 GW of Bloom fuel cells for SpaceX's Starbase AI data centre (vs 1.8 GW deployed in Bloom's entire history) — but neither company has confirmed a binding contract yet. Risk: two customers were a big chunk of last quarter's revenue; not a cheap stock.",
+   "base_case": "The SpaceX permit converts into a real order book and data-centre power demand keeps growing.",
+   "bull_case": "A binding SpaceX deal (Mizuho: +40% to the order book) re-rates the stock toward $278.",
+   "bear_case": "The SpaceX plan is delayed or never confirmed; customer concentration and valuation bite."
+  },
+  {
    "video_id": "j0KBL2vYb6w",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
@@ -136,16 +155,20 @@
  ],
  "byInf": [
   {
-   "channel": "MarketBeat",
+   "channel": "Mark Roussin CPA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "MarketBeat",
    "idx": 1
   },
   {
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 2
+  },
+  {
    "channel": "BWB - Business With Brian",
-   "idx": 3
+   "idx": 4
   }
  ]
 }
