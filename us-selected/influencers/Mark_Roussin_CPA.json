@@ -4,6 +4,86 @@
  "slug": "Mark_Roussin_CPA",
  "calls": [
   {
+   "ticker": "AMZN",
+   "tickerSlug": "AMZN",
+   "direction": "BUY",
+   "date": "2026-12-13T14:59:44.114649+00:00",
+   "price": "~$252 (stated market price)",
+   "video_id": "Ntur-NHiTLw"
+  },
+  {
+   "ticker": "AMD",
+   "tickerSlug": "AMD",
+   "direction": "BUY",
+   "date": "2026-12-13T14:59:44.114649+00:00",
+   "price": "~$430 implied (down 35% from ~$660 highs; stated)",
+   "video_id": "Ntur-NHiTLw"
+  },
+  {
+   "ticker": "TSM",
+   "tickerSlug": "TSM",
+   "direction": "BUY",
+   "date": "2026-12-13T14:59:44.114649+00:00",
+   "price": "Down ~30% from $487 high (stated)",
+   "video_id": "Ntur-NHiTLw"
+  },
+  {
+   "ticker": "RKLB",
+   "tickerSlug": "RKLB",
+   "direction": "BUY",
+   "date": "2026-12-13T14:59:44.114649+00:00",
+   "price": "Down >60% from ~$150 highs (stated)",
+   "video_id": "Ntur-NHiTLw"
+  },
+  {
+   "ticker": "HOOD",
+   "tickerSlug": "HOOD",
+   "direction": "BUY",
+   "date": "2026-12-13T14:59:44.114649+00:00",
+   "price": "Down ~50% from highs (stated)",
+   "video_id": "Ntur-NHiTLw"
+  },
+  {
+   "ticker": "CRDO",
+   "tickerSlug": "CRDO",
+   "direction": "BUY",
+   "date": "2026-12-13T14:59:44.114649+00:00",
+   "price": "Down ~70% from ~$309 highs (stated)",
+   "video_id": "Ntur-NHiTLw"
+  },
+  {
+   "ticker": "BE",
+   "tickerSlug": "BE",
+   "direction": "BUY",
+   "date": "2026-12-13T14:59:44.114649+00:00",
+   "price": "Halved from $351 summer high (stated)",
+   "video_id": "Ntur-NHiTLw"
+  },
+  {
+   "ticker": "MELI",
+   "tickerSlug": "MELI",
+   "direction": "BUY",
+   "date": "2026-12-13T14:59:44.114649+00:00",
+   "price": "Down ~25% in 2026 (stated)",
+   "video_id": "Ntur-NHiTLw"
+  },
+  {
+   "ticker": "MU",
+   "tickerSlug": "MU",
+   "direction": "BUY",
+   "date": "2026-12-13T14:59:44.114649+00:00",
+   "price": "Down ~40% from $1,255 highs (stated)",
+   "video_id": "Ntur-NHiTLw"
+  },
+  {
+   "ticker": "S",
+   "tickerSlug": "S",
+   "direction": "BUY",
+   "date": "2026-12-13T14:59:44.114649+00:00",
+   "price": "~$31 (stated market price)",
+   "video_id": "Ntur-NHiTLw"
+  },
+  {
    "ticker": "AIPO",
    "tickerSlug": "AIPO",
    "direction": "BUY",
