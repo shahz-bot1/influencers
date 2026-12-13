@@ -3,6 +3,25 @@
  "slug": "AMZN",
  "calls": [
   {
+   "video_id": "Ntur-NHiTLw",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "10 Top Growth Stocks to BUY for 2027",
+   "published_at": "2026-12-13T14:59:44.114649+00:00",
+   "analyzed_at": "2026-12-13T19:05:00Z",
+   "collab": false,
+   "ticker": "AMZN",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "~$252 (stated market price)",
+   "fair_value": "Analyst avg target $326 (~30% upside)",
+   "thesis": "BUY reiterated (was BUY 9 Dec). His favourite stock and one of his largest positions; up ~9% in 2026 but down 12% from ~$287 highs while AWS just had its best growth in nearly 5 years. AWS +39% to $46B in the latest quarter, management expects 40%+ growth in 2027 and 2028, backlog $578B; data-centre delays could make existing AWS capacity more valuable. JPMorgan named Amazon a top internet pick for 2027.",
+   "base_case": "AWS growth sustains above 40% and capacity scarcity lifts pricing power.",
+   "bull_case": "AWS backlog converts and the market rewards 40%+ growth with a re-rating toward $326.",
+   "bear_case": "Data-centre delays and AI-spending fears keep weighing on the whole sector."
+  },
+  {
    "video_id": "eX8uHhSAiFQ",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -582,24 +601,24 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Mark Roussin CPA",
    "idx": 0
   },
   {
-   "channel": "Couch Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 1
   },
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Couch Investor",
    "idx": 2
   },
   {
    "channel": "Joseph Carlson After Hours",
-   "idx": 3
+   "idx": 4
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 12
+   "idx": 13
   }
  ]
 }
