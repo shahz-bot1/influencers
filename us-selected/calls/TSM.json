@@ -3,6 +3,25 @@
  "slug": "TSM",
  "calls": [
   {
+   "video_id": "Ntur-NHiTLw",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "10 Top Growth Stocks to BUY for 2027",
+   "published_at": "2026-12-13T14:59:44.114649+00:00",
+   "analyzed_at": "2026-12-13T19:05:00Z",
+   "collab": false,
+   "ticker": "TSM",
+   "direction": "BUY",
+   "flip": true,
+   "stance_flip": "UNCERTAIN -> BUY",
+   "price_at_call": "Down ~30% from $487 high (stated)",
+   "fair_value": "Analyst avg target $590 (>75% upside)",
+   "thesis": "BUY — FLIP from UNCERTAIN (3 Oct). Up ~10% in 2026 but down ~30% from $487 highs. Makes chips for practically everyone (Nvidia, AMD, Apple, Broadcom, hyperscaler custom chips), so no need to pick the AI winner. November sales +60% YoY, Jan-Nov +45%, gross margin 66%, CEO says demand far exceeds supply; EPS $23.42 expected next year (+34%), forward P/E 13.8, PEG 0.41. Key risk is geopolitics (Taiwan/US/China).",
+   "base_case": "Chip demand stays far above supply and TSM keeps delivering on its backlog.",
+   "bull_case": "Demand converts to deliveries and the 0.41 PEG re-rates toward the $590 target.",
+   "bear_case": "Geopolitical risk around Taiwan escalates; demand proves overstated."
+  },
+  {
    "video_id": "KjdFzs39LVM",
    "channel": "Joseph Carlson After Hours",
    "handle": "@JosephCarlsonAfterHours",
@@ -266,20 +285,24 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Carlson After Hours",
+   "channel": "Mark Roussin CPA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Joseph Carlson After Hours",
    "idx": 1
   },
   {
-   "channel": "MarketBeat",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 2
   },
   {
-   "channel": "BWB - Business With Brian",
+   "channel": "MarketBeat",
    "idx": 3
+  },
+  {
+   "channel": "BWB - Business With Brian",
+   "idx": 4
   }
  ]
 }
