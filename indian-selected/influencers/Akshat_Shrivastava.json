@@ -4,6 +4,38 @@
  "slug": "Akshat_Shrivastava",
  "calls": [
   {
+   "ticker": "GOLD",
+   "tickerSlug": "GOLD",
+   "direction": "BUY",
+   "date": "2026-12-12T15:26:22.089702+00:00",
+   "price": "not stated",
+   "video_id": "pU9L9LXgkdo"
+  },
+  {
+   "ticker": "PHYSICAL AI",
+   "tickerSlug": "PHYSICAL_AI",
+   "direction": "BUY",
+   "date": "2026-12-12T15:26:22.089702+00:00",
+   "price": "not stated (no names given)",
+   "video_id": "pU9L9LXgkdo"
+  },
+  {
+   "ticker": "NASDAQ 100",
+   "tickerSlug": "NASDAQ_100",
+   "direction": "BUY",
+   "date": "2026-12-12T15:26:22.089702+00:00",
+   "price": "not stated (chart cites 18.6% returns 2011-2025)",
+   "video_id": "pU9L9LXgkdo"
+  },
+  {
+   "ticker": "S&P 500",
+   "tickerSlug": "S_P_500",
+   "direction": "BUY",
+   "date": "2026-12-12T15:26:22.089702+00:00",
+   "price": "not stated (chart cites 14% returns 2011-2025)",
+   "video_id": "pU9L9LXgkdo"
+  },
+  {
    "ticker": "NASDAQ 100",
    "tickerSlug": "NASDAQ_100",
    "direction": "BUY",
