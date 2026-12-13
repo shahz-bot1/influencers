@@ -3,6 +3,44 @@
  "slug": "MU",
  "calls": [
   {
+   "video_id": "gOHLsSSPjBA",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Should You Buy Micron Stock Before the Huge Investor Update? | MU Stock Analysis",
+   "published_at": "2026-12-13T20:58:12.069302+00:00",
+   "analyzed_at": "2026-12-13T22:59:51Z",
+   "collab": false,
+   "ticker": "MU",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Not stated in captions (market price figure garbled)",
+   "fair_value": "~60% undervalued on his DCF (fair-value figure garbled in captions; prior DCF fair value $1,363 on 10 Dec, since revised lower)",
+   "thesis": "BUY reiterated (was BUY 10 Dec; no flip). Micron is a buying opportunity ahead of Q results on 17 Dec: forward P/E just 3.7 and PEG 0.057, with far more upside than downside into earnings. He ranks MU a buy at his highest conviction level and is not selling; he probably will not buy before earnings only because his dry powder is nearly exhausted after deploying capital through 2026, not because he doubts the name.",
+   "base_case": "Free cash flow peaks slightly in 2028-29 (~$171B in 2028, ~$170B in 2029 vs ~$143B in 2027, per captions) as data-centre spending growth flattens; 2027 and 2028 demand is largely locked in, real questions start in 2029.",
+   "bull_case": "Strategic customer agreements rise toward 50% of revenue through 2030 (26 signed, over 35% of revenue, $32B in customer commitments, mostly keepable cash deposits), putting a floor under revenue; automotive/driverless demand becomes the next growth catalyst; an earnings beat or higher SCA share sends the stock higher.",
+   "bear_case": "Peak-cycle fear: investors expect EPS to collapse, maybe in 2029-30, if data-centre spending goes flat or negative; political headwinds (anti-data-centre election winners) plus component, energy and land constraints add friction to the build-out."
+  },
+  {
+   "video_id": "Ntur-NHiTLw",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "10 Top Growth Stocks to BUY for 2027",
+   "published_at": "2026-12-13T14:59:44.114649+00:00",
+   "analyzed_at": "2026-12-13T19:05:00Z",
+   "collab": false,
+   "ticker": "MU",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Down ~40% from $1,255 highs (stated)",
+   "fair_value": "His target ~$1,100; analyst avg target $1,432 (~90% upside)",
+   "thesis": "BUY reiterated (was BUY 22 Nov). HBM leader, up ~165% in 2026 but down ~40% from $1,255 highs. Practically sold out of its 2027 product and working through a massive backlog; earnings due Thu 17 Dec and he suggests waiting for that report if not already in. Cyclical — 'not a buy and hold forever stock'; some analysts think memory prices are near peak. Bernstein downgraded; Citi and RBC cut targets to $1,000 but still rate it Buy. He is bullish but less so than the $1,432 analyst average — his own target is ~$1,100.",
+   "base_case": "Earnings on 17 Dec confirm the HBM backlog and 2027 outlook.",
+   "bull_case": "Memory pricing holds and the stock bounces back toward $1,100 in 2027.",
+   "bear_case": "Memory prices peak and the cycle turns; earnings disappoint on Thursday."
+  },
+  {
    "video_id": "D58_BjNcqpI",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -658,20 +696,20 @@
    "idx": 0
   },
   {
+   "channel": "Mark Roussin CPA",
+   "idx": 1
+  },
+  {
    "channel": "Couch Investor",
-   "idx": 2
+   "idx": 4
   },
   {
    "channel": "MarketBeat",
-   "idx": 5
+   "idx": 7
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 8
-  },
-  {
-   "channel": "Mark Roussin CPA",
-   "idx": 12
+   "idx": 10
   }
  ]
 }
