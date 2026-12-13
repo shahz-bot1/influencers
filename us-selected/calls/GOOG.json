@@ -3,6 +3,25 @@
  "slug": "GOOG",
  "calls": [
   {
+   "video_id": "VXn0GQuM8-o",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "What's Going on With Alphabet Stock? | GOOG Stock Analysis",
+   "published_at": "2026-12-13T12:55:37.468885+00:00",
+   "ticker": "GOOG",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "$280 (stated market price)",
+   "fair_value": "$400 (DCF, stated)",
+   "thesis": "BUY reiterated (was BUY 11 Dec, FV $391) — FV raised to $400, ~43% above the $280 market price; forward P/E 18, PEG < 1; revenue +25% YoY, Google Cloud +103% YoY, Gemini 1B+ users, TPU demand strong. Very high conviction.",
+   "base_case": "Search keeps growing revenue as the overall search pie expands, even while losing some share to ChatGPT/Anthropic; Cloud and TPUs keep compounding.",
+   "bull_case": "EPS growth beats expectations over the next several years; AI capex converts into earnings; TPU business scales toward a multi-billion run rate like Amazon's chips.",
+   "bear_case": "Search market share keeps declining as users divert to ChatGPT/Anthropic and Gemini instead of Google Search; search revenue growth rate is already declining.",
+   "analyzed_at": "2026-12-13T14:56:53Z",
+   "collab": false
+  },
+  {
    "video_id": "nwmreCPSseQ",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
