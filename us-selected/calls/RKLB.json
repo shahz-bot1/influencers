@@ -3,6 +3,44 @@
  "slug": "RKLB",
  "calls": [
   {
+   "video_id": "aSk1TpndFj4",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "I Was Wrong About These Stocks in 2026",
+   "published_at": "2026-12-13T17:59:44.114649+00:00",
+   "analyzed_at": "2026-12-13T19:05:00Z",
+   "collab": false,
+   "ticker": "RKLB",
+   "direction": "CONDITIONAL_BUY",
+   "flip": true,
+   "stance_flip": "UNCERTAIN -> CONDITIONAL_BUY",
+   "price_at_call": "~$55 (stated market price)",
+   "fair_value": null,
+   "thesis": "CONDITIONAL_BUY — FLIP from UNCERTAIN (29 Nov). Still very bullish and still owns it (bought back what he sold at higher prices, now slightly more shares at a lower price); may buy more soon if the price stays around $55. Regret was not taking more profit near $150 when valuation priced in 5-7 years of growth. Business still strong: revenue +73%, space systems +88%, backlog up 3.3x, but still loss-making and Neutron delayed.",
+   "base_case": "Neutron launches and the long-term thesis plays out; his low cost basis cushions the drawdown.",
+   "bull_case": "Neutron's first launch lands and backlog converts; multiple re-rates off the $45-50 lows.",
+   "bear_case": "Valuation still bakes in many years of future growth; further Neutron delays keep pressing the stock."
+  },
+  {
+   "video_id": "Ntur-NHiTLw",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "10 Top Growth Stocks to BUY for 2027",
+   "published_at": "2026-12-13T14:59:44.114649+00:00",
+   "analyzed_at": "2026-12-13T19:05:00Z",
+   "collab": false,
+   "ticker": "RKLB",
+   "direction": "BUY",
+   "flip": true,
+   "stance_flip": "CONDITIONAL_BUY -> BUY",
+   "price_at_call": "Down >60% from ~$150 highs (stated)",
+   "fair_value": "Analyst avg target $90 (>60% upside)",
+   "thesis": "BUY — FLIP from CONDITIONAL_BUY (26 Nov). Favourite speculative growth play for 2027; down ~20% in 2026 and >60% from ~$150 highs on the Neutron delay. Neutron first launch now expected H1 2027 — the key story: first 16 launches already booked, next open slots not until the 2030s, record backlog $3.57B, revenue expected near $1B this year and ~$1.35B in 2027, adjusted EBITDA to turn positive within 6 months of Neutron's first successful launch. Small position size, long-term horizon; no firm launch date yet and negative free cash flow.",
+   "base_case": "Neutron launches in H1 2027 and takes revenue and profitability to a new level.",
+   "bull_case": "Neutron succeeds and the stock re-rates toward $90 on booked launches and a $3.57B backlog.",
+   "bear_case": "No firm Neutron launch date; further delays or a failed first launch hit the volatile stock hard."
+  },
+  {
    "video_id": "16ecnTnGG0g",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -94,16 +132,16 @@
  ],
  "byInf": [
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Couch Investor",
    "idx": 0
   },
   {
-   "channel": "Couch Investor",
+   "channel": "Mark Roussin CPA",
    "idx": 1
   },
   {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 4
+   "idx": 6
   }
  ]
 }
