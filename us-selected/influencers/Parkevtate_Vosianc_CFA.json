@@ -4,6 +4,30 @@
  "slug": "Parkevtate_Vosianc_CFA",
  "calls": [
   {
+   "ticker": "MU",
+   "tickerSlug": "MU",
+   "direction": "BUY",
+   "date": "2026-12-13T20:58:12.069302+00:00",
+   "price": "Not stated in captions (market price figure garbled)",
+   "video_id": "gOHLsSSPjBA"
+  },
+  {
+   "ticker": "AVGO",
+   "tickerSlug": "AVGO",
+   "direction": "BUY",
+   "date": "2026-12-13T15:59:44.114649+00:00",
+   "price": "$323 (stated market price)",
+   "video_id": "SCbU8fMlyhM"
+  },
+  {
+   "ticker": "GOOG",
+   "tickerSlug": "GOOG",
+   "direction": "BUY",
+   "date": "2026-12-13T12:55:37.468885+00:00",
+   "price": "$280 (stated market price)",
+   "video_id": "VXn0GQuM8-o"
+  },
+  {
    "ticker": "ADBE",
    "tickerSlug": "ADBE",
    "direction": "BUY",
