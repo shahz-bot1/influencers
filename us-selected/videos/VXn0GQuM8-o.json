@@ -1,0 +1,28 @@
+{
+ "video_id": "VXn0GQuM8-o",
+ "title": "What's Going on With Alphabet Stock? | GOOG Stock Analysis",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-13T12:55:37.468885+00:00",
+ "summary": "Parkevtate explains why Alphabet is down 10% in 2026 and 22% over six months despite strong fundamentals, and argues it is a buying opportunity. Revenue grew 25% year over year in the latest quarter, one of the best rates since 2015, with AI and large language models re-accelerating growth after years of deceleration. Google Cloud revenue grew 103% year over year and is now very profitable, while its in-house TPU chips are seeing strong demand from outside customers; he notes Amazon's chips are a $25B annual run-rate business and Alphabet's could follow. Gemini has over 1 billion users, Alphabet's seventh product past that mark, and first-party model APIs now process 32 billion tokens per day, up 40% quarter over quarter and 4x year over year. The main risk remains Search: it is losing share to ChatGPT and Anthropic and its revenue growth rate is declining, though overall search demand is soaring (AI Mode queries run 3x longer, over 50 billion visual searches a month) and Search revenue still grows as the pie expands. At a forward P/E of 18 and a PEG under 1, his DCF fair value is $400 against a ~$280 market price, about 43% upside. He reiterates BUY at very high conviction, has owned Alphabet since 2020 and ranked it a buy since 2018, and again promotes his book on his six-step investing framework.",
+ "calls": [
+  {
+   "video_id": "VXn0GQuM8-o",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "What's Going on With Alphabet Stock? | GOOG Stock Analysis",
+   "published_at": "2026-12-13T12:55:37.468885+00:00",
+   "ticker": "GOOG",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "$280 (stated market price)",
+   "fair_value": "$400 (DCF, stated)",
+   "thesis": "BUY reiterated (was BUY 11 Dec, FV $391) — FV raised to $400, ~43% above the $280 market price; forward P/E 18, PEG < 1; revenue +25% YoY, Google Cloud +103% YoY, Gemini 1B+ users, TPU demand strong. Very high conviction.",
+   "base_case": "Search keeps growing revenue as the overall search pie expands, even while losing some share to ChatGPT/Anthropic; Cloud and TPUs keep compounding.",
+   "bull_case": "EPS growth beats expectations over the next several years; AI capex converts into earnings; TPU business scales toward a multi-billion run rate like Amazon's chips.",
+   "bear_case": "Search market share keeps declining as users divert to ChatGPT/Anthropic and Gemini instead of Google Search; search revenue growth rate is already declining.",
+   "analyzed_at": "2026-12-13T14:56:53Z",
+   "collab": false
+  }
+ ]
+}
