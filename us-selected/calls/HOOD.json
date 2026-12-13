@@ -3,6 +3,25 @@
  "slug": "HOOD",
  "calls": [
   {
+   "video_id": "Ntur-NHiTLw",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "10 Top Growth Stocks to BUY for 2027",
+   "published_at": "2026-12-13T14:59:44.114649+00:00",
+   "analyzed_at": "2026-12-13T19:05:00Z",
+   "collab": false,
+   "ticker": "HOOD",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Down ~50% from highs (stated)",
+   "fair_value": "Analyst avg target $121 (~80% upside); his view: a $100 stock",
+   "thesis": "BUY reiterated (was BUY 29 Nov). Down ~40% in 2026 and ~50% from highs, trading closely with crypto (Bitcoin down 50% in 2026), but the business has diversified: record quarterly revenue $1.42B with crypto only ~8%, prediction markets revenue up 6x to $173M, Gold subscribers a record 5.2M (+34%), platform assets $396B, operating margins 48%. Weekend/more frequent trading rules should add revenue. Risk: Bitcoin keeps sliding, trading slows, prediction markets face legal questions in some states.",
+   "base_case": "Diversification away from crypto continues and trading activity stays strong.",
+   "bull_case": "Prediction markets and Gold growth compound; the stock works toward $100-121.",
+   "bear_case": "Bitcoin slides further and drags the stock with it; trading slows or prediction-market legal issues bite."
+  },
+  {
    "video_id": "PolMapbxgRs",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -65,7 +84,7 @@
   },
   {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 2
+   "idx": 3
   }
  ]
 }
