@@ -3,6 +3,25 @@
  "slug": "AVGO",
  "calls": [
   {
+   "video_id": "SCbU8fMlyhM",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Is Broadcom Stock an Undervalued Semiconductor Stock to Buy in December? | AVGO Stock Analysis",
+   "published_at": "2026-12-13T15:59:44.114649+00:00",
+   "analyzed_at": "2026-12-13T19:05:00Z",
+   "collab": false,
+   "ticker": "AVGO",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "$323 (stated market price)",
+   "fair_value": "$451 (DCF, stated)",
+   "thesis": "BUY reiterated (was BUY 28 Nov; rating re-updated 10 Dec) with high conviction — he owns it and is interested in adding more. Q4 results 'fantastic': AI semiconductor revenue +245% YoY, FY27 AI revenue guidance raised $115B to $125B, Q1 FY27 revenue guided $38.7B (+100% YoY), non-GAAP operating margin held at 66%; forward P/E 10.7 while analysts expect EPS growth of 59% per year — cheapest valuation in years despite fundamentals improving.",
+   "base_case": "Revenue keeps compounding on custom XPU demand (3 high-volume customers in FY26, a 4th expected next year) and the hardware/software mix drag on margins is offset by operating leverage.",
+   "bull_case": "Stock re-rates as the market reconnects price to fundamentals; AI revenue beats the raised $125B guide.",
+   "bear_case": "Semiconductor/AI sell-off persists and the stock stays disconnected from fundamentals despite the results; hardware mix keeps pressuring gross margin."
+  },
+  {
    "video_id": "euEzWexD0ow",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -567,24 +586,24 @@
  ],
  "byInf": [
   {
-   "channel": "Couch Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
-   "idx": 3
+   "channel": "Couch Investor",
+   "idx": 1
   },
   {
    "channel": "MarketBeat",
-   "idx": 5
-  },
-  {
-   "channel": "BWB - Business With Brian",
    "idx": 6
   },
   {
+   "channel": "BWB - Business With Brian",
+   "idx": 7
+  },
+  {
    "channel": "Mark Roussin CPA",
-   "idx": 15
+   "idx": 16
   }
  ]
 }
