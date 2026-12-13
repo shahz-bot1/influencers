@@ -4,6 +4,30 @@
  "slug": "Couch_Investor",
  "calls": [
   {
+   "ticker": "RKLB",
+   "tickerSlug": "RKLB",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-13T17:59:44.114649+00:00",
+   "price": "~$55 (stated market price)",
+   "video_id": "aSk1TpndFj4"
+  },
+  {
+   "ticker": "RDDT",
+   "tickerSlug": "RDDT",
+   "direction": "HOLD",
+   "date": "2026-12-13T17:59:44.114649+00:00",
+   "price": "~$96 (stated market price)",
+   "video_id": "aSk1TpndFj4"
+  },
+  {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "HOLD",
+   "date": "2026-12-13T17:59:44.114649+00:00",
+   "price": "~$130 (stated market price)",
+   "video_id": "aSk1TpndFj4"
+  },
+  {
    "ticker": "SFM",
    "tickerSlug": "SFM",
    "direction": "CONDITIONAL_BUY",
