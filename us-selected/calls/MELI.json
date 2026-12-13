@@ -3,6 +3,25 @@
  "slug": "MELI",
  "calls": [
   {
+   "video_id": "Ntur-NHiTLw",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "10 Top Growth Stocks to BUY for 2027",
+   "published_at": "2026-12-13T14:59:44.114649+00:00",
+   "analyzed_at": "2026-12-13T19:05:00Z",
+   "collab": false,
+   "ticker": "MELI",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Down ~25% in 2026 (stated)",
+   "fair_value": "Analyst avg target not stated in captions (>45% upside)",
+   "thesis": "BUY reiterated (was BUY 1 Nov). The Latin American Amazon — e-commerce, advertising and Mercado Pago fintech (just approved to become a digital bank). Revenues +45%, advertising +51%, but operating margin fell to 6.3% from 9.8% on heavy spending on free shipping, logistics and credit — the same path Amazon took early on. Wall Street expects earnings growth ~40% next year at ~27x forward earnings. Risk: currency swings, Brazil's proposed tech tax, margins taking longer to recover.",
+   "base_case": "Growth stays broad-based and margins recover as the heavy spending pays off.",
+   "bull_case": "Earnings grow ~40% and the market rewards the 27x multiple with 45%+ upside.",
+   "bear_case": "Currency swings or Brazil's tech tax hit; margins take longer to recover."
+  },
+  {
    "video_id": "Az72ewVoBiU",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
@@ -188,24 +207,24 @@
  ],
  "byInf": [
   {
-   "channel": "MarketBeat",
+   "channel": "Mark Roussin CPA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "MarketBeat",
    "idx": 1
   },
   {
-   "channel": "Couch Investor",
-   "idx": 3
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 2
   },
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Couch Investor",
    "idx": 4
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 10
+   "idx": 11
   }
  ]
 }
