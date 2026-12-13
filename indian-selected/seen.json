@@ -655,5 +655,28 @@
   "published_at": "2026-12-09T14:26:13.489694+00:00",
   "analyzed_at": "2026-12-10T01:27:15.915604+00:00",
   "alerted": false
+ },
+ "c7W6EioQcgM": {
+  "channel": "Rahul Jain",
+  "title": "35 Years of Investing Experience! Find Multibagger Stocks Before They Explode | Rahul Jain G2G",
+  "published_at": "2026-12-10T15:26:24.474032+00:00",
+  "analyzed_at": "2026-12-12T01:26:37.395930+00:00",
+  "alerted": false,
+  "caption_failed": true,
+  "skipped": "no English caption track after 3 attempts"
+ },
+ "wa73zjsX_RI": {
+  "channel": "Rahul Jain",
+  "title": "India vs Global Stock Markets - Where to Invest In 2027 ? | DON'T MISS THIS! | Rahul Jain",
+  "published_at": "2026-12-12T14:26:22.089702+00:00",
+  "analyzed_at": "2026-12-13T01:29:56.097842+00:00",
+  "alerted": true
+ },
+ "pU9L9LXgkdo": {
+  "channel": "Akshat Shrivastava",
+  "title": "Why is India's Stock Market NOT growing (despite 8% GDP growth?) | Akshat Shrivastava",
+  "published_at": "2026-12-12T15:26:22.089702+00:00",
+  "analyzed_at": "2026-12-13T01:29:56.097842+00:00",
+  "alerted": true
  }
 }
