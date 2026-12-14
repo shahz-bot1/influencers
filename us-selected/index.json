@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-13T23:05:46.117873+00:00",
+ "updated": "2026-12-14T23:14:39.391640+00:00",
  "tickers": [
   {
    "ticker": "AAPL",
    "slug": "AAPL",
-   "lastDate": "2026-11-22T15:00:05.329104+00:00",
+   "lastDate": "2026-12-14T16:59:59.695709+00:00",
    "chips": [
     {
      "dir": "HOLD",
      "n": 3,
-     "avg": "$204"
+     "avg": "$197"
     }
    ],
    "influencers": [
+    "Parkevtate Vosianc CFA",
     "Mark Roussin CPA",
-    "Couch Investor",
-    "Parkevtate Vosianc CFA"
+    "Couch Investor"
    ],
-   "lastStated": "DCF fair value $204 vs market $338 going into results; forward PE over 34",
-   "nCalls": 5
+   "lastStated": "DCF fair value $197 vs current market (stock +31% YTD; was $338 at his 3 Nov HOL",
+   "nCalls": 6
   },
   {
    "ticker": "ABBV",
@@ -3474,12 +3474,12 @@
   {
    "ticker": "NVDA",
    "slug": "NVDA",
-   "lastDate": "2026-12-13T17:59:44.114649+00:00",
+   "lastDate": "2026-12-14T11:55:36.897504+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 4,
-     "avg": "$262"
+     "avg": "$263"
     },
     {
      "dir": "HOLD",
@@ -3488,15 +3488,15 @@
     }
    ],
    "influencers": [
-    "Couch Investor",
     "Parkevtate Vosianc CFA",
+    "Couch Investor",
     "MarketBeat",
     "Mark Roussin CPA",
     "BWB - Business With Brian",
     "Joseph Carlson After Hours"
    ],
-   "lastStated": "~$130 (stated market price)",
-   "nCalls": 77
+   "lastStated": "DCF fair value $263 (was $247); risk factor cut 2.65 to 2.5",
+   "nCalls": 78
   },
   {
    "ticker": "NVO",
@@ -3644,12 +3644,17 @@
   {
    "ticker": "ORCL",
    "slug": "ORCL",
-   "lastDate": "2026-12-09T21:58:01.153717+00:00",
+   "lastDate": "2026-12-14T00:23:00.676069+00:00",
    "chips": [
     {
      "dir": "BUY",
-     "n": 3,
+     "n": 2,
      "avg": "$44"
+    },
+    {
+     "dir": "CONDITIONAL_BUY",
+     "n": 1,
+     "avg": null
     },
     {
      "dir": "AVOID",
@@ -3658,13 +3663,13 @@
     }
    ],
    "influencers": [
-    "Mark Roussin CPA",
     "MarketBeat",
+    "Mark Roussin CPA",
     "Parkevtate Vosianc CFA",
     "Couch Investor"
    ],
    "lastStated": "No target; oversold and highly divergent from MACD",
-   "nCalls": 9
+   "nCalls": 10
   },
   {
    "ticker": "OSCR",
@@ -4628,12 +4633,12 @@
   {
    "ticker": "SNDK",
    "slug": "SNDK",
-   "lastDate": "2026-12-10T12:55:26.808622+00:00",
+   "lastDate": "2026-12-14T15:59:59.695709+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 1,
-     "avg": "$90"
+     "avg": "$86"
     },
     {
      "dir": "HOLD",
@@ -4645,8 +4650,8 @@
     "Parkevtate Vosianc CFA",
     "BWB - Business With Brian"
    ],
-   "lastStated": "~$90 (stated)",
-   "nCalls": 10
+   "lastStated": "~$86 current; base-case range $105-$125 by end-2027 (midpoint ~$115, ~34% upside",
+   "nCalls": 11
   },
   {
    "ticker": "SOFI",
@@ -5693,15 +5698,15 @@
    "name": "MarketBeat",
    "handle": "@marketbeatmedia",
    "slug": "MarketBeat",
-   "nCalls": 197,
-   "nVideos": 66
+   "nCalls": 198,
+   "nVideos": 67
   },
   {
    "name": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
    "slug": "Parkevtate_Vosianc_CFA",
-   "nCalls": 419,
-   "nVideos": 344
+   "nCalls": 422,
+   "nVideos": 347
   },
   {
    "name": "The German Value Investor",
@@ -5712,6 +5717,46 @@
   }
  ],
  "videos": [
+  {
+   "id": "IWCyaMIh49k",
+   "title": "Should Investors Buy Apple Stock Before 2027? | AAPL Stock Analysis",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-14T16:59:59.695709+00:00",
+   "nCalls": 1
+  },
+  {
+   "id": "0a6rSanbcRY",
+   "title": "My Sandisk Stock Prediction for 2027 | SNDK Stock Price Prediction",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-14T15:59:59.695709+00:00",
+   "nCalls": 1
+  },
+  {
+   "id": "ZKgLat_Fgy8",
+   "title": "Here's What Nvidia Stock Investors Need to Know From its Latest Investor Update | NVDA Stock Update",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-14T11:55:36.897504+00:00",
+   "nCalls": 1
+  },
+  {
+   "id": "8z8t8v1bQ6E",
+   "title": "It All Hits This Week (Could the AI RESET Get Worse?)",
+   "creator": "MarketBeat",
+   "channels": [
+    "MarketBeat"
+   ],
+   "published_at": "2026-12-14T00:23:00.676069+00:00",
+   "nCalls": 1
+  },
   {
    "id": "gOHLsSSPjBA",
    "title": "Should You Buy Micron Stock Before the Huge Investor Update? | MU Stock Analysis",
