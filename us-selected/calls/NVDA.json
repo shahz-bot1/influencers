@@ -3,6 +3,25 @@
  "slug": "NVDA",
  "calls": [
   {
+   "video_id": "ZKgLat_Fgy8",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Here's What Nvidia Stock Investors Need to Know From its Latest Investor Update | NVDA Stock Update",
+   "published_at": "2026-12-14T11:55:36.897504+00:00",
+   "analyzed_at": "2026-12-14T14:56:53.717748+00:00",
+   "collab": false,
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "DCF fair value $263 (was $247); risk factor cut 2.65 to 2.5",
+   "fair_value": "$263 (DCF)",
+   "thesis": "BUY reiterated (part 2 of his 10-Q deep dive; most recent explicit call was BUY on 11 Dec). After reading all 63 pages of the delayed 10-Q he feels better about the investment and management disclosures; keeping his stock and interested in adding more, aiming toward a max ~20% position. Equity investments of $114B plus $20B commitments have already gained over $25B; neo-cloud $32B cloud-service commitments are a backstop, not a bailout, since capacity is selling to third parties. China demand still exceeds supply despite tighter US export controls (incl. remote-access rules from 19 Nov).",
+   "base_case": "Fair value $263; demand exceeds supply, China a bigger buyer than previously reported, $390B supply commitments.",
+   "bull_case": "10-Q filed clean with no restatement; equity-investment gains show the circular-financing fears are overdone; demand stays above supply.",
+   "bear_case": "Tighter export restrictions could permanently shift Chinese demand to rivals (Huawei chips already 30-40% as efficient); neo-cloud financing and the Huang/Alice Huang investigations still ongoing; risks elevated vs before the scandal broke."
+  },
+  {
    "video_id": "aSk1TpndFj4",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -1324,28 +1343,28 @@
  ],
  "byInf": [
   {
-   "channel": "Couch Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Couch Investor",
    "idx": 1
   },
   {
    "channel": "MarketBeat",
-   "idx": 2
-  },
-  {
-   "channel": "Mark Roussin CPA",
    "idx": 3
   },
   {
+   "channel": "Mark Roussin CPA",
+   "idx": 4
+  },
+  {
    "channel": "BWB - Business With Brian",
-   "idx": 17
+   "idx": 18
   },
   {
    "channel": "Joseph Carlson After Hours",
-   "idx": 22
+   "idx": 23
   }
  ]
 }
