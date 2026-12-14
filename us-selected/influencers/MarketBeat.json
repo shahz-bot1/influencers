@@ -4,6 +4,14 @@
  "slug": "MarketBeat",
  "calls": [
   {
+   "ticker": "ORCL",
+   "tickerSlug": "ORCL",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-14T00:23:00.676069+00:00",
+   "price": "not stated",
+   "video_id": "8z8t8v1bQ6E"
+  },
+  {
    "ticker": "XLC",
    "tickerSlug": "XLC",
    "direction": "SELL",
