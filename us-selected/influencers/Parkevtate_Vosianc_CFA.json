@@ -4,6 +4,30 @@
  "slug": "Parkevtate_Vosianc_CFA",
  "calls": [
   {
+   "ticker": "AAPL",
+   "tickerSlug": "AAPL",
+   "direction": "HOLD",
+   "date": "2026-12-14T16:59:59.695709+00:00",
+   "price": "DCF fair value $197 vs current market (stock +31% YTD; was $338 at his 3 Nov HOLD)",
+   "video_id": "IWCyaMIh49k"
+  },
+  {
+   "ticker": "SNDK",
+   "tickerSlug": "SNDK",
+   "direction": "BUY",
+   "date": "2026-12-14T15:59:59.695709+00:00",
+   "price": "~$86 current; base-case range $105-$125 by end-2027 (midpoint ~$115, ~34% upside)",
+   "video_id": "0a6rSanbcRY"
+  },
+  {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "BUY",
+   "date": "2026-12-14T11:55:36.897504+00:00",
+   "price": "DCF fair value $263 (was $247); risk factor cut 2.65 to 2.5",
+   "video_id": "ZKgLat_Fgy8"
+  },
+  {
    "ticker": "MU",
    "tickerSlug": "MU",
    "direction": "BUY",
