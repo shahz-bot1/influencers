@@ -1,0 +1,28 @@
+{
+ "video_id": "ZKgLat_Fgy8",
+ "title": "Here's What Nvidia Stock Investors Need to Know From its Latest Investor Update | NVDA Stock Update",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-14T11:55:36.897504+00:00",
+ "summary": "Parkevtate continues his deep dive into Nvidia's delayed 10-Q, part two of a multi-video series after reading all 63 pages, and says he feels better about the investment and management's disclosures. The centrepiece is Nvidia's equity investments: $114bn invested plus $20bn committed as of 25 October 2026, with over $25bn of gains already, and $11bn of new investments since quarter-end into AI and semiconductor names including Intel, CoreWeave and Nebius. He argues the circular-financing fears are overdone because the money has produced real gains, and the $32bn of neo-cloud cloud-service commitments are a backstop, not a bailout, since capacity is selling to third parties at rising rental rates. He muses that Nvidia may eventually build and own data centres itself rather than supplying neo-cloud middlemen, noting the pending $12bn Hugging Face acquisition as part of that vertical expansion. On China, demand still exceeds supply despite tighter US export controls, including the 19 November remote-access rules, but he flags the risk that restrictions permanently shift demand to rivals, with Huawei chips already 30-40% as efficient. The Huang/Alice Huang investigations are still ongoing and risks remain elevated versus before the scandal, but lower than before the 10-Q. He cut his risk factor from 2.65 to 2.5, lifting his DCF fair value to $263 from $247, and is keeping his stock and interested in adding more toward a maximum ~20% position. Call: NVDA BUY reiterated.",
+ "calls": [
+  {
+   "video_id": "ZKgLat_Fgy8",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Here's What Nvidia Stock Investors Need to Know From its Latest Investor Update | NVDA Stock Update",
+   "published_at": "2026-12-14T11:55:36.897504+00:00",
+   "analyzed_at": "2026-12-14T14:56:53.717748+00:00",
+   "collab": false,
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "DCF fair value $263 (was $247); risk factor cut 2.65 to 2.5",
+   "fair_value": "$263 (DCF)",
+   "thesis": "BUY reiterated (part 2 of his 10-Q deep dive; most recent explicit call was BUY on 11 Dec). After reading all 63 pages of the delayed 10-Q he feels better about the investment and management disclosures; keeping his stock and interested in adding more, aiming toward a max ~20% position. Equity investments of $114B plus $20B commitments have already gained over $25B; neo-cloud $32B cloud-service commitments are a backstop, not a bailout, since capacity is selling to third parties. China demand still exceeds supply despite tighter US export controls (incl. remote-access rules from 19 Nov).",
+   "base_case": "Fair value $263; demand exceeds supply, China a bigger buyer than previously reported, $390B supply commitments.",
+   "bull_case": "10-Q filed clean with no restatement; equity-investment gains show the circular-financing fears are overdone; demand stays above supply.",
+   "bear_case": "Tighter export restrictions could permanently shift Chinese demand to rivals (Huawei chips already 30-40% as efficient); neo-cloud financing and the Huang/Alice Huang investigations still ongoing; risks elevated vs before the scandal broke."
+  }
+ ]
+}
