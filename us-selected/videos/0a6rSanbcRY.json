@@ -1,0 +1,27 @@
+{
+ "video_id": "0a6rSanbcRY",
+ "title": "My Sandisk Stock Prediction for 2027 | SNDK Stock Price Prediction",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-14T15:59:59.695709+00:00",
+ "summary": "Parkevtate gives his 2027 price prediction for SanDisk, whose shares have lost nearly two-thirds from their highs over six months yet are still up over 148% in 2026. His method combines a blended calendar-2028 EPS estimate of about $35 with a forward price-to-earnings multiple: the stock trades at 2.4x forward earnings now, down from 10x at the agentic-AI peak, having lost nearly 75% of that valuation premium. His scenario table is $84 if the multiple stays at 2.4x, $105 at 3.0x, $123 at 3.5x, and $70 if it contracts to 2.0x; his most likely outcome is $105-$125 by end-2027, a midpoint of about $115 or roughly 34% upside from about $86, which he calls an excellent year. The upside catalyst is consumer agentic AI, led by Meta's Muse personal agent with over 10 million downloads in its first six weeks, driving more semiconductor and data-centre demand. The downside catalyst is regulatory headwinds against data centres, with post-election politicians and local referendums showing public distaste for data-centre builds that consume power and resources while creating few jobs; if those worsen, the stock could fall below his range toward $70. He also flags Micron's earnings after the close on 17 December, which he will cover live for channel members. Call: SNDK BUY reiterated.",
+ "calls": [
+  {
+   "video_id": "0a6rSanbcRY",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "My Sandisk Stock Prediction for 2027 | SNDK Stock Price Prediction",
+   "published_at": "2026-12-14T15:59:59.695709+00:00",
+   "ticker": "SNDK",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "~$86 current; base-case range $105-$125 by end-2027 (midpoint ~$115, ~34% upside)",
+   "thesis": "BUY reiterated (was BUY 10 Dec): price-prediction video, most likely outcome $105-$125 by end-2027 on forward PE 3-3.5x blended CY28 EPS ~$35; stock down ~two-thirds from highs but still +148% in 2026; a 34% year would be 'an excellent year'.",
+   "base_case": "$105 (PE 3.0) to $123 (PE 3.5); midpoint ~$115 = ~34% upside from $86.",
+   "bull_case": "Consumer agentic AI (Meta Muse: 10M+ downloads in 6 weeks) drives more data-center/semiconductor demand, pushing price above the range.",
+   "bear_case": "$70 (PE 2.0) if multiple keeps contracting; regulatory headwinds vs data centers (post-election politicians, local referendums) could push it below the range.",
+   "analyzed_at": "2026-12-14T19:02:30.964914+00:00",
+   "collab": false
+  }
+ ]
+}
