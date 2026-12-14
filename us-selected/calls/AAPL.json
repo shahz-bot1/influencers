@@ -3,6 +3,24 @@
  "slug": "AAPL",
  "calls": [
   {
+   "video_id": "IWCyaMIh49k",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Should Investors Buy Apple Stock Before 2027? | AAPL Stock Analysis",
+   "published_at": "2026-12-14T16:59:59.695709+00:00",
+   "ticker": "AAPL",
+   "direction": "HOLD",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "DCF fair value $197 vs current market (stock +31% YTD; was $338 at his 3 Nov HOLD)",
+   "thesis": "HOLD reiterated (was HOLD 3 Nov, FV $204 vs $338): great business, valuation rich going into 2027; revised FCF estimates lower on triple-digit rises in memory/storage component costs squeezing margins or forcing price rises consumers may not absorb. Not a buyer, would not buy even at -25%. NOTE: caption truncates mid-sentence at the final verdict, so the exact closing wording is unclear; substance is 'not a buy, same view as going into 2026'.",
+   "base_case": "FCF grows $136B (FY26) to $207B by 2031; DCF FV $197 at 10.6% WACC.",
+   "bull_case": "iPhone Duo's higher average selling price lifts revenue; he admits he was wrong about Apple in 2026 and could be wrong again in 2027.",
+   "bear_case": "Memory/storage costs force margin cuts or price rises into a weak consumer backdrop; share price up 31% YTD without matching profit/cash-flow growth.",
+   "analyzed_at": "2026-12-14T19:02:30.964914+00:00",
+   "collab": false
+  },
+  {
    "video_id": "C8YbFBUpVXI",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -87,15 +105,15 @@
  ],
  "byInf": [
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Couch Investor",
+   "channel": "Mark Roussin CPA",
    "idx": 1
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Couch Investor",
    "idx": 2
   }
  ]
