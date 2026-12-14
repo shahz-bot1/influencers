@@ -3,6 +3,24 @@
  "slug": "SNDK",
  "calls": [
   {
+   "video_id": "0a6rSanbcRY",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "My Sandisk Stock Prediction for 2027 | SNDK Stock Price Prediction",
+   "published_at": "2026-12-14T15:59:59.695709+00:00",
+   "ticker": "SNDK",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "~$86 current; base-case range $105-$125 by end-2027 (midpoint ~$115, ~34% upside)",
+   "thesis": "BUY reiterated (was BUY 10 Dec): price-prediction video, most likely outcome $105-$125 by end-2027 on forward PE 3-3.5x blended CY28 EPS ~$35; stock down ~two-thirds from highs but still +148% in 2026; a 34% year would be 'an excellent year'.",
+   "base_case": "$105 (PE 3.0) to $123 (PE 3.5); midpoint ~$115 = ~34% upside from $86.",
+   "bull_case": "Consumer agentic AI (Meta Muse: 10M+ downloads in 6 weeks) drives more data-center/semiconductor demand, pushing price above the range.",
+   "bear_case": "$70 (PE 2.0) if multiple keeps contracting; regulatory headwinds vs data centers (post-election politicians, local referendums) could push it below the range.",
+   "analyzed_at": "2026-12-14T19:02:30.964914+00:00",
+   "collab": false
+  },
+  {
    "video_id": "D58_BjNcqpI",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -176,7 +194,7 @@
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 4
+   "idx": 5
   }
  ]
 }
