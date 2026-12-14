@@ -3,6 +3,24 @@
  "slug": "ORCL",
  "calls": [
   {
+   "video_id": "8z8t8v1bQ6E",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "It All Hits This Week (Could the AI RESET Get Worse?)",
+   "published_at": "2026-12-14T00:23:00.676069+00:00",
+   "analyzed_at": "2026-12-14T11:01:32.932865+00:00",
+   "guest": "Karin Francis (FinTech Channel)",
+   "ticker": "ORCL",
+   "direction": "CONDITIONAL_BUY",
+   "flip": true,
+   "stance_flip": "BUY (1 Dec) -> CONDITIONAL_BUY (softening: not a core holding, small position only)",
+   "price_at_call": "not stated",
+   "thesis": "Guest Karin Francis: Oracle is loaded with risk - ~$125bn debt, spending ahead of revenue - but has real opportunity; would not be a core holding, okay only as a smaller position; she doesn't hold it. About 7x as risky as Microsoft by insurance cost.",
+   "base_case": "Signed contracts ($664bn) get paid and spending converts to revenue; the 50%+ drop recovers.",
+   "bull_case": "AI demand holds, backlog monetises and Oracle becomes a big player in the AI buildout.",
+   "bear_case": "Contracts tied to debt-funded AI customers do not get paid; guest raises bankruptcy as a tail risk if the AI market does not last."
+  },
+  {
    "video_id": "VXljUB4f0vE",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -153,20 +171,20 @@
  ],
  "byInf": [
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "MarketBeat",
    "idx": 0
   },
   {
-   "channel": "MarketBeat",
+   "channel": "Mark Roussin CPA",
    "idx": 1
   },
   {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 3
+   "idx": 4
   },
   {
    "channel": "Couch Investor",
-   "idx": 8
+   "idx": 9
   }
  ]
 }
