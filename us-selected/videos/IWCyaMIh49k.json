@@ -1,0 +1,27 @@
+{
+ "video_id": "IWCyaMIh49k",
+ "title": "Should Investors Buy Apple Stock Before 2027? | AAPL Stock Analysis",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-14T16:59:59.695709+00:00",
+ "summary": "Parkevtate asks whether Apple, up 31% year to date after reinvigorated revenue growth and the iPhone Duo launch, is a buying opportunity for 2027, and answers no. He credits Apple for sitting out the AI capex race, which investors rewarded, but says the valuation is rich going into 2027 and he has revised his free cash flow estimates lower. The driver is component costs: triple-digit rises in memory and storage prices will force Apple either to accept lower margins or raise prices across the board into a weak consumer backdrop, where he doubts its historic pricing power holds. The iPhone Duo's higher average selling price helps revenue, but costs weigh more. He still forecasts free cash flow growing from $136bn in fiscal 2026 to $207bn by 2031, discounted at a 10.6% weighted average cost of capital, giving a DCF fair value of about $197 per share, well below the current market price (it was $338 at his 3 November HOLD). He is not a buyer and would not buy even at 25% lower, while openly admitting he was wrong about Apple in 2026 and could be wrong again. Call: AAPL HOLD reiterated. Note: the auto-caption truncates mid-sentence at the final verdict, so the exact closing wording is unclear, though the substance is 'not a buy, same view as going into 2026'.",
+ "calls": [
+  {
+   "video_id": "IWCyaMIh49k",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Should Investors Buy Apple Stock Before 2027? | AAPL Stock Analysis",
+   "published_at": "2026-12-14T16:59:59.695709+00:00",
+   "ticker": "AAPL",
+   "direction": "HOLD",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "DCF fair value $197 vs current market (stock +31% YTD; was $338 at his 3 Nov HOLD)",
+   "thesis": "HOLD reiterated (was HOLD 3 Nov, FV $204 vs $338): great business, valuation rich going into 2027; revised FCF estimates lower on triple-digit rises in memory/storage component costs squeezing margins or forcing price rises consumers may not absorb. Not a buyer, would not buy even at -25%. NOTE: caption truncates mid-sentence at the final verdict, so the exact closing wording is unclear; substance is 'not a buy, same view as going into 2026'.",
+   "base_case": "FCF grows $136B (FY26) to $207B by 2031; DCF FV $197 at 10.6% WACC.",
+   "bull_case": "iPhone Duo's higher average selling price lifts revenue; he admits he was wrong about Apple in 2026 and could be wrong again in 2027.",
+   "bear_case": "Memory/storage costs force margin cuts or price rises into a weak consumer backdrop; share price up 31% YTD without matching profit/cash-flow growth.",
+   "analyzed_at": "2026-12-14T19:02:30.964914+00:00",
+   "collab": false
+  }
+ ]
+}
