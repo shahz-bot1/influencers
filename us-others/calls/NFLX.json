@@ -3,6 +3,24 @@
  "slug": "NFLX",
  "calls": [
   {
+   "video_id": "wyYnIby0XoY",
+   "channel": "Asymmetric Investing",
+   "handle": "@asymmetricinvesting",
+   "video_title": "7 Stocks I'm Double Down on in 2027",
+   "published_at": "2026-12-10T17:55:23.069223+00:00",
+   "ticker": "NFLX",
+   "direction": "AVOID",
+   "stated_price": null,
+   "thesis": "'Just buy Disney instead of buying a company like Netflix today' — an explicit relative call against Netflix: Disney's experiences business is the asset Netflix wants but does not have.",
+   "base_case": "Netflix stays a streaming-only business while Disney parks compound.",
+   "bull_case": "Streaming economics improve enough to justify the premium.",
+   "bear_case": "Valuation compresses as growth slows.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-15T05:05:00+00:00"
+  },
+  {
    "video_id": "S3pQiAXNVPU",
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
@@ -28,12 +46,16 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Hogue, CFA",
+   "channel": "Asymmetric Investing",
    "idx": 0
   },
   {
-   "channel": "Daniel Pronk",
+   "channel": "Joseph Hogue, CFA",
    "idx": 1
+  },
+  {
+   "channel": "Daniel Pronk",
+   "idx": 2
   }
  ]
 }
