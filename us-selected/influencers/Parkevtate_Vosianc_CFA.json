@@ -4,6 +4,38 @@
  "slug": "Parkevtate_Vosianc_CFA",
  "calls": [
   {
+   "ticker": "ARM",
+   "tickerSlug": "ARM",
+   "direction": "BUY",
+   "date": "2026-12-15T17:00:10.891716+00:00",
+   "price": "$161 current; DCF fair value just over $184",
+   "video_id": "ayh6xz21SdQ"
+  },
+  {
+   "ticker": "NOW",
+   "tickerSlug": "NOW",
+   "direction": "BUY",
+   "date": "2026-12-15T16:00:10.891716+00:00",
+   "price": "$76 current (near 52-week low); DCF fair value ~$137 (~80% undervaluation)",
+   "video_id": "Xqx0cewxjiE"
+  },
+  {
+   "ticker": "ZETA",
+   "tickerSlug": "ZETA",
+   "direction": "BUY",
+   "date": "2026-12-15T16:00:10.891716+00:00",
+   "price": "Undervalued by nearly 20% on DCF (current price and fair value garbled in captions); forward PE 24.7",
+   "video_id": "nDgRgk3H1DQ"
+  },
+  {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "BUY",
+   "date": "2026-12-15T11:55:38.459439+00:00",
+   "price": "trading ~$125 (stated, near 52-week low); DCF fair value $263 (stated)",
+   "video_id": "42IuqQ1uMio"
+  },
+  {
    "ticker": "AAPL",
    "tickerSlug": "AAPL",
    "direction": "HOLD",
