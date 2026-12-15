@@ -4,6 +4,54 @@
  "slug": "Akshat_Shrivastava",
  "calls": [
   {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "BUY",
+   "date": "2026-12-14T15:27:07.845733+00:00",
+   "price": "$125 (current; his intrinsic fair value $175)",
+   "video_id": "5fdzDBvMvRs"
+  },
+  {
+   "ticker": "META",
+   "tickerSlug": "META",
+   "direction": "BUY",
+   "date": "2026-12-14T15:27:07.845733+00:00",
+   "price": "not stated (fell ~$700 to ~$580 mentioned)",
+   "video_id": "5fdzDBvMvRs"
+  },
+  {
+   "ticker": "GOOGL",
+   "tickerSlug": "GOOGL",
+   "direction": "BUY",
+   "date": "2026-12-14T15:27:07.845733+00:00",
+   "price": "not stated",
+   "video_id": "5fdzDBvMvRs"
+  },
+  {
+   "ticker": "NASDAQ 100",
+   "tickerSlug": "NASDAQ_100",
+   "direction": "BUY",
+   "date": "2026-12-14T15:27:07.845733+00:00",
+   "price": "not stated (QQQ forward PE 17-18)",
+   "video_id": "5fdzDBvMvRs"
+  },
+  {
+   "ticker": "GOLD",
+   "tickerSlug": "GOLD",
+   "direction": "BUY",
+   "date": "2026-12-14T15:27:07.845733+00:00",
+   "price": "not stated",
+   "video_id": "5fdzDBvMvRs"
+  },
+  {
+   "ticker": "HEALTHCARE",
+   "tickerSlug": "HEALTHCARE",
+   "direction": "BUY",
+   "date": "2026-12-14T15:27:07.845733+00:00",
+   "price": "not stated",
+   "video_id": "5fdzDBvMvRs"
+  },
+  {
    "ticker": "GOLD",
    "tickerSlug": "GOLD",
    "direction": "BUY",
