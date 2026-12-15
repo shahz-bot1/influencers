@@ -3,6 +3,23 @@
  "slug": "META",
  "calls": [
   {
+   "video_id": "5fdzDBvMvRs",
+   "channel": "Akshat Shrivastava",
+   "handle": "@AkshatZayn",
+   "video_title": "My Boring Portfolio outperformed 99% of Funds | Here are 5 simple strategies I used ...",
+   "published_at": "2026-12-14T15:27:07.845733+00:00",
+   "ticker": "META",
+   "direction": "BUY",
+   "price_at_call": "not stated (fell ~$700 to ~$580 mentioned)",
+   "thesis": "Meta is a high-quality company to buy at a reasonable valuation; calling it a bad stock just because it fell from ~$700 to ~$580 is 'a really dumb way of investing' — buy quality names at the right valuation and hold through volatility",
+   "base_case": "Buy at reasonable valuation and hold 3-5 years through volatility",
+   "bull_case": "Profits keep growing and the stock follows, as after Meta's 2021 correction",
+   "bear_case": "AI capex slowdown breaks the earnings growth",
+   "note": "FLIP: was HOLD on META on 6 Dec 2026; now BUY. Evidence: 'I buy high quality companies like Meta, Google... at reasonable valuation' and 'as of today, it's very good to buy these companies'.",
+   "flip": true,
+   "analyzed_at": "2026-12-15T01:32:45.000000+00:00"
+  },
+  {
    "video_id": "GB9rg0Kgvpc",
    "channel": "Akshat Shrivastava",
    "handle": "@AkshatZayn",
