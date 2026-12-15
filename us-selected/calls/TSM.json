@@ -3,6 +3,24 @@
  "slug": "TSM",
  "calls": [
   {
+   "video_id": "pQyMFO41RBs",
+   "channel": "Joseph Carlson After Hours",
+   "handle": "@JosephCarlsonAfterHours",
+   "video_title": "Let’s Talk About The Market In 2026",
+   "published_at": "2026-12-15T18:57:10.891716+00:00",
+   "ticker": "TSM",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Bought $30k at $366 and $350",
+   "thesis": "BUY reiterated (was BUY 9 Dec): bought $30k of TSMC at $366 and $350; more attractive valuation than ASML.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null,
+   "analyzed_at": "2026-12-15T19:05:00+00:00",
+   "collab": false
+  },
+  {
    "video_id": "Ntur-NHiTLw",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -285,24 +303,24 @@
  ],
  "byInf": [
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Joseph Carlson After Hours",
    "idx": 0
   },
   {
-   "channel": "Joseph Carlson After Hours",
+   "channel": "Mark Roussin CPA",
    "idx": 1
   },
   {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 2
-  },
-  {
-   "channel": "MarketBeat",
    "idx": 3
   },
   {
-   "channel": "BWB - Business With Brian",
+   "channel": "MarketBeat",
    "idx": 4
+  },
+  {
+   "channel": "BWB - Business With Brian",
+   "idx": 5
   }
  ]
 }
