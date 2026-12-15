@@ -3,6 +3,24 @@
  "slug": "ORCL",
  "calls": [
   {
+   "video_id": "Ss8Rolax8v8",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "ORACLE JUST SAID THIS ABOUT AI SLOWDOWN!!",
+   "published_at": "2026-12-15T03:56:46.977426+00:00",
+   "ticker": "ORCL",
+   "direction": "CONDITIONAL_BUY",
+   "stated_price": "Down ~50% in past 12 months; up ~1% after hours; RPO $638B vs $664B last quarter (consensus ~$691B)",
+   "thesis": "FLIP from UNCERTAIN (23 Nov). Oracle's Q2 FY27 earnings destroyed four bear fears, in his view: the China remote-access RPO hit (~$26B of contracts removed) was fully replaced by new contracts signed in December; data-centre delivery is accelerating (GPUs delivered 6+ weeks early, under 35 days power-to-revenue, 70% of Q2 capacity outside the largest sites); GPU pricing is not falling (a returned Microsoft cluster was resold at a 12% premium); management is confident on OpenAI. Revenue $22.1B (+38%, beat $21.3B consensus), adj EPS $2.04 (beat), cloud +80%, OCI +146%; Q3 guide ~40% revenue growth; FY27 revenue $90B+ and adj EPS over $8.10 reaffirmed; FCF-positive expected H2 FY28. He is bullish and says Oracle 'would definitely be on that list', but is pausing on a real position because he already holds many neo-cloud names.",
+   "base_case": "Backlog converts on schedule and free cash flow arrives in H2 FY28.",
+   "bull_case": "Q3 RPO rebounds with the December contracts and pricing holds.",
+   "bear_case": "OpenAI concentration (up to half of RPO, per Bloomberg) turns if OpenAI revenue disappoints.",
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-15T05:05:00+00:00"
+  },
+  {
    "video_id": "hHfRmmHuGyg",
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
@@ -57,12 +75,16 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Hogue, CFA",
+   "channel": "Jose Najarro Stocks",
    "idx": 0
   },
   {
-   "channel": "Asymmetric Investing",
+   "channel": "Joseph Hogue, CFA",
    "idx": 1
+  },
+  {
+   "channel": "Asymmetric Investing",
+   "idx": 2
   }
  ]
 }
