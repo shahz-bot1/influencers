@@ -3,6 +3,24 @@
  "slug": "CRM",
  "calls": [
   {
+   "video_id": "pQyMFO41RBs",
+   "channel": "Joseph Carlson After Hours",
+   "handle": "@JosephCarlsonAfterHours",
+   "video_title": "Let’s Talk About The Market In 2026",
+   "published_at": "2026-12-15T18:57:10.891716+00:00",
+   "ticker": "CRM",
+   "direction": "SELL",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Sold at $194 (now $164); lost $20k",
+   "thesis": "SELL — first tracked: exited Salesforce completely; Claude Cowork disintermediating Salesforce's value proposition — customers need fewer seats, acquisitions continue, organic revenue decelerating; sold despite believing it undervalued because the story kept worsening.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null,
+   "analyzed_at": "2026-12-15T19:05:00+00:00",
+   "collab": false
+  },
+  {
    "video_id": "DC8du_ksgNE",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -138,16 +156,20 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Joseph Carlson After Hours",
    "idx": 0
   },
   {
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 1
+  },
+  {
    "channel": "MarketBeat",
-   "idx": 2
+   "idx": 3
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 4
+   "idx": 5
   }
  ]
 }
