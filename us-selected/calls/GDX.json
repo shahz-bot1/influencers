@@ -3,6 +3,24 @@
  "slug": "GDX",
  "calls": [
   {
+   "video_id": "TzOK-m0PiEs",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "How I'd Invest $100,000 Going Into 2027",
+   "published_at": "2026-12-15T15:00:10.891716+00:00",
+   "ticker": "GDX",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "5% / $5,000; 0.51% expense ratio",
+   "thesis": "BUY reiterated (was BUY 10 Dec): 5% gold miners ETF as a hard-asset hedge for a 2027 gold rebound; miners hit 15-month lows in late Nov then GDX rallied ~15% in three weeks; operating leverage cuts both ways, hence only 5%.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null,
+   "analyzed_at": "2026-12-15T19:05:00+00:00",
+   "collab": false
+  },
+  {
    "video_id": "YiGTlYV3B78",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
