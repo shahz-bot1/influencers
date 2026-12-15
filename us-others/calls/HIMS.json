@@ -3,6 +3,24 @@
  "slug": "HIMS",
  "calls": [
   {
+   "video_id": "wyYnIby0XoY",
+   "channel": "Asymmetric Investing",
+   "handle": "@asymmetricinvesting",
+   "video_title": "7 Stocks I'm Double Down on in 2027",
+   "published_at": "2026-12-10T17:55:23.069223+00:00",
+   "ticker": "HIMS",
+   "direction": "BUY",
+   "stated_price": "EV/sales 1.5; 5-year revenue CAGR 66%; subscribers pay ~$105/month on average",
+   "thesis": "Reiterated BUY (last BUY 26 Nov). Peptides, testosterone and retatrutide (likely 2027, via the Eli Lilly partnership) are tailwinds; the recent subscriber dip was a deliberate ad pullback ahead of early-2027 launches. If operations and the new app improve, he calls it a potential 10x over five to ten years.",
+   "base_case": "Weight-loss products launch and operations improve in early 2027.",
+   "bull_case": "Execution lands and the stock compounds toward a 10x.",
+   "bear_case": "The app and international expansion stay messy and subscriber growth stalls.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-15T05:05:00+00:00"
+  },
+  {
    "channel": "Asymmetric Investing",
    "handle": "@asymmetricinvesting",
    "video_id": "c0HvGjyxRu4",
