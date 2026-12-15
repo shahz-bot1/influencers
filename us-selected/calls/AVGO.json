@@ -3,6 +3,24 @@
  "slug": "AVGO",
  "calls": [
   {
+   "video_id": "TzOK-m0PiEs",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "How I'd Invest $100,000 Going Into 2027",
+   "published_at": "2026-12-15T15:00:10.891716+00:00",
+   "ticker": "AVGO",
+   "direction": "BUY",
+   "flip": true,
+   "stance_flip": "UNCERTAIN (2026-12-08) -> BUY",
+   "price_at_call": "5% / $5,000; 'I rate Broadcom a buy at these levels'",
+   "thesis": "BUY — FLIP from UNCERTAIN (8 Dec): 5% in Broadcom; revenue $35.4B +97% YoY, AI chip revenue $22.3B +245%, guiding $38.7B next quarter ($26B AI); down more than a third from June highs despite strong results; growing dividend plus VMware software adds stability.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null,
+   "analyzed_at": "2026-12-15T19:05:00+00:00",
+   "collab": false
+  },
+  {
    "video_id": "SCbU8fMlyhM",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -586,24 +604,24 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Mark Roussin CPA",
    "idx": 0
   },
   {
-   "channel": "Couch Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 1
   },
   {
-   "channel": "MarketBeat",
-   "idx": 6
+   "channel": "Couch Investor",
+   "idx": 2
   },
   {
-   "channel": "BWB - Business With Brian",
+   "channel": "MarketBeat",
    "idx": 7
   },
   {
-   "channel": "Mark Roussin CPA",
-   "idx": 16
+   "channel": "BWB - Business With Brian",
+   "idx": 8
   }
  ]
 }
