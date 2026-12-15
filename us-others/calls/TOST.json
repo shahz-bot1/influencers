@@ -1,0 +1,30 @@
+{
+ "ticker": "TOST",
+ "slug": "TOST",
+ "calls": [
+  {
+   "video_id": "wyYnIby0XoY",
+   "channel": "Asymmetric Investing",
+   "handle": "@asymmetricinvesting",
+   "video_title": "7 Stocks I'm Double Down on in 2027",
+   "published_at": "2026-12-10T17:55:23.069223+00:00",
+   "ticker": "TOST",
+   "direction": "BUY",
+   "stated_price": "Forward P/E ~21, forward EV/sales ~2",
+   "thesis": "First tracked. Toast is the operating system for restaurants: revenue growth 22%+ over the past 12 months. Fintech payments (keeps ~1% of a ~3% fee) plus high-margin subscriptions; staff familiarity with Toast creates an adoption flywheel, with optionality into grocery and delivery.",
+   "base_case": "Restaurants keep adopting Toast as their operating system.",
+   "bull_case": "Expansion into new verticals adds growth.",
+   "bear_case": "Restaurant spending stays weak and growth keeps slowing.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-15T05:05:00+00:00"
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Asymmetric Investing",
+   "idx": 0
+  }
+ ]
+}
