@@ -3,6 +3,23 @@
  "slug": "NVDA",
  "calls": [
   {
+   "video_id": "5fdzDBvMvRs",
+   "channel": "Akshat Shrivastava",
+   "handle": "@AkshatZayn",
+   "video_title": "My Boring Portfolio outperformed 99% of Funds | Here are 5 simple strategies I used ...",
+   "published_at": "2026-12-14T15:27:07.845733+00:00",
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "price_at_call": "$125 (current; his intrinsic fair value $175)",
+   "thesis": "Nvidia fell from $230 to $125, but his intrinsic model puts fair value at $175, so below $175 it is a buy up to a 5-6% portfolio allocation; he started adding below $160 and added at $125",
+   "base_case": "Buy below $175 within a 5-6% allocation, spread across 15-20 growth names; hold 3-5 years through volatility",
+   "bull_case": "Earnings hold and the sub-10 forward PE re-rates as the AI cycle compounds",
+   "bear_case": "A negative earnings surprise (Jan/Feb guidance) shows the high earnings were unreliable and the low PE was a trap",
+   "note": "FLIP: was CONDITIONAL_BUY on NVDA on 6 Dec 2026 (buyer only at $100 via put-selling); now an outright buy at current levels below his $175 fair value. The $100 put level still appears in this video as his cash-flow method, not as the entry condition.",
+   "flip": true,
+   "analyzed_at": "2026-12-15T01:32:45.000000+00:00"
+  },
+  {
    "video_id": "GB9rg0Kgvpc",
    "channel": "Akshat Shrivastava",
    "handle": "@AkshatZayn",
