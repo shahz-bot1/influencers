@@ -3,6 +3,24 @@
  "slug": "ASML",
  "calls": [
   {
+   "video_id": "pQyMFO41RBs",
+   "channel": "Joseph Carlson After Hours",
+   "handle": "@JosephCarlsonAfterHours",
+   "video_title": "Let’s Talk About The Market In 2026",
+   "published_at": "2026-12-15T18:57:10.891716+00:00",
+   "ticker": "ASML",
+   "direction": "SELL",
+   "flip": true,
+   "stance_flip": "CONDITIONAL_BUY (2026-11-18) -> SELL",
+   "price_at_call": "Trimmed $16k at $1,918 (18 Jun) and $13k at $1,732; fair value ~$1,400-1,500, now ~$1,300",
+   "thesis": "SELL (trim) — FLIP from CONDITIONAL_BUY (18 Nov): trimmed $29k of ASML as overvalued at $1,800; prefers TSM's valuation; stock now ~$1,300, closer to his ~$1,400-1,500 fair value.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null,
+   "analyzed_at": "2026-12-15T19:05:00+00:00",
+   "collab": false
+  },
+  {
    "video_id": "6Z_xwk2RjSo",
    "channel": "BWB - Business With Brian",
    "handle": "@BusinessWithBrian",
@@ -153,20 +171,20 @@
  ],
  "byInf": [
   {
-   "channel": "BWB - Business With Brian",
+   "channel": "Joseph Carlson After Hours",
    "idx": 0
   },
   {
-   "channel": "MarketBeat",
+   "channel": "BWB - Business With Brian",
    "idx": 1
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "MarketBeat",
    "idx": 2
   },
   {
-   "channel": "Joseph Carlson After Hours",
-   "idx": 4
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 3
   }
  ]
 }
