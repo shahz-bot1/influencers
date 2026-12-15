@@ -3,6 +3,24 @@
  "slug": "FIGR",
  "calls": [
   {
+   "video_id": "wyYnIby0XoY",
+   "channel": "Asymmetric Investing",
+   "handle": "@asymmetricinvesting",
+   "video_title": "7 Stocks I'm Double Down on in 2027",
+   "published_at": "2026-12-10T17:55:23.069223+00:00",
+   "ticker": "FIGR",
+   "direction": "BUY",
+   "stated_price": "Forward P/E ~18, P/FCF ~20; $237M net income TTM",
+   "thesis": "Reiterated BUY (last BUY 4 Dec). Figure is a blockchain lender making banking more efficient (HELOCs first, then bonds, stocks and stablecoins); a profitable marketplace model with low balance-sheet risk. The crypto sell-off misprices it as a crypto company.",
+   "base_case": "Blockchain-based lending keeps growing and the buyback supports the shares.",
+   "bull_case": "Earnings momentum plus buybacks re-rate a ~$6B profitable fintech once sentiment stabilises.",
+   "bear_case": "Crypto/blockchain sentiment stays weak and lending growth slows.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-15T05:05:00+00:00"
+  },
+  {
    "video_id": "XOs8yo5YW4U",
    "channel": "Asymmetric Investing",
    "handle": "@asymmetricinvesting",
