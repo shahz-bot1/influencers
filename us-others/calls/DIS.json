@@ -1,0 +1,30 @@
+{
+ "ticker": "DIS",
+ "slug": "DIS",
+ "calls": [
+  {
+   "video_id": "wyYnIby0XoY",
+   "channel": "Asymmetric Investing",
+   "handle": "@asymmetricinvesting",
+   "video_title": "7 Stocks I'm Double Down on in 2027",
+   "published_at": "2026-12-10T17:55:23.069223+00:00",
+   "ticker": "DIS",
+   "direction": "BUY",
+   "stated_price": "Forward P/E ~17, P/FCF ~20; shares up ~19% in 2026",
+   "thesis": "Doubling down going into 2027. The experiences business drives the vast majority of operating income (7% CAGR since mid-2024, from price increases plus capacity: UAE park, Cars Land, Encanto world, new hotels and cruise lines); experiences operating income alone at 20x roughly equals the market cap. Entertainment operating income is up ~28% CAGR as streaming focuses under Iger, and an ESPN sale or spin-off could clear much of the ~$45B debt.",
+   "base_case": "Experiences keeps compounding high-single digits on price and capacity.",
+   "bull_case": "An ESPN spin-off unlocks value and parks expansion accelerates.",
+   "bear_case": "Parks demand softens and streaming margins stall.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-15T05:05:00+00:00"
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Asymmetric Investing",
+   "idx": 0
+  }
+ ]
+}
