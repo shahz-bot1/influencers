@@ -3,6 +3,25 @@
  "slug": "NVDA",
  "calls": [
   {
+   "video_id": "42IuqQ1uMio",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Am I Selling Nvidia Stock After Seeing the Risks in the 10Q? | NVDA Stock Analysis",
+   "published_at": "2026-12-15T11:55:38.459439+00:00",
+   "analyzed_at": "2026-12-15T14:56:56.753079+00:00",
+   "collab": false,
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "trading ~$125 (stated, near 52-week low); DCF fair value $263 (stated)",
+   "fair_value": "$263 (DCF)",
+   "thesis": "BUY reiterated (part 3 of his 10-Q deep dive; most recent explicit call was BUY on 14 Dec). After the 10-Q he is keeping his stock and interested in buying more — still one of the best stocks to buy, but also one of the riskiest. Risk factor lowered to 2.5, lifting FV to $263 vs ~$125. Material weaknesses in internal controls disclosed (no restatement, no bias found); remediation includes appointing a chief compliance officer. Speculated max fine ~$30B, immaterial vs $3T market cap.",
+   "base_case": "Fair value $263; fundamentals strong, demand above supply.",
+   "bull_case": "Remediation completed in weeks/months -> risk adjustment falls further; 10-Q filed clean with no restatement.",
+   "bear_case": "Ongoing investigations, securities class actions and export restrictions; negative headlines likely for weeks and will cap momentum."
+  },
+  {
    "video_id": "ZKgLat_Fgy8",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -1348,23 +1367,23 @@
   },
   {
    "channel": "Couch Investor",
-   "idx": 1
+   "idx": 2
   },
   {
    "channel": "MarketBeat",
-   "idx": 3
-  },
-  {
-   "channel": "Mark Roussin CPA",
    "idx": 4
   },
   {
+   "channel": "Mark Roussin CPA",
+   "idx": 5
+  },
+  {
    "channel": "BWB - Business With Brian",
-   "idx": 18
+   "idx": 19
   },
   {
    "channel": "Joseph Carlson After Hours",
-   "idx": 23
+   "idx": 24
   }
  ]
 }
