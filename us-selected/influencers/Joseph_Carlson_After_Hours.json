@@ -4,6 +4,102 @@
  "slug": "Joseph_Carlson_After_Hours",
  "calls": [
   {
+   "ticker": "META",
+   "tickerSlug": "META",
+   "direction": "BUY",
+   "date": "2026-12-15T18:57:10.891716+00:00",
+   "price": "Bought $186k Jan-Feb 2026 ($45k 29 Jan, $10k 2 Feb, $30k 3 Feb, $50k 4 Feb); largest single buy ever",
+   "video_id": "pQyMFO41RBs"
+  },
+  {
+   "ticker": "CRM",
+   "tickerSlug": "CRM",
+   "direction": "SELL",
+   "date": "2026-12-15T18:57:10.891716+00:00",
+   "price": "Sold at $194 (now $164); lost $20k",
+   "video_id": "pQyMFO41RBs"
+  },
+  {
+   "ticker": "INTU",
+   "tickerSlug": "INTU",
+   "direction": "SELL",
+   "date": "2026-12-15T18:57:10.891716+00:00",
+   "price": "Sold at $310 (now $276); lost $16k",
+   "video_id": "pQyMFO41RBs"
+  },
+  {
+   "ticker": "EFX",
+   "tickerSlug": "EFX",
+   "direction": "SELL",
+   "date": "2026-12-15T18:57:10.891716+00:00",
+   "price": "Sold to fund the Meta buy; one of three positions freeing $125k",
+   "video_id": "pQyMFO41RBs"
+  },
+  {
+   "ticker": "DUOL",
+   "tickerSlug": "DUOL",
+   "direction": "BUY",
+   "date": "2026-12-15T18:57:10.891716+00:00",
+   "price": "Bought $5k at $150 (20 Jan), $5k at $121 (10 Feb), $5k at $100 (24 Apr), $2k at $108 (22 May); in the green +$6,700",
+   "video_id": "pQyMFO41RBs"
+  },
+  {
+   "ticker": "AMZN",
+   "tickerSlug": "AMZN",
+   "direction": "BUY",
+   "date": "2026-12-15T18:57:10.891716+00:00",
+   "price": "Added ~$23-24k at $268; believes worth ~$100 more",
+   "video_id": "pQyMFO41RBs"
+  },
+  {
+   "ticker": "ASML",
+   "tickerSlug": "ASML",
+   "direction": "SELL",
+   "date": "2026-12-15T18:57:10.891716+00:00",
+   "price": "Trimmed $16k at $1,918 (18 Jun) and $13k at $1,732; fair value ~$1,400-1,500, now ~$1,300",
+   "video_id": "pQyMFO41RBs"
+  },
+  {
+   "ticker": "TSM",
+   "tickerSlug": "TSM",
+   "direction": "BUY",
+   "date": "2026-12-15T18:57:10.891716+00:00",
+   "price": "Bought $30k at $366 and $350",
+   "video_id": "pQyMFO41RBs"
+  },
+  {
+   "ticker": "EAT",
+   "tickerSlug": "EAT",
+   "direction": "BUY",
+   "date": "2026-12-15T18:57:10.891716+00:00",
+   "price": "New position in 2026; no price given",
+   "video_id": "pQyMFO41RBs"
+  },
+  {
+   "ticker": "MCO",
+   "tickerSlug": "MCO",
+   "direction": "SELL",
+   "date": "2026-12-15T18:57:10.891716+00:00",
+   "price": "Trimmed $10k",
+   "video_id": "pQyMFO41RBs"
+  },
+  {
+   "ticker": "ADBE",
+   "tickerSlug": "ADBE",
+   "direction": "AVOID",
+   "date": "2026-12-15T18:57:10.891716+00:00",
+   "price": null,
+   "video_id": "pQyMFO41RBs"
+  },
+  {
+   "ticker": "MA",
+   "tickerSlug": "MA",
+   "direction": "HOLD",
+   "date": "2026-12-15T18:57:10.891716+00:00",
+   "price": null,
+   "video_id": "pQyMFO41RBs"
+  },
+  {
    "ticker": "ADBE",
    "tickerSlug": "ADBE",
    "direction": "AVOID",
