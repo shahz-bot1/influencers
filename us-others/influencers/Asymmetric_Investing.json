@@ -4,6 +4,86 @@
  "slug": "Asymmetric_Investing",
  "calls": [
   {
+   "ticker": "DIS",
+   "tickerSlug": "DIS",
+   "direction": "BUY",
+   "date": "2026-12-10T17:55:23.069223+00:00",
+   "price": null,
+   "video_id": "wyYnIby0XoY"
+  },
+  {
+   "ticker": "GOOGL",
+   "tickerSlug": "GOOGL",
+   "direction": "BUY",
+   "date": "2026-12-10T17:55:23.069223+00:00",
+   "price": null,
+   "video_id": "wyYnIby0XoY"
+  },
+  {
+   "ticker": "Z",
+   "tickerSlug": "Z",
+   "direction": "BUY",
+   "date": "2026-12-10T17:55:23.069223+00:00",
+   "price": null,
+   "video_id": "wyYnIby0XoY"
+  },
+  {
+   "ticker": "TOST",
+   "tickerSlug": "TOST",
+   "direction": "BUY",
+   "date": "2026-12-10T17:55:23.069223+00:00",
+   "price": null,
+   "video_id": "wyYnIby0XoY"
+  },
+  {
+   "ticker": "HIMS",
+   "tickerSlug": "HIMS",
+   "direction": "BUY",
+   "date": "2026-12-10T17:55:23.069223+00:00",
+   "price": null,
+   "video_id": "wyYnIby0XoY"
+  },
+  {
+   "ticker": "FIGR",
+   "tickerSlug": "FIGR",
+   "direction": "BUY",
+   "date": "2026-12-10T17:55:23.069223+00:00",
+   "price": null,
+   "video_id": "wyYnIby0XoY"
+  },
+  {
+   "ticker": "SPCE",
+   "tickerSlug": "SPCE",
+   "direction": "BUY",
+   "date": "2026-12-10T17:55:23.069223+00:00",
+   "price": null,
+   "video_id": "wyYnIby0XoY"
+  },
+  {
+   "ticker": "NFLX",
+   "tickerSlug": "NFLX",
+   "direction": "AVOID",
+   "date": "2026-12-10T17:55:23.069223+00:00",
+   "price": null,
+   "video_id": "wyYnIby0XoY"
+  },
+  {
+   "ticker": "WMT",
+   "tickerSlug": "WMT",
+   "direction": "AVOID",
+   "date": "2026-12-10T17:55:23.069223+00:00",
+   "price": null,
+   "video_id": "wyYnIby0XoY"
+  },
+  {
+   "ticker": "COST",
+   "tickerSlug": "COST",
+   "direction": "AVOID",
+   "date": "2026-12-10T17:55:23.069223+00:00",
+   "price": null,
+   "video_id": "wyYnIby0XoY"
+  },
+  {
    "ticker": "HOOD",
    "tickerSlug": "HOOD",
    "direction": "CONDITIONAL_BUY",
