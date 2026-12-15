@@ -1,0 +1,27 @@
+{
+ "video_id": "Ss8Rolax8v8",
+ "title": "ORACLE JUST SAID THIS ABOUT AI SLOWDOWN!!",
+ "creator": "Jose Najarro Stocks",
+ "published_at": "2026-12-15T03:56:46.977426+00:00",
+ "summary": "Jose Najarro argues Oracle's Q2 FY27 earnings show the market is wrong about the AI bear thesis, working through expectations versus results and then four bear fears he says the quarter destroyed. Revenue was $22.1B, up 38% and ahead of the $21.3B consensus, adjusted EPS was $2.04 (a beat), total cloud revenue rose 80% and Oracle Cloud Infrastructure rose 146%, helped by early delivery of capacity including the OpenAI data centre. Q3 revenue guidance is about 40% at the top end versus roughly 36% consensus, and FY27 revenue of $90B-plus and adjusted EPS above $8.10 were reaffirmed, with free cash flow positive expected in the second half of FY28. On the fears: the China remote-access rule removed about $26B of backlog (RPO fell to $638B from $664B, missing the roughly $691B consensus), but management said contracts signed in December fully replaced the removed value; delivery is accelerating (GPUs six-plus weeks early, under 35 days from power to revenue, 70% of Q2 capacity outside the largest sites); GPU pricing is not falling (a returned Microsoft cluster was resold at a 12% premium); and management expressed confidence on OpenAI, which Bloomberg estimates at up to half of RPO. He is bullish and says Oracle would be on his buy list, but is pausing on a real position because he already holds many neo-cloud names. Meta (100,000-plus GPUs) and Google are named as OCI customers.",
+ "calls": [
+  {
+   "video_id": "Ss8Rolax8v8",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "ORACLE JUST SAID THIS ABOUT AI SLOWDOWN!!",
+   "published_at": "2026-12-15T03:56:46.977426+00:00",
+   "ticker": "ORCL",
+   "direction": "CONDITIONAL_BUY",
+   "stated_price": "Down ~50% in past 12 months; up ~1% after hours; RPO $638B vs $664B last quarter (consensus ~$691B)",
+   "thesis": "FLIP from UNCERTAIN (23 Nov). Oracle's Q2 FY27 earnings destroyed four bear fears, in his view: the China remote-access RPO hit (~$26B of contracts removed) was fully replaced by new contracts signed in December; data-centre delivery is accelerating (GPUs delivered 6+ weeks early, under 35 days power-to-revenue, 70% of Q2 capacity outside the largest sites); GPU pricing is not falling (a returned Microsoft cluster was resold at a 12% premium); management is confident on OpenAI. Revenue $22.1B (+38%, beat $21.3B consensus), adj EPS $2.04 (beat), cloud +80%, OCI +146%; Q3 guide ~40% revenue growth; FY27 revenue $90B+ and adj EPS over $8.10 reaffirmed; FCF-positive expected H2 FY28. He is bullish and says Oracle 'would definitely be on that list', but is pausing on a real position because he already holds many neo-cloud names.",
+   "base_case": "Backlog converts on schedule and free cash flow arrives in H2 FY28.",
+   "bull_case": "Q3 RPO rebounds with the December contracts and pricing holds.",
+   "bear_case": "OpenAI concentration (up to half of RPO, per Bloomberg) turns if OpenAI revenue disappoints.",
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-15T05:05:00+00:00"
+  }
+ ]
+}
