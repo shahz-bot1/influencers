@@ -1,0 +1,27 @@
+{
+ "video_id": "ayh6xz21SdQ",
+ "title": "I'm Upgrading This Beaten-Down and Undervalued Chip Stock to a Buy Right Now in December",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-15T17:00:10.891716+00:00",
+ "summary": "Parkevtate Vosianc upgrades Arm Holdings to a BUY ahead of 2027, his first tracked call on the name, with low conviction. The core of the case is Arm's shift from licensing and royalties into producing its own CPUs: management raised its in-house CPU order target from at least $1 billion to up to $2 billion by 2027, with multiple orders already from large hyperscalers for data-centre deployment. The trade-off is that customers may now see Arm as a competitor as well as a supplier. Smartphone demand, still a large revenue source, should stay under pressure through 2027 as higher component prices squeeze manufacturers' margins. He revised his discounted cash flow model higher, forecasting free cash flow growing from $1.8 billion in fiscal 2027 to $12.8 billion by fiscal 2032, using a 14% cost of equity and 5.75% after-tax cost of debt. Arm carries no debt today on a $172 billion market cap. His fair value is just over $184 per share against a $161 market price, a modest undervaluation, and the forward P/E of about 52 is near its historic lows, with Wall Street expecting roughly 42% annual earnings-per-share growth. He says he would add if the price dips lower or the business improves further.",
+ "calls": [
+  {
+   "video_id": "ayh6xz21SdQ",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "I'm Upgrading This Beaten-Down and Undervalued Chip Stock to a Buy Right Now in December | AI Stocks",
+   "published_at": "2026-12-15T17:00:10.891716+00:00",
+   "ticker": "ARM",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "$161 current; DCF fair value just over $184",
+   "thesis": "BUY — first tracked call on ARM, low conviction: upgrading to a buying opportunity; DCF fair value just over $184 vs $161 (~14% upside); FCF forecast $1.8B FY27 rising to $12.8B FY32; forward PE ~52 near historic lows with sharp rebounds from such levels before; in-house CPU orders target raised to up to $2B by 2027 (was $1B+).",
+   "base_case": "Fair value just over $184 (~14% upside); FCF $1.8B FY27 to $12.8B FY32.",
+   "bull_case": "In-house CPU orders beat the $2B target; forward PE rebounds sharply as at past troughs.",
+   "bear_case": "Smartphone revenue under pressure through 2027 on higher component prices; customers may see Arm as a competitor now; PE still >50 vs S&P average.",
+   "analyzed_at": "2026-12-15T19:05:00+00:00",
+   "collab": false
+  }
+ ]
+}
