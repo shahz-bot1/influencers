@@ -3,6 +3,24 @@
  "slug": "HOOD",
  "calls": [
   {
+   "video_id": "TzOK-m0PiEs",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "How I'd Invest $100,000 Going Into 2027",
+   "published_at": "2026-12-15T15:00:10.891716+00:00",
+   "ticker": "HOOD",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "3% / $3,000",
+   "thesis": "BUY reiterated (was BUY 13 Dec): 3% speculative Robinhood; 28.9M funded customers (Oct); prediction-market volume more than doubled; sole platform for the new Trump accounts for kids; risk: tied to retail trading activity and crypto sentiment.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null,
+   "analyzed_at": "2026-12-15T19:05:00+00:00",
+   "collab": false
+  },
+  {
    "video_id": "Ntur-NHiTLw",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -84,7 +102,7 @@
   },
   {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 3
+   "idx": 4
   }
  ]
 }
