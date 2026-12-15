@@ -1,0 +1,30 @@
+{
+ "ticker": "ASML",
+ "slug": "ASML",
+ "calls": [
+  {
+   "video_id": "4wxWUK6P5mQ",
+   "channel": "Daniel Pronk",
+   "handle": "@danielpronk",
+   "video_title": "I Just Bought The Dip On 3 NEW Stocks",
+   "published_at": "2026-12-10T22:55:23.069223+00:00",
+   "ticker": "ASML",
+   "direction": "BUY",
+   "stated_price": "Forward P/E 20.7, cheapest since ~2014; expects ~30% growth",
+   "thesis": "Bought today as one of three new semiconductor buys. ASML is a monopoly supplier of the lithography machines that make every leading-edge chip; forward P/E 20.7 is a 12-year low, cheaper than the 2022 sell-off, Liberation Day 2025 and the 2020 crash, while the business expects ~30% growth.",
+   "base_case": "The AI build-out continues and ASML keeps its monopoly pricing power.",
+   "bull_case": "Growth compounds and the multiple re-rates off a 12-year low.",
+   "bear_case": "The AI build-out slows and lithography demand stalls.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-15T05:05:00+00:00"
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Daniel Pronk",
+   "idx": 0
+  }
+ ]
+}
