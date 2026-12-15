@@ -3,6 +3,24 @@
  "slug": "INTU",
  "calls": [
   {
+   "video_id": "pQyMFO41RBs",
+   "channel": "Joseph Carlson After Hours",
+   "handle": "@JosephCarlsonAfterHours",
+   "video_title": "Let’s Talk About The Market In 2026",
+   "published_at": "2026-12-15T18:57:10.891716+00:00",
+   "ticker": "INTU",
+   "direction": "SELL",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Sold at $310 (now $276); lost $16k",
+   "thesis": "SELL — first tracked: exited Intuit; TurboTax forecast cut and AI now helps users understand and file taxes directly, eroding TurboTax's core job; story worsening through the year.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null,
+   "analyzed_at": "2026-12-15T19:05:00+00:00",
+   "collab": false
+  },
+  {
    "video_id": "xPWXSto_Ssc",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -24,8 +42,12 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Joseph Carlson After Hours",
    "idx": 0
+  },
+  {
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 1
   }
  ]
 }
