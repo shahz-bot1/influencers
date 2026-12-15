@@ -1,0 +1,27 @@
+{
+ "video_id": "Xqx0cewxjiE",
+ "title": "Why Is ServiceNow Stock Crashing, and is it a Buying Opportunity?",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-15T16:00:10.891716+00:00",
+ "summary": "Parkevtate Vosianc asks whether ServiceNow's crash is a buying opportunity after the stock lost nearly 50% in a month. The trigger is management's aggressive pivot to consumption-based AI monetisation: the latest quarter beat on revenue, profitability and remaining performance obligations, but bundling deployment services with large AI deals cost roughly 25 basis points of Q3 subscription revenue and will cost about 50 basis points in Q4. He draws parallels with Adobe and Duolingo, which also sacrificed near-term revenue for freemium funnel growth, arguing the shift trades short-term pain for larger long-term customer value while raising execution risk and the range of outcomes. Wall Street has raised its earnings-per-share growth estimates since the pivot, yet the stock keeps falling. At a forward P/E of 15.85, ServiceNow has never been cheaper on that metric. His own discounted cash flow model was revised slightly lower, but still gives a fair value of about $137 versus a $76 market price near the 52-week low, roughly 80% undervalued. He reiterates BUY and upgrades conviction from low to medium. Note: auto-captions garble the exact revised Wall Street EPS growth figure and the spoken fair-value number.",
+ "calls": [
+  {
+   "video_id": "Xqx0cewxjiE",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Why Is ServiceNow Stock Crashing, and is it a Buying Opportunity? | NOW Stock Analysis",
+   "published_at": "2026-12-15T16:00:10.891716+00:00",
+   "ticker": "NOW",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "$76 current (near 52-week low); DCF fair value ~$137 (~80% undervaluation)",
+   "thesis": "BUY reiterated (was BUY 2 Nov, low conviction — now medium conviction): stock down nearly 50% in a month on the aggressive pivot to consumption-based AI monetisation; DCF revised slightly lower but still ~80% undervalued at $76; forward PE 15.85, cheapest ever; Wall Street has raised EPS growth estimates since the pivot.",
+   "base_case": "Consumption flywheel drives material revenue acceleration in 2027 and beyond; deployment bundling (25bp Q3 drag, 50bp Q4) is short-term.",
+   "bull_case": "Token economics compound as customers move from adoption to production; valuation re-rates from record-cheap levels.",
+   "bear_case": "Pivot raises execution risk and widens downside; near-term revenue drag worsens before it pays off; market disagrees with Wall Street's raised estimates.",
+   "analyzed_at": "2026-12-15T19:05:00+00:00",
+   "collab": false
+  }
+ ]
+}
