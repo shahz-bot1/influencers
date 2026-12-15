@@ -3,6 +3,24 @@
  "slug": "SCHD",
  "calls": [
   {
+   "video_id": "TzOK-m0PiEs",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "How I'd Invest $100,000 Going Into 2027",
+   "published_at": "2026-12-15T15:00:10.891716+00:00",
+   "ticker": "SCHD",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "15% / $15,000; 3.1% yield, 5-yr dividend growth 7%, 0.06% expense ratio",
+   "thesis": "BUY reiterated (was BUY 9 Dec): pillar 2, 15%; dividend-growth complement to SPY, ~$465/yr income on $15k, 15 straight years of dividend growth; up nearly 30% in 2026 vs S&P ~4%; very little tech if tech struggles in 2027.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null,
+   "analyzed_at": "2026-12-15T19:05:00+00:00",
+   "collab": false
+  },
+  {
    "video_id": "VXljUB4f0vE",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -158,7 +176,7 @@
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 4
+   "idx": 5
   }
  ]
 }
