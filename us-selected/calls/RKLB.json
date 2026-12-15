@@ -3,6 +3,24 @@
  "slug": "RKLB",
  "calls": [
   {
+   "video_id": "TzOK-m0PiEs",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "How I'd Invest $100,000 Going Into 2027",
+   "published_at": "2026-12-15T15:00:10.891716+00:00",
+   "ticker": "RKLB",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "3% / $3,000; ~$55, down ~61% from ~$151 high",
+   "thesis": "BUY reiterated (was BUY 13 Dec): 3% speculative Rocket Lab; agreed to buy Iridium for ~$8B (closes 2027); Neutron first flight expected H1 2027, adjusted EBITDA positive within six months of flight; risk: Neutron keeps slipping.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null,
+   "analyzed_at": "2026-12-15T19:05:00+00:00",
+   "collab": false
+  },
+  {
    "video_id": "aSk1TpndFj4",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -132,16 +150,16 @@
  ],
  "byInf": [
   {
-   "channel": "Couch Investor",
+   "channel": "Mark Roussin CPA",
    "idx": 0
   },
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Couch Investor",
    "idx": 1
   },
   {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 6
+   "idx": 7
   }
  ]
 }
