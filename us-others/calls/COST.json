@@ -3,6 +3,24 @@
  "slug": "COST",
  "calls": [
   {
+   "video_id": "wyYnIby0XoY",
+   "channel": "Asymmetric Investing",
+   "handle": "@asymmetricinvesting",
+   "video_title": "7 Stocks I'm Double Down on in 2027",
+   "published_at": "2026-12-10T17:55:23.069223+00:00",
+   "ticker": "COST",
+   "direction": "AVOID",
+   "stated_price": null,
+   "thesis": "Does not own defensive companies like Costco, whose valuations have 'gotten absolutely crazy', in his words.",
+   "base_case": "Valuation stays stretched while growth stays modest.",
+   "bull_case": null,
+   "bear_case": "The market keeps paying a premium for perceived safety.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-15T05:05:00+00:00"
+  },
+  {
    "video_id": "p4kKV0VEMks",
    "channel": "Daniel Pronk",
    "handle": "@danielpronk",
@@ -23,8 +41,12 @@
  ],
  "byInf": [
   {
-   "channel": "Daniel Pronk",
+   "channel": "Asymmetric Investing",
    "idx": 0
+  },
+  {
+   "channel": "Daniel Pronk",
+   "idx": 1
   }
  ]
 }
