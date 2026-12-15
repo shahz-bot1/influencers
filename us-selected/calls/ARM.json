@@ -3,6 +3,24 @@
  "slug": "ARM",
  "calls": [
   {
+   "video_id": "ayh6xz21SdQ",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "I'm Upgrading This Beaten-Down and Undervalued Chip Stock to a Buy Right Now in December | AI Stocks",
+   "published_at": "2026-12-15T17:00:10.891716+00:00",
+   "ticker": "ARM",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "$161 current; DCF fair value just over $184",
+   "thesis": "BUY — first tracked call on ARM, low conviction: upgrading to a buying opportunity; DCF fair value just over $184 vs $161 (~14% upside); FCF forecast $1.8B FY27 rising to $12.8B FY32; forward PE ~52 near historic lows with sharp rebounds from such levels before; in-house CPU orders target raised to up to $2B by 2027 (was $1B+).",
+   "base_case": "Fair value just over $184 (~14% upside); FCF $1.8B FY27 to $12.8B FY32.",
+   "bull_case": "In-house CPU orders beat the $2B target; forward PE rebounds sharply as at past troughs.",
+   "bear_case": "Smartphone revenue under pressure through 2027 on higher component prices; customers may see Arm as a competitor now; PE still >50 vs S&P average.",
+   "analyzed_at": "2026-12-15T19:05:00+00:00",
+   "collab": false
+  },
+  {
    "video_id": "RgK-UsB_d6w",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
@@ -19,8 +37,12 @@
  ],
  "byInf": [
   {
-   "channel": "MarketBeat",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
+  },
+  {
+   "channel": "MarketBeat",
+   "idx": 1
   }
  ]
 }
