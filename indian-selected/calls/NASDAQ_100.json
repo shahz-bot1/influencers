@@ -3,6 +3,22 @@
  "slug": "NASDAQ_100",
  "calls": [
   {
+   "video_id": "5fdzDBvMvRs",
+   "channel": "Akshat Shrivastava",
+   "handle": "@AkshatZayn",
+   "video_title": "My Boring Portfolio outperformed 99% of Funds | Here are 5 simple strategies I used ...",
+   "published_at": "2026-12-14T15:27:07.845733+00:00",
+   "ticker": "NASDAQ 100",
+   "direction": "BUY",
+   "price_at_call": "not stated (QQQ forward PE 17-18)",
+   "thesis": "QQQ forward PE of 17-18 makes this a great buyers' market; the index has corrected in a ~20% range and even if it falls to a 14-15 PE it should recover in 3-6 months — buy the market here, sell when it looks stretched near 27 PE",
+   "base_case": "Buy QQQ at 17-18 forward PE and hold; recoveries come within months even after further dips",
+   "bull_case": "V-shaped recovery as AI earnings keep growing ~20%",
+   "bear_case": "A negative earnings surprise hits the whole index and the correction deepens",
+   "note": "Reiterates his NASDAQ 100 BUY of 23 Nov and 6 Dec 2026.",
+   "analyzed_at": "2026-12-15T01:32:45.000000+00:00"
+  },
+  {
    "video_id": "pU9L9LXgkdo",
    "channel": "Akshat Shrivastava",
    "handle": "@AkshatZayn",
@@ -104,7 +120,7 @@
   },
   {
    "channel": "Rahul Jain",
-   "idx": 4
+   "idx": 5
   }
  ]
 }
