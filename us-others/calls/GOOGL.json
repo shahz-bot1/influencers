@@ -3,6 +3,24 @@
  "slug": "GOOGL",
  "calls": [
   {
+   "video_id": "wyYnIby0XoY",
+   "channel": "Asymmetric Investing",
+   "handle": "@asymmetricinvesting",
+   "video_title": "7 Stocks I'm Double Down on in 2027",
+   "published_at": "2026-12-10T17:55:23.069223+00:00",
+   "ticker": "GOOGL",
+   "direction": "BUY",
+   "stated_price": "Trailing P/E ~15, forward ~21; ~$3.5T market cap; drawdown almost 30%",
+   "thesis": "Reiterated BUY (last BUY 2 Dec). One of his bigger positions and he is happy to double down. Cloud grew 100% YoY and at that rate would equal search within a year; AI Mode monetisation should lift search growth and margins in 2027; TPUs are competitive with Nvidia GPUs and Gemini models are competitive with OpenAI/Anthropic.",
+   "base_case": "Search growth reaccelerates as AI Mode monetises; Cloud keeps compounding.",
+   "bull_case": "Cloud doubles to roughly search size and Waymo/SpaceX/Anthropic stakes add hidden value.",
+   "bear_case": "Search keeps decelerating as queries shift to ChatGPT/Claude and free cash flow stays negative on capex.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-15T05:05:00+00:00"
+  },
+  {
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
    "video_id": "vN_BQtriM-Q",
@@ -94,16 +112,16 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Hogue, CFA",
+   "channel": "Asymmetric Investing",
    "idx": 0
   },
   {
-   "channel": "Asymmetric Investing",
+   "channel": "Joseph Hogue, CFA",
    "idx": 1
   },
   {
    "channel": "Sven Carlin",
-   "idx": 6
+   "idx": 7
   }
  ]
 }
