@@ -4,6 +4,46 @@
  "slug": "Daniel_Pronk",
  "calls": [
   {
+   "ticker": "ASML",
+   "tickerSlug": "ASML",
+   "direction": "BUY",
+   "date": "2026-12-10T22:55:23.069223+00:00",
+   "price": null,
+   "video_id": "4wxWUK6P5mQ"
+  },
+  {
+   "ticker": "TSM",
+   "tickerSlug": "TSM",
+   "direction": "BUY",
+   "date": "2026-12-10T22:55:23.069223+00:00",
+   "price": null,
+   "video_id": "4wxWUK6P5mQ"
+  },
+  {
+   "ticker": "AVGO",
+   "tickerSlug": "AVGO",
+   "direction": "BUY",
+   "date": "2026-12-10T22:55:23.069223+00:00",
+   "price": null,
+   "video_id": "4wxWUK6P5mQ"
+  },
+  {
+   "ticker": "BAM",
+   "tickerSlug": "BAM",
+   "direction": "BUY",
+   "date": "2026-12-10T22:55:23.069223+00:00",
+   "price": null,
+   "video_id": "4wxWUK6P5mQ"
+  },
+  {
+   "ticker": "MU",
+   "tickerSlug": "MU",
+   "direction": "AVOID",
+   "date": "2026-12-10T22:55:23.069223+00:00",
+   "price": null,
+   "video_id": "4wxWUK6P5mQ"
+  },
+  {
    "ticker": "AMZN",
    "tickerSlug": "AMZN",
    "direction": "BUY",
