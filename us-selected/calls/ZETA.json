@@ -3,6 +3,24 @@
  "slug": "ZETA",
  "calls": [
   {
+   "video_id": "nDgRgk3H1DQ",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Should You Buy Zeta Global Stock Before 2027?",
+   "published_at": "2026-12-15T16:00:10.891716+00:00",
+   "ticker": "ZETA",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Undervalued by nearly 20% on DCF (current price and fair value garbled in captions); forward PE 24.7",
+   "thesis": "BUY reiterated (was BUY 13 Oct), medium conviction: +71% YTD 2026, revenue +46% (30% organic), 21 straight beat-and-raise quarters; DCF raised slightly, FCF $380M rising to $900M by 2032; Wall Street expects 42% EPS growth/yr vs forward PE 24.7.",
+   "base_case": "DCF fair value ~20% above current price; FCF $380M to $900M by 2032.",
+   "bull_case": "Momentum and analyst EPS upgrades continue; growth outruns the multiple.",
+   "bear_case": "Forward PE 24.7 near the high end of its range; management habitually sandbags guidance rather than forecasting accurately.",
+   "analyzed_at": "2026-12-15T19:05:00+00:00",
+   "collab": false
+  },
+  {
    "video_id": "S-p77T41-D8",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -40,11 +58,11 @@
  ],
  "byInf": [
   {
-   "channel": "Couch Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Couch Investor",
    "idx": 1
   }
  ]
