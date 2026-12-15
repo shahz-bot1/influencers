@@ -1,0 +1,30 @@
+{
+ "ticker": "RSP",
+ "slug": "RSP",
+ "calls": [
+  {
+   "video_id": "TzOK-m0PiEs",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "How I'd Invest $100,000 Going Into 2027",
+   "published_at": "2026-12-15T15:00:10.891716+00:00",
+   "ticker": "RSP",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "10% / $10,000",
+   "thesis": "BUY — first tracked: pillar 4, 10%; equal-weight S&P 500 broadens exposure — top 10 under 3% vs ~40% cap-weighted, tech ~14%; quarterly rebalance trims winners and adds laggards.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null,
+   "analyzed_at": "2026-12-15T19:05:00+00:00",
+   "collab": false
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Mark Roussin CPA",
+   "idx": 0
+  }
+ ]
+}
