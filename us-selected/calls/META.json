@@ -3,6 +3,24 @@
  "slug": "META",
  "calls": [
   {
+   "video_id": "pQyMFO41RBs",
+   "channel": "Joseph Carlson After Hours",
+   "handle": "@JosephCarlsonAfterHours",
+   "video_title": "Let’s Talk About The Market In 2026",
+   "published_at": "2026-12-15T18:57:10.891716+00:00",
+   "ticker": "META",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Bought $186k Jan-Feb 2026 ($45k 29 Jan, $10k 2 Feb, $30k 3 Feb, $50k 4 Feb); largest single buy ever",
+   "thesis": "BUY reiterated (was BUY 9 Dec): built a $186k Meta position in Jan-Feb 2026 — his biggest buy of any company ever — funded by selling CRM/EFX/INTU; bought on the SaaSpocalypse thesis: Meta growing ~30%, ads +18% in Q4 at 6% higher prices, low PE, and AI helps Meta while it disrupts SaaS.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null,
+   "analyzed_at": "2026-12-15T19:05:00+00:00",
+   "collab": false
+  },
+  {
    "video_id": "eX8uHhSAiFQ",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -613,24 +631,24 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Joseph Carlson After Hours",
    "idx": 0
   },
   {
-   "channel": "Couch Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 1
   },
   {
-   "channel": "Joseph Carlson After Hours",
+   "channel": "Couch Investor",
    "idx": 2
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 8
+   "idx": 9
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 10
+   "idx": 11
   }
  ]
 }
