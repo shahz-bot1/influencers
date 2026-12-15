@@ -3,6 +3,24 @@
  "slug": "BAM",
  "calls": [
   {
+   "video_id": "4wxWUK6P5mQ",
+   "channel": "Daniel Pronk",
+   "handle": "@danielpronk",
+   "video_title": "I Just Bought The Dip On 3 NEW Stocks",
+   "published_at": "2026-12-10T22:55:23.069223+00:00",
+   "ticker": "BAM",
+   "direction": "BUY",
+   "stated_price": null,
+   "thesis": "Reiterated BUY (last BUY 2 Dec). Remains bullish; Brookfield Asset Management is a larger position. Brookfield CEO Bruce Flatt: AI infrastructure demand is massive and global, the build-out is not stopping, Brookfield cannot build 30% of what customers want, and capital scarcity lets it pick only the best deals and earn higher returns.",
+   "base_case": "The global data-centre build-out continues.",
+   "bull_case": "Capital scarcity widens Brookfield returns on the best deals.",
+   "bear_case": "The build-out slows and financing constraints bite its own projects.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-15T05:05:00+00:00"
+  },
+  {
    "video_id": "QaYaZZW0Pok",
    "channel": "Daniel Pronk",
    "handle": "@danielpronk",
