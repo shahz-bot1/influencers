@@ -3,6 +3,24 @@
  "slug": "Z",
  "calls": [
   {
+   "video_id": "wyYnIby0XoY",
+   "channel": "Asymmetric Investing",
+   "handle": "@asymmetricinvesting",
+   "video_title": "7 Stocks I'm Double Down on in 2027",
+   "published_at": "2026-12-10T17:55:23.069223+00:00",
+   "ticker": "Z",
+   "direction": "BUY",
+   "stated_price": "15x forward earnings, 25x forward FCF, EV/sales ~2; ~$6.7B market cap; down almost 60% over the past year",
+   "thesis": "Reiterated BUY (last BUY 4 Oct). Rentals (34% CAGR) and mortgages now drive growth beyond home sales; the business is ~50% bigger than mid-2024. Housing transactions sit at financial-crisis lows and should eventually unlock, and the shift from an advertising model to a transaction-based model raises the take rate and agent adoption.",
+   "base_case": "The housing market recovers and rentals/mortgages keep compounding.",
+   "bull_case": "Transaction-model adoption accelerates and operating leverage kicks in.",
+   "bear_case": "Housing stays frozen and growth stalls.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-15T05:05:00+00:00"
+  },
+  {
    "video_id": "4e4bnSjMDsg",
    "channel": "Asymmetric Investing",
    "handle": "@asymmetricinvesting",
@@ -39,7 +57,7 @@
   },
   {
    "channel": "Joseph Hogue, CFA",
-   "idx": 1
+   "idx": 2
   }
  ]
 }
