@@ -3,6 +3,22 @@
  "slug": "GOLD",
  "calls": [
   {
+   "video_id": "5fdzDBvMvRs",
+   "channel": "Akshat Shrivastava",
+   "handle": "@AkshatZayn",
+   "video_title": "My Boring Portfolio outperformed 99% of Funds | Here are 5 simple strategies I used ...",
+   "published_at": "2026-12-14T15:27:07.845733+00:00",
+   "ticker": "GOLD",
+   "direction": "BUY",
+   "price_at_call": "not stated",
+   "thesis": "Gold is cheap now after falling 40-50%, and he is adding some to hedge his 60-70% AI/tech portfolio against an AI earnings slowdown",
+   "base_case": "Gold hedges the AI-heavy book while the correction plays out",
+   "bull_case": "Gold resumes its rally from the consolidation zone as a diversifier",
+   "bear_case": "Support breaks and gold keeps falling",
+   "note": "Reiterates his GOLD BUY of 12 Dec 2026 (flip from UNCERTAIN on 6 Dec). Now framed as a portfolio hedge, not a relative-return case vs Indian equities.",
+   "analyzed_at": "2026-12-15T01:32:45.000000+00:00"
+  },
+  {
    "video_id": "pU9L9LXgkdo",
    "channel": "Akshat Shrivastava",
    "handle": "@AkshatZayn",
@@ -74,7 +90,7 @@
   },
   {
    "channel": "Rahul Jain",
-   "idx": 2
+   "idx": 3
   }
  ]
 }
