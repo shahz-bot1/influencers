@@ -3,6 +3,24 @@
  "slug": "MU",
  "calls": [
   {
+   "video_id": "4wxWUK6P5mQ",
+   "channel": "Daniel Pronk",
+   "handle": "@danielpronk",
+   "video_title": "I Just Bought The Dip On 3 NEW Stocks",
+   "published_at": "2026-12-10T22:55:23.069223+00:00",
+   "ticker": "MU",
+   "direction": "AVOID",
+   "stated_price": null,
+   "thesis": "Excluded from his DIY semiconductor ETF: the SMH ETF 'held a lot of stocks that I don't want to hold in my portfolio, like the memory companies, including Micron'.",
+   "base_case": "Memory stays a commodity business he does not want to own.",
+   "bull_case": null,
+   "bear_case": "Memory pricing strengthens and Micron compounds.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-15T05:05:00+00:00"
+  },
+  {
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
    "video_id": "un8tQD4HKKE",
@@ -141,16 +159,20 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Hogue, CFA",
+   "channel": "Daniel Pronk",
    "idx": 0
   },
   {
+   "channel": "Joseph Hogue, CFA",
+   "idx": 1
+  },
+  {
    "channel": "Jose Najarro Stocks",
-   "idx": 5
+   "idx": 6
   },
   {
    "channel": "Asymmetric Investing",
-   "idx": 9
+   "idx": 10
   }
  ]
 }
