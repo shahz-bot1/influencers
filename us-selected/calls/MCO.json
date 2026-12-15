@@ -3,6 +3,24 @@
  "slug": "MCO",
  "calls": [
   {
+   "video_id": "pQyMFO41RBs",
+   "channel": "Joseph Carlson After Hours",
+   "handle": "@JosephCarlsonAfterHours",
+   "video_title": "Let’s Talk About The Market In 2026",
+   "published_at": "2026-12-15T18:57:10.891716+00:00",
+   "ticker": "MCO",
+   "direction": "SELL",
+   "flip": true,
+   "stance_flip": "HOLD (2026-11-18) -> SELL",
+   "price_at_call": "Trimmed $10k",
+   "thesis": "SELL (trim) — FLIP from HOLD (18 Nov): trimmed $10k of Moody's to help fund the Meta buy.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null,
+   "analyzed_at": "2026-12-15T19:05:00+00:00",
+   "collab": false
+  },
+  {
    "video_id": "79nNZtk2cPY",
    "channel": "Joseph Carlson After Hours",
    "handle": "@JosephCarlsonAfterHours",
