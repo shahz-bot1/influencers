@@ -1,0 +1,28 @@
+{
+ "ticker": "HEALTHCARE",
+ "slug": "HEALTHCARE",
+ "calls": [
+  {
+   "video_id": "5fdzDBvMvRs",
+   "channel": "Akshat Shrivastava",
+   "handle": "@AkshatZayn",
+   "video_title": "My Boring Portfolio outperformed 99% of Funds | Here are 5 simple strategies I used ...",
+   "published_at": "2026-12-14T15:27:07.845733+00:00",
+   "ticker": "HEALTHCARE",
+   "direction": "BUY",
+   "price_at_call": "not stated",
+   "thesis": "He has already added healthcare stocks and plans to rotate the book toward roughly 30-35% healthcare (from 60-70% AI/tech) during 2027 to lower the portfolio's risk profile as cycles change",
+   "base_case": "Healthcare balances the AI concentration and lowers overall portfolio risk",
+   "bull_case": "The rotation cushions the book if AI earnings slow",
+   "bear_case": "Healthcare lags while AI keeps compounding",
+   "note": "First tracked Akshat call on the healthcare theme. No specific names given; rotation is a 2027 plan, already started.",
+   "analyzed_at": "2026-12-15T01:32:45.000000+00:00"
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Akshat Shrivastava",
+   "idx": 0
+  }
+ ]
+}
