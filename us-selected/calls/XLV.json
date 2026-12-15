@@ -1,0 +1,30 @@
+{
+ "ticker": "XLV",
+ "slug": "XLV",
+ "calls": [
+  {
+   "video_id": "TzOK-m0PiEs",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "How I'd Invest $100,000 Going Into 2027",
+   "published_at": "2026-12-15T15:00:10.891716+00:00",
+   "ticker": "XLV",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "8% / $8,000",
+   "thesis": "BUY — first tracked: 8% healthcare (XLV) as a defensive diversifier into 2027; up 15.5% YTD vs S&P ~3%; UBS found healthcare beat the S&P on 85% of down days over the past year; top holdings LLY, JNJ, ABBV, MRK, UNH.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null,
+   "analyzed_at": "2026-12-15T19:05:00+00:00",
+   "collab": false
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Mark Roussin CPA",
+   "idx": 0
+  }
+ ]
+}
