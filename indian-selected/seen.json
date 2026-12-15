@@ -678,5 +678,21 @@
   "published_at": "2026-12-12T15:26:22.089702+00:00",
   "analyzed_at": "2026-12-13T01:29:56.097842+00:00",
   "alerted": true
+ },
+ "5fdzDBvMvRs": {
+  "channel": "Akshat Shrivastava",
+  "title": "My Boring Portfolio outperformed 99% of Funds | Here are 5 simple strategies I used ...",
+  "published_at": "2026-12-14T15:27:07.845733+00:00",
+  "analyzed_at": "2026-12-15T01:32:45.000000+00:00",
+  "alerted": true
+ },
+ "1we4Je4zrOI": {
+  "channel": "Rahul Jain",
+  "title": "Secrets of a Nutritionist: Veg vs Non-Veg | Feel Younger, Live Longer & Stay Healthier | G2G",
+  "published_at": "2026-12-13T06:27:04.820436+00:00",
+  "analyzed_at": "2026-12-15T01:32:45.000000+00:00",
+  "alerted": false,
+  "caption_failed": true,
+  "skipped": "no English caption track after 3 attempts"
  }
 }
