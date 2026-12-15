@@ -3,6 +3,24 @@
  "slug": "TSM",
  "calls": [
   {
+   "video_id": "4wxWUK6P5mQ",
+   "channel": "Daniel Pronk",
+   "handle": "@danielpronk",
+   "video_title": "I Just Bought The Dip On 3 NEW Stocks",
+   "published_at": "2026-12-10T22:55:23.069223+00:00",
+   "ticker": "TSM",
+   "direction": "BUY",
+   "stated_price": "Forward P/E 14.7 (trailing ~21x); Liberation Day low ~12, 2022 low ~11.6",
+   "thesis": "Bought today as one of three new semiconductor buys. TSMC is the foundry every chip seller runs through (Nvidia, AMD, Broadcom, Apple, Amazon, Google); best-in-class, with Intel and Samsung not real competitors right now; 14.7x forward earnings for its quality and growth looks cheap in hindsight.",
+   "base_case": "Chip demand keeps flowing through TSMC and growth stays strong.",
+   "bull_case": "TSMC monetises the AI build-out across every customer and the multiple expands.",
+   "bear_case": "A semiconductor downturn or a credible Intel/Samsung catch-up erodes its lead.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-15T05:05:00+00:00"
+  },
+  {
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
    "video_id": "vN_BQtriM-Q",
@@ -77,8 +95,12 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Hogue, CFA",
+   "channel": "Daniel Pronk",
    "idx": 0
+  },
+  {
+   "channel": "Joseph Hogue, CFA",
+   "idx": 1
   }
  ]
 }
