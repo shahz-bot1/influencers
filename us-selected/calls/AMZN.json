@@ -3,6 +3,42 @@
  "slug": "AMZN",
  "calls": [
   {
+   "video_id": "pQyMFO41RBs",
+   "channel": "Joseph Carlson After Hours",
+   "handle": "@JosephCarlsonAfterHours",
+   "video_title": "Let’s Talk About The Market In 2026",
+   "published_at": "2026-12-15T18:57:10.891716+00:00",
+   "ticker": "AMZN",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Added ~$23-24k at $268; believes worth ~$100 more",
+   "thesis": "BUY reiterated (was BUY 9 Dec): added ~$23-24k of Amazon at $268, slightly above where it trades now; willing to wait through the capex cycle — believes it is worth about $100 more than current price.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null,
+   "analyzed_at": "2026-12-15T19:05:00+00:00",
+   "collab": false
+  },
+  {
+   "video_id": "TzOK-m0PiEs",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "How I'd Invest $100,000 Going Into 2027",
+   "published_at": "2026-12-15T15:00:10.891716+00:00",
+   "ticker": "AMZN",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "8% / $8,000; largest individual holding, adding",
+   "thesis": "BUY reiterated (was BUY 13 Dec): 8% in Amazon, his favourite stock and largest individual holding; Q revenue $202B +12%, AWS $46B +39% YoY (~$184B run rate, $17.8B operating income); bear: TTM free cash flow -$42B on a capex binge.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null,
+   "analyzed_at": "2026-12-15T19:05:00+00:00",
+   "collab": false
+  },
+  {
    "video_id": "Ntur-NHiTLw",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -601,24 +637,24 @@
  ],
  "byInf": [
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Joseph Carlson After Hours",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Mark Roussin CPA",
    "idx": 1
   },
   {
-   "channel": "Couch Investor",
-   "idx": 2
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 3
   },
   {
-   "channel": "Joseph Carlson After Hours",
+   "channel": "Couch Investor",
    "idx": 4
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 13
+   "idx": 15
   }
  ]
 }
