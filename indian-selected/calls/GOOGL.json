@@ -3,6 +3,22 @@
  "slug": "GOOGL",
  "calls": [
   {
+   "video_id": "5fdzDBvMvRs",
+   "channel": "Akshat Shrivastava",
+   "handle": "@AkshatZayn",
+   "video_title": "My Boring Portfolio outperformed 99% of Funds | Here are 5 simple strategies I used ...",
+   "published_at": "2026-12-14T15:27:07.845733+00:00",
+   "ticker": "GOOGL",
+   "direction": "BUY",
+   "price_at_call": "not stated",
+   "thesis": "Google named alongside Nvidia and Meta as a high-quality company that is 'very good to buy' at a reasonable valuation after the correction; buy quality names at the right valuation and hold through volatility",
+   "base_case": "Buy at reasonable valuation and hold 3-5 years through volatility",
+   "bull_case": "Profits keep growing and the stock follows",
+   "bear_case": "AI capex slowdown or search commoditisation breaks the earnings growth",
+   "note": "Reiterates his GOOGL BUY of 30 Oct, 5 Nov and 26 Nov 2026.",
+   "analyzed_at": "2026-12-15T01:32:45.000000+00:00"
+  },
+  {
    "video_id": "lCGW1FX7KTE",
    "channel": "Akshat Shrivastava",
    "handle": "@AkshatZayn",
