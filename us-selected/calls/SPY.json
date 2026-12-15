@@ -1,0 +1,30 @@
+{
+ "ticker": "SPY",
+ "slug": "SPY",
+ "calls": [
+  {
+   "video_id": "TzOK-m0PiEs",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "How I'd Invest $100,000 Going Into 2027",
+   "published_at": "2026-12-15T15:00:10.891716+00:00",
+   "ticker": "SPY",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "20% / $20,000 of $100k model portfolio; 0.09% expense ratio",
+   "thesis": "BUY — first tracked: pillar 1 of a from-scratch $100k portfolio for 2027, 20% in SPY as the decades-long foundation; tech ~35% of the index and top 10 ~40%, so this alone gives meaningful tech exposure.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null,
+   "analyzed_at": "2026-12-15T19:05:00+00:00",
+   "collab": false
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Mark Roussin CPA",
+   "idx": 0
+  }
+ ]
+}
