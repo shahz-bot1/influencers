@@ -3,6 +3,24 @@
  "slug": "DUOL",
  "calls": [
   {
+   "video_id": "pQyMFO41RBs",
+   "channel": "Joseph Carlson After Hours",
+   "handle": "@JosephCarlsonAfterHours",
+   "video_title": "Let’s Talk About The Market In 2026",
+   "published_at": "2026-12-15T18:57:10.891716+00:00",
+   "ticker": "DUOL",
+   "direction": "BUY",
+   "flip": true,
+   "stance_flip": "HOLD (2026-11-18) -> BUY",
+   "price_at_call": "Bought $5k at $150 (20 Jan), $5k at $121 (10 Feb), $5k at $100 (24 Apr), $2k at $108 (22 May); in the green +$6,700",
+   "thesis": "BUY — FLIP from HOLD (18 Nov): kept buying Duolingo at maximum fear as it fell $186 to $90; people learn languages for self-improvement and culture, not for lack of translation; chess is now the biggest chess platform in the world (11M daily actives vs chess.com 10.2M); every 2026 buy is in the green.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null,
+   "analyzed_at": "2026-12-15T19:05:00+00:00",
+   "collab": false
+  },
+  {
    "video_id": "4WgW4mZuqQU",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -67,11 +85,11 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Joseph Carlson After Hours",
    "idx": 0
   },
   {
-   "channel": "Joseph Carlson After Hours",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 1
   }
  ]
