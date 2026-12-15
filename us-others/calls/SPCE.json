@@ -1,0 +1,30 @@
+{
+ "ticker": "SPCE",
+ "slug": "SPCE",
+ "calls": [
+  {
+   "video_id": "wyYnIby0XoY",
+   "channel": "Asymmetric Investing",
+   "handle": "@asymmetricinvesting",
+   "video_title": "7 Stocks I'm Double Down on in 2027",
+   "published_at": "2026-12-10T17:55:23.069223+00:00",
+   "ticker": "SPCE",
+   "direction": "BUY",
+   "stated_price": "~$400M market cap; potential $540M annual revenue and $155-180M adjusted EBITDA in 2028",
+   "thesis": "First tracked, a moonshot. Bought for the first time in a very long time in December; commercial operations expected Q2/Q3 2027. Once the high-cadence launch hangar is running in 2028, potential annual revenue of $540M and adjusted EBITDA of $155-180M — about 2.5-3x the current market cap. A very small portfolio percentage.",
+   "base_case": "Commercial flights launch on schedule.",
+   "bull_case": "High-cadence economics work and demand holds at nearly $1M a ticket.",
+   "bear_case": "Delays or a safety incident; further dilution (more stock already offered).",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-15T05:05:00+00:00"
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Asymmetric Investing",
+   "idx": 0
+  }
+ ]
+}
