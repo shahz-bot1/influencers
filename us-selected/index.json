@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T23:08:26.298664+00:00",
+ "updated": "2026-12-16T23:08:08.011228+00:00",
  "tickers": [
   {
    "ticker": "AAPL",
@@ -293,12 +293,12 @@
   {
    "ticker": "AMZN",
    "slug": "AMZN",
-   "lastDate": "2026-12-15T18:57:10.891716+00:00",
+   "lastDate": "2026-12-16T14:57:54.993582+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 4,
-     "avg": "$97"
+     "avg": "$686"
     },
     {
      "dir": "HOLD",
@@ -307,14 +307,14 @@
     }
    ],
    "influencers": [
+    "Parkevtate Vosianc CFA",
     "Joseph Carlson After Hours",
     "Mark Roussin CPA",
-    "Parkevtate Vosianc CFA",
     "Couch Investor",
     "BWB - Business With Brian"
    ],
-   "lastStated": "Added ~$23-24k at $268; believes worth ~$100 more",
-   "nCalls": 37
+   "lastStated": "2027 price target $335-$375; current $252 (stated)",
+   "nCalls": 38
   },
   {
    "ticker": "ANET",
@@ -412,19 +412,19 @@
   {
    "ticker": "APP",
    "slug": "APP",
-   "lastDate": "2026-10-30T11:55:39.676815+00:00",
+   "lastDate": "2026-12-12T10:58:04.828060+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 1,
-     "avg": "$354"
+     "avg": "$471"
     }
    ],
    "influencers": [
     "Parkevtate Vosianc CFA"
    ],
-   "lastStated": "Fair value $354 vs $263 (~35% upside over 12-18 months)",
-   "nCalls": 2
+   "lastStated": "DCF fair value $471 vs current $437 (stated)",
+   "nCalls": 3
   },
   {
    "ticker": "ARKQ",
@@ -1213,7 +1213,7 @@
   {
    "ticker": "CRWD",
    "slug": "CRWD",
-   "lastDate": "2026-10-18T22:55:45.214166+00:00",
+   "lastDate": "2026-12-16T06:57:32.264497+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -1237,7 +1237,7 @@
     "Mark Roussin CPA"
    ],
    "lastStated": "~$260 (avg analyst PT $234, ~10% below current; 186x forward PE, 40x sales)",
-   "nCalls": 6
+   "nCalls": 7
   },
   {
    "ticker": "CRWV",
@@ -1939,8 +1939,13 @@
   {
    "ticker": "FTNT",
    "slug": "FTNT",
-   "lastDate": "2026-11-02T14:45:42.258763+00:00",
+   "lastDate": "2026-12-16T06:57:32.264497+00:00",
    "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": null
+    },
     {
      "dir": "HOLD",
      "n": 1,
@@ -1953,11 +1958,12 @@
     }
    ],
    "influencers": [
+    "MarketBeat",
     "Parkevtate Vosianc CFA",
     "BWB - Business With Brian"
    ],
    "lastStated": "DCF fair value $102; market ~$100 (caption garbled, ~$100.36); forward PE 35",
-   "nCalls": 5
+   "nCalls": 6
   },
   {
    "ticker": "FVO",
@@ -3234,23 +3240,23 @@
   {
    "ticker": "MU",
    "slug": "MU",
-   "lastDate": "2026-12-13T20:58:12.069302+00:00",
+   "lastDate": "2026-12-16T06:57:32.264497+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 5,
-     "avg": "$17"
+     "avg": "$21.5"
     }
    ],
    "influencers": [
+    "MarketBeat",
     "Parkevtate Vosianc CFA",
     "Mark Roussin CPA",
     "Couch Investor",
-    "MarketBeat",
     "BWB - Business With Brian"
    ],
    "lastStated": "Down ~40% from $1,255 highs (stated)",
-   "nCalls": 40
+   "nCalls": 41
   },
   {
    "ticker": "NBIS",
@@ -3679,32 +3685,27 @@
   {
    "ticker": "ORCL",
    "slug": "ORCL",
-   "lastDate": "2026-12-14T00:23:00.676069+00:00",
+   "lastDate": "2026-12-16T14:57:54.993582+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 2,
-     "avg": "$44"
-    },
-    {
-     "dir": "CONDITIONAL_BUY",
-     "n": 1,
      "avg": null
     },
     {
      "dir": "AVOID",
-     "n": 1,
+     "n": 2,
      "avg": null
     }
    ],
    "influencers": [
+    "Parkevtate Vosianc CFA",
     "MarketBeat",
     "Mark Roussin CPA",
-    "Parkevtate Vosianc CFA",
     "Couch Investor"
    ],
    "lastStated": "No target; oversold and highly divergent from MACD",
-   "nCalls": 10
+   "nCalls": 12
   },
   {
    "ticker": "OSCR",
@@ -3760,7 +3761,7 @@
   {
    "ticker": "PANW",
    "slug": "PANW",
-   "lastDate": "2026-11-16T18:00:01.255786+00:00",
+   "lastDate": "2026-12-16T06:57:32.264497+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -3779,12 +3780,12 @@
     }
    ],
    "influencers": [
+    "MarketBeat",
     "Parkevtate Vosianc CFA",
-    "BWB - Business With Brian",
-    "MarketBeat"
+    "BWB - Business With Brian"
    ],
    "lastStated": "~$323 (stated)",
-   "nCalls": 7
+   "nCalls": 8
   },
   {
    "ticker": "PAYX",
@@ -4617,19 +4618,19 @@
   {
    "ticker": "SKHY",
    "slug": "SKHY",
-   "lastDate": "2026-12-10T12:55:26.808622+00:00",
+   "lastDate": "2026-12-16T14:57:54.993582+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 1,
-     "avg": "$129"
+     "avg": "$2,027"
     }
    ],
    "influencers": [
     "Parkevtate Vosianc CFA"
    ],
-   "lastStated": "~$129 (stated)",
-   "nCalls": 5
+   "lastStated": "2027 price target $1,150-$1,350; current ~$897 (stated)",
+   "nCalls": 6
   },
   {
    "ticker": "SMCI",
@@ -5784,15 +5785,15 @@
    "name": "MarketBeat",
    "handle": "@marketbeatmedia",
    "slug": "MarketBeat",
-   "nCalls": 198,
-   "nVideos": 67
+   "nCalls": 203,
+   "nVideos": 68
   },
   {
    "name": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
    "slug": "Parkevtate_Vosianc_CFA",
-   "nCalls": 426,
-   "nVideos": 351
+   "nCalls": 430,
+   "nVideos": 355
   },
   {
    "name": "The German Value Investor",
@@ -5803,6 +5804,46 @@
   }
  ],
  "videos": [
+  {
+   "id": "JR5HwJCgiWI",
+   "title": "Revealed! My SK Hynix Stock Price Target for 2027 | SKHY Stock Prediction",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-16T14:45:46.588815+00:00",
+   "nCalls": 1
+  },
+  {
+   "id": "O51F6aULF6w",
+   "title": "Should You Buy Oracle Stock After the Spectacular Investor Update? | ORCL Stock Analysis",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-16T13:55:46.588815+00:00",
+   "nCalls": 1
+  },
+  {
+   "id": "qpac5i0hjGo",
+   "title": "My Amazon Stock Prediction for 2027 | AMZN Stock Price Prediction",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-16T12:55:46.588815+00:00",
+   "nCalls": 1
+  },
+  {
+   "id": "A4ROm090z1I",
+   "title": "The Exact Date the Market Could Bottom",
+   "creator": "MarketBeat",
+   "channels": [
+    "MarketBeat"
+   ],
+   "published_at": "2026-12-15T23:55:08.750230+00:00",
+   "nCalls": 5
+  },
   {
    "id": "aE7jFhs762c",
    "title": "Is It Finally Time to Buy These Tech Stocks?",
@@ -5982,6 +6023,16 @@
    ],
    "published_at": "2026-12-12T12:55:37.151714+00:00",
    "nCalls": 0
+  },
+  {
+   "id": "QBthxMBAd84",
+   "title": "Should Investors Buy Applovin Stock Before 2027?",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-12T10:58:04.828060+00:00",
+   "nCalls": 1
   },
   {
    "id": "UugtQA66qAo",
