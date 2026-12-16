@@ -3,6 +3,19 @@
  "slug": "AMZN",
  "calls": [
   {
+   "video_id": "qpac5i0hjGo",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "ticker": "AMZN",
+   "direction": "BUY",
+   "price_at_call": "2027 price target $335-$375; current $252 (stated)",
+   "thesis": "BUY reiterated (was BUY 11 Dec), top-10 ranking; owns it and wants to add more: AWS forecast +40% growth in FY27/FY28 at ~40% margins; most likely outcome ~41% upside in 2027.",
+   "base_case": "FY28 EPS $14.53 at forward P/E 23-26 -> $335-$375.",
+   "bull_case": "2027 turns out to be peak AI capex year -> FCF improves sharply from 2028, multiple expands toward 30 -> up to $436.",
+   "bear_case": "OpenAI IPO delayed or priced well below $750B-$1.4T estimates -> AI spending contracts cascade through the ecosystem.",
+   "analyzed_at": "2026-12-16T14:57:54.993582+00:00"
+  },
+  {
    "video_id": "pQyMFO41RBs",
    "channel": "Joseph Carlson After Hours",
    "handle": "@JosephCarlsonAfterHours",
@@ -637,24 +650,24 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Carlson After Hours",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Joseph Carlson After Hours",
    "idx": 1
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
-   "idx": 3
+   "channel": "Mark Roussin CPA",
+   "idx": 2
   },
   {
    "channel": "Couch Investor",
-   "idx": 4
+   "idx": 5
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 15
+   "idx": 16
   }
  ]
 }
