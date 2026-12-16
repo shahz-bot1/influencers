@@ -1,0 +1,27 @@
+{
+ "video_id": "QBthxMBAd84",
+ "title": "Should Investors Buy Applovin Stock Before 2027?",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-12T10:58:04.828060+00:00",
+ "summary": "Parkev revisits AppLovin going into 2027 after a rough 2026: the stock is down 30% year to date despite being up almost 1,000% over three years, then rallied from $228 in early November to $433. He updated his discounted cash flow valuation, revising 2027-and-beyond free-cash-flow estimates up by less than 15% overall, which lifted intrinsic value by a few dollars; his weighted average cost of capital is 15.9%, high-end for tech and advertising, reflecting the stock's volatility. The DCF gives a fair value of $471 per share against a current $437, so the stock looks slightly undervalued to fairly valued on DCF, while on market multiples it looks undervalued: a forward PE of 21 against Wall Street EPS growth expectations of 32% per year, roughly three times the S&P 500. He reiterates BUY but downgrades conviction to medium from high (raised on 27 October), since the rally has made the valuation far less attractive than in late October. Garbled caption spots: he is transcribed as saying he last evaluated the company on 'December 9th, 2020' (almost certainly December 9, 2026) and as 'reiterating my buy rating on December the 9th'. The video was members-only until today, when it went public and captions became readable.",
+ "calls": [
+  {
+   "video_id": "QBthxMBAd84",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Should Investors Buy Applovin Stock Before 2027?",
+   "published_at": "2026-12-12T10:58:04.828060+00:00",
+   "analyzed_at": "2026-12-16T23:02:12.366813+00:00",
+   "collab": false,
+   "ticker": "APP",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "DCF fair value $471 vs current $437 (stated)",
+   "thesis": "BUY reiterated (was BUY 27 Oct, conviction raised to high then); DCF fair value $471 vs $437 current - slightly undervalued to fairly valued on DCF, undervalued on market multiples (forward PE 21 vs 32% EPS growth); conviction cut back to medium after the $228 to $433 rally since early November.",
+   "base_case": "DCF fair value $471 vs $437 current; slightly undervalued to fairly valued; 2027+ free-cash-flow estimates revised up less than 15% overall.",
+   "bull_case": "Wall Street expects EPS to grow 32% per year, roughly 3x the S&P 500; forward PE of just 21 looks attractive against that growth.",
+   "bear_case": "Conviction cut to medium - valuation far less attractive than in late October after the rally; WACC of 15.9% is high-end; stock volatile and down 30% YTD in 2026."
+  }
+ ]
+}
