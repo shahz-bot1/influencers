@@ -3,6 +3,19 @@
  "slug": "SKHY",
  "calls": [
   {
+   "video_id": "JR5HwJCgiWI",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "ticker": "SKHY",
+   "direction": "BUY",
+   "price_at_call": "2027 price target $1,150-$1,350; current ~$897 (stated)",
+   "thesis": "BUY reiterated (was BUY 10 Dec), medium conviction: memory supply/demand imbalanced through 2030, 50% of capacity already sold for next few years, forward P/E 3.22; most likely outcome ~40% upside in 2027.",
+   "base_case": "2028 EPS $467 at forward P/E 3.22 holds -> ~$1,494; his most likely range $1,150-$1,350.",
+   "bull_case": "Consumer agentic AI proliferates (e.g. Meta Muse) -> extra compute/memory demand pushes price well above range.",
+   "bear_case": "OpenAI IPO delayed (needs ~$100B raise) or hyperscalers signal 2027 is peak AI capex -> multiples contract, unit prices fall.",
+   "analyzed_at": "2026-12-16T14:57:54.993582+00:00"
+  },
+  {
    "video_id": "D58_BjNcqpI",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
