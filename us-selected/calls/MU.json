@@ -3,6 +3,19 @@
  "slug": "MU",
  "calls": [
   {
+   "video_id": "A4ROm090z1I",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "ticker": "MU",
+   "direction": "BUY",
+   "price_at_call": null,
+   "thesis": "FLIP from UNCERTAIN (14 Dec). Host Bridget: Micron remains one of the channel's biggest buy-the-dip recommendations; reports Thu after the close and is the next tell on the AI trade.",
+   "base_case": "Buy the dip into Thursday earnings.",
+   "bull_case": "Memory demand/pricing story intact; HBM central to the AI build.",
+   "bear_case": "Entire S&P down; one report may not move the full market.",
+   "analyzed_at": "2026-12-16T06:57:32.264497+00:00"
+  },
+  {
    "video_id": "gOHLsSSPjBA",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -692,24 +705,24 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "MarketBeat",
    "idx": 0
   },
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 1
   },
   {
-   "channel": "Couch Investor",
-   "idx": 4
+   "channel": "Mark Roussin CPA",
+   "idx": 2
   },
   {
-   "channel": "MarketBeat",
-   "idx": 7
+   "channel": "Couch Investor",
+   "idx": 5
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 10
+   "idx": 11
   }
  ]
 }
