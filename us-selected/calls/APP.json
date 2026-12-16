@@ -3,6 +3,24 @@
  "slug": "APP",
  "calls": [
   {
+   "video_id": "QBthxMBAd84",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Should Investors Buy Applovin Stock Before 2027?",
+   "published_at": "2026-12-12T10:58:04.828060+00:00",
+   "analyzed_at": "2026-12-16T23:02:12.366813+00:00",
+   "collab": false,
+   "ticker": "APP",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "DCF fair value $471 vs current $437 (stated)",
+   "thesis": "BUY reiterated (was BUY 27 Oct, conviction raised to high then); DCF fair value $471 vs $437 current - slightly undervalued to fairly valued on DCF, undervalued on market multiples (forward PE 21 vs 32% EPS growth); conviction cut back to medium after the $228 to $433 rally since early November.",
+   "base_case": "DCF fair value $471 vs $437 current; slightly undervalued to fairly valued; 2027+ free-cash-flow estimates revised up less than 15% overall.",
+   "bull_case": "Wall Street expects EPS to grow 32% per year, roughly 3x the S&P 500; forward PE of just 21 looks attractive against that growth.",
+   "bear_case": "Conviction cut to medium - valuation far less attractive than in late October after the rally; WACC of 15.9% is high-end; stock volatile and down 30% YTD in 2026."
+  },
+  {
    "video_id": "6EAT85y5dtM",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
