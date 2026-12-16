@@ -1,0 +1,22 @@
+{
+ "video_id": "JR5HwJCgiWI",
+ "title": "Revealed! My SK Hynix Stock Price Target for 2027 | SKHY Stock Prediction",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-16T14:45:46.588815+00:00",
+ "summary": "Parkev sets a 2027 price target for SK Hynix on booming memory demand: management expects supply and demand to stay imbalanced through 2030, with about 50% of capacity already sold for the next few years, easing fears the shortage flips to a glut. Using Wall Street's 2028 EPS estimate of $467 and a forward PE of 3.22, his scenario table runs from $934 (PE 2) to $1,494 (PE unchanged); his most likely range is $1,150-$1,350 against a current price of about $897, roughly 40% upside. He expects the multiple to contract late in 2027 as hyperscalers start talking about AI capex slowing, and notes the sold capacity is priced in ranges, not fixed prices, so unit prices can fall. Upside case: consumer agentic AI proliferates (he cites Meta Muse passing 10 million downloads in six weeks), adding compute and memory demand. Downside cases: an OpenAI IPO delay (it needs to raise about $100 billion) or hyperscalers signalling 2027 as peak capex. He reiterates BUY at medium conviction. Figure check: today's stated figures ($897 current, $1,150-$1,350 target, 2028 EPS $467) are far above the $122-$129 current and $253-$258 fair value recorded from his November-December SK Hynix videos - possible unit difference (KRW vs USD) or garbled captions; verify before acting.",
+ "calls": [
+  {
+   "video_id": "JR5HwJCgiWI",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "ticker": "SKHY",
+   "direction": "BUY",
+   "price_at_call": "2027 price target $1,150-$1,350; current ~$897 (stated)",
+   "thesis": "BUY reiterated (was BUY 10 Dec), medium conviction: memory supply/demand imbalanced through 2030, 50% of capacity already sold for next few years, forward P/E 3.22; most likely outcome ~40% upside in 2027.",
+   "base_case": "2028 EPS $467 at forward P/E 3.22 holds -> ~$1,494; his most likely range $1,150-$1,350.",
+   "bull_case": "Consumer agentic AI proliferates (e.g. Meta Muse) -> extra compute/memory demand pushes price well above range.",
+   "bear_case": "OpenAI IPO delayed (needs ~$100B raise) or hyperscalers signal 2027 is peak AI capex -> multiples contract, unit prices fall.",
+   "analyzed_at": "2026-12-16T14:57:54.993582+00:00"
+  }
+ ]
+}
