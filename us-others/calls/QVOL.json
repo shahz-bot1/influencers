@@ -3,6 +3,24 @@
  "slug": "QVOL",
  "calls": [
   {
+   "video_id": "2nXkZyZHfLw",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "Buying the Dip in the Nasdaq and Seek Income with QVOL ETF",
+   "published_at": "2026-12-15T16:55:45.870490+00:00",
+   "ticker": "QVOL",
+   "direction": "BUY",
+   "stated_price": "Targets 12-15% annualized distribution; $1.04/share monthly distribution, raised from $1.00; first distribution paid May 2026",
+   "thesis": "Reiterated pick: the actively managed InfraCap Nasdaq Option Income ETF writes covered calls on individual stocks (GARP, underweighting high-P/E names) instead of the whole index, so it can target high monthly income while preserving more upside than index-based covered-call funds.",
+   "base_case": "Selective option writing on expensive, limited-upside names plus GARP stock selection sustains the 12-15% target distribution while the portfolio keeps appreciating.",
+   "bull_case": "Higher volatility in individual stocks means fewer calls need writing for the same premium, preserving greater upside participation.",
+   "bear_case": "Selling calls still caps upside, stocks can fall further than the premium protects, and active management can make wrong stock/option decisions; 12-15% is a target, not a guarantee.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-16T05:05:00+00:00"
+  },
+  {
    "video_id": "e_ijryHh-Sw",
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
