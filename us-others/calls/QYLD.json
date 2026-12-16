@@ -1,0 +1,30 @@
+{
+ "ticker": "QYLD",
+ "slug": "QYLD",
+ "calls": [
+  {
+   "video_id": "2nXkZyZHfLw",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "Buying the Dip in the Nasdaq and Seek Income with QVOL ETF",
+   "published_at": "2026-12-15T16:55:45.870490+00:00",
+   "ticker": "QYLD",
+   "direction": "AVOID",
+   "stated_price": "11.4% distribution rate; share price down 21% over 5 years vs Nasdaq 100 +74%; distributions $2.12/share over the last year, 20% less than Sep 2021",
+   "thesis": "First tracked: the index-based covered-call approach is a bad buy — it systematically sells away upside (Nasdaq 100 rebounded 24% from 29 Mar while QYLD rose just 7%) and its income is shrinking with its price.",
+   "base_case": "Works in a flat market, but investors stay exposed to most downside while giving up gains above the strike.",
+   "bull_case": "12 years of uninterrupted distributions and a steady ~11% payout for income-first holders who accept no upside.",
+   "bear_case": "Share price and distributions both steadily declining; the same monthly index trade every month regardless of which stocks are cheap or expensive.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-16T05:05:00+00:00"
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Joseph Hogue, CFA",
+   "idx": 0
+  }
+ ]
+}
