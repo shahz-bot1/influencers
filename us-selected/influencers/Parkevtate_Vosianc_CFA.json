@@ -4,6 +4,30 @@
  "slug": "Parkevtate_Vosianc_CFA",
  "calls": [
   {
+   "ticker": "SKHY",
+   "tickerSlug": "SKHY",
+   "direction": "BUY",
+   "date": "2026-12-16T14:57:54.993582+00:00",
+   "price": "2027 price target $1,150-$1,350; current ~$897 (stated)",
+   "video_id": "JR5HwJCgiWI"
+  },
+  {
+   "ticker": "ORCL",
+   "tickerSlug": "ORCL",
+   "direction": "BUY",
+   "date": "2026-12-16T14:57:54.993582+00:00",
+   "price": null,
+   "video_id": "O51F6aULF6w"
+  },
+  {
+   "ticker": "AMZN",
+   "tickerSlug": "AMZN",
+   "direction": "BUY",
+   "date": "2026-12-16T14:57:54.993582+00:00",
+   "price": "2027 price target $335-$375; current $252 (stated)",
+   "video_id": "qpac5i0hjGo"
+  },
+  {
    "ticker": "ARM",
    "tickerSlug": "ARM",
    "direction": "BUY",
@@ -90,6 +114,14 @@
    "date": "2026-12-12T14:45:37.151714+00:00",
    "price": "DCF fair value $280 (cut from $356 on 2 Dec) vs market $204 (~37% undervalued); forward P/E 6.6",
    "video_id": "5XwomylsEjI"
+  },
+  {
+   "ticker": "APP",
+   "tickerSlug": "APP",
+   "direction": "BUY",
+   "date": "2026-12-12T10:58:04.828060+00:00",
+   "price": "DCF fair value $471 vs current $437 (stated)",
+   "video_id": "QBthxMBAd84"
   },
   {
    "ticker": "NVDA",
