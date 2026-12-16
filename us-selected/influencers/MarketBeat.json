@@ -6,6 +6,46 @@
   {
    "ticker": "ORCL",
    "tickerSlug": "ORCL",
+   "direction": "AVOID",
+   "date": "2026-12-16T06:57:32.264497+00:00",
+   "price": null,
+   "video_id": "A4ROm090z1I"
+  },
+  {
+   "ticker": "MU",
+   "tickerSlug": "MU",
+   "direction": "BUY",
+   "date": "2026-12-16T06:57:32.264497+00:00",
+   "price": null,
+   "video_id": "A4ROm090z1I"
+  },
+  {
+   "ticker": "PANW",
+   "tickerSlug": "PANW",
+   "direction": "BUY",
+   "date": "2026-12-16T06:57:32.264497+00:00",
+   "price": null,
+   "video_id": "A4ROm090z1I"
+  },
+  {
+   "ticker": "FTNT",
+   "tickerSlug": "FTNT",
+   "direction": "BUY",
+   "date": "2026-12-16T06:57:32.264497+00:00",
+   "price": null,
+   "video_id": "A4ROm090z1I"
+  },
+  {
+   "ticker": "CRWD",
+   "tickerSlug": "CRWD",
+   "direction": "BUY",
+   "date": "2026-12-16T06:57:32.264497+00:00",
+   "price": null,
+   "video_id": "A4ROm090z1I"
+  },
+  {
+   "ticker": "ORCL",
+   "tickerSlug": "ORCL",
    "direction": "CONDITIONAL_BUY",
    "date": "2026-12-14T00:23:00.676069+00:00",
    "price": "not stated",
