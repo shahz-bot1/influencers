@@ -3,6 +3,19 @@
  "slug": "CRWD",
  "calls": [
   {
+   "video_id": "A4ROm090z1I",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "ticker": "CRWD",
+   "direction": "BUY",
+   "price_at_call": null,
+   "thesis": "FLIP from UNCERTAIN. Guest Mark Chaikin: on weakness, buy cybersecurity names; CrowdStrike named among the long-term beneficiaries of the cyber-attack wave.",
+   "base_case": "Buy on weakness; long-term beneficiary of rising cyber threats.",
+   "bull_case": "Cyber attacks keep escalating; security spending is non-discretionary.",
+   "bear_case": "No price level given; market-wide capitulation not yet seen.",
+   "analyzed_at": "2026-12-16T06:57:32.264497+00:00"
+  },
+  {
    "video_id": "tNp6Mj3v_1k",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
@@ -99,11 +112,11 @@
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 1
+   "idx": 2
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 3
+   "idx": 4
   }
  ]
 }
