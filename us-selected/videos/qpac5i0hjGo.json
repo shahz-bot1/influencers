@@ -1,0 +1,22 @@
+{
+ "video_id": "qpac5i0hjGo",
+ "title": "My Amazon Stock Prediction for 2027 | AMZN Stock Price Prediction",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-16T12:55:46.588815+00:00",
+ "summary": "Parkev sets a 2027 price target for Amazon, anchored on management's forecast of at least 40% AWS growth in FY27 and FY28 at operating margins approaching 40%. Using Wall Street's FY28 EPS estimate of $14.53 and a forward PE of just over 23, his scenario table gives $335 at PE 23, $378 at PE 26 and $436 at PE 30 (near historical averages); even the downside case (PE 18) lands at $262, above the current $252. His most likely range is $335-$375, about 41% upside, and he reiterates BUY with a top-10 ranking - he owns it and wants to add more. Upside case: 2027 turns out to be the peak year for AI capex, so free cash flow improves sharply from 2028 and the multiple expands. Downside case: the OpenAI IPO is delayed or priced well below the $750 billion-$1.4 trillion estimates, cascading into cancelled or delayed AI contracts across the ecosystem. He also announces his new book describing his six-step investing framework.",
+ "calls": [
+  {
+   "video_id": "qpac5i0hjGo",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "ticker": "AMZN",
+   "direction": "BUY",
+   "price_at_call": "2027 price target $335-$375; current $252 (stated)",
+   "thesis": "BUY reiterated (was BUY 11 Dec), top-10 ranking; owns it and wants to add more: AWS forecast +40% growth in FY27/FY28 at ~40% margins; most likely outcome ~41% upside in 2027.",
+   "base_case": "FY28 EPS $14.53 at forward P/E 23-26 -> $335-$375.",
+   "bull_case": "2027 turns out to be peak AI capex year -> FCF improves sharply from 2028, multiple expands toward 30 -> up to $436.",
+   "bear_case": "OpenAI IPO delayed or priced well below $750B-$1.4T estimates -> AI spending contracts cascade through the ecosystem.",
+   "analyzed_at": "2026-12-16T14:57:54.993582+00:00"
+  }
+ ]
+}
