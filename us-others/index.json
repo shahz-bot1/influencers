@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T05:08:00.193312+00:00",
+ "updated": "2026-12-16T05:01:03.233579+00:00",
  "tickers": [
   {
    "ticker": "AAOI",
@@ -2348,10 +2348,27 @@
   {
    "ticker": "QVOL",
    "slug": "QVOL",
-   "lastDate": "2026-12-01T16:55:25.110596+00:00",
+   "lastDate": "2026-12-15T16:55:45.870490+00:00",
    "chips": [
     {
      "dir": "BUY",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Joseph Hogue, CFA"
+   ],
+   "lastStated": "",
+   "nCalls": 2
+  },
+  {
+   "ticker": "QYLD",
+   "slug": "QYLD",
+   "lastDate": "2026-12-15T16:55:45.870490+00:00",
+   "chips": [
+    {
+     "dir": "AVOID",
      "n": 1,
      "avg": null
     }
@@ -3190,8 +3207,8 @@
    "name": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
    "slug": "Joseph_Hogue_CFA",
-   "nCalls": 236,
-   "nVideos": 31
+   "nCalls": 238,
+   "nVideos": 32
   },
   {
    "name": "Patient Investor",
@@ -3223,6 +3240,16 @@
   }
  ],
  "videos": [
+  {
+   "id": "2nXkZyZHfLw",
+   "title": "Buying the Dip in the Nasdaq and Seek Income with QVOL ETF",
+   "creator": "Joseph Hogue, CFA",
+   "channels": [
+    "Joseph Hogue, CFA"
+   ],
+   "published_at": "2026-12-15T16:55:45.870490+00:00",
+   "nCalls": 2
+  },
   {
    "id": "Ss8Rolax8v8",
    "title": "ORACLE JUST SAID THIS ABOUT AI SLOWDOWN!!",
