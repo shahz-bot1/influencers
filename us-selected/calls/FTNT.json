@@ -3,6 +3,19 @@
  "slug": "FTNT",
  "calls": [
   {
+   "video_id": "A4ROm090z1I",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "ticker": "FTNT",
+   "direction": "BUY",
+   "price_at_call": null,
+   "thesis": "First tracked call. Guest Mark Chaikin: on weakness, buy cybersecurity names; Fortinet named alongside Palo Alto and CrowdStrike as a long-term beneficiary.",
+   "base_case": "Buy on weakness; long-term beneficiary of rising cyber threats.",
+   "bull_case": "Cyber attacks keep escalating; security spending is non-discretionary.",
+   "bear_case": "No price level given; market-wide capitulation not yet seen.",
+   "analyzed_at": "2026-12-16T06:57:32.264497+00:00"
+  },
+  {
    "video_id": "8UzmIVlMg-8",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -87,12 +100,16 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "MarketBeat",
    "idx": 0
   },
   {
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 1
+  },
+  {
    "channel": "BWB - Business With Brian",
-   "idx": 2
+   "idx": 3
   }
  ]
 }
