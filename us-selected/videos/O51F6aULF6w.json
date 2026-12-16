@@ -1,0 +1,22 @@
+{
+ "video_id": "O51F6aULF6w",
+ "title": "Should You Buy Oracle Stock After the Spectacular Investor Update? | ORCL Stock Analysis",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-16T13:55:46.588815+00:00",
+ "summary": "Parkev reviews Oracle's Q2 results, reported after the close on Monday 14 December, and reiterates his BUY. Revenue rose 38% to $22.1 billion and operating income 57% to $7.4 billion, helped by completing data-center projects sooner than expected, with remaining performance obligations of $638 billion (up $115 billion year on year) and $42 billion of new cloud contracts signed in the quarter with Google, Meta and others. Operating cash flow jumped 210% to $6.4 billion, but free cash flow was still negative $24.4 billion on a $90-$95 billion capex budget, with nearly $150 billion of debt. Oracle says it is fully funded through FY30 after raising $10 billion of equity and $10 billion of debt, expects to be free-cash-flow positive in the second half of FY28 and targets over $30 billion of FCF in FY29, against his own $21 billion estimate - he calls management overly optimistic. One flag: customer prepayments collapsed from $11.3 billion in Q1 to $0.5 billion in Q2 with no explanation. The OpenAI IPO (about $100 billion raise, over $1 trillion valuation) is the key de-risking event for Oracle's biggest customer. Fair value and current price figures were garbled in the auto-captions.",
+ "calls": [
+  {
+   "video_id": "O51F6aULF6w",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "ticker": "ORCL",
+   "direction": "BUY",
+   "price_at_call": null,
+   "thesis": "BUY reiterated (was BUY 27 Nov) after better-than-expected Q2: revenue +38% to $22.1B, operating income +57% to $7.4B, RPO $638B, fully funded through FY30; risk/reward worthwhile at current prices. Fair value and current price figures garbled in auto-captions.",
+   "base_case": "His FY29 FCF estimate $21B vs management's $30B+ target; still undervalued on his numbers.",
+   "bull_case": "OpenAI IPO succeeds (~$100B raise, >$1T valuation) -> de-risks Oracle's biggest customer; management hits $30B+ FY29 FCF.",
+   "bear_case": "Free cash flow stays deeply negative (-$24.4B this quarter) on ~$150B debt; customer prepayments collapsed $11.3B (Q1) to $0.5B (Q2) unexplained.",
+   "analyzed_at": "2026-12-16T14:57:54.993582+00:00"
+  }
+ ]
+}
