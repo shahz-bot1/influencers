@@ -1,0 +1,30 @@
+{
+ "ticker": "PAYS",
+ "slug": "PAYS",
+ "calls": [
+  {
+   "video_id": "59AfLFHbHik",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "The Microcap Stocks You'll Wish You Bought Before 2027",
+   "published_at": "2026-12-16T23:55:15.726862+00:00",
+   "analyzed_at": "2026-12-17T11:00:09.490307+00:00",
+   "collab": false,
+   "ticker": "PAYS",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "under $13 (stated)",
+   "thesis": "Guest Alec Green: 'a buy at these levels' — patient-affordability + plasma-centre prepaid cards, triple-digit profit growth, profits still set to grow ~25% into next year despite losing one plasma customer; stock up ~150% YTD.",
+   "base_case": "Recurring revenue is enormous and healthcare demand is recession-resistant; exceptional growth ahead.",
+   "bull_case": "Potentially another triple-digit gain in 2027 — small base makes doubling sales/earnings far easier than for a mega-cap.",
+   "bear_case": "Lost a major plasma customer; already up ~150% this year, so the easy outsized move may be behind it."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "MarketBeat",
+   "idx": 0
+  }
+ ]
+}
