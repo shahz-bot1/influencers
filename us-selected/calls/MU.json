@@ -3,6 +3,25 @@
  "slug": "MU",
  "calls": [
   {
+   "video_id": "2rPpGHxifhY",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Huge News for Micron Stock Investors | MU Stock Analysis",
+   "published_at": "2026-12-17T19:58:14.005962+00:00",
+   "analyzed_at": "2026-12-17T23:02:37.441708+00:00",
+   "collab": false,
+   "ticker": "MU",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "Fair value $1,273 (stated); market $802 (stated)",
+   "fair_value": "$1,273",
+   "thesis": "BUY reiterated (was BUY 13 Dec; no flip). Apple signed an $8.5B agreement to buy Micron memory, with supply from 2028; customers are locking in long-term supply amid unprecedented memory constraints, which makes a cliff-edge slowdown less likely. Micron looks undervalued at $802 vs his $1,273 DCF fair value, ahead of quarterly results after the close today.",
+   "base_case": "Demand stays strong for the next few quarters and the long-term contracts smooth the eventual slowdown into a plateau at a higher level.",
+   "bull_case": "Tonight's earnings and 2027 supply/demand outlook confirm the demand surge; AI data-centre demand becomes recurring after 2030 as early builds need component upgrades.",
+   "bear_case": "The demand surge proves unsustainable and the cycle turns before the long-term contracts can cushion it; earnings tonight disappoint."
+  },
+  {
    "video_id": "A4ROm090z1I",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
@@ -705,24 +724,24 @@
  ],
  "byInf": [
   {
-   "channel": "MarketBeat",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "MarketBeat",
    "idx": 1
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 2
+   "idx": 3
   },
   {
    "channel": "Couch Investor",
-   "idx": 5
+   "idx": 6
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 11
+   "idx": 12
   }
  ]
 }
