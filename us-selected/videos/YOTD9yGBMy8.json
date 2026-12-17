@@ -1,0 +1,28 @@
+{
+ "video_id": "YOTD9yGBMy8",
+ "title": "Massive News for Cloudflare Stock Investors | NET Stock Analysis.",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-17T16:00:00.823949+00:00",
+ "summary": "Parkevtate Vosianc covers Cloudflare's biggest deal ever: a seven-year agreement worth more than $8.6B with an unnamed US AI lab, comprising a $7.9B contract for dedicated CPU infrastructure plus over $750M in prepaid cloud services. About 45% of capacity is due by the end of Q2 2027 with full deployment by year end, funded by roughly $2.3B of new equipment spending from cash on hand ($5.1B cash and short-term investments vs $4.6B long-term debt). Cloudflare raised its Q4 revenue target to $875M and its full-year outlook to about $3B, and CEO Matthew Prince said this will not remain the company's biggest deal. Parkev raised his free-cash-flow estimates and lowered the risk profile and cost of debt, lifting fair value to $232, but the market price is $343 and the forward P/E is 185, so the stock still looks expensive even after a 60% rise in 2026 and a 10% jump on the news. Analyst EPS growth forecasts have roughly doubled through 2026 to about 50% a year. He would buy 20-30% lower, around $240-274, or as the business grows into the price. Call: NET CONDITIONAL_BUY, first tracked; not a buy at current prices.",
+ "source_note": "Detailed summary generated from video captions",
+ "calls": [
+  {
+   "video_id": "YOTD9yGBMy8",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Massive News for Cloudflare Stock Investors | NET Stock Analysis.",
+   "published_at": "2026-12-17T16:00:00.823949+00:00",
+   "analyzed_at": "2026-12-17T19:02:38.733978+00:00",
+   "collab": false,
+   "ticker": "NET",
+   "direction": "CONDITIONAL_BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "Fair value raised to $232; market $343; would buy 20-30% lower (~$240-274)",
+   "thesis": "CONDITIONAL_BUY, first tracked. Not a buying opportunity at current prices despite a ~$8.6B+ seven-year deal with an unnamed US AI lab, the biggest in company history; free-cash-flow estimates raised and risk lowered, but the price already reflects it.",
+   "base_case": "The business keeps improving so the same price becomes better value over time.",
+   "bull_case": "More mega-deals follow and the $10B deal proves not to be the biggest ever, as the CEO suggested.",
+   "bear_case": "Forward PE 185; excellent prospects are no secret and already incorporated in the market price."
+  }
+ ]
+}
