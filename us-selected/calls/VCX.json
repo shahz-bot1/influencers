@@ -1,0 +1,30 @@
+{
+ "ticker": "VCX",
+ "slug": "VCX",
+ "calls": [
+  {
+   "video_id": "59AfLFHbHik",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "The Microcap Stocks You'll Wish You Bought Before 2027",
+   "published_at": "2026-12-16T23:55:15.726862+00:00",
+   "analyzed_at": "2026-12-17T11:00:09.490307+00:00",
+   "collab": false,
+   "ticker": "VCX",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "under $15 (stated); NAV estimated $28-30",
+   "thesis": "Guest Alec Green: Fundrise Innovation Tech Fund, a closed-end fund holding Anthropic (>20%), SpaceX, OpenAI and Databricks, trading at a 40-50% discount to NAV — 'one of the great tech opportunities out there right now', a low-risk long-term bet.",
+   "base_case": "If it trades back to NAV (~$28-30) it doubles; even at a 10% discount it would be a multiple of today's price.",
+   "bull_case": "NAV could reach $30-50/share within a year as Anthropic/OpenAI holdings revalue; the discount closes once investors notice.",
+   "bear_case": "Discount could widen further on more tax-loss selling or tech aversion; NAV only published quarterly (monthly promised); no guarantee it ever trades back to NAV."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "MarketBeat",
+   "idx": 0
+  }
+ ]
+}
