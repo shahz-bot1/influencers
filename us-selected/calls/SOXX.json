@@ -3,6 +3,24 @@
  "slug": "SOXX",
  "calls": [
   {
+   "video_id": "zh1w5LSHOUQ",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "Has the Stock Market BOTTOMED? Or Is the Worst Still Coming?",
+   "published_at": "2026-12-17T16:00:00.823949+00:00",
+   "analyzed_at": "2026-12-17T19:02:38.733978+00:00",
+   "collab": false,
+   "ticker": "SOXX",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "No price given; buy the dip, layer in",
+   "thesis": "BUY reiterated (last BUY 10 Dec). Tech has been hit hard in H2 2026 but AI, cloud and chips are still growing at solid clips; one of three areas he is buying the dip on for 2027.",
+   "base_case": "A Fed pivot in 2027 makes tech one of the biggest beneficiaries.",
+   "bull_case": "Earnings keep coming through and the market makes higher highs into 2027.",
+   "bear_case": "Higher rates keep hurting growth stocks; the Fed hikes twice more in 2027."
+  },
+  {
    "video_id": "YiGTlYV3B78",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
