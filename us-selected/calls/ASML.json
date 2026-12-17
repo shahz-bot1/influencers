@@ -3,6 +3,24 @@
  "slug": "ASML",
  "calls": [
   {
+   "video_id": "Lj4a-XKI1LI",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "2 Fantastic Semiconductor Stock Investors Can Buy Now Before 2027",
+   "published_at": "2026-12-17T12:55:40.465974+00:00",
+   "analyzed_at": "2026-12-17T14:57:44.807180+00:00",
+   "collab": false,
+   "ticker": "ASML",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "Fair value $1,422; market ~$1,272 (~12% below fair value)",
+   "thesis": "BUY reiterated — sole supplier of EUV lithography to TSMC, Micron, SK Hynix, Samsung and Intel; at least one step ahead of any competitor.",
+   "base_case": "EPS grows ~33% a year; 38% operating margin, ROIC more than 4x WACC.",
+   "bull_case": "New fabs built for data-centre demand keep EUV equipment in high demand.",
+   "bear_case": "The AI/semiconductor sell-off continues near term despite the discount."
+  },
+  {
    "video_id": "pQyMFO41RBs",
    "channel": "Joseph Carlson After Hours",
    "handle": "@JosephCarlsonAfterHours",
@@ -171,19 +189,19 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Carlson After Hours",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "BWB - Business With Brian",
+   "channel": "Joseph Carlson After Hours",
    "idx": 1
   },
   {
-   "channel": "MarketBeat",
+   "channel": "BWB - Business With Brian",
    "idx": 2
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "MarketBeat",
    "idx": 3
   }
  ]
