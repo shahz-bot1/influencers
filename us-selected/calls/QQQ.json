@@ -3,6 +3,24 @@
  "slug": "QQQ",
  "calls": [
   {
+   "video_id": "zh1w5LSHOUQ",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "Has the Stock Market BOTTOMED? Or Is the Worst Still Coming?",
+   "published_at": "2026-12-17T16:00:00.823949+00:00",
+   "analyzed_at": "2026-12-17T19:02:38.733978+00:00",
+   "collab": false,
+   "ticker": "QQQ",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "No price given; buy the dip, layer in",
+   "thesis": "BUY reiterated (last BUY 15 Dec). Same tech dip-buying case as SOXX: long-term story unchanged, buy on sale rather than chase highs.",
+   "base_case": "A Fed pivot in 2027 lifts the Nasdaq.",
+   "bull_case": "S&P 500 reaches his 7,600 end-2027 target, ~10% above current levels.",
+   "bear_case": "Near-term choppiness and rate/recession fears keep the first part of 2027 sideways."
+  },
+  {
    "video_id": "TzOK-m0PiEs",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -62,7 +80,7 @@
   },
   {
    "channel": "MarketBeat",
-   "idx": 2
+   "idx": 3
   }
  ]
 }
