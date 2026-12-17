@@ -1,0 +1,28 @@
+{
+ "video_id": "WTqJLqmCJkA",
+ "title": "Is Novo Nordisk Stock an Undervalued Stock to Buy? | NVO Stock Discounted Cash Flow Valuation",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-17T17:00:00.823949+00:00",
+ "summary": "Parkevtate Vosianc asks whether Novo Nordisk is an undervalued buy for 2027 and answers yes. The stock is down 22% in 2026, mostly in January-April, with revenue forecast flat for the year, and it is losing significant weight-loss market share to Eli Lilly, which he chose to buy instead and which has been one of his better performers this year. Even so, the weight-loss pill is in high demand, the pipeline is strong, and the overall market is growing fast enough that Novo Nordisk keeps adding sales and patients. He revised his free-cash-flow estimates lower but still forecasts $9.9B in 2026 rising to about $13.5B by 2030, discounted at a 9.5% WACC, giving a fair value of about $55 vs a market price just under $41, roughly 34% upside. At a forward P/E of 12 the stock is near its cheapest in years, though Wall Street forecasts only 1.9% annual EPS growth. Management raised its outlook after the latest quarter but gave no 2027 forecast, waiting on regulation and government payout clarity. Call: NVO BUY reiterated (last BUY 26 Sep), fair value ~$55 vs just under $41.",
+ "source_note": "Detailed summary generated from video captions",
+ "calls": [
+  {
+   "video_id": "WTqJLqmCJkA",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Is Novo Nordisk Stock an Undervalued Stock to Buy? | NVO Stock Discounted Cash Flow Valuation",
+   "published_at": "2026-12-17T17:00:00.823949+00:00",
+   "analyzed_at": "2026-12-17T19:02:38.733978+00:00",
+   "collab": false,
+   "ticker": "NVO",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "Fair value ~$55 (about 34% upside); market just under $41; forward PE 12",
+   "thesis": "BUY reiterated (last BUY 26 Sep). Cheap enough to offset meager growth: free cash flow $9.9B in 2026 rising to ~$13.5B by 2030, and the valuation is near its cheapest in years.",
+   "base_case": "Weight-loss/diabetes pipeline keeps selling well and the overall market keeps growing even as share is lost.",
+   "bull_case": "Growth re-accelerates or the weight-loss pill outperforms, lifting the multiple.",
+   "bear_case": "Losing significant share to Eli Lilly; Wall Street forecasts only 1.9% EPS growth a year."
+  }
+ ]
+}
