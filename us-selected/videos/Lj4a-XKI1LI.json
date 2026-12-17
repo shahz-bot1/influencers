@@ -1,0 +1,46 @@
+{
+ "video_id": "Lj4a-XKI1LI",
+ "title": "2 Fantastic Semiconductor Stock Investors Can Buy Now Before 2027",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-17T12:55:40.465974+00:00",
+ "summary": "Parkevtate Vosianc highlights two semiconductor stocks to buy before 2027, arguing the recent sell-off is a buying opportunity for long-term investors. Taiwan Semiconductor (TSM) is the foundry for Apple, Nvidia and AMD, so it benefits whoever wins the AI race; he calculates fair value at $501 vs a market price of about $323 and upgraded it to one of his best buys in his early-December update. ASML is the sole EUV equipment supplier to TSMC, Micron, SK Hynix, Samsung and Intel, at least one step ahead of any competitor, with fair value $1,422 vs about $1,272, roughly 12% undervalued. Wall Street forecasts EPS growth of over 43% a year for TSMC and 33% a year for ASML, among their highest in years. Both run record operating margins (TSMC 58%, ASML 38%) and record returns on invested capital (TSMC 36%; ASML's ROIC is over 4x its WACC), and both look cheap on forward P/E (13.8x for TSMC, 20.65x for ASML). He owns neither yet but is interested in adding both. Calls: TSM BUY reiterated (last BUY 2 Dec), ASML BUY reiterated (last BUY 24 Nov); no flips.",
+ "source_note": "Detailed summary generated from video captions",
+ "calls": [
+  {
+   "video_id": "Lj4a-XKI1LI",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "2 Fantastic Semiconductor Stock Investors Can Buy Now Before 2027",
+   "published_at": "2026-12-17T12:55:40.465974+00:00",
+   "analyzed_at": "2026-12-17T14:57:44.807180+00:00",
+   "collab": false,
+   "ticker": "TSM",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "Fair value $501; market ~$323",
+   "thesis": "BUY reiterated — upgraded to one of his best buys in the early-December update; the foundry for Apple, Nvidia and AMD, it wins whoever wins the AI race.",
+   "base_case": "EPS grows over 43% a year; 58% operating margin and 36% ROIC, both record highs.",
+   "bull_case": "Near-100% capacity utilisation and premium pricing keep margins at records.",
+   "bear_case": "The AI/semiconductor sell-off continues near term despite the discount."
+  },
+  {
+   "video_id": "Lj4a-XKI1LI",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "2 Fantastic Semiconductor Stock Investors Can Buy Now Before 2027",
+   "published_at": "2026-12-17T12:55:40.465974+00:00",
+   "analyzed_at": "2026-12-17T14:57:44.807180+00:00",
+   "collab": false,
+   "ticker": "ASML",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "Fair value $1,422; market ~$1,272 (~12% below fair value)",
+   "thesis": "BUY reiterated — sole supplier of EUV lithography to TSMC, Micron, SK Hynix, Samsung and Intel; at least one step ahead of any competitor.",
+   "base_case": "EPS grows ~33% a year; 38% operating margin, ROIC more than 4x WACC.",
+   "bull_case": "New fabs built for data-centre demand keep EUV equipment in high demand.",
+   "bear_case": "The AI/semiconductor sell-off continues near term despite the discount."
+  }
+ ]
+}
