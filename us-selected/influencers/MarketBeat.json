@@ -4,6 +4,30 @@
  "slug": "MarketBeat",
  "calls": [
   {
+   "ticker": "RCAT",
+   "tickerSlug": "RCAT",
+   "direction": "BUY",
+   "date": "2026-12-16T23:55:15.726862+00:00",
+   "price": "under $2 (stated), ~0.75x book value",
+   "video_id": "59AfLFHbHik"
+  },
+  {
+   "ticker": "PAYS",
+   "tickerSlug": "PAYS",
+   "direction": "BUY",
+   "date": "2026-12-16T23:55:15.726862+00:00",
+   "price": "under $13 (stated)",
+   "video_id": "59AfLFHbHik"
+  },
+  {
+   "ticker": "VCX",
+   "tickerSlug": "VCX",
+   "direction": "BUY",
+   "date": "2026-12-16T23:55:15.726862+00:00",
+   "price": "under $15 (stated); NAV estimated $28-30",
+   "video_id": "59AfLFHbHik"
+  },
+  {
    "ticker": "ORCL",
    "tickerSlug": "ORCL",
    "direction": "AVOID",
