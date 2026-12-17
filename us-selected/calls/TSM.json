@@ -3,6 +3,24 @@
  "slug": "TSM",
  "calls": [
   {
+   "video_id": "Lj4a-XKI1LI",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "2 Fantastic Semiconductor Stock Investors Can Buy Now Before 2027",
+   "published_at": "2026-12-17T12:55:40.465974+00:00",
+   "analyzed_at": "2026-12-17T14:57:44.807180+00:00",
+   "collab": false,
+   "ticker": "TSM",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "Fair value $501; market ~$323",
+   "thesis": "BUY reiterated — upgraded to one of his best buys in the early-December update; the foundry for Apple, Nvidia and AMD, it wins whoever wins the AI race.",
+   "base_case": "EPS grows over 43% a year; 58% operating margin and 36% ROIC, both record highs.",
+   "bull_case": "Near-100% capacity utilisation and premium pricing keep margins at records.",
+   "bear_case": "The AI/semiconductor sell-off continues near term despite the discount."
+  },
+  {
    "video_id": "pQyMFO41RBs",
    "channel": "Joseph Carlson After Hours",
    "handle": "@JosephCarlsonAfterHours",
@@ -303,24 +321,24 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Carlson After Hours",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Joseph Carlson After Hours",
    "idx": 1
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
-   "idx": 3
+   "channel": "Mark Roussin CPA",
+   "idx": 2
   },
   {
    "channel": "MarketBeat",
-   "idx": 4
+   "idx": 5
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 5
+   "idx": 6
   }
  ]
 }
