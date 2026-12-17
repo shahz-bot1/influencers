@@ -3,6 +3,24 @@
  "slug": "PANW",
  "calls": [
   {
+   "video_id": "wh36p_CisDY",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Should You Buy Palo Alto Stock Before 2027? | PANW Stock Analysis",
+   "published_at": "2026-12-16T15:58:23.109257+00:00",
+   "analyzed_at": "2026-12-17T06:57:42.910157+00:00",
+   "collab": false,
+   "ticker": "PANW",
+   "direction": "HOLD",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "DCF fair value $250 vs current ~$440 (stated)",
+   "thesis": "HOLD reiterated (was HOLD 16 Nov, downgraded from bullish at ~$400 in Aug); not a buying opportunity for 2027 — valuation has run ahead of fundamentals after a 144% rise in 2026; forward PE 89 near historic high.",
+   "base_case": "DCF fair value $250 vs ~$440 current; FCF forecast $5.5B in FY2027 doubling to $10.9B by 2030.",
+   "bull_case": "Agentic AI tailwinds and cyberattack headlines driving demand; revenue growth accelerating; FCF doubling by 2030.",
+   "bear_case": "Forward PE 89 near the highest in its history; analysts forecast ~18%/yr EPS growth, nowhere near what's priced in; aggressive opex and multi-billion-dollar acquisitions."
+  },
+  {
    "video_id": "A4ROm090z1I",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
@@ -126,16 +144,16 @@
  ],
  "byInf": [
   {
-   "channel": "MarketBeat",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "MarketBeat",
    "idx": 1
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 4
+   "idx": 5
   }
  ]
 }
