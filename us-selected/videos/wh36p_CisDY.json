@@ -1,0 +1,28 @@
+{
+ "video_id": "wh36p_CisDY",
+ "title": "Should You Buy Palo Alto Stock Before 2027? | PANW Stock Analysis",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-16T15:58:23.109257+00:00",
+ "summary": "Parkevtate Vosianc CFA answers whether Palo Alto Networks is a buying opportunity for 2027, and keeps his HOLD. The stock is up 144% in 2026; he downgraded it to HOLD at about $400 in August and has since missed roughly the last 10% of the run to $440, because the price moved ahead of the fundamentals. He raised his fair value again to $250, on free cash flow growing to $5.5B in FY2027 and roughly doubling to $10.9B by 2030, discounted at a below-average WACC (after-tax cost of debt 5.75%, cost of equity 10.2%). But at about $440 the stock still looks overvalued to him, and its forward P/E of 89 sits near its historic high while analysts forecast only about 18% annual EPS growth. Agentic AI and cyberattack headlines are driving demand and revenue growth is accelerating, yet he argues investor sentiment has run ahead of the business, which is also spending aggressively and making multi-billion-dollar acquisitions. Call: PANW HOLD, reiterated (was HOLD 16 Nov), fair value $250 vs market ~$440.",
+ "source_note": "Detailed summary generated from video captions",
+ "calls": [
+  {
+   "video_id": "wh36p_CisDY",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Should You Buy Palo Alto Stock Before 2027? | PANW Stock Analysis",
+   "published_at": "2026-12-16T15:58:23.109257+00:00",
+   "analyzed_at": "2026-12-17T06:57:42.910157+00:00",
+   "collab": false,
+   "ticker": "PANW",
+   "direction": "HOLD",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "DCF fair value $250 vs current ~$440 (stated)",
+   "thesis": "HOLD reiterated (was HOLD 16 Nov, downgraded from bullish at ~$400 in Aug); not a buying opportunity for 2027 — valuation has run ahead of fundamentals after a 144% rise in 2026; forward PE 89 near historic high.",
+   "base_case": "DCF fair value $250 vs ~$440 current; FCF forecast $5.5B in FY2027 doubling to $10.9B by 2030.",
+   "bull_case": "Agentic AI tailwinds and cyberattack headlines driving demand; revenue growth accelerating; FCF doubling by 2030.",
+   "bear_case": "Forward PE 89 near the highest in its history; analysts forecast ~18%/yr EPS growth, nowhere near what's priced in; aggressive opex and multi-billion-dollar acquisitions."
+  }
+ ]
+}
