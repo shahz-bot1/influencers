@@ -3,6 +3,24 @@
  "slug": "NVDA",
  "calls": [
   {
+   "video_id": "myNOo47j5Hw",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Interesting News for Nvidia Stock Investors | NVDA Stock Analysis | ANT Stock Analysis",
+   "published_at": "2026-12-17T18:00:00.823949+00:00",
+   "analyzed_at": "2026-12-17T19:02:38.733978+00:00",
+   "collab": false,
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "Fair value over $267 (was ~$298 on 11 Dec); attractive below $200; market ~$124-128",
+   "thesis": "BUY reiterated (last BUY 15 Dec). Anthropic is reportedly in talks to buy ~$17B of Nvidia chips, the first deal from Nvidia's $500B financing arrangement; Anthropic turned cash-flow positive in 2026, so AI demand can increasingly be self-funded.",
+   "base_case": "Anthropic plans many more purchases, hundreds of billions of dollars of equipment, mostly from Nvidia.",
+   "bull_case": "The $17B deal could already be in his model, or prove incremental — upside either way.",
+   "bear_case": "Huang investigations and headlines stay negative for days/weeks; export restrictions remain a risk."
+  },
+  {
    "video_id": "42IuqQ1uMio",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -1367,23 +1385,23 @@
   },
   {
    "channel": "Couch Investor",
-   "idx": 2
+   "idx": 3
   },
   {
    "channel": "MarketBeat",
-   "idx": 4
-  },
-  {
-   "channel": "Mark Roussin CPA",
    "idx": 5
   },
   {
+   "channel": "Mark Roussin CPA",
+   "idx": 6
+  },
+  {
    "channel": "BWB - Business With Brian",
-   "idx": 19
+   "idx": 20
   },
   {
    "channel": "Joseph Carlson After Hours",
-   "idx": 24
+   "idx": 25
   }
  ]
 }
