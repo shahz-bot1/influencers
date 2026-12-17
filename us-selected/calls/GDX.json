@@ -3,6 +3,24 @@
  "slug": "GDX",
  "calls": [
   {
+   "video_id": "zh1w5LSHOUQ",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "Has the Stock Market BOTTOMED? Or Is the Worst Still Coming?",
+   "published_at": "2026-12-17T16:00:00.823949+00:00",
+   "analyzed_at": "2026-12-17T19:02:38.733978+00:00",
+   "collab": false,
+   "ticker": "GDX",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "No price given; layer in",
+   "thesis": "BUY reiterated (last BUY 15 Dec). Gold is his hedge while uncertainty is high; prefers the miners ETF as a leveraged play on the metal, and a Fed pivot would be a tailwind for gold.",
+   "base_case": "Lower rates and continued uncertainty lift gold and the miners.",
+   "bull_case": "A Fed pivot in the first half of 2027 is a tailwind for gold.",
+   "bear_case": "Uncertainty fades and rates stay higher for longer, removing the hedge bid."
+  },
+  {
    "video_id": "TzOK-m0PiEs",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
