@@ -3,6 +3,24 @@
  "slug": "TTWO",
  "calls": [
   {
+   "video_id": "thMd9A10iDo",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "2 Undervalued Gaming Stocks to Buy Before 2027",
+   "published_at": "2026-12-17T14:45:40.465974+00:00",
+   "analyzed_at": "2026-12-17T14:57:44.807180+00:00",
+   "collab": false,
+   "ticker": "TTWO",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "Fair value $239; market ~$210",
+   "thesis": "BUY reiterated — GTA 6 is the biggest entertainment launch ever; FCF ~$1.1B in FY27 rising to ~$3.2B by FY31, roughly 3x.",
+   "base_case": "GTA 6 add-on revenue streams build on the launch and FCF triples over five years.",
+   "bull_case": "Better AI-built games and cheaper components from 2028 lift the whole gaming cycle.",
+   "bear_case": "Elevated memory/storage prices keep console sales soft through 2027."
+  },
+  {
    "video_id": "ip2CoRiQKoA",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
