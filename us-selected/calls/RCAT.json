@@ -3,6 +3,24 @@
  "slug": "RCAT",
  "calls": [
   {
+   "video_id": "59AfLFHbHik",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "The Microcap Stocks You'll Wish You Bought Before 2027",
+   "published_at": "2026-12-16T23:55:15.726862+00:00",
+   "analyzed_at": "2026-12-17T11:00:09.490307+00:00",
+   "collab": false,
+   "ticker": "RCAT",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "under $2 (stated), ~0.75x book value",
+   "thesis": "Guest Alec Green (Oxford Club): speculative contrarian buy — drone maker crushed from over $10 to under $2 after a Q3 miss and withdrawn 2026 guidance; drone warfare spending will broaden to small makers, partnerships with AeroVironment and Palantir.",
+   "base_case": "At ~0.75x book value, a rally to $5 is a 150% gain; one big contract announcement lifts it sharply.",
+   "bull_case": "Drone warfare becomes a profit centre for years; billions in defence spending flows to small makers too.",
+   "bear_case": "Highest-risk of the three picks; no 2027 earnings guidance possible, beaten down by tax-loss selling and weak sentiment; not for cautious money."
+  },
+  {
    "video_id": "t2b-mdFg8rI",
    "channel": "BWB - Business With Brian",
    "handle": "@BusinessWithBrian",
@@ -19,8 +37,12 @@
  ],
  "byInf": [
   {
-   "channel": "BWB - Business With Brian",
+   "channel": "MarketBeat",
    "idx": 0
+  },
+  {
+   "channel": "BWB - Business With Brian",
+   "idx": 1
   }
  ]
 }
