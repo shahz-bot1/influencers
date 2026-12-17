@@ -4,6 +4,38 @@
  "slug": "Mark_Roussin_CPA",
  "calls": [
   {
+   "ticker": "SOXX",
+   "tickerSlug": "SOXX",
+   "direction": "BUY",
+   "date": "2026-12-17T16:00:00.823949+00:00",
+   "price": "No price given; buy the dip, layer in",
+   "video_id": "zh1w5LSHOUQ"
+  },
+  {
+   "ticker": "QQQ",
+   "tickerSlug": "QQQ",
+   "direction": "BUY",
+   "date": "2026-12-17T16:00:00.823949+00:00",
+   "price": "No price given; buy the dip, layer in",
+   "video_id": "zh1w5LSHOUQ"
+  },
+  {
+   "ticker": "XLF",
+   "tickerSlug": "XLF",
+   "direction": "BUY",
+   "date": "2026-12-17T16:00:00.823949+00:00",
+   "price": "No price given; buy the basket",
+   "video_id": "zh1w5LSHOUQ"
+  },
+  {
+   "ticker": "GDX",
+   "tickerSlug": "GDX",
+   "direction": "BUY",
+   "date": "2026-12-17T16:00:00.823949+00:00",
+   "price": "No price given; layer in",
+   "video_id": "zh1w5LSHOUQ"
+  },
+  {
    "ticker": "SPY",
    "tickerSlug": "SPY",
    "direction": "BUY",
