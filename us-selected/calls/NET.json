@@ -3,6 +3,24 @@
  "slug": "NET",
  "calls": [
   {
+   "video_id": "YOTD9yGBMy8",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Massive News for Cloudflare Stock Investors | NET Stock Analysis.",
+   "published_at": "2026-12-17T16:00:00.823949+00:00",
+   "analyzed_at": "2026-12-17T19:02:38.733978+00:00",
+   "collab": false,
+   "ticker": "NET",
+   "direction": "CONDITIONAL_BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "Fair value raised to $232; market $343; would buy 20-30% lower (~$240-274)",
+   "thesis": "CONDITIONAL_BUY, first tracked. Not a buying opportunity at current prices despite a ~$8.6B+ seven-year deal with an unnamed US AI lab, the biggest in company history; free-cash-flow estimates raised and risk lowered, but the price already reflects it.",
+   "base_case": "The business keeps improving so the same price becomes better value over time.",
+   "bull_case": "More mega-deals follow and the $10B deal proves not to be the biggest ever, as the CEO suggested.",
+   "bear_case": "Forward PE 185; excellent prospects are no secret and already incorporated in the market price."
+  },
+  {
    "video_id": "jH-xFf-KVxM",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
@@ -43,8 +61,12 @@
  ],
  "byInf": [
   {
-   "channel": "MarketBeat",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
+  },
+  {
+   "channel": "MarketBeat",
+   "idx": 1
   }
  ]
 }
