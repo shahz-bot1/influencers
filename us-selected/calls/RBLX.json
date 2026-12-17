@@ -3,6 +3,24 @@
  "slug": "RBLX",
  "calls": [
   {
+   "video_id": "thMd9A10iDo",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "2 Undervalued Gaming Stocks to Buy Before 2027",
+   "published_at": "2026-12-17T14:45:40.465974+00:00",
+   "analyzed_at": "2026-12-17T14:57:44.807180+00:00",
+   "collab": false,
+   "ticker": "RBLX",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "Fair value $81; market under $71",
+   "thesis": "BUY reiterated — creator-led model with millions of daily users; new advertising shares up to 70% of revenue with creators.",
+   "base_case": "Revenue ~$1B in 2027 rising to ~$3.2B by 2030; 33% operating cash flow to sales.",
+   "bull_case": "Advertising becomes a major new revenue stream on top of creator-driven hits.",
+   "bear_case": "Volatility and platform risks persist; growth must sustain at a high rate."
+  },
+  {
    "video_id": "Ilnv_YwsbX0",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
