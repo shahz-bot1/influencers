@@ -4,6 +4,78 @@
  "slug": "Parkevtate_Vosianc_CFA",
  "calls": [
   {
+   "ticker": "MU",
+   "tickerSlug": "MU",
+   "direction": "BUY",
+   "date": "2026-12-17T19:58:14.005962+00:00",
+   "price": "Fair value $1,273 (stated); market $802 (stated)",
+   "video_id": "2rPpGHxifhY"
+  },
+  {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "BUY",
+   "date": "2026-12-17T18:00:00.823949+00:00",
+   "price": "Fair value over $267 (was ~$298 on 11 Dec); attractive below $200; market ~$124-128",
+   "video_id": "myNOo47j5Hw"
+  },
+  {
+   "ticker": "NVO",
+   "tickerSlug": "NVO",
+   "direction": "BUY",
+   "date": "2026-12-17T17:00:00.823949+00:00",
+   "price": "Fair value ~$55 (about 34% upside); market just under $41; forward PE 12",
+   "video_id": "WTqJLqmCJkA"
+  },
+  {
+   "ticker": "NET",
+   "tickerSlug": "NET",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-17T16:00:00.823949+00:00",
+   "price": "Fair value raised to $232; market $343; would buy 20-30% lower (~$240-274)",
+   "video_id": "YOTD9yGBMy8"
+  },
+  {
+   "ticker": "TTWO",
+   "tickerSlug": "TTWO",
+   "direction": "BUY",
+   "date": "2026-12-17T14:45:40.465974+00:00",
+   "price": "Fair value $239; market ~$210",
+   "video_id": "thMd9A10iDo"
+  },
+  {
+   "ticker": "RBLX",
+   "tickerSlug": "RBLX",
+   "direction": "BUY",
+   "date": "2026-12-17T14:45:40.465974+00:00",
+   "price": "Fair value $81; market under $71",
+   "video_id": "thMd9A10iDo"
+  },
+  {
+   "ticker": "TSM",
+   "tickerSlug": "TSM",
+   "direction": "BUY",
+   "date": "2026-12-17T12:55:40.465974+00:00",
+   "price": "Fair value $501; market ~$323",
+   "video_id": "Lj4a-XKI1LI"
+  },
+  {
+   "ticker": "ASML",
+   "tickerSlug": "ASML",
+   "direction": "BUY",
+   "date": "2026-12-17T12:55:40.465974+00:00",
+   "price": "Fair value $1,422; market ~$1,272 (~12% below fair value)",
+   "video_id": "Lj4a-XKI1LI"
+  },
+  {
+   "ticker": "PANW",
+   "tickerSlug": "PANW",
+   "direction": "HOLD",
+   "date": "2026-12-16T15:58:23.109257+00:00",
+   "price": "DCF fair value $250 vs current ~$440 (stated)",
+   "video_id": "wh36p_CisDY"
+  },
+  {
    "ticker": "SKHY",
    "tickerSlug": "SKHY",
    "direction": "BUY",
