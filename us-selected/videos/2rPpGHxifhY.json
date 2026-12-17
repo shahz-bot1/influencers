@@ -1,0 +1,29 @@
+{
+ "video_id": "2rPpGHxifhY",
+ "title": "Huge News for Micron Stock Investors | MU Stock Analysis",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-17T19:58:14.005962+00:00",
+ "summary": "Parkevtate Vosianc calls Apple's $8.5B agreement with Micron huge news for Micron investors: Apple will buy Micron memory components from manufacturing due in 2028, and Micron shares rose 9% on the day. He argues the deal shows how the memory market has changed: customers such as Apple, Meta and Alphabet now sign long-term supply agreements worth hundreds of billions because unprecedented supply constraints make it impossible to plan production without knowing price and volume. The deal also lets Micron plan better, cutting the risk of building unwanted inventory, overbuilding capacity or funding R&D for products customers do not want. He agrees the demand surge is not sustainable forever, but expects the business to keep booming over the next few quarters and the long-term contracts to turn any slowdown into a plateau at a much higher level rather than a cliff, with AI data-centre demand becoming recurring after 2030 as early builds need upgrades. He puts Micron's fair value at $1,273 a share vs a market price of $802, so the stock still looks undervalued. Micron reports quarterly results after the close today, which he calls the most notable earnings update left in 2026, and he will cover it live for channel members. Call: MU BUY reiterated (was BUY 13 Dec), fair value $1,273 vs $802.",
+ "source_note": "Detailed summary generated from video captions",
+ "calls": [
+  {
+   "video_id": "2rPpGHxifhY",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Huge News for Micron Stock Investors | MU Stock Analysis",
+   "published_at": "2026-12-17T19:58:14.005962+00:00",
+   "analyzed_at": "2026-12-17T23:02:37.441708+00:00",
+   "collab": false,
+   "ticker": "MU",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "Fair value $1,273 (stated); market $802 (stated)",
+   "fair_value": "$1,273",
+   "thesis": "BUY reiterated (was BUY 13 Dec; no flip). Apple signed an $8.5B agreement to buy Micron memory, with supply from 2028; customers are locking in long-term supply amid unprecedented memory constraints, which makes a cliff-edge slowdown less likely. Micron looks undervalued at $802 vs his $1,273 DCF fair value, ahead of quarterly results after the close today.",
+   "base_case": "Demand stays strong for the next few quarters and the long-term contracts smooth the eventual slowdown into a plateau at a higher level.",
+   "bull_case": "Tonight's earnings and 2027 supply/demand outlook confirm the demand surge; AI data-centre demand becomes recurring after 2030 as early builds need component upgrades.",
+   "bear_case": "The demand surge proves unsustainable and the cycle turns before the long-term contracts can cushion it; earnings tonight disappoint."
+  }
+ ]
+}
