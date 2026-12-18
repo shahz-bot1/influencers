@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T05:01:03.233579+00:00",
+ "updated": "2026-12-18T04:58:27.112544+00:00",
  "tickers": [
   {
    "ticker": "AAOI",
@@ -205,12 +205,17 @@
   {
    "ticker": "AMZN",
    "slug": "AMZN",
-   "lastDate": "2026-12-10T04:58:21.494667+00:00",
+   "lastDate": "2026-12-17T23:55:59.640085+00:00",
    "chips": [
     {
      "dir": "BUY",
-     "n": 3,
-     "avg": "$16.7"
+     "n": 2,
+     "avg": null
+    },
+    {
+     "dir": "HOLD",
+     "n": 1,
+     "avg": null
     },
     {
      "dir": "SELL",
@@ -219,13 +224,13 @@
     }
    ],
    "influencers": [
-    "Joseph Hogue, CFA",
     "Daniel Pronk",
+    "Joseph Hogue, CFA",
     "Tom Nash",
     "Asymmetric Investing"
    ],
    "lastStated": "No stated price",
-   "nCalls": 14
+   "nCalls": 15
   },
   {
    "ticker": "ANET",
@@ -306,7 +311,7 @@
   {
    "ticker": "ASML",
    "slug": "ASML",
-   "lastDate": "2026-12-10T22:55:23.069223+00:00",
+   "lastDate": "2026-12-17T23:55:59.640085+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -318,7 +323,7 @@
     "Daniel Pronk"
    ],
    "lastStated": "",
-   "nCalls": 1
+   "nCalls": 2
   },
   {
    "ticker": "AVAV",
@@ -340,7 +345,7 @@
   {
    "ticker": "AVGO",
    "slug": "AVGO",
-   "lastDate": "2026-12-10T22:55:23.069223+00:00",
+   "lastDate": "2026-12-17T23:55:59.640085+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -354,7 +359,7 @@
     "Jose Najarro Stocks"
    ],
    "lastStated": "No stated price",
-   "nCalls": 10
+   "nCalls": 11
   },
   {
    "ticker": "AXON",
@@ -427,19 +432,20 @@
   {
    "ticker": "BE",
    "slug": "BE",
-   "lastDate": "2026-12-02T16:55:26.704229+00:00",
+   "lastDate": "2026-12-17T16:55:59.640085+00:00",
    "chips": [
     {
      "dir": "BUY",
-     "n": 1,
+     "n": 2,
      "avg": null
     }
    ],
    "influencers": [
+    "Tom Nash",
     "Joseph Hogue, CFA"
    ],
    "lastStated": "0.58x PEG",
-   "nCalls": 5
+   "nCalls": 6
   },
   {
    "ticker": "BEKE",
@@ -1260,11 +1266,16 @@
   {
    "ticker": "GOOGL",
    "slug": "GOOGL",
-   "lastDate": "2026-12-10T17:55:23.069223+00:00",
+   "lastDate": "2026-12-17T23:55:59.640085+00:00",
    "chips": [
     {
      "dir": "BUY",
-     "n": 2,
+     "n": 3,
+     "avg": null
+    },
+    {
+     "dir": "CONDITIONAL_BUY",
+     "n": 1,
      "avg": null
     },
     {
@@ -1274,12 +1285,14 @@
     }
    ],
    "influencers": [
+    "Daniel Pronk",
+    "Tom Nash",
     "Asymmetric Investing",
     "Joseph Hogue, CFA",
     "Sven Carlin"
    ],
    "lastStated": "Down ~7-8% after hours; ~22x forward earnings; $265bn cash vs $125bn debt",
-   "nCalls": 8
+   "nCalls": 10
   },
   {
    "ticker": "GRAB",
@@ -1735,12 +1748,12 @@
   {
    "ticker": "META",
    "slug": "META",
-   "lastDate": "2026-12-08T21:55:20.942170+00:00",
+   "lastDate": "2026-12-17T23:55:59.640085+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 2,
-     "avg": "$660"
+     "avg": null
     },
     {
      "dir": "HOLD",
@@ -1754,7 +1767,7 @@
     "Joseph Hogue, CFA"
    ],
    "lastStated": "~$660 at recording; forward P/E ~20 (COVID-crash low ~17.6); no target stated",
-   "nCalls": 9
+   "nCalls": 10
   },
   {
    "ticker": "MGM",
@@ -1846,11 +1859,11 @@
   {
    "ticker": "MU",
    "slug": "MU",
-   "lastDate": "2026-12-10T22:55:23.069223+00:00",
+   "lastDate": "2026-12-17T16:55:59.640085+00:00",
    "chips": [
     {
      "dir": "BUY",
-     "n": 2,
+     "n": 3,
      "avg": "$14.6"
     },
     {
@@ -1865,13 +1878,14 @@
     }
    ],
    "influencers": [
+    "Tom Nash",
     "Daniel Pronk",
     "Joseph Hogue, CFA",
     "Jose Najarro Stocks",
     "Asymmetric Investing"
    ],
    "lastStated": "$782bn market cap",
-   "nCalls": 11
+   "nCalls": 12
   },
   {
    "ticker": "NBIS",
@@ -2021,12 +2035,12 @@
   {
    "ticker": "NVDA",
    "slug": "NVDA",
-   "lastDate": "2026-12-11T16:55:36.847744+00:00",
+   "lastDate": "2026-12-17T16:55:59.640085+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 2,
-     "avg": "$10"
+     "avg": null
     },
     {
      "dir": "CONDITIONAL_BUY",
@@ -2052,7 +2066,7 @@
     "Daniel Pronk"
    ],
    "lastStated": "No price target; stock in correction after the late 10-Q filing",
-   "nCalls": 31
+   "nCalls": 32
   },
   {
    "ticker": "NVDY",
@@ -2108,7 +2122,7 @@
   {
    "ticker": "ORCL",
    "slug": "ORCL",
-   "lastDate": "2026-12-15T03:56:46.977426+00:00",
+   "lastDate": "2026-12-17T23:55:59.640085+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -2117,7 +2131,7 @@
     },
     {
      "dir": "CONDITIONAL_BUY",
-     "n": 1,
+     "n": 2,
      "avg": null
     },
     {
@@ -2127,12 +2141,13 @@
     }
    ],
    "influencers": [
+    "Daniel Pronk",
     "Jose Najarro Stocks",
     "Joseph Hogue, CFA",
     "Asymmetric Investing"
    ],
    "lastStated": "Fair value ~$250/share, +158% (6x sales on 2027E $131bn revenue; $786bn market c",
-   "nCalls": 6
+   "nCalls": 7
   },
   {
    "ticker": "PANW",
@@ -2729,19 +2744,19 @@
   {
    "ticker": "SPY",
    "slug": "SPY",
-   "lastDate": "2026-12-11T16:55:36.847744+00:00",
+   "lastDate": "2026-12-17T16:55:59.640085+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 1,
-     "avg": "$500"
+     "avg": null
     }
    ],
    "influencers": [
     "Tom Nash"
    ],
    "lastStated": "S&P 500 forward P/E 17 (below 5- and 10-year averages); Q3 earnings +30%",
-   "nCalls": 5
+   "nCalls": 6
   },
   {
    "ticker": "SYM",
@@ -2933,7 +2948,7 @@
   {
    "ticker": "TSM",
    "slug": "TSM",
-   "lastDate": "2026-12-10T22:55:23.069223+00:00",
+   "lastDate": "2026-12-17T23:55:59.640085+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -2946,7 +2961,7 @@
     "Joseph Hogue, CFA"
    ],
    "lastStated": "",
-   "nCalls": 5
+   "nCalls": 6
   },
   {
    "ticker": "UBER",
@@ -3021,6 +3036,23 @@
     "Joseph Hogue, CFA"
    ],
    "lastStated": "Down 18% over the last year, 7.4% dividend yield",
+   "nCalls": 1
+  },
+  {
+   "ticker": "VRT",
+   "slug": "VRT",
+   "lastDate": "2026-12-17T16:55:59.640085+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Tom Nash"
+   ],
+   "lastStated": "",
    "nCalls": 1
   },
   {
@@ -3186,8 +3218,8 @@
    "name": "Daniel Pronk",
    "handle": "@danielpronk",
    "slug": "Daniel_Pronk",
-   "nCalls": 54,
-   "nVideos": 23
+   "nCalls": 61,
+   "nVideos": 24
   },
   {
    "name": "Everything Money",
@@ -3228,8 +3260,8 @@
    "name": "Tom Nash",
    "handle": "@TomNashTV",
    "slug": "Tom_Nash",
-   "nCalls": 14,
-   "nVideos": 11
+   "nCalls": 20,
+   "nVideos": 12
   },
   {
    "name": "UNRIVALEDD INVESTING",
@@ -3240,6 +3272,26 @@
   }
  ],
  "videos": [
+  {
+   "id": "tu6cJkhp4g4",
+   "title": "Google Stock Is Looking Interesting Again - Here's Why",
+   "creator": "Daniel Pronk",
+   "channels": [
+    "Daniel Pronk"
+   ],
+   "published_at": "2026-12-17T23:55:59.640085+00:00",
+   "nCalls": 7
+  },
+  {
+   "id": "g7f1PLyEF-E",
+   "title": "A Once in a 100 Year Investment Opportunity Just Started (What I'm Buying)",
+   "creator": "Tom Nash",
+   "channels": [
+    "Tom Nash"
+   ],
+   "published_at": "2026-12-17T16:55:59.640085+00:00",
+   "nCalls": 6
+  },
   {
    "id": "2nXkZyZHfLw",
    "title": "Buying the Dip in the Nasdaq and Seek Income with QVOL ETF",
