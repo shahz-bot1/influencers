@@ -1,0 +1,30 @@
+{
+ "ticker": "VRT",
+ "slug": "VRT",
+ "calls": [
+  {
+   "video_id": "g7f1PLyEF-E",
+   "channel": "Tom Nash",
+   "handle": "@TomNashTV",
+   "video_title": "A Once in a 100 Year Investment Opportunity Just Started (What I'm Buying)",
+   "published_at": "2026-12-17T16:55:59.640085+00:00",
+   "ticker": "VRT",
+   "direction": "BUY",
+   "stated_price": "Down 52% since June; forward PEG ~0.4 (teaser said 0.4-0.5)",
+   "thesis": "First tracked BUY: Vertiv is on his five-stock shopping list — data-centre cooling bottleneck, revenue +61%, EPS +71%, operating margin/income +90% over the past year, while the price halved.",
+   "base_case": "Improving business at a declining price/forward PEG is his holy-grail setup.",
+   "bull_case": "Cooling is a key AI data-centre bottleneck and he calls Vertiv the most innovative/important producer there.",
+   "bear_case": "He is not calling a bottom; prices could go lower and he plans to buy slowly and increase buys as prices drop.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-18T05:05:00+00:00"
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Tom Nash",
+   "idx": 0
+  }
+ ]
+}
