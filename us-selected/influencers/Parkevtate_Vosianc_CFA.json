@@ -4,6 +4,22 @@
  "slug": "Parkevtate_Vosianc_CFA",
  "calls": [
   {
+   "ticker": "NKE",
+   "tickerSlug": "NKE",
+   "direction": "AVOID",
+   "date": "2026-12-18T20:58:33.427001+00:00",
+   "price": "$33.24 aftermarket, down ~2-2.5% (stated)",
+   "video_id": "s0lMfZ2VYSI"
+  },
+  {
+   "ticker": "MU",
+   "tickerSlug": "MU",
+   "direction": "BUY",
+   "date": "2026-12-18T18:00:01.884677+00:00",
+   "price": "~$859 market / ~$800 after hours, down ~7% (stated)",
+   "video_id": "JIVD_-J5Mjc"
+  },
+  {
    "ticker": "MU",
    "tickerSlug": "MU",
    "direction": "BUY",
