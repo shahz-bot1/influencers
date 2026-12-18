@@ -1,0 +1,28 @@
+{
+ "video_id": "s0lMfZ2VYSI",
+ "title": "At 52 Week Low, Is It Finally Time to Buy Nike Stock? | NKE Stock Analysis",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-18T20:58:33.427001+00:00",
+ "summary": "Parkevtate Vosianc reviews Nike's (NKE) latest quarter and answers whether the crashed stock is finally a buy: not yet. Revenue fell 11% to $11bn and operating income 18% to $820m, several consecutive poor quarters into a turnaround he says is taking much longer than expected. The damage traces to the previous management's direct-to-customer shift, which opened shelf space to competitors; wholesale revenue, the area current management is rebuilding, fell 12%, and wholesalers burned once are not restocking in bulk because sell-through is weak. Management's 'it will take time' reads to him as at least a year, and guidance was reaffirmed for high-single-digit revenue decline and about 6% adjusted margin. Positives were thin: gross margin up 20bp to 40.8% on lower tariffs. He criticises the 10% cut in demand-creation spend to $1.2bn, the absence of buybacks despite $7.1bn cash and short-term investments, and floats Converse (revenue down 27% to $218m) as a sale candidate. At $33.24 aftermarket the stock approaches his $28 fair value, but that fair value keeps moving lower, so he reiterates his long-standing warning: AVOID, first tracked here. Caption garble noted: one line mixes 'Converse' and 'Congress' in the tariff discussion.",
+ "calls": [
+  {
+   "video_id": "s0lMfZ2VYSI",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "At 52 Week Low, Is It Finally Time to Buy Nike Stock? | NKE Stock Analysis",
+   "published_at": "2026-12-18T20:58:33.427001+00:00",
+   "analyzed_at": "2026-12-18T23:00:00+00:00",
+   "collab": false,
+   "ticker": "NKE",
+   "direction": "AVOID",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "$33.24 aftermarket, down ~2-2.5% (stated)",
+   "fair_value": "$28 (stated)",
+   "thesis": "AVOID reiterated, first tracked for Parkevtate (he says he has warned against buying Nike for several years, briefly upgraded to buy then quickly reversed; no flip vs tracked record). Revenue fell 11% to $11bn and operating income 18% to $820m; wholesale revenue down 12% even though rebuilding wholesaler relationships is the strategy, and wholesalers are not restocking because sell-through is weak. Management says progress will take time, which he reads as at least a year; guidance reaffirmed for high-single-digit revenue decline and ~6% adjusted margin. At $33.24 the stock is approaching his $28 fair value but not there yet, and his fair value keeps moving lower each disappointing quarter.",
+   "base_case": "Turnaround takes much longer than expected; revenue keeps declining at high single digits and fair value keeps being revised down.",
+   "bull_case": "Gross margin expanded 20bp to 40.8% on lower tariffs; $7.1bn cash and short-term investments and continued profitability give room for buybacks if management believed the stock was undervalued — he notes none are happening.",
+   "bear_case": "Wholesalers burned by the direct-to-customer shift do not return in bulk; Converse revenue down 27% to $218m makes it a candidate for sale; demand-creation spend cut 10% to $1.2bn weakens Nike's marketing advantage when demand needs creating."
+  }
+ ]
+}
