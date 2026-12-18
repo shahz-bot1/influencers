@@ -3,6 +3,24 @@
  "slug": "MU",
  "calls": [
   {
+   "video_id": "g7f1PLyEF-E",
+   "channel": "Tom Nash",
+   "handle": "@TomNashTV",
+   "video_title": "A Once in a 100 Year Investment Opportunity Just Started (What I'm Buying)",
+   "published_at": "2026-12-17T16:55:59.640085+00:00",
+   "ticker": "MU",
+   "direction": "BUY",
+   "stated_price": "Down 36% since June; forward PEG 0.08",
+   "thesis": "First tracked BUY: Micron is on his shopping list — revenue up almost 400%, operating income/margin up over 1,000%, EPS +132%, nine times more cash than debt (per teaser), at 0.08 forward PEG.",
+   "base_case": "Exploding revenues and margins at less than 0.1 forward PEG.",
+   "bull_case": "One of the world best companies at a massive discount, in his framing.",
+   "bear_case": "Not calling a bottom; further downside possible.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-18T05:05:00+00:00"
+  },
+  {
    "video_id": "4wxWUK6P5mQ",
    "channel": "Daniel Pronk",
    "handle": "@danielpronk",
@@ -159,20 +177,24 @@
  ],
  "byInf": [
   {
-   "channel": "Daniel Pronk",
+   "channel": "Tom Nash",
    "idx": 0
   },
   {
-   "channel": "Joseph Hogue, CFA",
+   "channel": "Daniel Pronk",
    "idx": 1
   },
   {
+   "channel": "Joseph Hogue, CFA",
+   "idx": 2
+  },
+  {
    "channel": "Jose Najarro Stocks",
-   "idx": 6
+   "idx": 7
   },
   {
    "channel": "Asymmetric Investing",
-   "idx": 10
+   "idx": 11
   }
  ]
 }
