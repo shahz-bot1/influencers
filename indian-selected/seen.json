@@ -694,5 +694,21 @@
   "alerted": false,
   "caption_failed": true,
   "skipped": "no English caption track after 3 attempts"
+ },
+ "sBRUBXJVLyM": {
+  "channel": "Rahul Jain - Hindi",
+  "title": "Gold CRASH : World Gold Council की बड़ी Prediction - Next Move होगा Shocking ! - Rahul Jain Hindi",
+  "published_at": "2026-12-15T15:26:28.657900+00:00",
+  "analyzed_at": "2026-12-16T01:29:05.983390+00:00",
+  "alerted": false,
+  "skipped": "no English captions",
+  "skipped_permanent": true
+ },
+ "MTEAtwjP394": {
+  "channel": "Rahul Jain",
+  "title": "10 Stocks To Benefit from The India-US Trade Deal! | MUST WATCH | Rahul Jain",
+  "published_at": "2026-12-16T14:26:22.977811+00:00",
+  "analyzed_at": "2026-12-18T01:28:58.520807+00:00",
+  "alerted": true
  }
 }
