@@ -3,6 +3,24 @@
  "slug": "META",
  "calls": [
   {
+   "video_id": "tu6cJkhp4g4",
+   "channel": "Daniel Pronk",
+   "handle": "@danielpronk",
+   "video_title": "Google Stock Is Looking Interesting Again - Here's Why",
+   "published_at": "2026-12-17T23:55:59.640085+00:00",
+   "ticker": "META",
+   "direction": "BUY",
+   "stated_price": "Bought more below $700 in the recent dip; ~11% of portfolio, third-largest position; forward P/E 21.6",
+   "thesis": "BUY (prior 10 Dec entry was a passing UNCERTAIN; reiterates his 8 Dec BUY): Meta uses AI internally rather than renting compute, so top-line acceleration should become bottom-line growth once capacity is built; Muse retention 43% day 7 / 38% day 14, India launch, and a new Muse Video 2 model ranked No.1 support the thesis.",
+   "base_case": "Internal AI use plus free distribution to billions makes Meta one of the most durable AI businesses, in his view.",
+   "bull_case": "Muse retention is reportedly 3x the peer average and moving up grossing charts; advertiser video tools could unlock ad growth.",
+   "bear_case": "Heavy AI capacity spending must eventually convert to profit; no explicit bear case stated beyond valuation/capex execution.",
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-18T05:05:00+00:00"
+  },
+  {
    "video_id": "JixT1xs_uuk",
    "video_title": "I'm Buying As Much Of These Stocks As I Can - Here's Why",
    "channel": "Daniel Pronk",
@@ -125,11 +143,11 @@
   },
   {
    "channel": "Jose Najarro Stocks",
-   "idx": 6
+   "idx": 7
   },
   {
    "channel": "Joseph Hogue, CFA",
-   "idx": 8
+   "idx": 9
   }
  ]
 }
