@@ -3,6 +3,24 @@
  "slug": "SPY",
  "calls": [
   {
+   "video_id": "g7f1PLyEF-E",
+   "channel": "Tom Nash",
+   "handle": "@TomNashTV",
+   "video_title": "A Once in a 100 Year Investment Opportunity Just Started (What I'm Buying)",
+   "published_at": "2026-12-17T16:55:59.640085+00:00",
+   "ticker": "SPY",
+   "direction": "BUY",
+   "stated_price": "S&P 500 should be minimum 30%, probably 40-50%, of every portfolio",
+   "thesis": "Reiterated BUY: the S&P 500 is the foundation for dip-buying — long term (10-20 years) he says there is no way to lose; individual stocks only spice up the portfolio above that base. (Index named, no ETF ticker stated.)",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null,
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-18T05:05:00+00:00"
+  },
+  {
    "video_id": "vnmaIjwdS40",
    "channel": "Tom Nash",
    "handle": "@TomNashTV",
