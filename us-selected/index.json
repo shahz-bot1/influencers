@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:10:02.876325+00:00",
+ "updated": "2026-12-18T23:11:04.525928+00:00",
  "tickers": [
   {
    "ticker": "AAPL",
@@ -540,19 +540,20 @@
   {
    "ticker": "AVAV",
    "slug": "AVAV",
-   "lastDate": "2026-01-31T14:31:00+00:00",
+   "lastDate": "2026-12-17T23:56:13.216121+00:00",
    "chips": [
     {
      "dir": "BUY",
-     "n": 1,
-     "avg": null
+     "n": 2,
+     "avg": "$12"
     }
    ],
    "influencers": [
+    "MarketBeat",
     "BWB - Business With Brian"
    ],
-   "lastStated": "",
-   "nCalls": 1
+   "lastStated": "No price given; up 12%+ in last month (stated), short interest ~11%",
+   "nCalls": 2
   },
   {
    "ticker": "AVGO",
@@ -1703,6 +1704,23 @@
    "nCalls": 1
   },
   {
+   "ticker": "ESLT",
+   "slug": "ESLT",
+   "lastDate": "2026-12-17T23:56:13.216121+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "MarketBeat"
+   ],
+   "lastStated": "No price given",
+   "nCalls": 1
+  },
+  {
    "ticker": "ET",
    "slug": "ET",
    "lastDate": "2026-12-03T23:55:07.909562+00:00",
@@ -2662,19 +2680,19 @@
   {
    "ticker": "KTOS",
    "slug": "KTOS",
-   "lastDate": "2026-10-23T22:55:21.834433+00:00",
+   "lastDate": "2026-12-17T23:56:13.216121+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 1,
-     "avg": null
+     "avg": "$52"
     }
    ],
    "influencers": [
     "MarketBeat"
    ],
-   "lastStated": "",
-   "nCalls": 1
+   "lastStated": "No price given; 52-week high $134 (stated), analysts >120% upside (stated)",
+   "nCalls": 2
   },
   {
    "ticker": "LBRT",
@@ -3240,12 +3258,12 @@
   {
    "ticker": "MU",
    "slug": "MU",
-   "lastDate": "2026-12-17T19:58:14.005962+00:00",
+   "lastDate": "2026-12-18T18:00:01.884677+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 5,
-     "avg": "$438.67"
+     "avg": "$300.67"
     }
    ],
    "influencers": [
@@ -3255,8 +3273,8 @@
     "Couch Investor",
     "BWB - Business With Brian"
    ],
-   "lastStated": "Fair value $1,273 (stated); market $802 (stated)",
-   "nCalls": 42
+   "lastStated": "~$859 market / ~$800 after hours, down ~7% (stated)",
+   "nCalls": 43
   },
   {
    "ticker": "NBIS",
@@ -3386,17 +3404,17 @@
   {
    "ticker": "NKE",
    "slug": "NKE",
-   "lastDate": "2026-12-05T16:00:10.415022+00:00",
+   "lastDate": "2026-12-18T20:58:33.427001+00:00",
    "chips": [
     {
      "dir": "HOLD",
-     "n": 2,
-     "avg": "$35.36"
+     "n": 1,
+     "avg": null
     },
     {
      "dir": "AVOID",
-     "n": 1,
-     "avg": null
+     "n": 2,
+     "avg": "$33.24"
     }
    ],
    "influencers": [
@@ -3404,8 +3422,8 @@
     "The German Value Investor",
     "Joseph Carlson After Hours"
    ],
-   "lastStated": "$35.36 (stated market); fair value $29",
-   "nCalls": 6
+   "lastStated": "$33.24 aftermarket, down ~2-2.5% (stated)",
+   "nCalls": 7
   },
   {
    "ticker": "NN",
@@ -5823,7 +5841,7 @@
    "handle": "@CouchInvestor",
    "slug": "Couch_Investor",
    "nCalls": 175,
-   "nVideos": 94
+   "nVideos": 95
   },
   {
    "name": "Joseph Carlson After Hours",
@@ -5843,15 +5861,15 @@
    "name": "MarketBeat",
    "handle": "@marketbeatmedia",
    "slug": "MarketBeat",
-   "nCalls": 206,
-   "nVideos": 69
+   "nCalls": 209,
+   "nVideos": 70
   },
   {
    "name": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
    "slug": "Parkevtate_Vosianc_CFA",
-   "nCalls": 439,
-   "nVideos": 363
+   "nCalls": 441,
+   "nVideos": 366
   },
   {
    "name": "The German Value Investor",
@@ -5862,6 +5880,56 @@
   }
  ],
  "videos": [
+  {
+   "id": "s0lMfZ2VYSI",
+   "title": "At 52 Week Low, Is It Finally Time to Buy Nike Stock? | NKE Stock Analysis",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-18T20:58:33.427001+00:00",
+   "nCalls": 1
+  },
+  {
+   "id": "cy1WxdlwPtQ",
+   "title": "The Most Overlooked Stock in the Market Right Now?",
+   "creator": "Couch Investor",
+   "channels": [
+    "Couch Investor"
+   ],
+   "published_at": "2026-12-18T18:06:01.884677+00:00",
+   "nCalls": 0
+  },
+  {
+   "id": "JIVD_-J5Mjc",
+   "title": "Why Is Micron Stock Falling After Reporting Spectacular Results, and is it a Buying Opportunity?",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-18T18:00:01.884677+00:00",
+   "nCalls": 1
+  },
+  {
+   "id": "VFbvdzo5IGQ",
+   "title": "Why the Central Bank Meeting Just Broke the Stock Market",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-18T12:55:41.975080+00:00",
+   "nCalls": 0
+  },
+  {
+   "id": "LbiHOgo9v-w",
+   "title": "Investors Are Panicking. He's Buying These Stocks Now.",
+   "creator": "MarketBeat",
+   "channels": [
+    "MarketBeat"
+   ],
+   "published_at": "2026-12-17T23:56:13.216121+00:00",
+   "nCalls": 3
+  },
   {
    "id": "2rPpGHxifhY",
    "title": "Huge News for Micron Stock Investors | MU Stock Analysis",
