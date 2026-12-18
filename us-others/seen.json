@@ -68,7 +68,7 @@
   "channel": "Asymmetric Investing",
   "title": "Asymmetric Portfolio: October Stock Buys",
   "published_at": "2026-10-14T04:55:34.158414+00:00",
-  "analyzed_at": "2026-12-16T05:05:00+00:00",
+  "analyzed_at": "2026-12-18T05:05:00+00:00",
   "alerted": false,
   "skipped": "This video is available to this channel's members on level: Billionaire (or any higher priced level)."
  },
@@ -494,7 +494,7 @@
   "channel": "Asymmetric Investing",
   "title": "Asymmetric Portfolio Buys - November 2026",
   "published_at": "2026-11-13T04:55:34.158414+00:00",
-  "analyzed_at": "2026-12-16T05:05:00+00:00",
+  "analyzed_at": "2026-12-18T05:05:00+00:00",
   "alerted": false,
   "skipped": "This video is available to this channel's members on level: Billionaire (or any higher priced level)."
  },
@@ -937,6 +937,20 @@
   "title": "Buying the Dip in the Nasdaq and Seek Income with QVOL ETF",
   "published_at": "2026-12-15T16:55:45.870490+00:00",
   "analyzed_at": "2026-12-16T05:05:00+00:00",
+  "alerted": true
+ },
+ "tu6cJkhp4g4": {
+  "channel": "Daniel Pronk",
+  "title": "Google Stock Is Looking Interesting Again - Here's Why",
+  "published_at": "2026-12-17T23:55:59.640085+00:00",
+  "analyzed_at": "2026-12-18T05:05:00+00:00",
+  "alerted": true
+ },
+ "g7f1PLyEF-E": {
+  "channel": "Tom Nash",
+  "title": "A Once in a 100 Year Investment Opportunity Just Started (What I'm Buying)",
+  "published_at": "2026-12-17T16:55:59.640085+00:00",
+  "analyzed_at": "2026-12-18T05:05:00+00:00",
   "alerted": true
  }
 }
