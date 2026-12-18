@@ -3,6 +3,25 @@
  "slug": "MU",
  "calls": [
   {
+   "video_id": "JIVD_-J5Mjc",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Why Is Micron Stock Falling After Reporting Spectacular Results, and is it a Buying Opportunity?",
+   "published_at": "2026-12-18T18:00:01.884677+00:00",
+   "analyzed_at": "2026-12-18T19:00:00+00:00",
+   "collab": false,
+   "ticker": "MU",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "~$859 market / ~$800 after hours, down ~7% (stated)",
+   "fair_value": "$1,273 (DCF, stated)",
+   "thesis": "BUY reiterated (was BUY 17 Dec; no flip). Micron Q revenue $63.6bn vs $13.64bn a year ago, gross margin 86.7% guided to ~87%, third straight quarter of >80% operating margin, next quarter guided to $68bn revenue; forward P/E just 3.9. Stock fell ~7% after hours because a phenomenal quarter was expected and investors fear a 2028 memory glut; he holds shares, calls it undervalued vs $1,273 fair value, and notes the $36bn buyback authorisation increase (17 Dec).",
+   "base_case": "Another record quarter next; demand strong through 2027, with automotive/driverless (auto revenue $8.3bn vs $1.7bn YoY) a possible next catalyst from 2028-29.",
+   "bull_case": "Physical AI / driverless demand, not yet priced in, offsets any data-centre slowdown; buybacks deployed at undervalued prices; margins stay at record levels a fourth straight quarter.",
+   "bear_case": "2028+ supply glut as industry capex (Micron capex $11.7bn, ~2.5x YoY) meets peaking demand; receivables jumped $36bn to $44bn in the quarter — nearly all incremental revenue financed via receivables, signalling customers may need vendor financing; OpenAI IPO and AI capex slowdown are key risks."
+  },
+  {
    "video_id": "2rPpGHxifhY",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -729,19 +748,19 @@
   },
   {
    "channel": "MarketBeat",
-   "idx": 1
+   "idx": 2
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 3
+   "idx": 4
   },
   {
    "channel": "Couch Investor",
-   "idx": 6
+   "idx": 7
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 12
+   "idx": 13
   }
  ]
 }
