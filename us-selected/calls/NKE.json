@@ -3,6 +3,25 @@
  "slug": "NKE",
  "calls": [
   {
+   "video_id": "s0lMfZ2VYSI",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "At 52 Week Low, Is It Finally Time to Buy Nike Stock? | NKE Stock Analysis",
+   "published_at": "2026-12-18T20:58:33.427001+00:00",
+   "analyzed_at": "2026-12-18T23:00:00+00:00",
+   "collab": false,
+   "ticker": "NKE",
+   "direction": "AVOID",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "$33.24 aftermarket, down ~2-2.5% (stated)",
+   "fair_value": "$28 (stated)",
+   "thesis": "AVOID reiterated, first tracked for Parkevtate (he says he has warned against buying Nike for several years, briefly upgraded to buy then quickly reversed; no flip vs tracked record). Revenue fell 11% to $11bn and operating income 18% to $820m; wholesale revenue down 12% even though rebuilding wholesaler relationships is the strategy, and wholesalers are not restocking because sell-through is weak. Management says progress will take time, which he reads as at least a year; guidance reaffirmed for high-single-digit revenue decline and ~6% adjusted margin. At $33.24 the stock is approaching his $28 fair value but not there yet, and his fair value keeps moving lower each disappointing quarter.",
+   "base_case": "Turnaround takes much longer than expected; revenue keeps declining at high single digits and fair value keeps being revised down.",
+   "bull_case": "Gross margin expanded 20bp to 40.8% on lower tariffs; $7.1bn cash and short-term investments and continued profitability give room for buybacks if management believed the stock was undervalued — he notes none are happening.",
+   "bear_case": "Wholesalers burned by the direct-to-customer shift do not return in bulk; Converse revenue down 27% to $218m makes it a candidate for sale; demand-creation spend cut 10% to $1.2bn weakens Nike's marketing advantage when demand needs creating."
+  },
+  {
    "video_id": "gSxCKOCzdOw",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -103,11 +122,11 @@
   },
   {
    "channel": "The German Value Investor",
-   "idx": 1
+   "idx": 2
   },
   {
    "channel": "Joseph Carlson After Hours",
-   "idx": 4
+   "idx": 5
   }
  ]
 }
