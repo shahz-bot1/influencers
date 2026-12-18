@@ -1,0 +1,31 @@
+{
+ "ticker": "ESLT",
+ "slug": "ESLT",
+ "calls": [
+  {
+   "video_id": "LbiHOgo9v-w",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "Investors Are Panicking. He's Buying These Stocks Now.",
+   "published_at": "2026-12-17T23:56:13.216121+00:00",
+   "analyzed_at": "2026-12-18T07:00:00+00:00",
+   "collab": false,
+   "guest": "Dylan Jovine (Behind the Markets)",
+   "ticker": "ESLT",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "No price given",
+   "thesis": "BUY, first tracked. Guest Dylan Jovine: Elbit Systems (Israeli defence/drones/lasers, Iron Dome, working on US Golden Dome) — revenue +17%, operating profit +31%, Q3 FCF $276m, margin expansion; European rearmament contracts as US reduces Europe footprint; hammered after prior gains, cheap again, money starting to flow in.",
+   "base_case": "Europe rearms and US drone budget (~$74bn signalled) funds orders; margin expansion re-rates the stock.",
+   "bull_case": "Golden Dome + European rearmament contracts compound; analysts' low targets leave upside if orders land.",
+   "bear_case": "Budget still unpassed in Washington; sector collapsed this year when funding failed to materialise."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "MarketBeat",
+   "idx": 0
+  }
+ ]
+}
