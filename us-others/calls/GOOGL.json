@@ -3,6 +3,42 @@
  "slug": "GOOGL",
  "calls": [
   {
+   "video_id": "tu6cJkhp4g4",
+   "channel": "Daniel Pronk",
+   "handle": "@danielpronk",
+   "video_title": "Google Stock Is Looking Interesting Again - Here's Why",
+   "published_at": "2026-12-17T23:55:59.640085+00:00",
+   "ticker": "GOOGL",
+   "direction": "CONDITIONAL_BUY",
+   "stated_price": "Down 31% from all-time highs despite a 5% rally today; forward P/E 19.8; forward price/operating cash flow ~12.7",
+   "thesis": "FLIP from UNCERTAIN (29 Oct): Google is compelling again below 20x forward earnings and below historical average multiples, and he is tempted to restart the position — but he has not bought: he is out of cash, would have to sell something he likes, and Google Cloud growth would double down on cloud risk already held via Amazon.",
+   "base_case": "Cloud-led growth at a below-average multiple makes the stock interesting after a 30% correction while fundamentals grew.",
+   "bull_case": "Search, YouTube, Waymo and a massive cloud business at under 20x forward P/E, cheaper than Meta on that metric.",
+   "bear_case": "Legacy search/YouTube/advertising growth is decelerating; chatbots/Muse may disrupt search; lower quality than Amazon in his view.",
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-18T05:05:00+00:00"
+  },
+  {
+   "video_id": "g7f1PLyEF-E",
+   "channel": "Tom Nash",
+   "handle": "@TomNashTV",
+   "video_title": "A Once in a 100 Year Investment Opportunity Just Started (What I'm Buying)",
+   "published_at": "2026-12-17T16:55:59.640085+00:00",
+   "ticker": "GOOGL",
+   "direction": "BUY",
+   "stated_price": "Down 35% since June; forward PEG down from 1.4 (ending figure garbled/missing in captions)",
+   "thesis": "First tracked BUY: Google is on his shopping list — vertically integrated hyperscaler with TPUs, revenue +25%, margins +30%, EPS up almost 20%, while down 35%.",
+   "base_case": "Cheaper on forward PEG since June for narrative/sentiment reasons, not fundamentals.",
+   "bull_case": "TPU vertical integration has, in his words, revolutionized the hyperscaler industry.",
+   "bear_case": "Not calling a bottom; further downside possible.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-18T05:05:00+00:00"
+  },
+  {
    "video_id": "wyYnIby0XoY",
    "channel": "Asymmetric Investing",
    "handle": "@asymmetricinvesting",
@@ -112,16 +148,24 @@
  ],
  "byInf": [
   {
-   "channel": "Asymmetric Investing",
+   "channel": "Daniel Pronk",
    "idx": 0
   },
   {
-   "channel": "Joseph Hogue, CFA",
+   "channel": "Tom Nash",
    "idx": 1
   },
   {
+   "channel": "Asymmetric Investing",
+   "idx": 2
+  },
+  {
+   "channel": "Joseph Hogue, CFA",
+   "idx": 3
+  },
+  {
    "channel": "Sven Carlin",
-   "idx": 7
+   "idx": 9
   }
  ]
 }
