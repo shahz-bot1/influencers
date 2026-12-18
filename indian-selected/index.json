@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T01:35:17.432815+00:00",
+ "updated": "2026-12-18T01:33:03.322731+00:00",
  "tickers": [
   {
    "ticker": "AVGO",
@@ -526,7 +526,7 @@
    "handle": "@torahulj",
    "slug": "Rahul_Jain",
    "nCalls": 27,
-   "nVideos": 34
+   "nVideos": 35
   },
   {
    "name": "Rahul Jain - Hindi",
@@ -537,6 +537,16 @@
   }
  ],
  "videos": [
+  {
+   "id": "MTEAtwjP394",
+   "title": "10 Stocks To Benefit from The India-US Trade Deal! | MUST WATCH | Rahul Jain",
+   "creator": "Rahul Jain",
+   "channels": [
+    "Rahul Jain"
+   ],
+   "published_at": "2026-12-16T14:26:22.977811+00:00",
+   "nCalls": 0
+  },
   {
    "id": "5fdzDBvMvRs",
    "title": "My Boring Portfolio outperformed 99% of Funds | Here are 5 simple strategies I used ...",
