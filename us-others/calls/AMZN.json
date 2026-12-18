@@ -3,6 +3,24 @@
  "slug": "AMZN",
  "calls": [
   {
+   "video_id": "tu6cJkhp4g4",
+   "channel": "Daniel Pronk",
+   "handle": "@danielpronk",
+   "video_title": "Google Stock Is Looking Interesting Again - Here's Why",
+   "published_at": "2026-12-17T23:55:59.640085+00:00",
+   "ticker": "AMZN",
+   "direction": "HOLD",
+   "stated_price": "~15% of portfolio, second-largest position",
+   "thesis": "HOLD (prior 10 Dec entry was a passing UNCERTAIN; reiterates his long-standing position): Amazon is the higher-quality, more diversified, more moaty cloud versus Google/Oracle and still cheap; it has been among his biggest buys this year, which is why adding another cloud is hard to justify. No fresh buy stated today — he says he is out of cash.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null,
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-18T05:05:00+00:00"
+  },
+  {
    "video_id": "hHfRmmHuGyg",
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
@@ -197,20 +215,20 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Hogue, CFA",
+   "channel": "Daniel Pronk",
    "idx": 0
   },
   {
-   "channel": "Daniel Pronk",
+   "channel": "Joseph Hogue, CFA",
    "idx": 1
   },
   {
    "channel": "Tom Nash",
-   "idx": 4
+   "idx": 5
   },
   {
    "channel": "Asymmetric Investing",
-   "idx": 13
+   "idx": 14
   }
  ]
 }
