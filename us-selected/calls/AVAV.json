@@ -3,6 +3,25 @@
  "slug": "AVAV",
  "calls": [
   {
+   "video_id": "LbiHOgo9v-w",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "Investors Are Panicking. He's Buying These Stocks Now.",
+   "published_at": "2026-12-17T23:56:13.216121+00:00",
+   "analyzed_at": "2026-12-18T07:00:00+00:00",
+   "collab": false,
+   "guest": "Dylan Jovine (Behind the Markets)",
+   "ticker": "AVAV",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "No price given; up 12%+ in last month (stated), short interest ~11%",
+   "thesis": "BUY, first tracked. Guest Dylan Jovine: AeroVironment Q2 record revenue +16%, gross margin 22%->27% on higher-margin Locust X3 laser counter-drone systems ($500m Army counter-drone order, NATO laser sale); 5 Dec earnings beat, stock bouncing as business is revalued.",
+   "base_case": "Directed-energy/laser mix keeps lifting margins and multiple; earnings momentum changes perception.",
+   "bull_case": "Counter-drone budget ($14-21bn signalled) flows to laser systems that kill $20k drones for cents.",
+   "bear_case": "~11% short interest / sector shorts; rise depends on budget actually passing and contracts secured."
+  },
+  {
    "video_id": "t2b-mdFg8rI",
    "channel": "BWB - Business With Brian",
    "handle": "@BusinessWithBrian",
@@ -18,8 +37,12 @@
  ],
  "byInf": [
   {
-   "channel": "BWB - Business With Brian",
+   "channel": "MarketBeat",
    "idx": 0
+  },
+  {
+   "channel": "BWB - Business With Brian",
+   "idx": 1
   }
  ]
 }
