@@ -3,6 +3,24 @@
  "slug": "BE",
  "calls": [
   {
+   "video_id": "g7f1PLyEF-E",
+   "channel": "Tom Nash",
+   "handle": "@TomNashTV",
+   "video_title": "A Once in a 100 Year Investment Opportunity Just Started (What I'm Buying)",
+   "published_at": "2026-12-17T16:55:59.640085+00:00",
+   "ticker": "BE",
+   "direction": "BUY",
+   "stated_price": "Down ~32-45% in past 6 months (figures vary in captions); forward PEG 0.23, down from 0.3",
+   "thesis": "First tracked BUY: Bloom Energy is on his shopping list — on-site natural-gas fuel cells bypass the grid/permits for AI data centres; revenue +138%, operating income/margin +2,700%, EPS +330% over the past year.",
+   "base_case": "Energy bottleneck plus pricing power shown by margin growth far outpacing sales.",
+   "bull_case": "Grid-independent power is exactly what the AI build-out needs, so Bloom can name its price.",
+   "bear_case": "Not calling a bottom; further downside possible.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-18T05:05:00+00:00"
+  },
+  {
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
    "video_id": "un8tQD4HKKE",
@@ -74,8 +92,12 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Hogue, CFA",
+   "channel": "Tom Nash",
    "idx": 0
+  },
+  {
+   "channel": "Joseph Hogue, CFA",
+   "idx": 1
   }
  ]
 }
