@@ -3,6 +3,24 @@
  "slug": "ORCL",
  "calls": [
   {
+   "video_id": "tu6cJkhp4g4",
+   "channel": "Daniel Pronk",
+   "handle": "@danielpronk",
+   "video_title": "Google Stock Is Looking Interesting Again - Here's Why",
+   "published_at": "2026-12-17T23:55:59.640085+00:00",
+   "ticker": "ORCL",
+   "direction": "CONDITIONAL_BUY",
+   "stated_price": "~15x this year EPS; ~12x FY2029 FCF and ~6x FY2030 EPS if guides are met; down over 60% from all-time highs, up ~29% from recent lows",
+   "thesis": "First tracked: Oracle looks compelling/cheap if it meets its goals — revenue $22.1B +38% YoY, cloud infrastructure +179% to $9B/quarter, RPO +$115B YoY, FY2027 guide $90B revenue and $8.10 EPS, 2030 guide $225B revenue and $21 EPS — but he has not bought and has made no conclusion, as Amazon/Google/Microsoft are higher-quality clouds and he already owns much Amazon.",
+   "base_case": "If Oracle gets through the capex cycle and delivers the guided profits, the current multiple is too cheap for 30-40% growth.",
+   "bull_case": "Compute demand is so high Oracle resold a returned Microsoft GPU cluster at a 12% premium before getting it back, suggesting capacity could be re-rented if OpenAI cannot pay.",
+   "bear_case": "Record $30.8B quarterly capex drove -$24.4B FCF; balance sheet is not the best, debt must be refinanced at higher rates, and much backlog is tied to OpenAI.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-18T05:05:00+00:00"
+  },
+  {
    "video_id": "Ss8Rolax8v8",
    "channel": "Jose Najarro Stocks",
    "handle": "@josenajarrostocks",
@@ -75,16 +93,20 @@
  ],
  "byInf": [
   {
-   "channel": "Jose Najarro Stocks",
+   "channel": "Daniel Pronk",
    "idx": 0
   },
   {
-   "channel": "Joseph Hogue, CFA",
+   "channel": "Jose Najarro Stocks",
    "idx": 1
   },
   {
-   "channel": "Asymmetric Investing",
+   "channel": "Joseph Hogue, CFA",
    "idx": 2
+  },
+  {
+   "channel": "Asymmetric Investing",
+   "idx": 3
   }
  ]
 }
