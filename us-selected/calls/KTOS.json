@@ -3,6 +3,25 @@
  "slug": "KTOS",
  "calls": [
   {
+   "video_id": "LbiHOgo9v-w",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "Investors Are Panicking. He's Buying These Stocks Now.",
+   "published_at": "2026-12-17T23:56:13.216121+00:00",
+   "analyzed_at": "2026-12-18T07:00:00+00:00",
+   "collab": false,
+   "guest": "Dylan Jovine (Behind the Markets)",
+   "ticker": "KTOS",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "No price given; 52-week high $134 (stated), analysts >120% upside (stated)",
+   "thesis": "BUY reiterated (last BUY 23 Oct). Guest Dylan Jovine: Kratos revenue +35%, backlog $2.65bn; Valkyrie low-cost drone with Airbus in Europe and Northrop Grumman for US Marine Corps; stock at ~50% discount / 'dollar for 40 cents' while business grows, partnering with primes rather than being acquired.",
+   "base_case": "Professionals accumulate ahead of budget passage; Europe + US demand lifts Valkyrie orders.",
+   "bull_case": "Budget passes and herd chases in; re-rating toward prior $134 high over 6-15 months.",
+   "bear_case": "Timing unknown (3-15 months); budget not yet negotiated, price action still weak despite growth."
+  },
+  {
    "video_id": "MCLfOaku5MA",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
