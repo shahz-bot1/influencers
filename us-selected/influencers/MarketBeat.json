@@ -4,6 +4,30 @@
  "slug": "MarketBeat",
  "calls": [
   {
+   "ticker": "ESLT",
+   "tickerSlug": "ESLT",
+   "direction": "BUY",
+   "date": "2026-12-17T23:56:13.216121+00:00",
+   "price": "No price given",
+   "video_id": "LbiHOgo9v-w"
+  },
+  {
+   "ticker": "AVAV",
+   "tickerSlug": "AVAV",
+   "direction": "BUY",
+   "date": "2026-12-17T23:56:13.216121+00:00",
+   "price": "No price given; up 12%+ in last month (stated), short interest ~11%",
+   "video_id": "LbiHOgo9v-w"
+  },
+  {
+   "ticker": "KTOS",
+   "tickerSlug": "KTOS",
+   "direction": "BUY",
+   "date": "2026-12-17T23:56:13.216121+00:00",
+   "price": "No price given; 52-week high $134 (stated), analysts >120% upside (stated)",
+   "video_id": "LbiHOgo9v-w"
+  },
+  {
    "ticker": "RCAT",
    "tickerSlug": "RCAT",
    "direction": "BUY",
