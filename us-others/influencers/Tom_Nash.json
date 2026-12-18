@@ -4,6 +4,54 @@
  "slug": "Tom_Nash",
  "calls": [
   {
+   "ticker": "VRT",
+   "tickerSlug": "VRT",
+   "direction": "BUY",
+   "date": "2026-12-17T16:55:59.640085+00:00",
+   "price": null,
+   "video_id": "g7f1PLyEF-E"
+  },
+  {
+   "ticker": "BE",
+   "tickerSlug": "BE",
+   "direction": "BUY",
+   "date": "2026-12-17T16:55:59.640085+00:00",
+   "price": null,
+   "video_id": "g7f1PLyEF-E"
+  },
+  {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "BUY",
+   "date": "2026-12-17T16:55:59.640085+00:00",
+   "price": null,
+   "video_id": "g7f1PLyEF-E"
+  },
+  {
+   "ticker": "GOOGL",
+   "tickerSlug": "GOOGL",
+   "direction": "BUY",
+   "date": "2026-12-17T16:55:59.640085+00:00",
+   "price": null,
+   "video_id": "g7f1PLyEF-E"
+  },
+  {
+   "ticker": "MU",
+   "tickerSlug": "MU",
+   "direction": "BUY",
+   "date": "2026-12-17T16:55:59.640085+00:00",
+   "price": null,
+   "video_id": "g7f1PLyEF-E"
+  },
+  {
+   "ticker": "SPY",
+   "tickerSlug": "SPY",
+   "direction": "BUY",
+   "date": "2026-12-17T16:55:59.640085+00:00",
+   "price": null,
+   "video_id": "g7f1PLyEF-E"
+  },
+  {
    "ticker": "NVDA",
    "tickerSlug": "NVDA",
    "direction": "BUY",
