@@ -3,6 +3,24 @@
  "slug": "NVDA",
  "calls": [
   {
+   "video_id": "g7f1PLyEF-E",
+   "channel": "Tom Nash",
+   "handle": "@TomNashTV",
+   "video_title": "A Once in a 100 Year Investment Opportunity Just Started (What I'm Buying)",
+   "published_at": "2026-12-17T16:55:59.640085+00:00",
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "stated_price": "Down 49% since June; forward PEG ~0.12-0.13",
+   "thesis": "Reiterated BUY: Nvidia is on his shopping list — revenue +103% over the past year (+20% in the past quarter), operating income +115%, EPS +102%, while the stock halved; he dismisses criticism of Jensen Huang as personal, not company-related.",
+   "base_case": "Growth freight train at a fraction of fair forward PEG (1.0 = fairly priced in his framework).",
+   "bull_case": "Fundamentals keep improving while sentiment/fear drives the price down.",
+   "bear_case": "Not calling a bottom; further downside possible.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-18T05:05:00+00:00"
+  },
+  {
    "video_id": "vnmaIjwdS40",
    "channel": "Tom Nash",
    "handle": "@TomNashTV",
@@ -429,19 +447,19 @@
   },
   {
    "channel": "Jose Najarro Stocks",
-   "idx": 1
-  },
-  {
-   "channel": "Joseph Hogue, CFA",
    "idx": 2
   },
   {
-   "channel": "Asymmetric Investing",
+   "channel": "Joseph Hogue, CFA",
    "idx": 3
   },
   {
+   "channel": "Asymmetric Investing",
+   "idx": 4
+  },
+  {
    "channel": "Daniel Pronk",
-   "idx": 6
+   "idx": 7
   }
  ]
 }
