@@ -3,6 +3,24 @@
  "slug": "ASML",
  "calls": [
   {
+   "video_id": "tu6cJkhp4g4",
+   "channel": "Daniel Pronk",
+   "handle": "@danielpronk",
+   "video_title": "Google Stock Is Looking Interesting Again - Here's Why",
+   "published_at": "2026-12-17T23:55:59.640085+00:00",
+   "ticker": "ASML",
+   "direction": "BUY",
+   "stated_price": "Added yesterday in pretty good size; ASML+TSM+AVGO together ~3% of portfolio",
+   "thesis": "Reiterated BUY: he bought this dip aggressively, is out of cash, and added to ASML as part of his self-described semiconductor ETF alongside TSM and AVGO; he views the AI sell-off as an April 2025-style valuation reset while fundamentals keep growing.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null,
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-18T05:05:00+00:00"
+  },
+  {
    "video_id": "4wxWUK6P5mQ",
    "channel": "Daniel Pronk",
    "handle": "@danielpronk",
