@@ -7800,5 +7800,23 @@
   "price_at_call": null,
   "price": null,
   "analyzed_at": "2026-12-18T05:05:00+00:00"
+ },
+ {
+  "video_id": "UUmgZxCTcU4",
+  "channel": "Brian Feroldi",
+  "handle": "@BrianFeroldiYT",
+  "video_title": "Peter Lynch: Micron Looks STUPID Cheap… It Isn't",
+  "published_at": "2026-12-18T21:55:37.469311+00:00",
+  "ticker": "MU",
+  "direction": "CONDITIONAL_BUY",
+  "stated_price": "Fair value ~$763-800/share (3x FY27E sales of ~$285B = ~$855B); cheap under $600, expensive over $1,000; current price close to fair value at recording",
+  "thesis": "First tracked Feroldi MU call: Micron at ~4x forward / ~7x trailing earnings with net income +800%+ and EPS up ~10x looks stupid cheap, but per Peter Lynch the P/E lies for cyclical-demand businesses — cyclicals look cheapest at the cycle top. Value it on price-to-sales instead: ~3x average over 10 years. On FY27E revenue ~$285B that gives ~$855B / ~$763 per share, close to the market price — so fairly valued now, a buy only under ~$600 if estimates hold.",
+  "base_case": "Revenue estimates hold (~$180B TTM, ~$285B next fiscal year, ~$330B by FY28) and ~3x sales keeps fair value near $763-800.",
+  "bull_case": "Under $600 the stock is cheap on 3x sales if the revenue estimates prove accurate.",
+  "bear_case": "Cyclical demand turns: profits, margins and revenue fall faster than sales, and the low P/E was pricing in the downturn — the Gilead lesson (bought ~$100 at 8x in 2015, sold ~$60 at 15x three years later).",
+  "stance_flip": false,
+  "price_at_call": null,
+  "price": null,
+  "analyzed_at": "2026-12-19T05:05:00+00:00"
  }
 ]
