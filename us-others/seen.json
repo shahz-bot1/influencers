@@ -493,8 +493,8 @@
  "A8juPdhm1aM": {
   "channel": "Asymmetric Investing",
   "title": "Asymmetric Portfolio Buys - November 2026",
-  "published_at": "2026-11-13T04:55:34.158414+00:00",
-  "analyzed_at": "2026-12-18T05:05:00+00:00",
+  "published_at": "2026-11-19T04:55:37.469311+00:00",
+  "analyzed_at": "2026-12-19T05:05:00+00:00",
   "alerted": false,
   "skipped": "This video is available to this channel's members on level: Billionaire (or any higher priced level)."
  },
@@ -952,5 +952,20 @@
   "published_at": "2026-12-17T16:55:59.640085+00:00",
   "analyzed_at": "2026-12-18T05:05:00+00:00",
   "alerted": true
+ },
+ "UUmgZxCTcU4": {
+  "channel": "Brian Feroldi",
+  "title": "Peter Lynch: Micron Looks STUPID Cheap… It Isn't",
+  "published_at": "2026-12-18T21:55:37.469311+00:00",
+  "analyzed_at": "2026-12-19T05:05:00+00:00",
+  "alerted": true
+ },
+ "q6lZ2bpIYtU": {
+  "channel": "Asymmetric Investing",
+  "title": "The Truth About Zeta Global — Why It's My Largest Holding",
+  "published_at": "2026-12-18T21:55:37.469311+00:00",
+  "analyzed_at": "2026-12-19T05:05:00+00:00",
+  "alerted": false,
+  "skipped": "This video is available to this channel's members on level: Billionaire (or any higher priced level)."
  }
 }
