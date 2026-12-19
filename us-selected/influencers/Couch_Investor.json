@@ -4,6 +4,14 @@
  "slug": "Couch_Investor",
  "calls": [
   {
+   "ticker": "NFLX",
+   "tickerSlug": "NFLX",
+   "direction": "BUY",
+   "date": "2026-12-19T18:58:28.647161+00:00",
+   "price": "$60-61 current (stated, down 33% YTD); probability-weighted DCF ~$83, 40-43% upside; trailing PE 17.6, forward ~17; analyst target $83.24 (stated)",
+   "video_id": "ujIToR8ABQ0"
+  },
+  {
    "ticker": "RKLB",
    "tickerSlug": "RKLB",
    "direction": "CONDITIONAL_BUY",
