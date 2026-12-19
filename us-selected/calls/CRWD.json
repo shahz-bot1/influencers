@@ -3,6 +3,24 @@
  "slug": "CRWD",
  "calls": [
   {
+   "video_id": "3m4WBhyMwIo",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "I Did Not Want to Make This Video",
+   "published_at": "2026-12-19T12:55:40.561388+00:00",
+   "analyzed_at": "2026-12-19T15:00:00+00:00",
+   "collab": false,
+   "ticker": "CRWD",
+   "direction": "AVOID",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "$232 current (stated); fair value $119; forward PE 140",
+   "thesis": "AVOID, first tracked. Great cybersecurity company benefiting from agentic AI, but $119 fair value vs $232, forward PE 140 (among the most expensive cyber stocks, 6-8x S&P average), operating margin -0.5% and ROIC ~2%; premium deserved but overdone, not a buying opportunity into 2027.",
+   "base_case": "Margin trend improves dramatically and could be attractive in ~3 years, but current price already pays for it.",
+   "bull_case": "Agentic-AI security demand keeps growth/margins inflecting faster than his DCF assumes.",
+   "bear_case": "140x forward PE with negative operating margin leaves no room for disappointment."
+  },
+  {
    "video_id": "A4ROm090z1I",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
@@ -107,16 +125,20 @@
  ],
  "byInf": [
   {
-   "channel": "MarketBeat",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
+   "channel": "MarketBeat",
+   "idx": 1
+  },
+  {
    "channel": "BWB - Business With Brian",
-   "idx": 2
+   "idx": 3
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 4
+   "idx": 5
   }
  ]
 }
