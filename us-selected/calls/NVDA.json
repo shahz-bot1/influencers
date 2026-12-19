@@ -3,6 +3,24 @@
  "slug": "NVDA",
  "calls": [
   {
+   "video_id": "-oP9QbmruhQ",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Why Is Nvidia Stock So Cheap? | NVDA Stock Analysis",
+   "published_at": "2026-12-19T14:45:40.561388+00:00",
+   "analyzed_at": "2026-12-19T15:00:00+00:00",
+   "collab": false,
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "$138 current (stated, after +11% day); fair value $267; forward PE 8.3; down ~$100 from $239 on 6 Oct (stated)",
+   "thesis": "BUY reiterated (last explicit BUY 17 Dec; 18 Dec macro mention was UNCERTAIN/no-call, no flip). Stock down ~$100 from Oct peak on Jensen Huang/Washington headlines, customers' capital constraints (Amazon payment terms extended 90 days to 12 months), Broadcom gaining XPU share and Bloomberg cutting AI capex forecasts by >$1tn over 2027-30; yet revenue $116bn (+20% QoQ, >2x YoY), Vera Rubin ~$20bn in first production quarter, FY28 growth outlook raised to ~75%, CPU revenue to more than double. At $138 vs $267 fair value he sees significant upside for high risk tolerance.",
+   "base_case": "Capital constraints extend the cycle rather than end it: customers fund more purchases as operating cash flow builds; replacement demand for 2023-24 data-centre kit supports revenue well above pre-AI levels.",
+   "bull_case": "Bloomberg-level capex (~$10tn over four years) materialises, or new catalysts (driverless, healthcare, consumer agentic AI) add on top of replacement demand.",
+   "bear_case": "Near-term headwinds persist: financing-constrained customers, lower-quality (financed) sales, Broadcom/custom XPU share gains at Nvidia/AMD expense, Huang political risk."
+  },
+  {
    "video_id": "myNOo47j5Hw",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -1385,23 +1403,23 @@
   },
   {
    "channel": "Couch Investor",
-   "idx": 3
+   "idx": 4
   },
   {
    "channel": "MarketBeat",
-   "idx": 5
-  },
-  {
-   "channel": "Mark Roussin CPA",
    "idx": 6
   },
   {
+   "channel": "Mark Roussin CPA",
+   "idx": 7
+  },
+  {
    "channel": "BWB - Business With Brian",
-   "idx": 20
+   "idx": 21
   },
   {
    "channel": "Joseph Carlson After Hours",
-   "idx": 25
+   "idx": 26
   }
  ]
 }
