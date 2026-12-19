@@ -3,6 +3,25 @@
  "slug": "RKLB",
  "calls": [
   {
+   "video_id": "U4iuzxinTZU",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "A Once In A 100 Year Investment Opportunity Just Started (Most Aren't Ready)",
+   "published_at": "2026-12-18T23:55:46.643999+00:00",
+   "analyzed_at": "2026-12-19T07:00:00+00:00",
+   "collab": false,
+   "guest": "Keith Kaplan (TradeSmith)",
+   "ticker": "RKLB",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "No price given; 64% below its high (stated)",
+   "thesis": "BUY, first tracked. Guest Keith Kaplan (TradeSmith): Rocket Lab is the 'power and the ride' space supplier — space-grade solar cells/arrays for space data centres, laser terminals (Mynaric purchase closed April, caption-garbled), and Neutron launch (Kepler booked 2028 for on-orbit compute); only public company selling launch, power and lasers to every builder. He loves the entry 64% off the high but says size it small and expect volatility.",
+   "base_case": "Space data-centre buildout proceeds (SpaceX AI1 satellites from 2027, stated) and every builder must buy solar, lasers and launch from suppliers like Rocket Lab.",
+   "bull_case": "A million-satellite buildout makes suppliers the paid layer, as Cisco/Corning/Qualcomm were in prior buildouts (his analogy).",
+   "bear_case": "Heavy spending/capital needs; stock could go lower and may not regain its high — small position only, do not bet the farm."
+  },
+  {
    "video_id": "TzOK-m0PiEs",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -150,16 +169,20 @@
  ],
  "byInf": [
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "MarketBeat",
    "idx": 0
   },
   {
-   "channel": "Couch Investor",
+   "channel": "Mark Roussin CPA",
    "idx": 1
   },
   {
+   "channel": "Couch Investor",
+   "idx": 2
+  },
+  {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 7
+   "idx": 8
   }
  ]
 }
