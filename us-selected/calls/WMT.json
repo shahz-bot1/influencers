@@ -3,6 +3,24 @@
  "slug": "WMT",
  "calls": [
   {
+   "video_id": "3m4WBhyMwIo",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "I Did Not Want to Make This Video",
+   "published_at": "2026-12-19T12:55:40.561388+00:00",
+   "analyzed_at": "2026-12-19T15:00:00+00:00",
+   "collab": false,
+   "ticker": "WMT",
+   "direction": "AVOID",
+   "flip": true,
+   "stance_flip": "FLIP: was HOLD 28 Oct 2026, now AVOID",
+   "price_at_call": "$120 current (stated); fair value $73; forward PE 37",
+   "thesis": "AVOID — FLIP from HOLD (28 Oct). One of three great-but-overvalued companies not a buying opportunity into 2027: remarkable e-commerce/logistics turnaround and now pricier than Amazon on forward PE (37), but still a brick-and-mortar retailer with 4.5% operating margin vs $73 fair value at $120.",
+   "base_case": "E-commerce/advertising scale lifts margins toward his 10-12% maximum over time, but not enough to justify $120 vs $73 fair value.",
+   "bull_case": "Store network keeps winning pickup/e-commerce share vs Amazon and margins expand faster than modelled.",
+   "bear_case": "Premium multiple for a 4.5% operating-margin, capital-intensive retailer; returns on invested capital unattractive."
+  },
+  {
    "video_id": "C8YbFBUpVXI",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -85,16 +103,16 @@
  ],
  "byInf": [
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Mark Roussin CPA",
    "idx": 1
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 4
+   "idx": 5
   }
  ]
 }
