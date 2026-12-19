@@ -3,6 +3,24 @@
  "slug": "SPCX",
  "calls": [
   {
+   "video_id": "3m4WBhyMwIo",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "I Did Not Want to Make This Video",
+   "published_at": "2026-12-19T12:55:40.561388+00:00",
+   "analyzed_at": "2026-12-19T15:00:00+00:00",
+   "collab": false,
+   "ticker": "SPCX",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "No price given in this video (aside)",
+   "thesis": "BUY reiterated (was BUY 9 Dec) in a digression: SpaceX is trading at an attractive price right now and is a much more attractive stock to buy than Tesla at current prices; he is unsure how long that lasts.",
+   "base_case": "",
+   "bull_case": "",
+   "bear_case": "Attractive pricing may not last long (stated); no bear case given in this video."
+  },
+  {
    "video_id": "pMys6XptLRs",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
