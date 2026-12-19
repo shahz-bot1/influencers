@@ -1,0 +1,31 @@
+{
+ "ticker": "VSAT",
+ "slug": "VSAT",
+ "calls": [
+  {
+   "video_id": "U4iuzxinTZU",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "A Once In A 100 Year Investment Opportunity Just Started (Most Aren't Ready)",
+   "published_at": "2026-12-18T23:55:46.643999+00:00",
+   "analyzed_at": "2026-12-19T07:00:00+00:00",
+   "collab": false,
+   "guest": "Keith Kaplan (TradeSmith)",
+   "ticker": "VSAT",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "No price given; up 85% this year / ~100% per host, ~31% below high after 12% pullback (stated)",
+   "thesis": "BUY, first tracked. Guest Keith Kaplan: Viasat is the 'pipe home' — spectrum, relays and ground stations; Space Force picked it 10 Nov to build/run the Mission Operations Center for the Golden Dome data backbone ($450m ceiling, $115m first task order, stated), NASA relay satellite launched October. Spectrum cited as worth $15bn on a $9bn company (Oppenheimer, stated); 'green zone' in TradeSmith system.",
+   "base_case": "Communication layer wins whether data centres are on Earth or in space; secure space-to-Earth pipe stays essential.",
+   "bull_case": "Last major global satellite spectrum play left while peers pay up for spectrum (SpaceX/EchoStar $17bn, Amazon/Globalstar ~$12bn, stated); room to run ~31% below high.",
+   "bear_case": "Already up ~85-100% this year; no explicit bear case given in video."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "MarketBeat",
+   "idx": 0
+  }
+ ]
+}
