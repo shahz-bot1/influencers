@@ -1,0 +1,27 @@
+{
+ "video_id": "ujIToR8ABQ0",
+ "title": "Netflix Is Making More Money Than Ever. Here's Why the Stock Is Down Over 50%",
+ "creator": "Couch Investor",
+ "published_at": "2026-12-19T18:58:28.647161+00:00",
+ "summary": "Couch Investor's third deeper company review into 2027 covers Netflix (NFLX), down 33% year to date at $60-61 stated, a $250bn company at 17.6x trailing and about 17x forward earnings, versus an $83.24 average analyst target. The bad: revenue growth is decelerating from near 30% a decade ago to an expected 13.2% this fiscal year, 10.6% in FY27 and 9.7% in FY28; viewing share is leaking to YouTube; ad revenue, though up over 80%, was cut to $2.7bn from $3bn; and content leadership has been replaced after job cuts. The good: operating margin is near 30% (34.6% in Q3), free-cash-flow margin about 20%, gross margin 48.5%; $10.8bn of buybacks in nine months with $22.3bn still authorised; pricing power and improved churn; Asia-Pacific and India growing fastest; and a sports push spanning NFL, the Women's World Cup and US Men's World Cup rights for 2030 and 2034. His probability-weighted DCF (50% base, 25% bull, 25% bear) gives about $83, 40-43% upside. Call: NFLX BUY reiterated, no flip — he owns a tiny position, might add if data shows reacceleration, and says risk/reward favours the reward, with $80 and eventually $100 possible on a rerating.",
+ "calls": [
+  {
+   "video_id": "ujIToR8ABQ0",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "Netflix Is Making More Money Than Ever. Here's Why the Stock Is Down Over 50%",
+   "published_at": "2026-12-19T18:58:28.647161+00:00",
+   "analyzed_at": "2026-12-19T23:00:00+00:00",
+   "collab": false,
+   "ticker": "NFLX",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "$60-61 current (stated, down 33% YTD); probability-weighted DCF ~$83, 40-43% upside; trailing PE 17.6, forward ~17; analyst target $83.24 (stated)",
+   "thesis": "BUY reiterated (was BUY 4 Dec, same ~$83 fair value; no flip). Episode 3 of his deeper company reviews into 2027: growth decelerating (13.2% this fiscal year, 10.6% FY27, 9.7% FY28 expected) but margins transformed — operating margin ~30% (34.6% in Q3), FCF margin ~20%, gross margin 48.5%; $10.8bn buybacks in nine months, $22.3bn still authorised (~9% of company). Ads +80% this year though cut to $2.7bn from $3bn; pricing power intact, churn improved; sports push (NFL, Women's World Cup, US Men's World Cup 2030/2034 rights ~$3.8bn stated). He owns a tiny position, might add if data shows reacceleration, and says risk/reward favours the reward; rerating could take it toward $80, eventually $100.",
+   "base_case": "Revenue growth ~10% or just above for next couple of years, operating margin 32-34% by 2030, revenue ~$76.5bn and operating income nearly doubling by 2030 (50% weight).",
+   "bull_case": "Growth reaccelerates above base (25% weight): content improves under new leadership, ads scale into 15 more countries in 2027, sports/live events lift viewing and ad demand; stock rerates toward $80-100.",
+   "bear_case": "Growth fades below 10% (25% weight), viewing share keeps leaking to YouTube (US TV share 8.7% to 7.7% stated), content disappoints and Netflix loses relevance; buybacks not aggressive enough at cheap prices would signal a problem."
+  }
+ ]
+}
