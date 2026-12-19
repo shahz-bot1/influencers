@@ -4,6 +4,46 @@
  "slug": "Parkevtate_Vosianc_CFA",
  "calls": [
   {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "BUY",
+   "date": "2026-12-19T14:45:40.561388+00:00",
+   "price": "$138 current (stated, after +11% day); fair value $267; forward PE 8.3; down ~$100 from $239 on 6 Oct (stated)",
+   "video_id": "-oP9QbmruhQ"
+  },
+  {
+   "ticker": "WMT",
+   "tickerSlug": "WMT",
+   "direction": "AVOID",
+   "date": "2026-12-19T12:55:40.561388+00:00",
+   "price": "$120 current (stated); fair value $73; forward PE 37",
+   "video_id": "3m4WBhyMwIo"
+  },
+  {
+   "ticker": "TSLA",
+   "tickerSlug": "TSLA",
+   "direction": "AVOID",
+   "date": "2026-12-19T12:55:40.561388+00:00",
+   "price": "$366 current (stated); fair value $94; forward PE 169",
+   "video_id": "3m4WBhyMwIo"
+  },
+  {
+   "ticker": "CRWD",
+   "tickerSlug": "CRWD",
+   "direction": "AVOID",
+   "date": "2026-12-19T12:55:40.561388+00:00",
+   "price": "$232 current (stated); fair value $119; forward PE 140",
+   "video_id": "3m4WBhyMwIo"
+  },
+  {
+   "ticker": "SPCX",
+   "tickerSlug": "SPCX",
+   "direction": "BUY",
+   "date": "2026-12-19T12:55:40.561388+00:00",
+   "price": "No price given in this video (aside)",
+   "video_id": "3m4WBhyMwIo"
+  },
+  {
    "ticker": "NKE",
    "tickerSlug": "NKE",
    "direction": "AVOID",
