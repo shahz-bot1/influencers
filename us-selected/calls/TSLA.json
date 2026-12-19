@@ -3,6 +3,24 @@
  "slug": "TSLA",
  "calls": [
   {
+   "video_id": "3m4WBhyMwIo",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "I Did Not Want to Make This Video",
+   "published_at": "2026-12-19T12:55:40.561388+00:00",
+   "analyzed_at": "2026-12-19T15:00:00+00:00",
+   "collab": false,
+   "ticker": "TSLA",
+   "direction": "AVOID",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "$366 current (stated); fair value $94; forward PE 169",
+   "thesis": "AVOID reiterated (prior explicit stance AVOID; Dec mentions were UNCERTAIN/no-call, no flip). Great company but valuation extreme: $94 fair value vs $366, forward PE 169 vs AI peers at 25 or below, operating margin down to 3.5% from ~18% peak, ROIC 25% to 3%, driverless rollout needs billions and years with negative FCF forecast 2026-28; SpaceX reportedly baulked at Tesla valuation in merger talks.",
+   "base_case": "Huge growth only after the driverless investment cycle, robotics later still; near term is spend, not cash flow.",
+   "bull_case": "Driverless/robotics deliver sooner and supervised FSD (~2m users at ~$99/mo, stated) scales into material AI revenue.",
+   "bear_case": "Margins and ROIC keep falling through a multi-year investment cycle priced at 169x forward earnings."
+  },
+  {
    "video_id": "C8YbFBUpVXI",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -87,20 +105,20 @@
  ],
  "byInf": [
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Mark Roussin CPA",
    "idx": 1
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 3
+   "idx": 4
   },
   {
    "channel": "Joseph Carlson After Hours",
-   "idx": 4
+   "idx": 5
   }
  ]
 }
