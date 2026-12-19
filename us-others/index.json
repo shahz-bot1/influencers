@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:58:27.112544+00:00",
+ "updated": "2026-12-19T04:58:14.093456+00:00",
  "tickers": [
   {
    "ticker": "AAOI",
@@ -1859,12 +1859,17 @@
   {
    "ticker": "MU",
    "slug": "MU",
-   "lastDate": "2026-12-17T16:55:59.640085+00:00",
+   "lastDate": "2026-12-18T21:55:37.469311+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 3,
      "avg": "$14.6"
+    },
+    {
+     "dir": "CONDITIONAL_BUY",
+     "n": 1,
+     "avg": null
     },
     {
      "dir": "SELL",
@@ -1878,6 +1883,7 @@
     }
    ],
    "influencers": [
+    "Brian Feroldi",
     "Tom Nash",
     "Daniel Pronk",
     "Joseph Hogue, CFA",
@@ -1885,7 +1891,7 @@
     "Asymmetric Investing"
    ],
    "lastStated": "$782bn market cap",
-   "nCalls": 12
+   "nCalls": 13
   },
   {
    "ticker": "NBIS",
@@ -3211,8 +3217,8 @@
    "name": "Brian Feroldi",
    "handle": "@BrianFeroldiYT",
    "slug": "Brian_Feroldi",
-   "nCalls": 2,
-   "nVideos": 3
+   "nCalls": 3,
+   "nVideos": 4
   },
   {
    "name": "Daniel Pronk",
@@ -3272,6 +3278,16 @@
   }
  ],
  "videos": [
+  {
+   "id": "UUmgZxCTcU4",
+   "title": "Peter Lynch: Micron Looks STUPID Cheap… It Isn't",
+   "creator": "Brian Feroldi",
+   "channels": [
+    "Brian Feroldi"
+   ],
+   "published_at": "2026-12-18T21:55:37.469311+00:00",
+   "nCalls": 1
+  },
   {
    "id": "tu6cJkhp4g4",
    "title": "Google Stock Is Looking Interesting Again - Here's Why",
