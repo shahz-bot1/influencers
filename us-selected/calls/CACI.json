@@ -1,0 +1,31 @@
+{
+ "ticker": "CACI",
+ "slug": "CACI",
+ "calls": [
+  {
+   "video_id": "U4iuzxinTZU",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "A Once In A 100 Year Investment Opportunity Just Started (Most Aren't Ready)",
+   "published_at": "2026-12-18T23:55:46.643999+00:00",
+   "analyzed_at": "2026-12-19T07:00:00+00:00",
+   "collab": false,
+   "guest": "Keith Kaplan (TradeSmith)",
+   "ticker": "CACI",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "No price given; all-time high this month, up 23% since January mention, $15bn market cap (stated)",
+   "thesis": "BUY, first tracked. Guest Keith Kaplan: CACI is the 'lock on the door' — classified networks and laser links governments trust; $212m Space Force network-modernisation task order (14 bases), 50+ optical laser terminals in LEO, $2.6bn ArcA space-sensor deal tied to Golden Dome, $34bn backlog, guidance raised (all stated). 'Green' in TradeSmith system, PE low vs cyber peers.",
+   "base_case": "Government space/cyber spending steps up as data volume to and from space grows; backlog converts.",
+   "bull_case": "All-time-high momentum with reasonable valuation vs CrowdStrike-type cyber multiples; security essential as AI hacking rises.",
+   "bear_case": "At all-time high after run; no explicit bear case given in video."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "MarketBeat",
+   "idx": 0
+  }
+ ]
+}
