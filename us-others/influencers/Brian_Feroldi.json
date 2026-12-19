@@ -4,6 +4,14 @@
  "slug": "Brian_Feroldi",
  "calls": [
   {
+   "ticker": "MU",
+   "tickerSlug": "MU",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-18T21:55:37.469311+00:00",
+   "price": null,
+   "video_id": "UUmgZxCTcU4"
+  },
+  {
    "ticker": "ANT",
    "tickerSlug": "ANT",
    "direction": "CONDITIONAL_BUY",
