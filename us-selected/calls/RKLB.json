@@ -3,6 +3,24 @@
  "slug": "RKLB",
  "calls": [
   {
+   "video_id": "usRKlmPj97I",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "Santa Rally or Bull Trap. Here's What I'm Actually Doing",
+   "published_at": "2026-12-20T21:58:30.991471+00:00",
+   "analyzed_at": "2026-12-20T23:00:00+00:00",
+   "collab": false,
+   "ticker": "RKLB",
+   "direction": "CONDITIONAL_BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "~$50-$55 (stated, down from $150 peak and $45-$46 intraweek); wants above $60",
+   "thesis": "CONDITIONAL_BUY reiterated (was CONDITIONAL_BUY 13 Dec, no flip): took a major hit after the Iridium acquisition completed, which he calls market stupidity — Iridium brings cash flow needed to fund a Neutron launch in H1 2027. More comfortable adding above $60 and holding there (caption garbled at this point).",
+   "base_case": "Holds above $60; Neutron launch H1 2027 funded by Iridium cash flow.",
+   "bull_case": "",
+   "bear_case": "Needs the cash to invest; price action weak since the deal closed."
+  },
+  {
    "video_id": "U4iuzxinTZU",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
@@ -169,20 +187,20 @@
  ],
  "byInf": [
   {
-   "channel": "MarketBeat",
+   "channel": "Couch Investor",
    "idx": 0
   },
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "MarketBeat",
    "idx": 1
   },
   {
-   "channel": "Couch Investor",
+   "channel": "Mark Roussin CPA",
    "idx": 2
   },
   {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 8
+   "idx": 9
   }
  ]
 }
