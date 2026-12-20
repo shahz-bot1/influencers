@@ -3,6 +3,24 @@
  "slug": "MELI",
  "calls": [
   {
+   "video_id": "usRKlmPj97I",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "Santa Rally or Bull Trap. Here's What I'm Actually Doing",
+   "published_at": "2026-12-20T21:58:30.991471+00:00",
+   "analyzed_at": "2026-12-20T23:00:00+00:00",
+   "collab": false,
+   "ticker": "MELI",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "$1,456 (stated); double bottom at $1,355",
+   "thesis": "BUY reiterated (was BUY 5 Nov, no flip): fundamentally excellent business at a less expensive price; double bottom at $1,355, resistance much higher (figure garbled in captions).",
+   "base_case": "Double bottom holds; rerating from a cheaper entry.",
+   "bull_case": "",
+   "bear_case": ""
+  },
+  {
    "video_id": "Ntur-NHiTLw",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -207,24 +225,24 @@
  ],
  "byInf": [
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Couch Investor",
    "idx": 0
   },
   {
-   "channel": "MarketBeat",
+   "channel": "Mark Roussin CPA",
    "idx": 1
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "MarketBeat",
    "idx": 2
   },
   {
-   "channel": "Couch Investor",
-   "idx": 4
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 3
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 11
+   "idx": 12
   }
  ]
 }
