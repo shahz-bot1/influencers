@@ -3,6 +3,42 @@
  "slug": "NVDA",
  "calls": [
   {
+   "video_id": "usRKlmPj97I",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "Santa Rally or Bull Trap. Here's What I'm Actually Doing",
+   "published_at": "2026-12-20T21:58:30.991471+00:00",
+   "analyzed_at": "2026-12-20T23:00:00+00:00",
+   "collab": false,
+   "ticker": "NVDA",
+   "direction": "HOLD",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "$141 (stated, still very cheap)",
+   "thesis": "HOLD reiterated (was HOLD 13 Dec, no flip): still very cheap at $141 with a huge overhang; once it disappears a quick rerating follows, timing unknown. Small position in the book; GPU-rental headline economics unconfirmed.",
+   "base_case": "Overhang clears and the rerating comes quickly.",
+   "bull_case": "",
+   "bear_case": "Overhang duration unknown; rental-model terms unconfirmed."
+  },
+  {
+   "video_id": "7auRzjlTeNI",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Billionaire Bill Ackman Says Stocks are \"Stupid Cheap\" Right Now",
+   "published_at": "2026-12-20T13:55:32.069357+00:00",
+   "analyzed_at": "2026-12-20T15:00:00+00:00",
+   "collab": false,
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "No price given in this video (aside)",
+   "thesis": "BUY reiterated (was BUY 19 Dec, no flip) in an aside: Nvidia is one of the largest positions in his portfolio and he is interested in making it an even bigger position.",
+   "base_case": "",
+   "bull_case": "",
+   "bear_case": "No bear case given in this video."
+  },
+  {
    "video_id": "-oP9QbmruhQ",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -1398,28 +1434,28 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Couch Investor",
    "idx": 0
   },
   {
-   "channel": "Couch Investor",
-   "idx": 4
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 1
   },
   {
    "channel": "MarketBeat",
-   "idx": 6
+   "idx": 8
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 7
+   "idx": 9
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 21
+   "idx": 23
   },
   {
    "channel": "Joseph Carlson After Hours",
-   "idx": 26
+   "idx": 28
   }
  ]
 }
