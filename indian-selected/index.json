@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:33:03.322731+00:00",
+ "updated": "2026-12-20T01:30:08.316829+00:00",
  "tickers": [
   {
    "ticker": "AVGO",
@@ -526,7 +526,7 @@
    "handle": "@torahulj",
    "slug": "Rahul_Jain",
    "nCalls": 27,
-   "nVideos": 35
+   "nVideos": 36
   },
   {
    "name": "Rahul Jain - Hindi",
@@ -537,6 +537,16 @@
   }
  ],
  "videos": [
+  {
+   "id": "rzRa-iCG68w",
+   "title": "I Bought a ₹30 Lakh Plot! Revealing the Location, Builder & Investment Strategy - Rahul Jain",
+   "creator": "Rahul Jain",
+   "channels": [
+    "Rahul Jain"
+   ],
+   "published_at": "2026-12-19T14:26:23.079683+00:00",
+   "nCalls": 0
+  },
   {
    "id": "MTEAtwjP394",
    "title": "10 Stocks To Benefit from The India-US Trade Deal! | MUST WATCH | Rahul Jain",
