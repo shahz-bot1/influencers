@@ -3,6 +3,24 @@
  "slug": "SOXX",
  "calls": [
   {
+   "video_id": "Iwb_JMy--hI",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "The AI Trade is FAR from Over (3 Stocks I'm Buying the DIP on)",
+   "published_at": "2026-12-20T15:58:30.991471+00:00",
+   "analyzed_at": "2026-12-20T23:00:00+00:00",
+   "collab": false,
+   "ticker": "SOXX",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "No price given in this video",
+   "thesis": "BUY reiterated (was BUY 17 Dec, no flip): bought the semiconductor ETF as a vehicle for AMD (largest weighting) and Broadcom (~8%) exposure while buying the AI dip.",
+   "base_case": "",
+   "bull_case": "",
+   "bear_case": ""
+  },
+  {
    "video_id": "zh1w5LSHOUQ",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
