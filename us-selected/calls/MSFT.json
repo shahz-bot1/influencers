@@ -3,6 +3,24 @@
  "slug": "MSFT",
  "calls": [
   {
+   "video_id": "7auRzjlTeNI",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Billionaire Bill Ackman Says Stocks are \"Stupid Cheap\" Right Now",
+   "published_at": "2026-12-20T13:55:32.069357+00:00",
+   "analyzed_at": "2026-12-20T15:00:00+00:00",
+   "collab": false,
+   "ticker": "MSFT",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "$439 current (stated); fair value $630; Ackman cited ~24x earnings",
+   "thesis": "BUY reiterated (last explicit BUY 11 Dec; 17 Dec was UNCERTAIN price-target only, no flip). Agrees with Ackman that Microsoft is meaningfully undervalued — at least 40% on his numbers; he owns it, having bought after an earnings-driven crash earlier this year. Azure, Microsoft 365 and enterprise AI are Ackman's stated attractions, which he endorses.",
+   "base_case": "Fair value $630 vs $439 current.",
+   "bull_case": "Enterprise AI/Azure growth sustains the re-rating toward fair value.",
+   "bear_case": "No bear case given in this video; he notes some stocks he follows do look expensive, unlike MSFT."
+  },
+  {
    "video_id": "eX8uHhSAiFQ",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -231,19 +249,19 @@
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 3
-  },
-  {
-   "channel": "BWB - Business With Brian",
    "idx": 4
   },
   {
+   "channel": "BWB - Business With Brian",
+   "idx": 5
+  },
+  {
    "channel": "MarketBeat",
-   "idx": 6
+   "idx": 7
   },
   {
    "channel": "Joseph Carlson After Hours",
-   "idx": 13
+   "idx": 14
   }
  ]
 }
