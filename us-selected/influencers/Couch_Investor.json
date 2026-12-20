@@ -4,6 +4,134 @@
  "slug": "Couch_Investor",
  "calls": [
   {
+   "ticker": "NBIS",
+   "tickerSlug": "NBIS",
+   "direction": "BUY",
+   "date": "2026-12-20T21:58:30.991471+00:00",
+   "price": "No price given in this video (was $85 recently, $160 two months ago, as captioned)",
+   "video_id": "usRKlmPj97I"
+  },
+  {
+   "ticker": "META",
+   "tickerSlug": "META",
+   "direction": "HOLD",
+   "date": "2026-12-20T21:58:30.991471+00:00",
+   "price": "$712 close (stated, breakout); watch $725-$750; floor under $700 at $676",
+   "video_id": "usRKlmPj97I"
+  },
+  {
+   "ticker": "GOOGL",
+   "tickerSlug": "GOOGL",
+   "direction": "BUY",
+   "date": "2026-12-20T21:58:30.991471+00:00",
+   "price": "$282 (stated, was $265 intraweek; still under $300)",
+   "video_id": "usRKlmPj97I"
+  },
+  {
+   "ticker": "BIDU",
+   "tickerSlug": "BIDU",
+   "direction": "BUY",
+   "date": "2026-12-20T21:58:30.991471+00:00",
+   "price": "No price given in this video",
+   "video_id": "usRKlmPj97I"
+  },
+  {
+   "ticker": "AVGO",
+   "tickerSlug": "AVGO",
+   "direction": "BUY",
+   "date": "2026-12-20T21:58:30.991471+00:00",
+   "price": "Breakout toward $400 (stated; was just under $300 not long ago)",
+   "video_id": "usRKlmPj97I"
+  },
+  {
+   "ticker": "SOFI",
+   "tickerSlug": "SOFI",
+   "direction": "BUY",
+   "date": "2026-12-20T21:58:30.991471+00:00",
+   "price": "Back above $13 (stated); major resistance $15.80",
+   "video_id": "usRKlmPj97I"
+  },
+  {
+   "ticker": "UBER",
+   "tickerSlug": "UBER",
+   "direction": "BUY",
+   "date": "2026-12-20T21:58:30.991471+00:00",
+   "price": "No price given in this video (down close to 30% YTD, as captioned)",
+   "video_id": "usRKlmPj97I"
+  },
+  {
+   "ticker": "NFLX",
+   "tickerSlug": "NFLX",
+   "direction": "BUY",
+   "date": "2026-12-20T21:58:30.991471+00:00",
+   "price": "No price given in this video (half position still alive)",
+   "video_id": "usRKlmPj97I"
+  },
+  {
+   "ticker": "MU",
+   "tickerSlug": "MU",
+   "direction": "BUY",
+   "date": "2026-12-20T21:58:30.991471+00:00",
+   "price": "No price given in this video",
+   "video_id": "usRKlmPj97I"
+  },
+  {
+   "ticker": "NU",
+   "tickerSlug": "NU",
+   "direction": "BUY",
+   "date": "2026-12-20T21:58:30.991471+00:00",
+   "price": "$12.76 close (stated, was under $12 intraweek); resistance $13.45; above $13 would be great",
+   "video_id": "usRKlmPj97I"
+  },
+  {
+   "ticker": "AXON",
+   "tickerSlug": "AXON",
+   "direction": "BUY",
+   "date": "2026-12-20T21:58:30.991471+00:00",
+   "price": "$440 close (stated); technical buy zone $425-$440; next resistance $462; $400 more attractive",
+   "video_id": "usRKlmPj97I"
+  },
+  {
+   "ticker": "RKLB",
+   "tickerSlug": "RKLB",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-20T21:58:30.991471+00:00",
+   "price": "~$50-$55 (stated, down from $150 peak and $45-$46 intraweek); wants above $60",
+   "video_id": "usRKlmPj97I"
+  },
+  {
+   "ticker": "MELI",
+   "tickerSlug": "MELI",
+   "direction": "BUY",
+   "date": "2026-12-20T21:58:30.991471+00:00",
+   "price": "$1,456 (stated); double bottom at $1,355",
+   "video_id": "usRKlmPj97I"
+  },
+  {
+   "ticker": "RDDT",
+   "tickerSlug": "RDDT",
+   "direction": "HOLD",
+   "date": "2026-12-20T21:58:30.991471+00:00",
+   "price": "Back above $100 (stated)",
+   "video_id": "usRKlmPj97I"
+  },
+  {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "HOLD",
+   "date": "2026-12-20T21:58:30.991471+00:00",
+   "price": "$141 (stated, still very cheap)",
+   "video_id": "usRKlmPj97I"
+  },
+  {
+   "ticker": "FICO",
+   "tickerSlug": "FICO",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-20T21:58:30.991471+00:00",
+   "price": "$633 (stated; watchlist entry $620)",
+   "video_id": "usRKlmPj97I"
+  },
+  {
    "ticker": "NFLX",
    "tickerSlug": "NFLX",
    "direction": "BUY",
