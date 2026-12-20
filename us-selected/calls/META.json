@@ -3,6 +3,24 @@
  "slug": "META",
  "calls": [
   {
+   "video_id": "usRKlmPj97I",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "Santa Rally or Bull Trap. Here's What I'm Actually Doing",
+   "published_at": "2026-12-20T21:58:30.991471+00:00",
+   "analyzed_at": "2026-12-20T23:00:00+00:00",
+   "collab": false,
+   "ticker": "META",
+   "direction": "HOLD",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "$712 close (stated, breakout); watch $725-$750; floor under $700 at $676",
+   "thesis": "HOLD reiterated (was HOLD 10 Dec never-sell list, no flip): added a lot in the $500-$600 range over past months, now his #2 position at 9.46% (as captioned); breakout of the pullback zone, no new buying stated at $712.",
+   "base_case": "Expansion continues toward $725-$750 with $676 as floor.",
+   "bull_case": "",
+   "bear_case": "Weaker 2027 capex guidance would help big tech FCF; stronger capex could hit the names — late-January earnings decide."
+  },
+  {
    "video_id": "pQyMFO41RBs",
    "channel": "Joseph Carlson After Hours",
    "handle": "@JosephCarlsonAfterHours",
@@ -631,24 +649,24 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Carlson After Hours",
+   "channel": "Couch Investor",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Joseph Carlson After Hours",
    "idx": 1
   },
   {
-   "channel": "Couch Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 2
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 9
+   "idx": 10
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 11
+   "idx": 12
   }
  ]
 }
