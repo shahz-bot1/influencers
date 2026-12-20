@@ -3,6 +3,24 @@
  "slug": "MU",
  "calls": [
   {
+   "video_id": "usRKlmPj97I",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "Santa Rally or Bull Trap. Here's What I'm Actually Doing",
+   "published_at": "2026-12-20T21:58:30.991471+00:00",
+   "analyzed_at": "2026-12-20T23:00:00+00:00",
+   "collab": false,
+   "ticker": "MU",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "No price given in this video",
+   "thesis": "BUY reiterated (was BUY 6 Dec, no flip): added a little Micron in the eToro trading portfolio since the last update; otherwise that portfolio unchanged.",
+   "base_case": "",
+   "bull_case": "",
+   "bear_case": "Weaker 2027 capex guidance would hurt chip makers."
+  },
+  {
    "video_id": "JIVD_-J5Mjc",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -743,24 +761,24 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Couch Investor",
    "idx": 0
   },
   {
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 1
+  },
+  {
    "channel": "MarketBeat",
-   "idx": 2
+   "idx": 3
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 4
-  },
-  {
-   "channel": "Couch Investor",
-   "idx": 7
+   "idx": 5
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 13
+   "idx": 14
   }
  ]
 }
