@@ -4,6 +4,46 @@
  "slug": "Mark_Roussin_CPA",
  "calls": [
   {
+   "ticker": "AMD",
+   "tickerSlug": "AMD",
+   "direction": "BUY",
+   "date": "2026-12-20T15:58:30.991471+00:00",
+   "price": "~$513 current (stated, ~25% below $658 high); Edge score ~75",
+   "video_id": "Iwb_JMy--hI"
+  },
+  {
+   "ticker": "AVGO",
+   "tickerSlug": "AVGO",
+   "direction": "BUY",
+   "date": "2026-12-20T15:58:30.991471+00:00",
+   "price": "$391 current (stated, ~20% below $495 high); Edge score 83; analyst targets cited $470-$690",
+   "video_id": "Iwb_JMy--hI"
+  },
+  {
+   "ticker": "TSM",
+   "tickerSlug": "TSM",
+   "direction": "BUY",
+   "date": "2026-12-20T15:58:30.991471+00:00",
+   "price": "~$355 current (stated, ~25% below $487 October high); Edge score 88; ~15x forward earnings; average analyst target ~$580",
+   "video_id": "Iwb_JMy--hI"
+  },
+  {
+   "ticker": "SOXX",
+   "tickerSlug": "SOXX",
+   "direction": "BUY",
+   "date": "2026-12-20T15:58:30.991471+00:00",
+   "price": "No price given in this video",
+   "video_id": "Iwb_JMy--hI"
+  },
+  {
+   "ticker": "QQQ",
+   "tickerSlug": "QQQ",
+   "direction": "BUY",
+   "date": "2026-12-20T15:58:30.991471+00:00",
+   "price": "No price given in this video",
+   "video_id": "Iwb_JMy--hI"
+  },
+  {
    "ticker": "SOXX",
    "tickerSlug": "SOXX",
    "direction": "BUY",
