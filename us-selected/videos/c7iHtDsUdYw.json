@@ -1,0 +1,27 @@
+{
+ "video_id": "c7iHtDsUdYw",
+ "title": "Am I Selling Netflix Stock for Tax Loss Harvesting? | NFLX Stock Analysis",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-20T12:55:32.069357+00:00",
+ "summary": "Parkevtate Vosianc answers whether he is tax-loss harvesting Netflix after a hard 2026: the stock jumped to about $120 after walking away from the Warner Bros acquisition, then fell to $58.61 as engagement growth proved extremely slow, down 35% year to date near its 52-week low. His answer is no sale — Netflix is now his largest position at about 10% of his portfolio and he is interested in accumulating toward his roughly 20% maximum, calling it one of the best stocks to buy heading into 2027. The strategy review is mixed: best-in-class global distribution, but ad-selling plumbing still has hiccups, discovery and recommendations lag Meta and YouTube, and gaming spend is a distraction he has never liked. He likes the live-events push, including FIFA World Cup rights, because events drive membership and ad revenue beyond viewing time. Analyst EPS growth forecasts have fallen from about 30% to about 21% a year, still above the forward PE, so the PEG ratio is below 1. Operating margin is 31.7% trailing twelve months and expanding as revenue grows faster than content spend; return on invested capital is over 32%, a record. Risks: the short-form viewing shift, weak discovery, ad monetisation, gaming, and negative sentiment since the 2025 Warner Bros bid with no clear catalyst. Call: NFLX BUY reiterated, fair value over $100 against $58.61.",
+ "calls": [
+  {
+   "video_id": "c7iHtDsUdYw",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Am I Selling Netflix Stock for Tax Loss Harvesting? | NFLX Stock Analysis",
+   "published_at": "2026-12-20T12:55:32.069357+00:00",
+   "analyzed_at": "2026-12-20T15:00:00+00:00",
+   "collab": false,
+   "ticker": "NFLX",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "$58.61 current (stated, near 52-week low, down 35% YTD from ~$120); fair value over $100",
+   "thesis": "BUY reiterated (was BUY 2 Dec and again in today's Ackman video, no flip) — and no tax-loss sale: Netflix is now his largest position at ~10% of portfolio and he is interested in accumulating toward his ~20% maximum. One of the best stocks to buy heading into 2027: EPS growth forecasts have fallen from ~30% to ~21%/yr but still exceed the forward PE (PEG below 1), operating margin 31.7% TTM and expanding, ROIC over 32% at a record high, proven content capital allocation.",
+   "base_case": "Revenue grows faster than content spend so margins keep expanding; live events (incl. FIFA World Cup rights) drive membership and ad revenue.",
+   "bull_case": "One or two quarters of outperformance turn sentiment; ad tier and global distribution still early, under 10% of US TV viewing time.",
+   "bear_case": "Short-form viewing shift, weak discovery/recommendations, ad-monetisation hiccups, gaming spend he calls a distraction, and negative sentiment since the 2025 Warner Bros bid with no clear catalyst."
+  }
+ ]
+}
