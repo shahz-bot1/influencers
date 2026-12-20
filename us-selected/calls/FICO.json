@@ -3,6 +3,24 @@
  "slug": "FICO",
  "calls": [
   {
+   "video_id": "usRKlmPj97I",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "Santa Rally or Bull Trap. Here's What I'm Actually Doing",
+   "published_at": "2026-12-20T21:58:30.991471+00:00",
+   "analyzed_at": "2026-12-20T23:00:00+00:00",
+   "collab": false,
+   "ticker": "FICO",
+   "direction": "CONDITIONAL_BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "$633 (stated; watchlist entry $620)",
+   "thesis": "CONDITIONAL_BUY reiterated (was CONDITIONAL_BUY 5 Nov, no flip): added FICO to the watchlist at $620, now $633; very good, very profitable company with political pressure on the name, but a near-monopoly customers keep paying for because scoring mistakes cost far more. The one name he might buy soon, to diversify; otherwise no buying planned, cash ~$9,000 and short.",
+   "base_case": "Diversifying add if it comes back toward his $620 watchlist level.",
+   "bull_case": "",
+   "bear_case": "Political pressure on the name."
+  },
+  {
    "video_id": "NdFwZC9wMBA",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -66,11 +84,11 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Couch Investor",
    "idx": 0
   },
   {
-   "channel": "Couch Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 1
   }
  ]
