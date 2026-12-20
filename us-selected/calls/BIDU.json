@@ -3,6 +3,24 @@
  "slug": "BIDU",
  "calls": [
   {
+   "video_id": "usRKlmPj97I",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "Santa Rally or Bull Trap. Here's What I'm Actually Doing",
+   "published_at": "2026-12-20T21:58:30.991471+00:00",
+   "analyzed_at": "2026-12-20T23:00:00+00:00",
+   "collab": false,
+   "ticker": "BIDU",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "No price given in this video",
+   "thesis": "BUY first tracked for Couch Investor: bought Baidu as part of rotating into more undervalued names with fewer question marks for 2027. No price, size or thesis detail given in this video.",
+   "base_case": "",
+   "bull_case": "",
+   "bear_case": ""
+  },
+  {
    "video_id": "Tf5RLDGvZ4k",
    "channel": "The German Value Investor",
    "handle": "@TheGermanValueInvestor",
@@ -22,8 +40,12 @@
  ],
  "byInf": [
   {
-   "channel": "The German Value Investor",
+   "channel": "Couch Investor",
    "idx": 0
+  },
+  {
+   "channel": "The German Value Investor",
+   "idx": 1
   }
  ]
 }
