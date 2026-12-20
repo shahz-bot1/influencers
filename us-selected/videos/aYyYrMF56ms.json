@@ -1,0 +1,27 @@
+{
+ "video_id": "aYyYrMF56ms",
+ "title": "Why Is HIMS Stock Crashing, and is it a Generational Buying Opportunity Before 2027?",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-20T15:58:30.991471+00:00",
+ "summary": "Parkevtate Vosianc asks whether Hims & Hers, down 64% year to date in 2026 to about $12 a share near its 52-week low, is a generational buying opportunity before 2027. The fall reflects aggressive growth spending that has cut margins and inflected operating-cash-flow-to-sales down from near 20%, a subscriber decline from 2.9 million in Q2 to 2.8 million in Q3 2026, and the long disagreement with Novo Nordisk over weight-loss drugs. Against that, management targets at least $6.5 billion of revenue and $1.3 billion of adjusted EBITDA by 2030, versus $2.87 billion of trailing revenue, funded by acquisitions: an outsourcing facility, a lab, a peptide facility ahead of a peptide launch, YourBio, Zava for international expansion, a Canada launch and Eucalyptus. Monthly revenue per subscriber is $105, up 49% year over year from $80 at the start of 2026, and could reach about $200; revenue per employee is up roughly 20% since 2022 to $1.15 million, while R&D is only 7.4% of revenue. He wants milestones next quarter — subscribers, revenue per subscriber, international progress. The stock trades at 40x forward earnings, its cheapest ever; his revised DCF, with a weaker balance sheet and lower free-cash-flow estimates, gives $18.72 fair value. Call: HIMS BUY reiterated for high-risk-tolerance investors; he expects to add it within weeks or months but holds only about 1% cash and may need to sell something first. Some caption figures are garbled.",
+ "calls": [
+  {
+   "video_id": "aYyYrMF56ms",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Why Is HIMS Stock Crashing, and is it a Generational Buying Opportunity Before 2027?",
+   "published_at": "2026-12-20T15:58:30.991471+00:00",
+   "analyzed_at": "2026-12-20T23:00:00+00:00",
+   "collab": false,
+   "ticker": "HIMS",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "~$12 current (stated, near 52-week low, down 64% YTD 2026); DCF fair value $18.72 (revised down); forward PE 40",
+   "thesis": "BUY reiterated (was BUY 12 Nov, no flip): he calls it a generational buying opportunity for high-risk-tolerance investors and expects to add it to his portfolio in the coming weeks/months, though he holds only ~1% cash and may need to sell something first. 2030 targets at least $6.5bn revenue and $1.3bn adjusted EBITDA vs $2.87bn TTM revenue; monthly revenue per subscriber $105, +49% YoY; revenue per employee up ~20% since 2022 to $1.15m.",
+   "base_case": "Subscriber growth resumes, revenue per subscriber keeps rising toward ~$200, and international expansion (Zava, Canada, Eucalyptus) plus peptides deliver milestones.",
+   "bull_case": "Hits the 2030 targets — at $12 the price is extremely attractive for a business on that path; disrupts legacy healthcare on price and experience.",
+   "bear_case": "Subscribers fell Q2 to Q3 2026 (2.9m to 2.8m) despite heavy growth spending; margins and operating-cash-flow-to-sales inflected down; balance sheet weaker (less cash, more debt); Novo Nordisk dispute overhang."
+  }
+ ]
+}
