@@ -3,6 +3,24 @@
  "slug": "SERV",
  "calls": [
   {
+   "video_id": "3kdEG3-lm-4",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Why Is Serve Robotics Stock Crashing, and is it a Buying Opportunity? | SERV Stock Analysis",
+   "published_at": "2026-12-20T16:58:30.991471+00:00",
+   "analyzed_at": "2026-12-20T23:00:00+00:00",
+   "collab": false,
+   "ticker": "SERV",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "$2.16 current (stated, down 82% YTD 2026); DCF fair value ~$3; forward P/S 8.8",
+   "thesis": "BUY reiterated (was BUY 21 Oct, no flip; he says so explicitly, dated 18 Dec in the video). High-risk/high-reward only: revenue +69% YoY despite the Uber exclusive ending, new partners signed, $198m cash and short-term investments vs $6.7m long-term debt, forward P/S 8.8 is the cheapest it has been. Q4 revenue guided ~$3m (4.5x YoY, as captioned); opex cut $20m after Uber.",
+   "base_case": "Hits its next milestones on the cash runway and can raise again at better terms; unit economics improve with technology and integration.",
+   "bull_case": "Restaurants cut delivery cost per meal vs human drivers and food arrives at temperature, unlocking large demand.",
+   "bear_case": "Still losing over $100m a year on the bottom line; unit economics do not work yet; management tempered growth after losing Uber's stable revenue; highly speculative."
+  },
+  {
    "video_id": "x6Xn6E_j434",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
