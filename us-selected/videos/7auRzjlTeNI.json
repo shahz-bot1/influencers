@@ -1,0 +1,63 @@
+{
+ "video_id": "7auRzjlTeNI",
+ "title": "Billionaire Bill Ackman Says Stocks are \"Stupid Cheap\" Right Now",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-20T13:55:32.069357+00:00",
+ "summary": "Parkevtate Vosianc reacts to Bill Ackman's post calling the stocks he knows 'really cheap. Stupid cheap', and says their research keeps aligning — he added Uber and later Netflix as undervalued weeks before Ackman said the same — unlike Cathie Wood's estimates, which need very large inputs in his models, Tesla included. He does not think everything he follows is cheap; some names look expensive, but many look undervalued and he has been upgrading stocks to buy for weeks. Ackman's two examples: Microsoft, bought by Pershing Square after a substantial decline for Azure, the 365 ecosystem and enterprise AI at about 24x earnings; Parkevtate's fair value is $630 against a $439 market price, at least 40% undervalued, and he bought it after an earnings-driven crash earlier this year. And Netflix, re-entered by Pershing for retention and international viewing; he cites the best retention in the industry, strong international engagement (India local content as the example), slow US engagement that management can course-correct, and poor investor communication after dropping subscriber and then engagement reporting. His fair value is over $100 against $60, roughly 60% undervalued, one of the cheapest stocks he owns. Nvidia, he adds, is one of his largest positions and he wants it bigger. Calls: MSFT BUY reiterated, NFLX BUY reiterated, NVDA BUY reiterated; UBER and TSLA passing mentions only, no stance restated.",
+ "calls": [
+  {
+   "video_id": "7auRzjlTeNI",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Billionaire Bill Ackman Says Stocks are \"Stupid Cheap\" Right Now",
+   "published_at": "2026-12-20T13:55:32.069357+00:00",
+   "analyzed_at": "2026-12-20T15:00:00+00:00",
+   "collab": false,
+   "ticker": "MSFT",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "$439 current (stated); fair value $630; Ackman cited ~24x earnings",
+   "thesis": "BUY reiterated (last explicit BUY 11 Dec; 17 Dec was UNCERTAIN price-target only, no flip). Agrees with Ackman that Microsoft is meaningfully undervalued — at least 40% on his numbers; he owns it, having bought after an earnings-driven crash earlier this year. Azure, Microsoft 365 and enterprise AI are Ackman's stated attractions, which he endorses.",
+   "base_case": "Fair value $630 vs $439 current.",
+   "bull_case": "Enterprise AI/Azure growth sustains the re-rating toward fair value.",
+   "bear_case": "No bear case given in this video; he notes some stocks he follows do look expensive, unlike MSFT."
+  },
+  {
+   "video_id": "7auRzjlTeNI",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Billionaire Bill Ackman Says Stocks are \"Stupid Cheap\" Right Now",
+   "published_at": "2026-12-20T13:55:32.069357+00:00",
+   "analyzed_at": "2026-12-20T15:00:00+00:00",
+   "collab": false,
+   "ticker": "NFLX",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "$60 current (stated); fair value over $100",
+   "thesis": "BUY reiterated (was BUY 2 Dec, no flip). Agrees with Ackman that Netflix is one of the cheapest stocks either owns, roughly 60% undervalued on his estimates; best-in-industry retention and strong international engagement growth outweigh slow US engagement. He is a shareholder and wants better investor communication on engagement metrics.",
+   "base_case": "Fair value over $100 vs $60 current; international growth and retention hold.",
+   "bull_case": "Local-content playbook (India example) lifts US engagement; management course-corrects.",
+   "bear_case": "US engagement growing only low single digits; management stopped reporting subscribers and will stop reporting engagement, hurting investor communication."
+  },
+  {
+   "video_id": "7auRzjlTeNI",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Billionaire Bill Ackman Says Stocks are \"Stupid Cheap\" Right Now",
+   "published_at": "2026-12-20T13:55:32.069357+00:00",
+   "analyzed_at": "2026-12-20T15:00:00+00:00",
+   "collab": false,
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "No price given in this video (aside)",
+   "thesis": "BUY reiterated (was BUY 19 Dec, no flip) in an aside: Nvidia is one of the largest positions in his portfolio and he is interested in making it an even bigger position.",
+   "base_case": "",
+   "bull_case": "",
+   "bear_case": "No bear case given in this video."
+  }
+ ]
+}
