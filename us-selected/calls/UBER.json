@@ -3,6 +3,24 @@
  "slug": "UBER",
  "calls": [
   {
+   "video_id": "usRKlmPj97I",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "Santa Rally or Bull Trap. Here's What I'm Actually Doing",
+   "published_at": "2026-12-20T21:58:30.991471+00:00",
+   "analyzed_at": "2026-12-20T23:00:00+00:00",
+   "collab": false,
+   "ticker": "UBER",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "No price given in this video (down close to 30% YTD, as captioned)",
+   "thesis": "BUY (last explicit BUY Jul 2026; Oct/Nov mentions UNCERTAIN, no flip): the falling knife of his book, extreme pressure despite close to $10bn FCF over 12 months; market looks at it through the wrong lens and a rerating comes sooner rather than later unless the business is structurally broken. Autonomous-vehicle overhang is overblown — robotaxis are not available at scale worldwide; acquisitions/synergies will take time. Even missing the first 10-15% of upside for confirmation is fine.",
+   "base_case": "Rerating as FCF and partnerships with autonomous fleets register.",
+   "bull_case": "Non-AI FCF names lead in 2027 as easy AI money ends.",
+   "bear_case": "Tesla/Waymo taking 90% of the market (he rates this unlikely); integration drag."
+  },
+  {
    "video_id": "9nTjfbR9dMM",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -282,24 +300,24 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Couch Investor",
    "idx": 0
   },
   {
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 1
+  },
+  {
    "channel": "Joseph Carlson After Hours",
-   "idx": 2
+   "idx": 3
   },
   {
    "channel": "MarketBeat",
-   "idx": 4
+   "idx": 5
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 13
-  },
-  {
-   "channel": "Couch Investor",
-   "idx": 15
+   "idx": 14
   }
  ]
 }
