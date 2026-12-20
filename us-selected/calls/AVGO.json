@@ -3,6 +3,42 @@
  "slug": "AVGO",
  "calls": [
   {
+   "video_id": "usRKlmPj97I",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "Santa Rally or Bull Trap. Here's What I'm Actually Doing",
+   "published_at": "2026-12-20T21:58:30.991471+00:00",
+   "analyzed_at": "2026-12-20T23:00:00+00:00",
+   "collab": false,
+   "ticker": "AVGO",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "Breakout toward $400 (stated; was just under $300 not long ago)",
+   "thesis": "BUY reiterated (was BUY 6 Dec, no flip): bought back a little more Broadcom; breakout under way toward $400. Notes reports Broadcom may need to backstop part of the OpenAI chip deal — headline noise, no stance change.",
+   "base_case": "Breakout continues toward $400.",
+   "bull_case": "Strong 2027 capex guidance keeps chip momentum.",
+   "bear_case": "OpenAI-deal backstop headlines; weaker capex guidance hurts chip makers."
+  },
+  {
+   "video_id": "Iwb_JMy--hI",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "The AI Trade is FAR from Over (3 Stocks I'm Buying the DIP on)",
+   "published_at": "2026-12-20T15:58:30.991471+00:00",
+   "analyzed_at": "2026-12-20T23:00:00+00:00",
+   "collab": false,
+   "ticker": "AVGO",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "$391 current (stated, ~20% below $495 high); Edge score 83; analyst targets cited $470-$690",
+   "thesis": "BUY reiterated (was BUY 15 Dec, no flip): his favourite high-quality chip stock, closer to a core holding. Revenue $35.4bn, AI chip revenue $22.3bn (+245% YoY), next-quarter guide $38.7bn with $26bn from AI, FY27 AI outlook raised $115bn to $125bn; dividend +11% to $0.72/quarter, $20bn buyback, ~$34bn shareholder returns planned FY27. Bought outright plus QQQ/SOXX.",
+   "base_case": "Custom XPU (e.g. Google TPU) plus networking and VMware cash flow keep compounding; four custom chips ship in high volume to four customers in 2027.",
+   "bull_case": "Even the lowest cited analyst target ($470) sits well above $391; guidance says AI spending climbs into 2027.",
+   "bear_case": "Financing given to two early-stage customers to buy chips; longer-term 2028 numbers not reaffirmed; some target cuts."
+  },
+  {
    "video_id": "TzOK-m0PiEs",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -604,24 +640,24 @@
  ],
  "byInf": [
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Couch Investor",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Mark Roussin CPA",
    "idx": 1
   },
   {
-   "channel": "Couch Investor",
-   "idx": 2
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 3
   },
   {
    "channel": "MarketBeat",
-   "idx": 7
+   "idx": 9
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 8
+   "idx": 10
   }
  ]
 }
