@@ -3,6 +3,24 @@
  "slug": "AMD",
  "calls": [
   {
+   "video_id": "Iwb_JMy--hI",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "The AI Trade is FAR from Over (3 Stocks I'm Buying the DIP on)",
+   "published_at": "2026-12-20T15:58:30.991471+00:00",
+   "analyzed_at": "2026-12-20T23:00:00+00:00",
+   "collab": false,
+   "ticker": "AMD",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "~$513 current (stated, ~25% below $658 high); Edge score ~75",
+   "thesis": "BUY reiterated (was BUY 15 Dec, no flip): his favourite high-growth chip stock, buying the dip. Revenue +45% to $13.4bn, data-centre revenue +97% to $8.6bn, Q4 guide $17bn; OpenAI's 6GW commitment makes AMD the second supplier nobody wants to skip. Bought shares plus SOXX and QQQ exposure; sizes for volatility, no single stock above 10% of portfolio.",
+   "base_case": "Data-centre GPU share gains vs Nvidia continue; China chip sales reopening is unpriced upside.",
+   "bull_case": "Second-supplier status compounds as hyperscalers dual-source AI chips.",
+   "bear_case": "Execution risk, data-centre slowdown, higher rates, hyperscaler capex pullback in 2027."
+  },
+  {
    "video_id": "TzOK-m0PiEs",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -560,19 +578,19 @@
   },
   {
    "channel": "MarketBeat",
-   "idx": 2
+   "idx": 3
   },
   {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 4
+   "idx": 5
   },
   {
    "channel": "Couch Investor",
-   "idx": 6
+   "idx": 7
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 11
+   "idx": 12
   }
  ]
 }
