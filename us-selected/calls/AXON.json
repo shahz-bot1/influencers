@@ -3,6 +3,24 @@
  "slug": "AXON",
  "calls": [
   {
+   "video_id": "usRKlmPj97I",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "Santa Rally or Bull Trap. Here's What I'm Actually Doing",
+   "published_at": "2026-12-20T21:58:30.991471+00:00",
+   "analyzed_at": "2026-12-20T23:00:00+00:00",
+   "collab": false,
+   "ticker": "AXON",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "$440 close (stated); technical buy zone $425-$440; next resistance $462; $400 more attractive",
+   "thesis": "BUY reiterated (was BUY 15 Nov, no flip): closing at the top of his $425-$440 technical buy zone after $390 to $600 to under $400; $400 would be more attractive and it is less expensive, not super cheap.",
+   "base_case": "Holds the buy zone; $462 resistance next.",
+   "bull_case": "",
+   "bear_case": "Not super cheap even after the fall."
+  },
+  {
    "video_id": "oV8-eSOiu2U",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
