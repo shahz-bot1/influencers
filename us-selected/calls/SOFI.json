@@ -3,6 +3,24 @@
  "slug": "SOFI",
  "calls": [
   {
+   "video_id": "usRKlmPj97I",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "Santa Rally or Bull Trap. Here's What I'm Actually Doing",
+   "published_at": "2026-12-20T21:58:30.991471+00:00",
+   "analyzed_at": "2026-12-20T23:00:00+00:00",
+   "collab": false,
+   "ticker": "SOFI",
+   "direction": "BUY",
+   "flip": true,
+   "stance_flip": "Couch Investor was HOLD on SOFI (10 Dec crash never-sell list), now BUY — stays bullish, bought more",
+   "price_at_call": "Back above $13 (stated); major resistance $15.80",
+   "thesis": "BUY — back to an explicit buy stance from the 10 Dec crash-HOLD (never-sell list; BUY before that on 4 Dec). Bought more; #3 position; stays bullish while the business executes and beats, even as other bulls disappeared. Management already guided for two 2027 rate hikes and has a track record of meeting or beating guidance. Specific SoFi video promised.",
+   "base_case": "Executes against 2027 guidance; resistance $15.80 next.",
+   "bull_case": "Non-AI fintech names rerate as focus shifts to FCF generators in 2027.",
+   "bear_case": "Macro/rate pressure is why the stock is under pressure."
+  },
+  {
    "video_id": "TzOK-m0PiEs",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -298,20 +316,20 @@
  ],
  "byInf": [
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Couch Investor",
    "idx": 0
   },
   {
-   "channel": "Couch Investor",
+   "channel": "Mark Roussin CPA",
    "idx": 1
   },
   {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 4
+   "idx": 5
   },
   {
    "channel": "MarketBeat",
-   "idx": 14
+   "idx": 15
   }
  ]
 }
