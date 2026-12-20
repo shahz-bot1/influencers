@@ -3,6 +3,24 @@
  "slug": "HIMS",
  "calls": [
   {
+   "video_id": "aYyYrMF56ms",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Why Is HIMS Stock Crashing, and is it a Generational Buying Opportunity Before 2027?",
+   "published_at": "2026-12-20T15:58:30.991471+00:00",
+   "analyzed_at": "2026-12-20T23:00:00+00:00",
+   "collab": false,
+   "ticker": "HIMS",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "~$12 current (stated, near 52-week low, down 64% YTD 2026); DCF fair value $18.72 (revised down); forward PE 40",
+   "thesis": "BUY reiterated (was BUY 12 Nov, no flip): he calls it a generational buying opportunity for high-risk-tolerance investors and expects to add it to his portfolio in the coming weeks/months, though he holds only ~1% cash and may need to sell something first. 2030 targets at least $6.5bn revenue and $1.3bn adjusted EBITDA vs $2.87bn TTM revenue; monthly revenue per subscriber $105, +49% YoY; revenue per employee up ~20% since 2022 to $1.15m.",
+   "base_case": "Subscriber growth resumes, revenue per subscriber keeps rising toward ~$200, and international expansion (Zava, Canada, Eucalyptus) plus peptides deliver milestones.",
+   "bull_case": "Hits the 2030 targets — at $12 the price is extremely attractive for a business on that path; disrupts legacy healthcare on price and experience.",
+   "bear_case": "Subscribers fell Q2 to Q3 2026 (2.9m to 2.8m) despite heavy growth spending; margins and operating-cash-flow-to-sales inflected down; balance sheet weaker (less cash, more debt); Novo Nordisk dispute overhang."
+  },
+  {
    "video_id": "JBLeLx9gFbs",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -58,7 +76,7 @@
   },
   {
    "channel": "MarketBeat",
-   "idx": 2
+   "idx": 3
   }
  ]
 }
