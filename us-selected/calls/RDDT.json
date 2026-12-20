@@ -3,6 +3,24 @@
  "slug": "RDDT",
  "calls": [
   {
+   "video_id": "usRKlmPj97I",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "Santa Rally or Bull Trap. Here's What I'm Actually Doing",
+   "published_at": "2026-12-20T21:58:30.991471+00:00",
+   "analyzed_at": "2026-12-20T23:00:00+00:00",
+   "collab": false,
+   "ticker": "RDDT",
+   "direction": "HOLD",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "Back above $100 (stated)",
+   "thesis": "HOLD reiterated (was HOLD 13 Dec, no flip): still under pressure and on paper undervalued; semi-positive report of a new Google deal expected H1 2027, current contract ~$60m, he wants well above $100m. Still far from a support/base area.",
+   "base_case": "New Google deal well above $100m announced H1 2027.",
+   "bull_case": "",
+   "bear_case": "No solid base yet; deal timing uncertain."
+  },
+  {
    "video_id": "aSk1TpndFj4",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -95,7 +113,7 @@
   },
   {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 2
+   "idx": 3
   }
  ]
 }
