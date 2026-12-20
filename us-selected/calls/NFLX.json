@@ -3,6 +3,60 @@
  "slug": "NFLX",
  "calls": [
   {
+   "video_id": "usRKlmPj97I",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "Santa Rally or Bull Trap. Here's What I'm Actually Doing",
+   "published_at": "2026-12-20T21:58:30.991471+00:00",
+   "analyzed_at": "2026-12-20T23:00:00+00:00",
+   "collab": false,
+   "ticker": "NFLX",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "No price given in this video (half position still alive)",
+   "thesis": "BUY reiterated (was BUY 19 Dec, no flip): fundamentally undervalued, but waiting for first signs of growth reacceleration / confirmation before growing the position. World Cup 2030/2034 US streaming rights very positive once the ad business is bigger; good content is the fix.",
+   "base_case": "Reacceleration data confirms, then he adds; FCF names favoured in 2027.",
+   "bull_case": "Ad business scales into World Cup rights; rerating.",
+   "bear_case": "Growth problems remain until content/engagement turn."
+  },
+  {
+   "video_id": "7auRzjlTeNI",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Billionaire Bill Ackman Says Stocks are \"Stupid Cheap\" Right Now",
+   "published_at": "2026-12-20T13:55:32.069357+00:00",
+   "analyzed_at": "2026-12-20T15:00:00+00:00",
+   "collab": false,
+   "ticker": "NFLX",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "$60 current (stated); fair value over $100",
+   "thesis": "BUY reiterated (was BUY 2 Dec, no flip). Agrees with Ackman that Netflix is one of the cheapest stocks either owns, roughly 60% undervalued on his estimates; best-in-industry retention and strong international engagement growth outweigh slow US engagement. He is a shareholder and wants better investor communication on engagement metrics.",
+   "base_case": "Fair value over $100 vs $60 current; international growth and retention hold.",
+   "bull_case": "Local-content playbook (India example) lifts US engagement; management course-corrects.",
+   "bear_case": "US engagement growing only low single digits; management stopped reporting subscribers and will stop reporting engagement, hurting investor communication."
+  },
+  {
+   "video_id": "c7iHtDsUdYw",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Am I Selling Netflix Stock for Tax Loss Harvesting? | NFLX Stock Analysis",
+   "published_at": "2026-12-20T12:55:32.069357+00:00",
+   "analyzed_at": "2026-12-20T15:00:00+00:00",
+   "collab": false,
+   "ticker": "NFLX",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "$58.61 current (stated, near 52-week low, down 35% YTD from ~$120); fair value over $100",
+   "thesis": "BUY reiterated (was BUY 2 Dec and again in today's Ackman video, no flip) — and no tax-loss sale: Netflix is now his largest position at ~10% of portfolio and he is interested in accumulating toward his ~20% maximum. One of the best stocks to buy heading into 2027: EPS growth forecasts have fallen from ~30% to ~21%/yr but still exceed the forward PE (PEG below 1), operating margin 31.7% TTM and expanding, ROIC over 32% at a record high, proven content capital allocation.",
+   "base_case": "Revenue grows faster than content spend so margins keep expanding; live events (incl. FIFA World Cup rights) drive membership and ad revenue.",
+   "bull_case": "One or two quarters of outperformance turn sentiment; ad tier and global distribution still early, under 10% of US TV viewing time.",
+   "bear_case": "Short-form viewing shift, weak discovery/recommendations, ad-monetisation hiccups, gaming spend he calls a distraction, and negative sentiment since the 2025 Warner Bros bid with no clear catalyst."
+  },
+  {
    "video_id": "ujIToR8ABQ0",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -494,20 +548,20 @@
    "idx": 0
   },
   {
-   "channel": "The German Value Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 1
   },
   {
-   "channel": "MarketBeat",
-   "idx": 2
-  },
-  {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "The German Value Investor",
    "idx": 4
   },
   {
+   "channel": "MarketBeat",
+   "idx": 5
+  },
+  {
    "channel": "Joseph Carlson After Hours",
-   "idx": 6
+   "idx": 9
   }
  ]
 }
