@@ -3,6 +3,24 @@
  "slug": "GOOGL",
  "calls": [
   {
+   "video_id": "usRKlmPj97I",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "Santa Rally or Bull Trap. Here's What I'm Actually Doing",
+   "published_at": "2026-12-20T21:58:30.991471+00:00",
+   "analyzed_at": "2026-12-20T23:00:00+00:00",
+   "collab": false,
+   "ticker": "GOOGL",
+   "direction": "BUY",
+   "flip": true,
+   "stance_flip": "Couch Investor was HOLD on GOOGL (10 Dec crash never-sell list), now BUY — still very cheap under $300",
+   "price_at_call": "$282 (stated, was $265 intraweek; still under $300)",
+   "thesis": "BUY — back to an explicit buy stance from the 10 Dec crash-HOLD (never-sell list; BUY before that on 29 Nov). Still very cheap under $300 with opportunities into 2027; bought a lot more over past months, #4 position. Search under pressure but not declining; GCP, TPU and YouTube growing; expects Google Cloud to be Google's biggest business in 12-18 months. Wants $300 reclaimed and held.",
+   "base_case": "Reclaims and holds $300 for momentum; Cloud/TPU/YouTube growth carries the rerating.",
+   "bull_case": "Weaker 2027 capex numbers push Meta/Google/Microsoft/Amazon much higher on FCF.",
+   "bear_case": "Search monetisation of AI mode still to prove; momentum needs $300 held."
+  },
+  {
    "video_id": "eX8uHhSAiFQ",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -756,32 +774,32 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Couch Investor",
    "idx": 0
   },
   {
-   "channel": "Couch Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 1
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 2
-  },
-  {
-   "channel": "The German Value Investor",
    "idx": 3
   },
   {
+   "channel": "The German Value Investor",
+   "idx": 4
+  },
+  {
    "channel": "Joseph Carlson After Hours",
-   "idx": 12
+   "idx": 13
   },
   {
    "channel": "MarketBeat",
-   "idx": 15
+   "idx": 16
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 28
+   "idx": 29
   }
  ]
 }
