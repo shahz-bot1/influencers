@@ -3,6 +3,24 @@
  "slug": "NU",
  "calls": [
   {
+   "video_id": "usRKlmPj97I",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "Santa Rally or Bull Trap. Here's What I'm Actually Doing",
+   "published_at": "2026-12-20T21:58:30.991471+00:00",
+   "analyzed_at": "2026-12-20T23:00:00+00:00",
+   "collab": false,
+   "ticker": "NU",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "$12.76 close (stated, was under $12 intraweek); resistance $13.45; above $13 would be great",
+   "thesis": "BUY reiterated (was BUY 29 Nov, no flip): fundamentally undervalued, valuation vs Rocket Lab is night and day; rebounded from under $12 to close $12.76.",
+   "base_case": "Reclaims $13, then $13.45 resistance.",
+   "bull_case": "",
+   "bear_case": ""
+  },
+  {
    "video_id": "BkEyYhCJ4Y4",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
@@ -102,11 +120,11 @@
  ],
  "byInf": [
   {
-   "channel": "MarketBeat",
+   "channel": "Couch Investor",
    "idx": 0
   },
   {
-   "channel": "Couch Investor",
+   "channel": "MarketBeat",
    "idx": 1
   }
  ]
