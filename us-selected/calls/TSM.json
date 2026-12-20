@@ -3,6 +3,24 @@
  "slug": "TSM",
  "calls": [
   {
+   "video_id": "Iwb_JMy--hI",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "The AI Trade is FAR from Over (3 Stocks I'm Buying the DIP on)",
+   "published_at": "2026-12-20T15:58:30.991471+00:00",
+   "analyzed_at": "2026-12-20T23:00:00+00:00",
+   "collab": false,
+   "ticker": "TSM",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "~$355 current (stated, ~25% below $487 October high); Edge score 88; ~15x forward earnings; average analyst target ~$580",
+   "thesis": "BUY reiterated (was BUY 13 Dec, no flip): most recent purchase, bought 18 Nov and again 14 Dec. The pick-and-shovel play — makes chips for Nvidia, AMD, Broadcom and Apple. November revenue ~$17bn (+63% YoY), first 11 months +45%, AI/HPC 68% of revenue, gross margin guided 65-67%, reported ~10% price rises on older processes; 20 of 21 analysts buy/strong buy.",
+   "base_case": "Earnings grow 30%+ next year at 15x forward earnings; pricing power holds.",
+   "bull_case": "~60% upside to the ~$580 average target if AI demand stays above supply.",
+   "bear_case": "Taiwan/China geopolitics (why the multiple stays low); Arizona and overseas fabs cost more to run; AI spending slowdown."
+  },
+  {
    "video_id": "Lj4a-XKI1LI",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -321,24 +339,24 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Mark Roussin CPA",
    "idx": 0
   },
   {
-   "channel": "Joseph Carlson After Hours",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 1
   },
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Joseph Carlson After Hours",
    "idx": 2
   },
   {
    "channel": "MarketBeat",
-   "idx": 5
+   "idx": 6
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 6
+   "idx": 7
   }
  ]
 }
