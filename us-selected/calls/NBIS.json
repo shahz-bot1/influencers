@@ -3,6 +3,24 @@
  "slug": "NBIS",
  "calls": [
   {
+   "video_id": "usRKlmPj97I",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "Santa Rally or Bull Trap. Here's What I'm Actually Doing",
+   "published_at": "2026-12-20T21:58:30.991471+00:00",
+   "analyzed_at": "2026-12-20T23:00:00+00:00",
+   "collab": false,
+   "ticker": "NBIS",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "No price given in this video (was $85 recently, $160 two months ago, as captioned)",
+   "thesis": "BUY reiterated (last explicit BUY 6 Dec; 13 Dec was UNCERTAIN mistake-talk only, no flip): still extremely bullish, bought more as it fell, his #1 position. Wants it back above $110 and holding there to avoid revisiting sub-$100. Flags unknown Nvidia GPU-rental economics as a headline risk for Nebius/CoreWeave until terms are confirmed.",
+   "base_case": "Holds above $110; compute demand keeps clusters paid.",
+   "bull_case": "Re-rating if Nvidia rental terms prove benign for neo-clouds.",
+   "bear_case": "Volatility and headline risk around Nvidia's GPU-rental model; sub-$100 revisits if $110 fails."
+  },
+  {
    "video_id": "6J5aTS68EXc",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -575,20 +593,20 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Couch Investor",
    "idx": 0
   },
   {
-   "channel": "Couch Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 1
   },
   {
    "channel": "MarketBeat",
-   "idx": 4
+   "idx": 5
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 11
+   "idx": 12
   }
  ]
 }
