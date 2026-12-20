@@ -1,0 +1,27 @@
+{
+ "video_id": "3kdEG3-lm-4",
+ "title": "Why Is Serve Robotics Stock Crashing, and is it a Buying Opportunity? | SERV Stock Analysis",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-20T16:58:30.991471+00:00",
+ "summary": "Parkevtate Vosianc revisits Serve Robotics, down 82% year to date in 2026 (77% over the trailing year) after the end of its exclusive Uber relationship added to the headwinds. He has watched the delivery robots in Los Angeles and is impressed by their dexterity on crowded streets. Revenue grew 69% year over year in the latest quarter despite losing Uber exclusivity, new partners have signed, and demand keeps rising, but unit economics do not work yet; operators are testing because robots could eventually cut the high cost of human-driver delivery and keep food and drinks at temperature, improving the customer experience. Since Uber, management has tempered expectations, slowed the growth outlook and cut full-year operating expenses by $20 million to be more selective; fourth-quarter revenue is guided around $3 million, captioned as 4.5x year-over-year growth. The balance sheet ended Q3 with $198 million in cash and short-term investments against $6.7 million of long-term debt, important because bottom-line losses run over $100 million a year and the cash must bridge to the next milestone before raising again on attractive terms. Valuation is the cheapest it has been at 8.8x forward sales; his updated DCF values the business at about $3 a share against a $2.16 market price. Call: SERV BUY reiterated, explicitly for high-risk-tolerance investors only — attractive risk versus reward, still highly speculative. Note: the video is dated 18 December in his sign-off.",
+ "calls": [
+  {
+   "video_id": "3kdEG3-lm-4",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Why Is Serve Robotics Stock Crashing, and is it a Buying Opportunity? | SERV Stock Analysis",
+   "published_at": "2026-12-20T16:58:30.991471+00:00",
+   "analyzed_at": "2026-12-20T23:00:00+00:00",
+   "collab": false,
+   "ticker": "SERV",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "$2.16 current (stated, down 82% YTD 2026); DCF fair value ~$3; forward P/S 8.8",
+   "thesis": "BUY reiterated (was BUY 21 Oct, no flip; he says so explicitly, dated 18 Dec in the video). High-risk/high-reward only: revenue +69% YoY despite the Uber exclusive ending, new partners signed, $198m cash and short-term investments vs $6.7m long-term debt, forward P/S 8.8 is the cheapest it has been. Q4 revenue guided ~$3m (4.5x YoY, as captioned); opex cut $20m after Uber.",
+   "base_case": "Hits its next milestones on the cash runway and can raise again at better terms; unit economics improve with technology and integration.",
+   "bull_case": "Restaurants cut delivery cost per meal vs human drivers and food arrives at temperature, unlocking large demand.",
+   "bear_case": "Still losing over $100m a year on the bottom line; unit economics do not work yet; management tempered growth after losing Uber's stable revenue; highly speculative."
+  }
+ ]
+}
