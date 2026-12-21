@@ -3,6 +3,24 @@
  "slug": "UBER",
  "calls": [
   {
+   "video_id": "pmWSRairoVk",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Why Is Uber Stock Crashing, and is it a Generational Buying Opportunity Before 2027?",
+   "published_at": "2026-12-21T12:55:48.920193+00:00",
+   "analyzed_at": "2026-12-21T15:00:00+00:00",
+   "collab": false,
+   "ticker": "UBER",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "$57 stated; DCF fair value $119; forward P/E 13 (vs 25-35 in 2024-25)",
+   "thesis": "BUY reiterated (last explicit BUY 2 Dec, FV $107 at ~$66; no flip) — one of the best stocks to buy at these prices, not selling one share, adding to make it a larger position; market prices only the driverless downside, not the chance AV lowers cost per ride and expands the market.",
+   "base_case": "Analysts forecast EPS +30%/yr; $10bn AV commitment fundable from one year of FCF ($10.4bn TTM); excess auto capacity (120-140m units vs ~90m sales) gives Uber advantaged vehicle pricing via Lucid/Rivian-type partnerships, plus shared charging/maintenance/fleet infrastructure and 200m+ monthly customers.",
+   "bull_case": "Driverless margins reach then beat human-driver trips, savings shared via lower prices expand TAM (fewer second cars); Waymo/Zoox/Tesla may yet put vehicles on Uber and keep it asset-light.",
+   "bear_case": "He states it plainly: driverless could crush the business model if management fails to adapt, plus food-delivery competition; early Waymo/Tesla utilisation (low teens trips/vehicle/day in new markets vs high 20s on Uber) may not hold in less tech-savvy markets — risk/reward at $57 is the compensation."
+  },
+  {
    "video_id": "usRKlmPj97I",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -300,24 +318,24 @@
  ],
  "byInf": [
   {
-   "channel": "Couch Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Couch Investor",
    "idx": 1
   },
   {
    "channel": "Joseph Carlson After Hours",
-   "idx": 3
+   "idx": 4
   },
   {
    "channel": "MarketBeat",
-   "idx": 5
+   "idx": 6
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 14
+   "idx": 15
   }
  ]
 }
