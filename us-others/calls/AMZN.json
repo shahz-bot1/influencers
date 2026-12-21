@@ -3,6 +3,24 @@
  "slug": "AMZN",
  "calls": [
   {
+   "video_id": "4hR4_2yDPV0",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "The Biggest AI Investing Opportunity of 2027 or a Massive Trap?",
+   "published_at": "2026-12-21T03:55:42.773413+00:00",
+   "ticker": "AMZN",
+   "direction": "CONDITIONAL_BUY",
+   "stated_price": "29.2x forward PE; buying opportunity if big-four hyperscaler trades under low-20s forward PE; 2027 capex projected $260bn",
+   "thesis": "Positive on AWS growth/backlog and Mag 7 safety, but valuation is above his low-20s buying zone unlike Alphabet/Microsoft/Meta.",
+   "base_case": "AWS grew 39.3% YoY with $578bn backlog; capacity is absorbed as installed.",
+   "bull_case": "Backlog converts and borrowing/FCF pressure eases.",
+   "bear_case": "Projected 2027 FCF about -$25bn and capex burden.",
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-21T05:05:00+00:00"
+  },
+  {
    "video_id": "tu6cJkhp4g4",
    "channel": "Daniel Pronk",
    "handle": "@danielpronk",
@@ -215,20 +233,24 @@
  ],
  "byInf": [
   {
-   "channel": "Daniel Pronk",
+   "channel": "Jose Najarro Stocks",
    "idx": 0
   },
   {
-   "channel": "Joseph Hogue, CFA",
+   "channel": "Daniel Pronk",
    "idx": 1
   },
   {
+   "channel": "Joseph Hogue, CFA",
+   "idx": 2
+  },
+  {
    "channel": "Tom Nash",
-   "idx": 5
+   "idx": 6
   },
   {
    "channel": "Asymmetric Investing",
-   "idx": 14
+   "idx": 15
   }
  ]
 }
