@@ -1,0 +1,31 @@
+{
+ "ticker": "HTFL",
+ "slug": "HTFL",
+ "calls": [
+  {
+   "video_id": "zEwkAeIHVps",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "guest": "Matt McCall (Innovation Report)",
+   "video_title": "The Biggest Investment Opportunity Since 2023 (3 Stocks to Buy Now)",
+   "published_at": "2026-12-20T23:55:44.328012+00:00",
+   "analyzed_at": "2026-12-21T07:00:00+00:00",
+   "collab": false,
+   "flip": false,
+   "stance_flip": "",
+   "ticker": "HTFL",
+   "direction": "BUY",
+   "price_at_call": "~$40 (stated: $20 in Mar to $60, pulled back ~$20 from high)",
+   "thesis": "BUY first tracked (guest Matt McCall) — HeartFlow AI personalised 3D models of heart arteries from CT scan, software model, gross margin ~84%, revenue +57%; loves it down here after pullback, not yet mainstream or insurance-backed.",
+   "base_case": "Insurance backing and routine checkup use expand a near-universal addressable market.",
+   "bull_case": "Software margins with high growth; non-invasive heart-attack prevention.",
+   "bear_case": "Not yet profitable; sold off with unprofitable names, tripled then pulled back."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "MarketBeat",
+   "idx": 0
+  }
+ ]
+}
