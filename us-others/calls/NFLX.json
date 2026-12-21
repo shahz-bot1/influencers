@@ -3,6 +3,24 @@
  "slug": "NFLX",
  "calls": [
   {
+   "video_id": "n-I_1ACpsGU",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "BUY HEAVY! These 7 Stocks Will Print Millionaires",
+   "published_at": "2026-12-20T17:55:42.773413+00:00",
+   "ticker": "NFLX",
+   "direction": "BUY",
+   "stated_price": null,
+   "thesis": "Added to best-of-2027 list after shares fell 34% this year and rebounded about 8% off November lows (caption truncated). Subscribers are not cancelling despite price hikes and lower watch time; ad revenue still jumped 70% last quarter.",
+   "base_case": "Stable subscriptions plus strong ad growth support recovery.",
+   "bull_case": "One smash hit lifts watch time, ad revenue and investor sentiment.",
+   "bear_case": "Lower watch time limits ad impressions and ad revenue growth.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-21T05:05:00+00:00"
+  },
+  {
    "video_id": "wyYnIby0XoY",
    "channel": "Asymmetric Investing",
    "handle": "@asymmetricinvesting",
@@ -46,16 +64,16 @@
  ],
  "byInf": [
   {
-   "channel": "Asymmetric Investing",
+   "channel": "Joseph Hogue, CFA",
    "idx": 0
   },
   {
-   "channel": "Joseph Hogue, CFA",
+   "channel": "Asymmetric Investing",
    "idx": 1
   },
   {
    "channel": "Daniel Pronk",
-   "idx": 2
+   "idx": 3
   }
  ]
 }
