@@ -3,6 +3,24 @@
  "slug": "MSFT",
  "calls": [
   {
+   "video_id": "4hR4_2yDPV0",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "The Biggest AI Investing Opportunity of 2027 or a Massive Trap?",
+   "published_at": "2026-12-21T03:55:42.773413+00:00",
+   "ticker": "MSFT",
+   "direction": "BUY",
+   "stated_price": "Around 22x forward PE; buying opportunity under low-20s forward PE; 2027 capex projected nearly $184bn",
+   "thesis": "Mag 7 safest-bet framework; Microsoft Cloud over $63bn with growth accelerating to 30% YoY.",
+   "base_case": "Self-funded AI build with ability to cut capex and restore FCF if needed.",
+   "bull_case": "Cloud growth continues accelerating from backlog conversion.",
+   "bear_case": "Capex intensity, leverage in ecosystem, power bottlenecks and concentration risks.",
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-21T05:05:00+00:00"
+  },
+  {
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
    "video_id": "vN_BQtriM-Q",
@@ -33,12 +51,16 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Hogue, CFA",
+   "channel": "Jose Najarro Stocks",
    "idx": 0
   },
   {
-   "channel": "Tom Nash",
+   "channel": "Joseph Hogue, CFA",
    "idx": 1
+  },
+  {
+   "channel": "Tom Nash",
+   "idx": 2
   }
  ]
 }
