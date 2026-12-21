@@ -3,6 +3,24 @@
  "slug": "ANET",
  "calls": [
   {
+   "video_id": "n-I_1ACpsGU",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "BUY HEAVY! These 7 Stocks Will Print Millionaires",
+   "published_at": "2026-12-20T17:55:42.773413+00:00",
+   "ticker": "ANET",
+   "direction": "AVOID",
+   "stated_price": null,
+   "thesis": "Calls Arista too expensive in passing while preferring Nvidia/Broadcom; no price level stated.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null,
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-21T05:05:00+00:00"
+  },
+  {
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
    "video_id": "un8tQD4HKKE",
