@@ -4,6 +4,158 @@
  "slug": "Joseph_Hogue_CFA",
  "calls": [
   {
+   "ticker": "FLEX",
+   "tickerSlug": "FLEX",
+   "direction": "BUY",
+   "date": "2026-12-20T17:55:42.773413+00:00",
+   "price": null,
+   "video_id": "n-I_1ACpsGU"
+  },
+  {
+   "ticker": "SNDK",
+   "tickerSlug": "SNDK",
+   "direction": "BUY",
+   "date": "2026-12-20T17:55:42.773413+00:00",
+   "price": null,
+   "video_id": "n-I_1ACpsGU"
+  },
+  {
+   "ticker": "MU",
+   "tickerSlug": "MU",
+   "direction": "BUY",
+   "date": "2026-12-20T17:55:42.773413+00:00",
+   "price": null,
+   "video_id": "n-I_1ACpsGU"
+  },
+  {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "BUY",
+   "date": "2026-12-20T17:55:42.773413+00:00",
+   "price": null,
+   "video_id": "n-I_1ACpsGU"
+  },
+  {
+   "ticker": "AVGO",
+   "tickerSlug": "AVGO",
+   "direction": "BUY",
+   "date": "2026-12-20T17:55:42.773413+00:00",
+   "price": null,
+   "video_id": "n-I_1ACpsGU"
+  },
+  {
+   "ticker": "NFLX",
+   "tickerSlug": "NFLX",
+   "direction": "BUY",
+   "date": "2026-12-20T17:55:42.773413+00:00",
+   "price": null,
+   "video_id": "n-I_1ACpsGU"
+  },
+  {
+   "ticker": "SOFI",
+   "tickerSlug": "SOFI",
+   "direction": "BUY",
+   "date": "2026-12-20T17:55:42.773413+00:00",
+   "price": null,
+   "video_id": "n-I_1ACpsGU"
+  },
+  {
+   "ticker": "TSM",
+   "tickerSlug": "TSM",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-20T17:55:42.773413+00:00",
+   "price": null,
+   "video_id": "n-I_1ACpsGU"
+  },
+  {
+   "ticker": "MRVL",
+   "tickerSlug": "MRVL",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-20T17:55:42.773413+00:00",
+   "price": null,
+   "video_id": "n-I_1ACpsGU"
+  },
+  {
+   "ticker": "ANET",
+   "tickerSlug": "ANET",
+   "direction": "AVOID",
+   "date": "2026-12-20T17:55:42.773413+00:00",
+   "price": null,
+   "video_id": "n-I_1ACpsGU"
+  },
+  {
+   "ticker": "STX",
+   "tickerSlug": "STX",
+   "direction": "BUY",
+   "date": "2026-12-17T04:55:42.773413+00:00",
+   "price": null,
+   "video_id": "JbjUbxKrGAo"
+  },
+  {
+   "ticker": "WDC",
+   "tickerSlug": "WDC",
+   "direction": "BUY",
+   "date": "2026-12-17T04:55:42.773413+00:00",
+   "price": null,
+   "video_id": "JbjUbxKrGAo"
+  },
+  {
+   "ticker": "MU",
+   "tickerSlug": "MU",
+   "direction": "BUY",
+   "date": "2026-12-17T04:55:42.773413+00:00",
+   "price": null,
+   "video_id": "JbjUbxKrGAo"
+  },
+  {
+   "ticker": "FLEX",
+   "tickerSlug": "FLEX",
+   "direction": "BUY",
+   "date": "2026-12-17T04:55:42.773413+00:00",
+   "price": null,
+   "video_id": "JbjUbxKrGAo"
+  },
+  {
+   "ticker": "ORCL",
+   "tickerSlug": "ORCL",
+   "direction": "BUY",
+   "date": "2026-12-17T04:55:42.773413+00:00",
+   "price": null,
+   "video_id": "JbjUbxKrGAo"
+  },
+  {
+   "ticker": "SNDK",
+   "tickerSlug": "SNDK",
+   "direction": "BUY",
+   "date": "2026-12-17T04:55:42.773413+00:00",
+   "price": null,
+   "video_id": "JbjUbxKrGAo"
+  },
+  {
+   "ticker": "NOW",
+   "tickerSlug": "NOW",
+   "direction": "BUY",
+   "date": "2026-12-17T04:55:42.773413+00:00",
+   "price": null,
+   "video_id": "JbjUbxKrGAo"
+  },
+  {
+   "ticker": "SMCI",
+   "tickerSlug": "SMCI",
+   "direction": "BUY",
+   "date": "2026-12-17T04:55:42.773413+00:00",
+   "price": null,
+   "video_id": "JbjUbxKrGAo"
+  },
+  {
+   "ticker": "FTNT",
+   "tickerSlug": "FTNT",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-17T04:55:42.773413+00:00",
+   "price": null,
+   "video_id": "JbjUbxKrGAo"
+  },
+  {
    "ticker": "QVOL",
    "tickerSlug": "QVOL",
    "direction": "BUY",
