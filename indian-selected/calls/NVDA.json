@@ -3,6 +3,22 @@
  "slug": "NVDA",
  "calls": [
   {
+   "video_id": "yGYaeIb_59g",
+   "channel": "Akshat Shrivastava",
+   "handle": "@AkshatZayn",
+   "video_title": "2027 - a good year for investors? (BUT... buy before it's too late)",
+   "published_at": "2026-12-20T15:26:21.917720+00:00",
+   "analyzed_at": "2026-12-21T01:30:00+00:00",
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "price_at_call": "$140 (stated current; peak ~$220-230 stated)",
+   "thesis": "Nvidia at ~$140 vs a ~$220-230 peak leaves roughly 40% margin back to the peak; he was buying at $150 and $120, not at $220, and uses Nvidia as the sizing example: max ~5% of a portfolio in one name, spread across 20 tech stocks.",
+   "base_case": "Buy at corrected valuations within a ~5% single-name cap; do not chase peaks.",
+   "bull_case": "AI earnings hold and Nvidia re-rates toward its prior peak.",
+   "bear_case": "Buying at peak valuations or over-concentrating in one stock; further falls after buying are possible.",
+   "note": "Reiterates his NVDA BUY of 14 Dec 2026 (then $125 stated vs $175 fair value). No stance flip. Caption garbles the peak as '220 to 30'."
+  },
+  {
    "video_id": "5fdzDBvMvRs",
    "channel": "Akshat Shrivastava",
    "handle": "@AkshatZayn",
