@@ -3,6 +3,24 @@
  "slug": "PYPL",
  "calls": [
   {
+   "video_id": "DmJdFAzN4u0",
+   "channel": "Sven Carlin",
+   "handle": "@value-investing",
+   "video_title": "Michael Burry Deep Dive - Strategy, Stocks, Short - Good for you?",
+   "published_at": "2026-12-17T04:55:42.773413+00:00",
+   "ticker": "PYPL",
+   "direction": "HOLD",
+   "stated_price": null,
+   "thesis": "PayPal still has users, profits, raised guidance, huge buybacks and a dividend, giving roughly 13-14% shareholder return; Sven calls it fairly valued for a stagnating business and not bad in a basket.",
+   "base_case": "Fairly valued; hold as part of a basket rather than a growth compounder.",
+   "bull_case": null,
+   "bear_case": "Long-term stagnation remains the central question.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-21T05:05:00+00:00"
+  },
+  {
    "video_id": "czgmVfoNao4",
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
@@ -28,8 +46,12 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Hogue, CFA",
+   "channel": "Sven Carlin",
    "idx": 0
+  },
+  {
+   "channel": "Joseph Hogue, CFA",
+   "idx": 1
   }
  ]
 }
