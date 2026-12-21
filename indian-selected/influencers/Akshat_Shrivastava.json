@@ -4,6 +4,38 @@
  "slug": "Akshat_Shrivastava",
  "calls": [
   {
+   "ticker": "NASDAQ 100",
+   "tickerSlug": "NASDAQ_100",
+   "direction": "BUY",
+   "date": "2026-12-20T15:26:21.917720+00:00",
+   "price": "not stated (QQQ forward PE 17-18 stated)",
+   "video_id": "yGYaeIb_59g"
+  },
+  {
+   "ticker": "US AI STOCKS",
+   "tickerSlug": "US_AI_STOCKS",
+   "direction": "BUY",
+   "date": "2026-12-20T15:26:21.917720+00:00",
+   "price": "not stated",
+   "video_id": "yGYaeIb_59g"
+  },
+  {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "BUY",
+   "date": "2026-12-20T15:26:21.917720+00:00",
+   "price": "$140 (stated current; peak ~$220-230 stated)",
+   "video_id": "yGYaeIb_59g"
+  },
+  {
+   "ticker": "GOLD",
+   "tickerSlug": "GOLD",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-20T15:26:21.917720+00:00",
+   "price": "not stated (waiting for a further correction / target levels / support)",
+   "video_id": "yGYaeIb_59g"
+  },
+  {
    "ticker": "NVDA",
    "tickerSlug": "NVDA",
    "direction": "BUY",
