@@ -4,6 +4,110 @@
  "slug": "Jose_Najarro_Stocks",
  "calls": [
   {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "BUY",
+   "date": "2026-12-21T03:55:42.773413+00:00",
+   "price": null,
+   "video_id": "4hR4_2yDPV0"
+  },
+  {
+   "ticker": "CRWV",
+   "tickerSlug": "CRWV",
+   "direction": "BUY",
+   "date": "2026-12-21T03:55:42.773413+00:00",
+   "price": null,
+   "video_id": "4hR4_2yDPV0"
+  },
+  {
+   "ticker": "NBIS",
+   "tickerSlug": "NBIS",
+   "direction": "BUY",
+   "date": "2026-12-21T03:55:42.773413+00:00",
+   "price": null,
+   "video_id": "4hR4_2yDPV0"
+  },
+  {
+   "ticker": "IREN",
+   "tickerSlug": "IREN",
+   "direction": "BUY",
+   "date": "2026-12-21T03:55:42.773413+00:00",
+   "price": null,
+   "video_id": "4hR4_2yDPV0"
+  },
+  {
+   "ticker": "GOOGL",
+   "tickerSlug": "GOOGL",
+   "direction": "BUY",
+   "date": "2026-12-21T03:55:42.773413+00:00",
+   "price": null,
+   "video_id": "4hR4_2yDPV0"
+  },
+  {
+   "ticker": "MSFT",
+   "tickerSlug": "MSFT",
+   "direction": "BUY",
+   "date": "2026-12-21T03:55:42.773413+00:00",
+   "price": null,
+   "video_id": "4hR4_2yDPV0"
+  },
+  {
+   "ticker": "META",
+   "tickerSlug": "META",
+   "direction": "BUY",
+   "date": "2026-12-21T03:55:42.773413+00:00",
+   "price": null,
+   "video_id": "4hR4_2yDPV0"
+  },
+  {
+   "ticker": "AMZN",
+   "tickerSlug": "AMZN",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-21T03:55:42.773413+00:00",
+   "price": null,
+   "video_id": "4hR4_2yDPV0"
+  },
+  {
+   "ticker": "MU",
+   "tickerSlug": "MU",
+   "direction": "BUY",
+   "date": "2026-12-21T03:55:42.773413+00:00",
+   "price": null,
+   "video_id": "4hR4_2yDPV0"
+  },
+  {
+   "ticker": "MU",
+   "tickerSlug": "MU",
+   "direction": "BUY",
+   "date": "2026-12-17T04:55:42.773413+00:00",
+   "price": null,
+   "video_id": "6gmnB4ioXXI"
+  },
+  {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "BUY",
+   "date": "2026-12-17T04:55:42.773413+00:00",
+   "price": null,
+   "video_id": "6gmnB4ioXXI"
+  },
+  {
+   "ticker": "META",
+   "tickerSlug": "META",
+   "direction": "HOLD",
+   "date": "2026-12-17T04:55:42.773413+00:00",
+   "price": null,
+   "video_id": "6gmnB4ioXXI"
+  },
+  {
+   "ticker": "ORCL",
+   "tickerSlug": "ORCL",
+   "direction": "HOLD",
+   "date": "2026-12-17T04:55:42.773413+00:00",
+   "price": null,
+   "video_id": "6gmnB4ioXXI"
+  },
+  {
    "ticker": "ORCL",
    "tickerSlug": "ORCL",
    "direction": "CONDITIONAL_BUY",
