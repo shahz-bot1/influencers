@@ -3,6 +3,24 @@
  "slug": "NOW",
  "calls": [
   {
+   "video_id": "JbjUbxKrGAo",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "BUY HEAVY! 6 Stocks I'm Buying December to 2X My Money",
+   "published_at": "2026-12-17T04:55:42.773413+00:00",
+   "ticker": "NOW",
+   "direction": "BUY",
+   "stated_price": "95% analyst upside; no price target stated",
+   "thesis": "ServiceNow, skipped from top six but he says he likes it; 95% analyst upside, strong in agentic AI management where revenue may be underestimated.",
+   "base_case": "Analyst upside 95%; no price target stated.",
+   "bull_case": null,
+   "bear_case": null,
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-21T05:05:00+00:00"
+  },
+  {
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
    "video_id": "yREsOM2y6io",
@@ -100,7 +118,7 @@
   },
   {
    "channel": "Daniel Pronk",
-   "idx": 2
+   "idx": 3
   }
  ]
 }
