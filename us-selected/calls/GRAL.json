@@ -3,6 +3,25 @@
  "slug": "GRAL",
  "calls": [
   {
+   "video_id": "zEwkAeIHVps",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "guest": "Matt McCall (Innovation Report)",
+   "video_title": "The Biggest Investment Opportunity Since 2023 (3 Stocks to Buy Now)",
+   "published_at": "2026-12-20T23:55:44.328012+00:00",
+   "analyzed_at": "2026-12-21T07:00:00+00:00",
+   "collab": false,
+   "flip": false,
+   "stance_flip": "",
+   "ticker": "GRAL",
+   "direction": "BUY",
+   "price_at_call": "no price stated (pulled back after secondary offering)",
+   "thesis": "BUY reiterated (was BUY 23 Oct, no flip; guest Matt McCall, bonus pick) — Grail Galleri multi-cancer blood test, 50 cancers, first multi-cancer blood test approved by FDA this past week per guest; early stage 0/1 detection is a game changer, big-term play, secondary offering dip does not matter.",
+   "base_case": "FDA approval for over-50s drives adoption as AI changes cancer detection.",
+   "bull_case": "Catching cancer at stage zero/one sharply raises survival; healthcare-AI convergence.",
+   "bear_case": "Secondary offering dilution; day-to-day volatility after big news days."
+  },
+  {
    "video_id": "MCLfOaku5MA",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
