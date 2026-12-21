@@ -3,6 +3,24 @@
  "slug": "MELI",
  "calls": [
   {
+   "video_id": "DmJdFAzN4u0",
+   "channel": "Sven Carlin",
+   "handle": "@value-investing",
+   "video_title": "Michael Burry Deep Dive - Strategy, Stocks, Short - Good for you?",
+   "published_at": "2026-12-17T04:55:42.773413+00:00",
+   "ticker": "MELI",
+   "direction": "HOLD",
+   "stated_price": "$958 intrinsic value (his)",
+   "thesis": "Sven's intrinsic value is $958 after allowing for fintech credit/capital intensity; Burry later cut his value toward Sven's, and Sven prefers to wait rather than chase reversals.",
+   "base_case": "Wait for a better price/margin of safety for long-term ownership.",
+   "bull_case": "A few good quarters could make the stock double.",
+   "bear_case": "Fintech capital needs could be a much bigger hole than expected.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-21T05:05:00+00:00"
+  },
+  {
    "channel": "Daniel Pronk",
    "handle": "@danielpronk",
    "video_id": "FUPKwHArq54",
@@ -44,8 +62,12 @@
  ],
  "byInf": [
   {
-   "channel": "Daniel Pronk",
+   "channel": "Sven Carlin",
    "idx": 0
+  },
+  {
+   "channel": "Daniel Pronk",
+   "idx": 1
   }
  ]
 }
