@@ -3,6 +3,23 @@
  "slug": "GOLD",
  "calls": [
   {
+   "video_id": "yGYaeIb_59g",
+   "channel": "Akshat Shrivastava",
+   "handle": "@AkshatZayn",
+   "video_title": "2027 - a good year for investors? (BUT... buy before it's too late)",
+   "published_at": "2026-12-20T15:26:21.917720+00:00",
+   "analyzed_at": "2026-12-21T01:30:00+00:00",
+   "ticker": "GOLD",
+   "direction": "CONDITIONAL_BUY",
+   "price_at_call": "not stated (waiting for a further correction / target levels / support)",
+   "thesis": "Gold is fairly valued after falling ~40% from its January 2026 peak; he will add more, quite aggressively to 5-10% of portfolio, but is waiting for it to correct a little more and reach target levels or show support first; buying horizon 5-8 years.",
+   "base_case": "Wait for the extra correction/support, then build gold to 5-10% and hold 5-8 years.",
+   "bull_case": "Gold resumes its cycle as a diversifier against the AI-heavy book.",
+   "bear_case": "Gold keeps correcting; buying at the start of 2026 was chasing the market.",
+   "note": "FLIP: was BUY on GOLD on 12 and 14 Dec 2026; now conditional on a further correction/target/support before adding. Timing softening, not a bearish turn.",
+   "flip": true
+  },
+  {
    "video_id": "5fdzDBvMvRs",
    "channel": "Akshat Shrivastava",
    "handle": "@AkshatZayn",
@@ -90,7 +107,7 @@
   },
   {
    "channel": "Rahul Jain",
-   "idx": 3
+   "idx": 4
   }
  ]
 }
