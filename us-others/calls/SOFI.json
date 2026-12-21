@@ -3,6 +3,24 @@
  "slug": "SOFI",
  "calls": [
   {
+   "video_id": "n-I_1ACpsGU",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "BUY HEAVY! These 7 Stocks Will Print Millionaires",
+   "published_at": "2026-12-20T17:55:42.773413+00:00",
+   "ticker": "SOFI",
+   "direction": "BUY",
+   "stated_price": "1.45x book value; about 38% upside to 2.0x book",
+   "thesis": "Best-of-2027 watchlist pick and, in his view, the best fintech stock, building a killer banking app and taking share from legacy banks. Revenue expected up 40% and earnings up 65% versus about 5-6% revenue growth at large banks; shares down 50% this year.",
+   "base_case": "Continued 40% revenue and 65% earnings growth grows book value.",
+   "bull_case": "Re-rating from 1.45x to 2.0x book gives about 38% return before book-value growth, versus 3.6-4x late last year.",
+   "bear_case": "Higher interest rates and expected Fed hikes have hit bank stocks.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-21T05:05:00+00:00"
+  },
+  {
    "video_id": "bySn-44c8Ps",
    "channel": "Asymmetric Investing",
    "handle": "@asymmetricinvesting",
@@ -103,11 +121,11 @@
  ],
  "byInf": [
   {
-   "channel": "Asymmetric Investing",
+   "channel": "Joseph Hogue, CFA",
    "idx": 0
   },
   {
-   "channel": "Joseph Hogue, CFA",
+   "channel": "Asymmetric Investing",
    "idx": 1
   }
  ]
