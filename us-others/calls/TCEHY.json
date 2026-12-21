@@ -3,6 +3,24 @@
  "slug": "TCEHY",
  "calls": [
   {
+   "video_id": "DmJdFAzN4u0",
+   "channel": "Sven Carlin",
+   "handle": "@value-investing",
+   "video_title": "Michael Burry Deep Dive - Strategy, Stocks, Short - Good for you?",
+   "published_at": "2026-12-17T04:55:42.773413+00:00",
+   "ticker": "TCEHY",
+   "direction": "CONDITIONAL_BUY",
+   "stated_price": null,
+   "thesis": "Tencent is definitely value: about 8% earnings growth at a low P/E gives roughly 10% intrinsic return, with China boom-bust cycles rewarding buying on the bust.",
+   "base_case": "Size by desired China exposure; buy bust, sell next boom.",
+   "bull_case": "China stimulus cycle could deliver a boom.",
+   "bear_case": null,
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-21T05:05:00+00:00"
+  },
+  {
    "channel": "Sven Carlin",
    "handle": "@value-investing",
    "ticker": "TCEHY",
