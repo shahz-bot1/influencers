@@ -3,6 +3,24 @@
  "slug": "ADBE",
  "calls": [
   {
+   "video_id": "DmJdFAzN4u0",
+   "channel": "Sven Carlin",
+   "handle": "@value-investing",
+   "video_title": "Michael Burry Deep Dive - Strategy, Stocks, Short - Good for you?",
+   "published_at": "2026-12-17T04:55:42.773413+00:00",
+   "ticker": "ADBE",
+   "direction": "AVOID",
+   "stated_price": null,
+   "thesis": "Adobe is 'too hard pile, not now' for Sven: no margin of safety, huge stock-based compensation, rising competition and AI/recession risk despite an entrenched legacy business.",
+   "base_case": "Watch the situation for two years.",
+   "bull_case": "On higher growth and a 20x terminal multiple, Burry-style maths makes it look cheap.",
+   "bear_case": "A creator-economy/recession reversal could mean two years of no growth, fewer seats and ugly downside.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-21T05:05:00+00:00"
+  },
+  {
    "video_id": "1Js-3kgdOMw",
    "channel": "Sven Carlin",
    "handle": "@value-investing",
@@ -32,7 +50,7 @@
   },
   {
    "channel": "Joseph Hogue, CFA",
-   "idx": 1
+   "idx": 2
   }
  ]
 }
