@@ -3,6 +3,24 @@
  "slug": "IREN",
  "calls": [
   {
+   "video_id": "4hR4_2yDPV0",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "The Biggest AI Investing Opportunity of 2027 or a Massive Trap?",
+   "published_at": "2026-12-21T03:55:42.773413+00:00",
+   "ticker": "IREN",
+   "direction": "BUY",
+   "stated_price": "Nearly 80% off highs; 2027E revenue $4.9bn vs capex about $12bn; about $15bn fiscal 2027 capex, $6bn left to fund",
+   "thesis": "Bullish on all three neo-clouds; caption garbles IREN as 'Iran/Irend'. Demand and active power should favour neo-clouds that can borrow and scale.",
+   "base_case": "GPU pricing and demand remain high for operators with active power.",
+   "bull_case": "Financing is secured and capacity converts to cash revenue.",
+   "bear_case": "Market doubts it can fund/spend the full capex plan; leverage and power bottlenecks remain.",
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-21T05:05:00+00:00"
+  },
+  {
    "video_id": "7vOchO5Uifg",
    "channel": "Jose Najarro Stocks",
    "handle": "@josenajarrostocks",
@@ -63,11 +81,11 @@
   },
   {
    "channel": "Asymmetric Investing",
-   "idx": 2
+   "idx": 3
   },
   {
    "channel": "Daniel Pronk",
-   "idx": 3
+   "idx": 4
   }
  ]
 }
