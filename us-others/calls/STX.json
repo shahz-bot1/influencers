@@ -1,0 +1,30 @@
+{
+ "ticker": "STX",
+ "slug": "STX",
+ "calls": [
+  {
+   "video_id": "JbjUbxKrGAo",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "BUY HEAVY! 6 Stocks I'm Buying December to 2X My Money",
+   "published_at": "2026-12-17T04:55:42.773413+00:00",
+   "ticker": "STX",
+   "direction": "BUY",
+   "stated_price": "$970 avg analyst target (~90% upside; FactSet ~$1,000)",
+   "thesis": "Seagate high-capacity hard drives for cloud/data centres; most data-centre drive supply allocated through 2028, Mozaic/HAMR technology qualified by Microsoft Azure. Revenue est. $20B (+66%), EPS $15 to $40 (+158%).",
+   "base_case": "Average analyst target $970, about 90% upside (FactSet about $1,000).",
+   "bull_case": "High target implies 165% upside; price not stated.",
+   "bear_case": "Low target $520, about current price.",
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-21T05:05:00+00:00"
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Joseph Hogue, CFA",
+   "idx": 0
+  }
+ ]
+}
