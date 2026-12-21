@@ -3,6 +3,24 @@
  "slug": "META",
  "calls": [
   {
+   "video_id": "4hR4_2yDPV0",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "The Biggest AI Investing Opportunity of 2027 or a Massive Trap?",
+   "published_at": "2026-12-21T03:55:42.773413+00:00",
+   "ticker": "META",
+   "direction": "BUY",
+   "stated_price": "Around 22x forward PE; buying opportunity under low-20s forward PE; 2027 capex projected $160bn",
+   "thesis": "Mag 7 safest-bet framework and continued Mag 7 investment; Meta Muse/model race keeps compute demand high.",
+   "base_case": "Can fund AI from cash flow and reduce capex if cycle slows.",
+   "bull_case": "Model competition forces continued scaling and monetisation improves.",
+   "bear_case": "Heavy capex, negative FCF periods, power delays and 2028 digestion pricing.",
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-21T05:05:00+00:00"
+  },
+  {
    "video_id": "tu6cJkhp4g4",
    "channel": "Daniel Pronk",
    "handle": "@danielpronk",
@@ -19,6 +37,24 @@
    "price_at_call": null,
    "price": null,
    "analyzed_at": "2026-12-18T05:05:00+00:00"
+  },
+  {
+   "video_id": "6gmnB4ioXXI",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "The AI Stock Sell-Off May Have Been a Massive Mistake",
+   "published_at": "2026-12-17T04:55:42.773413+00:00",
+   "ticker": "META",
+   "direction": "HOLD",
+   "stated_price": null,
+   "thesis": "New Meta AI video/image models are a major creative opportunity and great for Meta's consumer-facing products, though not necessarily the killer app; he disputes reports questioning Meta compute capacity.",
+   "base_case": null,
+   "bull_case": "Longer, multi-turn AI video generation opens creative/streamer use cases across Meta's consumer products.",
+   "bear_case": "Reports and rumours about 2026/2027 compute capacity create fear, which Meta denied in captions.",
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-21T05:05:00+00:00"
   },
   {
    "video_id": "JixT1xs_uuk",
@@ -138,16 +174,16 @@
  ],
  "byInf": [
   {
-   "channel": "Daniel Pronk",
+   "channel": "Jose Najarro Stocks",
    "idx": 0
   },
   {
-   "channel": "Jose Najarro Stocks",
-   "idx": 7
+   "channel": "Daniel Pronk",
+   "idx": 1
   },
   {
    "channel": "Joseph Hogue, CFA",
-   "idx": 9
+   "idx": 11
   }
  ]
 }
