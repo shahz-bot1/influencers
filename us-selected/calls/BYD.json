@@ -1,0 +1,30 @@
+{
+ "ticker": "BYD",
+ "slug": "BYD",
+ "calls": [
+  {
+   "video_id": "3UsO4re--xs",
+   "channel": "The German Value Investor",
+   "handle": "@TheGermanValueInvestor",
+   "video_title": "BYD Stock at a P/E of 12: Time to Buy?",
+   "published_at": "2026-12-21T16:58:25.640645+00:00",
+   "analyzed_at": "2026-12-21T23:00:00+00:00",
+   "collab": false,
+   "ticker": "BYD",
+   "direction": "AVOID",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "47 CNY stated (Hong Kong share; ~€6.50, down from ~€12 Sep 2025); his buy limit just under 29 CNY; adjusted P/E 11.7",
+   "thesis": "AVOID first tracked — not a buy for him right now despite P/E ~12 and halved price: China sales -31% H1, retail share 14.7% to 13%, price war, poor margins (net 3.9% vs 4.6% average since 2022), heavy investment, weak moat, supplier payment promises up 2.2bn to 78.9bn CNY. Abroad revenue +33.9% and over half of sales; net debt only 4.4bn CNY.",
+   "base_case": "Normal scenario 5% then 4% earnings growth: fair P/E 10, almost 20% downside.",
+   "bull_case": "Positive scenario: fair P/E 13.5, almost 80% upside; +2% growth would put buy limit at 34 CNY, initial-position zone.",
+   "bear_case": "Negative scenario: margin/FCF pressure, fair P/E 7.7, almost 70% downside; forced cut in supplier payment promises would drain cash."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "The German Value Investor",
+   "idx": 0
+  }
+ ]
+}
