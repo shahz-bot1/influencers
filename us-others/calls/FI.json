@@ -1,0 +1,30 @@
+{
+ "ticker": "FI",
+ "slug": "FI",
+ "calls": [
+  {
+   "video_id": "DmJdFAzN4u0",
+   "channel": "Sven Carlin",
+   "handle": "@value-investing",
+   "video_title": "Michael Burry Deep Dive - Strategy, Stocks, Short - Good for you?",
+   "published_at": "2026-12-17T04:55:42.773413+00:00",
+   "ticker": "FI",
+   "direction": "BUY",
+   "stated_price": null,
+   "thesis": "Fiserv is a small learning position Sven copied/learned from Burry: oversold, good underlying businesses, buybacks and value-like numbers.",
+   "base_case": "Hold the learning position and follow whether good quarters continue.",
+   "bull_case": "Several good quarters could make it do well.",
+   "bear_case": "A slowdown/recession could mean it does nothing for two years.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-21T05:05:00+00:00"
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Sven Carlin",
+   "idx": 0
+  }
+ ]
+}
