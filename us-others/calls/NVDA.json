@@ -3,6 +3,42 @@
  "slug": "NVDA",
  "calls": [
   {
+   "video_id": "4hR4_2yDPV0",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "The Biggest AI Investing Opportunity of 2027 or a Massive Trap?",
+   "published_at": "2026-12-21T03:55:42.773413+00:00",
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "stated_price": "9.5x next-12-months earnings; 41% off 52-week high; 'massive buy' under 10x",
+   "thesis": "Very bullish; record revenue, Vera Rubin ramp, raised fiscal 2028 growth outlook to 75% and $2.5tn cloud backlog support demand despite ASIC competition.",
+   "base_case": "Demand beats optimisation as cheaper tokens drive more agentic and enterprise use.",
+   "bull_case": "Cloud backlogs convert to accelerating revenue and innovation keeps pushing out the negative story.",
+   "bear_case": "Custom ASICs take share/margin, power delays, customer concentration and 2028 digestion fears.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-21T05:05:00+00:00"
+  },
+  {
+   "video_id": "n-I_1ACpsGU",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "BUY HEAVY! These 7 Stocks Will Print Millionaires",
+   "published_at": "2026-12-20T17:55:42.773413+00:00",
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "stated_price": null,
+   "thesis": "Definitely picking up shares; cheapest AI hardware name at 0.32x PEG, about one-third AMD's cost, with 77% expected revenue growth and 78% EBITDA growth. Down 25% year to date and over 50% from October peak despite a 14% weekly rally; regulatory risk seen fading.",
+   "base_case": "AI capex boom supports 77-78% revenue and earnings growth.",
+   "bull_case": "More chip exports to China and no DOJ case remove regulatory overhang.",
+   "bear_case": "Less operating leverage than before, with earnings growth only matching revenue growth.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-21T05:05:00+00:00"
+  },
+  {
    "video_id": "g7f1PLyEF-E",
    "channel": "Tom Nash",
    "handle": "@TomNashTV",
@@ -19,6 +55,24 @@
    "price_at_call": null,
    "price": null,
    "analyzed_at": "2026-12-18T05:05:00+00:00"
+  },
+  {
+   "video_id": "6gmnB4ioXXI",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "The AI Stock Sell-Off May Have Been a Massive Mistake",
+   "published_at": "2026-12-17T04:55:42.773413+00:00",
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "stated_price": "Anthropic reportedly lining up $17B in loans to buy Nvidia chips",
+   "thesis": "Anthropic financing shows strong demand for Nvidia chips despite market doubts about ASIC substitution and fading Nvidia demand; denied SpaceX custom-chip rumour is presented as fear-driven fake news.",
+   "base_case": null,
+   "bull_case": "Large customers continue financing major Nvidia chip purchases, supporting the intact long-term AI demand thesis.",
+   "bear_case": "Market fears customers building their own ASICs and Nvidia demand dying down.",
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-21T05:05:00+00:00"
   },
   {
    "video_id": "vnmaIjwdS40",
@@ -442,24 +496,24 @@
  ],
  "byInf": [
   {
-   "channel": "Tom Nash",
+   "channel": "Jose Najarro Stocks",
    "idx": 0
   },
   {
-   "channel": "Jose Najarro Stocks",
+   "channel": "Joseph Hogue, CFA",
+   "idx": 1
+  },
+  {
+   "channel": "Tom Nash",
    "idx": 2
   },
   {
-   "channel": "Joseph Hogue, CFA",
-   "idx": 3
-  },
-  {
    "channel": "Asymmetric Investing",
-   "idx": 4
+   "idx": 7
   },
   {
    "channel": "Daniel Pronk",
-   "idx": 7
+   "idx": 10
   }
  ]
 }
