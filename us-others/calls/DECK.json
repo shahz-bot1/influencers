@@ -1,0 +1,30 @@
+{
+ "ticker": "DECK",
+ "slug": "DECK",
+ "calls": [
+  {
+   "video_id": "DmJdFAzN4u0",
+   "channel": "Sven Carlin",
+   "handle": "@value-investing",
+   "video_title": "Michael Burry Deep Dive - Strategy, Stocks, Short - Good for you?",
+   "published_at": "2026-12-17T04:55:42.773413+00:00",
+   "ticker": "DECK",
+   "direction": "AVOID",
+   "stated_price": null,
+   "thesis": "Deckers screens cheap at about 10x earnings with buybacks, but Sven classifies it with fashion bets that are very hard to underwrite.",
+   "base_case": "Only attractive if earnings stay stable/grow via buybacks.",
+   "bull_case": "Stable EPS plus 8-10% buyback growth at a 15x multiple could give 14-16% returns.",
+   "bear_case": "If fashion demand reverts, margin of safety disappears and it looks ugly.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-21T05:05:00+00:00"
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Sven Carlin",
+   "idx": 0
+  }
+ ]
+}
