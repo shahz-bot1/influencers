@@ -1,0 +1,30 @@
+{
+ "ticker": "WDC",
+ "slug": "WDC",
+ "calls": [
+  {
+   "video_id": "JbjUbxKrGAo",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "BUY HEAVY! 6 Stocks I'm Buying December to 2X My Money",
+   "published_at": "2026-12-17T04:55:42.773413+00:00",
+   "ticker": "WDC",
+   "direction": "BUY",
+   "stated_price": "$615 FactSet target (107% upside; E-Trade avg $550)",
+   "thesis": "Western Digital gets about 90% of revenue from cloud customers needing bulk storage; UltraSMR raises drive capacity and margins. Revenue est. $21B (+64%), EPS $10 to $24 (+140%) on memory/storage shortage pricing power.",
+   "base_case": "FactSet target $615 / 107% upside; E-Trade average $550 / 81% upside.",
+   "bull_case": "High target $900 / 196% upside.",
+   "bear_case": "Low target about 1% below current price; price not stated.",
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-21T05:05:00+00:00"
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Joseph Hogue, CFA",
+   "idx": 0
+  }
+ ]
+}
