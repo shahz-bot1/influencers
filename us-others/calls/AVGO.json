@@ -3,6 +3,24 @@
  "slug": "AVGO",
  "calls": [
   {
+   "video_id": "n-I_1ACpsGU",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "BUY HEAVY! These 7 Stocks Will Print Millionaires",
+   "published_at": "2026-12-20T17:55:42.773413+00:00",
+   "ticker": "AVGO",
+   "direction": "BUY",
+   "stated_price": null,
+   "thesis": "Preferred alongside Nvidia for scope and scale across data-centre components, including networking and TPU accelerator chips. Expected revenue growth 63%, EBITDA growth about 63% and PEG of 0.41x; up 13% year to date and 20% last week.",
+   "base_case": null,
+   "bull_case": "No company except perhaps Nvidia has as many data-centre components.",
+   "bear_case": null,
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-21T05:05:00+00:00"
+  },
+  {
    "video_id": "tu6cJkhp4g4",
    "channel": "Daniel Pronk",
    "handle": "@danielpronk",
@@ -172,16 +190,16 @@
  ],
  "byInf": [
   {
-   "channel": "Daniel Pronk",
+   "channel": "Joseph Hogue, CFA",
    "idx": 0
   },
   {
-   "channel": "Joseph Hogue, CFA",
-   "idx": 2
+   "channel": "Daniel Pronk",
+   "idx": 1
   },
   {
    "channel": "Jose Najarro Stocks",
-   "idx": 8
+   "idx": 9
   }
  ]
 }
