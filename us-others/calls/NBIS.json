@@ -3,6 +3,24 @@
  "slug": "NBIS",
  "calls": [
   {
+   "video_id": "4hR4_2yDPV0",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "The Biggest AI Investing Opportunity of 2027 or a Massive Trap?",
+   "published_at": "2026-12-21T03:55:42.773413+00:00",
+   "ticker": "NBIS",
+   "direction": "BUY",
+   "stated_price": "Down 60-80% group range; 2027E revenue $12.5bn vs capex $42.5bn",
+   "thesis": "Bullish on all three neo-clouds despite heavy funding needs, delayed New Jersey data centre and a reported downgrade to neutral by others.",
+   "base_case": "Active power and rapid revenue scaling offset cost-of-capital pressure.",
+   "bull_case": "Five-year AI cloud contracts and continued demand support utilisation and financing.",
+   "bear_case": "Massive capital still to raise, bridge-loan spread step-ups and projected 2027 FCF about -$27bn.",
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-21T05:05:00+00:00"
+  },
+  {
    "video_id": "nzJDTRHSzFA",
    "channel": "Jose Najarro Stocks",
    "handle": "@josenajarrostocks",
@@ -72,15 +90,15 @@
   },
   {
    "channel": "Asymmetric Investing",
-   "idx": 2
+   "idx": 3
   },
   {
    "channel": "Daniel Pronk",
-   "idx": 4
+   "idx": 5
   },
   {
    "channel": "Joseph Hogue, CFA",
-   "idx": 5
+   "idx": 6
   }
  ]
 }
