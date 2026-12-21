@@ -1,0 +1,30 @@
+{
+ "ticker": "CVX",
+ "slug": "CVX",
+ "calls": [
+  {
+   "video_id": "_nSmSXMYkns",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Should Investors Buy Chevron Stock Instead of ExxonMobil Stock? | CVX Stock Analaysis | XOM Stock",
+   "published_at": "2026-12-17T11:02:38.835615+00:00",
+   "analyzed_at": "2026-12-21T23:00:00+00:00",
+   "collab": false,
+   "ticker": "CVX",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "$191 stated; DCF fair value $264; forward P/E 11.6",
+   "thesis": "BUY first tracked — both oil majors are buying opportunities, no need to pick one; Chevron has better EPS growth prospects (analysts >16%/yr), bigger Venezuela beneficiary (expects to nearly double output there), FCF $34.5bn TTM up from ~$15bn earlier this year, revenue/employee $4.2m more than doubled since 2017.",
+   "base_case": "Double-digit EPS growth, AI-improved scouting, Venezuela output growth; undervalued on forward P/E and DCF.",
+   "bull_case": "Oil price strength after Hormuz disruption sustains FCF toward 2022 record levels.",
+   "bear_case": "Oil-price volatility, capital intensity, FCF below 2022 records; slightly worse metrics than ExxonMobil."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 0
+  }
+ ]
+}
