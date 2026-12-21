@@ -1,0 +1,27 @@
+{
+ "video_id": "nLGY77L11FY",
+ "title": "Broadcom Delivers Huge News for Nvidia Stock and AMD Stock Investors | AVGO Stock, NVDA Stock",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-19T11:02:38.835615+00:00",
+ "summary": "Parkevtate unpacks Broadcom's 9 December investor update: among its five frontier-model customers, custom XPUs are rapidly gaining share from Nvidia and AMD merchant GPUs as labs such as OpenAI, Anthropic and Google seek control of their compute destiny. He owns Broadcom and Nvidia, not AMD. The numbers back the claim: revenue up 97% to $35.4 billion, operating income up 98%, EPS up 100%, XPU revenue up 270% and about 75% of AI revenue, with operating margin at 51.7% despite AI mix being lower gross margin than software. Three XPUs ship in high volume in 2026, four in 2027 and at least five next-generation parts in 2028, each generation at higher ASPs. At $384 stated and forward P/E 12.44, his updated DCF fair value is $539, about 40% undervalued; he argues the market prices a sharp 2028/29 semiconductor drop. Nvidia and AMD are discussed as share losers diversifying customers, with no new call on either. Call: AVGO BUY reiterated, high conviction, adding; NVDA and AMD UNCERTAIN mentions, no flips.",
+ "calls": [
+  {
+   "video_id": "nLGY77L11FY",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Broadcom Delivers Huge News for Nvidia Stock and AMD Stock Investors | AVGO Stock, NVDA Stock",
+   "published_at": "2026-12-19T11:02:38.835615+00:00",
+   "analyzed_at": "2026-12-21T23:00:00+00:00",
+   "collab": false,
+   "ticker": "AVGO",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "$384 stated; DCF fair value $539 (~40% undervalued); forward P/E 12.44",
+   "thesis": "BUY reiterated (was BUY 13 Dec at $323, no flip), high confidence/conviction, one of his larger positions, interested in adding — Broadcom 9 Dec update: XPUs rapidly gaining share from merchant GPUs at five frontier model customers; revenue +97% to $35.4bn, EPS +100%, XPU revenue +270% and ~75% of AI revenue, operating margin 51.7%.",
+   "base_case": "Three XPUs in high volume 2026, four in 2027, at least five next-gen in 2028; higher ASP per generation; margins hold as AI mix grows.",
+   "bull_case": "Custom XPUs keep taking share; market pricing a 2028/29 sales drop that does not come.",
+   "bear_case": "AI mix is lower gross margin than software; market expects sharp semiconductor sales drop in 2028/29."
+  }
+ ]
+}
