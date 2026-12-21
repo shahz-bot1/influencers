@@ -4,6 +4,118 @@
  "slug": "Sven_Carlin",
  "calls": [
   {
+   "ticker": "GLEN.L",
+   "tickerSlug": "GLEN_L",
+   "direction": "AVOID",
+   "date": "2026-12-17T04:55:42.773413+00:00",
+   "price": null,
+   "video_id": "DmJdFAzN4u0"
+  },
+  {
+   "ticker": "MELI",
+   "tickerSlug": "MELI",
+   "direction": "HOLD",
+   "date": "2026-12-17T04:55:42.773413+00:00",
+   "price": null,
+   "video_id": "DmJdFAzN4u0"
+  },
+  {
+   "ticker": "TPW.AX",
+   "tickerSlug": "TPW_AX",
+   "direction": "AVOID",
+   "date": "2026-12-17T04:55:42.773413+00:00",
+   "price": null,
+   "video_id": "DmJdFAzN4u0"
+  },
+  {
+   "ticker": "JD",
+   "tickerSlug": "JD",
+   "direction": "HOLD",
+   "date": "2026-12-17T04:55:42.773413+00:00",
+   "price": null,
+   "video_id": "DmJdFAzN4u0"
+  },
+  {
+   "ticker": "ADBE",
+   "tickerSlug": "ADBE",
+   "direction": "AVOID",
+   "date": "2026-12-17T04:55:42.773413+00:00",
+   "price": null,
+   "video_id": "DmJdFAzN4u0"
+  },
+  {
+   "ticker": "BIRK",
+   "tickerSlug": "BIRK",
+   "direction": "AVOID",
+   "date": "2026-12-17T04:55:42.773413+00:00",
+   "price": null,
+   "video_id": "DmJdFAzN4u0"
+  },
+  {
+   "ticker": "DECK",
+   "tickerSlug": "DECK",
+   "direction": "AVOID",
+   "date": "2026-12-17T04:55:42.773413+00:00",
+   "price": null,
+   "video_id": "DmJdFAzN4u0"
+  },
+  {
+   "ticker": "LULU",
+   "tickerSlug": "LULU",
+   "direction": "AVOID",
+   "date": "2026-12-17T04:55:42.773413+00:00",
+   "price": null,
+   "video_id": "DmJdFAzN4u0"
+  },
+  {
+   "ticker": "FI",
+   "tickerSlug": "FI",
+   "direction": "BUY",
+   "date": "2026-12-17T04:55:42.773413+00:00",
+   "price": null,
+   "video_id": "DmJdFAzN4u0"
+  },
+  {
+   "ticker": "PYPL",
+   "tickerSlug": "PYPL",
+   "direction": "HOLD",
+   "date": "2026-12-17T04:55:42.773413+00:00",
+   "price": null,
+   "video_id": "DmJdFAzN4u0"
+  },
+  {
+   "ticker": "BBW",
+   "tickerSlug": "BBW",
+   "direction": "AVOID",
+   "date": "2026-12-17T04:55:42.773413+00:00",
+   "price": null,
+   "video_id": "DmJdFAzN4u0"
+  },
+  {
+   "ticker": "TCEHY",
+   "tickerSlug": "TCEHY",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-17T04:55:42.773413+00:00",
+   "price": null,
+   "video_id": "DmJdFAzN4u0"
+  },
+  {
+   "ticker": "6690.HK",
+   "tickerSlug": "6690_HK",
+   "direction": "HOLD",
+   "date": "2026-12-17T04:55:42.773413+00:00",
+   "price": null,
+   "video_id": "DmJdFAzN4u0"
+  },
+  {
+   "ticker": "INTU",
+   "tickerSlug": "INTU",
+   "direction": "AVOID",
+   "date": "2026-12-17T04:55:42.773413+00:00",
+   "price": null,
+   "video_id": "DmJdFAzN4u0"
+  },
+  {
    "ticker": "BKNG",
    "tickerSlug": "BKNG",
    "direction": "AVOID",
