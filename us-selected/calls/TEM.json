@@ -3,6 +3,25 @@
  "slug": "TEM",
  "calls": [
   {
+   "video_id": "zEwkAeIHVps",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "guest": "Matt McCall (Innovation Report)",
+   "video_title": "The Biggest Investment Opportunity Since 2023 (3 Stocks to Buy Now)",
+   "published_at": "2026-12-20T23:55:44.328012+00:00",
+   "analyzed_at": "2026-12-21T07:00:00+00:00",
+   "collab": false,
+   "flip": false,
+   "stance_flip": "",
+   "ticker": "TEM",
+   "direction": "BUY",
+   "price_at_call": "down ~20% in last 3 months (stated, no price; $10bn mkt cap)",
+   "thesis": "BUY reiterated (was BUY 9 Nov, no flip; guest Matt McCall, favourite of three, held in portfolio) — Tempus AI genetic/clinical data for personalised medicine, Oct deals to supply Moderna/Merck personalised cancer vaccines (melanoma and bladder success), new Arc oncology platform 8 Dec, $550m data-licensing bookings, revenue $1.6bn expected.",
+   "base_case": "Analysts see first profit 2027 ($0.01), $0.55 in 2028, $1.89 in 2029, $4.65 in 2030.",
+   "bull_case": "Picks-and-shovels infrastructure of personalised medicine; likely takeover if vaccines approved.",
+   "bear_case": "Not yet profitable; volatile on headlines/FDA/partnership news."
+  },
+  {
    "video_id": "hURcdKs201s",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
