@@ -1,0 +1,30 @@
+{
+ "ticker": "INTU",
+ "slug": "INTU",
+ "calls": [
+  {
+   "video_id": "DmJdFAzN4u0",
+   "channel": "Sven Carlin",
+   "handle": "@value-investing",
+   "video_title": "Michael Burry Deep Dive - Strategy, Stocks, Short - Good for you?",
+   "published_at": "2026-12-17T04:55:42.773413+00:00",
+   "ticker": "INTU",
+   "direction": "AVOID",
+   "stated_price": null,
+   "thesis": "Intuit is oversold and Burry treats it as a castle, but Sven will not risk it: lower growth/terminal multiple leaves huge risk and AI may disrupt customer acquisition.",
+   "base_case": "Not for value investors at the current price.",
+   "bull_case": "High growth and a high terminal multiple can justify the current price.",
+   "bear_case": "AI answers replacing sponsored clicks could weaken the castle within five years.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-21T05:05:00+00:00"
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Sven Carlin",
+   "idx": 0
+  }
+ ]
+}
