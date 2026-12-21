@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:07:55.844859+00:00",
+ "updated": "2026-12-21T23:06:45.804143+00:00",
  "tickers": [
   {
    "ticker": "AAPL",
@@ -563,7 +563,7 @@
     {
      "dir": "BUY",
      "n": 5,
-     "avg": "$371.33"
+     "avg": "$391.67"
     }
    ],
    "influencers": [
@@ -574,7 +574,7 @@
     "BWB - Business With Brian"
    ],
    "lastStated": "Breakout toward $400 (stated; was just under $300 not long ago)",
-   "nCalls": 38
+   "nCalls": 39
   },
   {
    "ticker": "AXON",
@@ -777,6 +777,23 @@
     "Parkevtate Vosianc CFA"
    ],
    "lastStated": "~$34 (stated market; DCF fair value $61)",
+   "nCalls": 1
+  },
+  {
+   "ticker": "BYD",
+   "slug": "BYD",
+   "lastDate": "2026-12-21T16:58:25.640645+00:00",
+   "chips": [
+    {
+     "dir": "AVOID",
+     "n": 1,
+     "avg": "$47"
+    }
+   ],
+   "influencers": [
+    "The German Value Investor"
+   ],
+   "lastStated": "47 CNY stated (Hong Kong share; ~€6.50, down from ~€12 Sep 2025); his buy limit ",
    "nCalls": 1
   },
   {
@@ -1321,6 +1338,23 @@
     "Parkevtate Vosianc CFA"
    ],
    "lastStated": "$91.41 (close); fair value over $120 (stated), upside over 30%",
+   "nCalls": 1
+  },
+  {
+   "ticker": "CVX",
+   "slug": "CVX",
+   "lastDate": "2026-12-17T11:02:38.835615+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": "$191"
+    }
+   ],
+   "influencers": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "lastStated": "$191 stated; DCF fair value $264; forward P/E 11.6",
    "nCalls": 1
   },
   {
@@ -2196,7 +2230,7 @@
   {
    "ticker": "GRAL",
    "slug": "GRAL",
-   "lastDate": "2026-10-23T22:55:21.834433+00:00",
+   "lastDate": "2026-12-20T23:55:44.328012+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -2207,8 +2241,8 @@
    "influencers": [
     "MarketBeat"
    ],
-   "lastStated": "",
-   "nCalls": 1
+   "lastStated": "no price stated (pulled back after secondary offering)",
+   "nCalls": 2
   },
   {
    "ticker": "HBAN",
@@ -2302,6 +2336,23 @@
    "nCalls": 4
   },
   {
+   "ticker": "HNGE",
+   "slug": "HNGE",
+   "lastDate": "2026-12-20T23:55:44.328012+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": "$120"
+    }
+   ],
+   "influencers": [
+    "MarketBeat"
+   ],
+   "lastStated": "~$120 (stated: $30 a year and a half ago, now 120, up 175% this year)",
+   "nCalls": 1
+  },
+  {
    "ticker": "HOOD",
    "slug": "HOOD",
    "lastDate": "2026-12-15T15:00:10.891716+00:00",
@@ -2340,6 +2391,23 @@
    ],
    "lastStated": "",
    "nCalls": 2
+  },
+  {
+   "ticker": "HTFL",
+   "slug": "HTFL",
+   "lastDate": "2026-12-20T23:55:44.328012+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": "$40"
+    }
+   ],
+   "influencers": [
+    "MarketBeat"
+   ],
+   "lastStated": "~$40 (stated: $20 in Mar to $60, pulled back ~$20 from high)",
+   "nCalls": 1
   },
   {
    "ticker": "HUT",
@@ -4776,12 +4844,12 @@
   {
    "ticker": "SOFI",
    "slug": "SOFI",
-   "lastDate": "2026-12-20T21:58:30.991471+00:00",
+   "lastDate": "2026-12-21T17:58:25.640645+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 3,
-     "avg": "$9.67"
+     "avg": "$9.72"
     },
     {
      "dir": "HOLD",
@@ -4795,8 +4863,8 @@
     "Parkevtate Vosianc CFA",
     "MarketBeat"
    ],
-   "lastStated": "Back above $13 (stated); major resistance $15.80",
-   "nCalls": 18
+   "lastStated": "$13.16 stated (down 52% YTD, from ~$30); weighted fair value $21.95 (bear $10.53",
+   "nCalls": 19
   },
   {
    "ticker": "SOUN",
@@ -5011,19 +5079,19 @@
   {
    "ticker": "TEM",
    "slug": "TEM",
-   "lastDate": "2026-11-09T06:57:11.723197+00:00",
+   "lastDate": "2026-12-20T23:55:44.328012+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 1,
-     "avg": "$25"
+     "avg": "$20"
     }
    ],
    "influencers": [
     "MarketBeat"
    ],
-   "lastStated": "",
-   "nCalls": 1
+   "lastStated": "down ~20% in last 3 months (stated, no price; $10bn mkt cap)",
+   "nCalls": 2
   },
   {
    "ticker": "TER",
@@ -5255,12 +5323,12 @@
   {
    "ticker": "UBER",
    "slug": "UBER",
-   "lastDate": "2026-12-20T21:58:30.991471+00:00",
+   "lastDate": "2026-12-21T12:55:48.920193+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 4,
-     "avg": "$61.75"
+     "avg": "$49.25"
     },
     {
      "dir": "CONDITIONAL_BUY",
@@ -5269,14 +5337,14 @@
     }
    ],
    "influencers": [
-    "Couch Investor",
     "Parkevtate Vosianc CFA",
+    "Couch Investor",
     "Joseph Carlson After Hours",
     "MarketBeat",
     "Mark Roussin CPA"
    ],
-   "lastStated": "No price given in this video (down close to 30% YTD, as captioned)",
-   "nCalls": 18
+   "lastStated": "$57 stated; DCF fair value $119; forward P/E 13 (vs 25-35 in 2024-25)",
+   "nCalls": 19
   },
   {
    "ticker": "UEC",
@@ -5828,6 +5896,23 @@
    "nCalls": 1
   },
   {
+   "ticker": "XOM",
+   "slug": "XOM",
+   "lastDate": "2026-12-17T11:02:38.835615+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": "$220"
+    }
+   ],
+   "influencers": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "lastStated": "DCF fair value $220; current price garbled/missing in captions; forward P/E 11.9",
+   "nCalls": 1
+  },
+  {
    "ticker": "ZETA",
    "slug": "ZETA",
    "lastDate": "2026-12-15T16:00:10.891716+00:00",
@@ -5887,8 +5972,8 @@
    "name": "Couch Investor",
    "handle": "@CouchInvestor",
    "slug": "Couch_Investor",
-   "nCalls": 192,
-   "nVideos": 97
+   "nCalls": 193,
+   "nVideos": 98
   },
   {
    "name": "Joseph Carlson After Hours",
@@ -5908,25 +5993,65 @@
    "name": "MarketBeat",
    "handle": "@marketbeatmedia",
    "slug": "MarketBeat",
-   "nCalls": 212,
-   "nVideos": 71
+   "nCalls": 216,
+   "nVideos": 72
   },
   {
    "name": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
    "slug": "Parkevtate_Vosianc_CFA",
-   "nCalls": 452,
-   "nVideos": 372
+   "nCalls": 456,
+   "nVideos": 375
   },
   {
    "name": "The German Value Investor",
    "handle": "@TheGermanValueInvestor",
    "slug": "The_German_Value_Investor",
-   "nCalls": 31,
-   "nVideos": 17
+   "nCalls": 32,
+   "nVideos": 18
   }
  ],
  "videos": [
+  {
+   "id": "J1_2m3XYmo4",
+   "title": "I Can't Stay Quiet About SoFi Anymore",
+   "creator": "Couch Investor",
+   "channels": [
+    "Couch Investor"
+   ],
+   "published_at": "2026-12-21T17:58:25.640645+00:00",
+   "nCalls": 1
+  },
+  {
+   "id": "3UsO4re--xs",
+   "title": "BYD Stock at a P/E of 12: Time to Buy?",
+   "creator": "The German Value Investor",
+   "channels": [
+    "The German Value Investor"
+   ],
+   "published_at": "2026-12-21T16:58:25.640645+00:00",
+   "nCalls": 1
+  },
+  {
+   "id": "pmWSRairoVk",
+   "title": "Why Is Uber Stock Crashing, and is it a Generational Buying Opportunity Before 2027?",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-21T12:55:48.920193+00:00",
+   "nCalls": 1
+  },
+  {
+   "id": "zEwkAeIHVps",
+   "title": "The Biggest Investment Opportunity Since 2023 (3 Stocks to Buy Now)",
+   "creator": "MarketBeat",
+   "channels": [
+    "MarketBeat"
+   ],
+   "published_at": "2026-12-20T23:55:44.328012+00:00",
+   "nCalls": 4
+  },
   {
    "id": "usRKlmPj97I",
    "title": "Santa Rally or Bull Trap. Here's What I'm Actually Doing",
@@ -6016,6 +6141,16 @@
    ],
    "published_at": "2026-12-19T12:55:40.561388+00:00",
    "nCalls": 4
+  },
+  {
+   "id": "nLGY77L11FY",
+   "title": "Broadcom Delivers Huge News for Nvidia Stock and AMD Stock Investors | AVGO Stock, NVDA Stock",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-19T11:02:38.835615+00:00",
+   "nCalls": 1
   },
   {
    "id": "U4iuzxinTZU",
@@ -6155,6 +6290,16 @@
     "Parkevtate Vosianc CFA"
    ],
    "published_at": "2026-12-17T12:55:40.465974+00:00",
+   "nCalls": 2
+  },
+  {
+   "id": "_nSmSXMYkns",
+   "title": "Should Investors Buy Chevron Stock Instead of ExxonMobil Stock? | CVX Stock Analaysis | XOM Stock",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-17T11:02:38.835615+00:00",
    "nCalls": 2
   },
   {
