@@ -3,6 +3,42 @@
  "slug": "MU",
  "calls": [
   {
+   "video_id": "4hR4_2yDPV0",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "The Biggest AI Investing Opportunity of 2027 or a Massive Trap?",
+   "published_at": "2026-12-21T03:55:42.773413+00:00",
+   "ticker": "MU",
+   "direction": "BUY",
+   "stated_price": "4.2x forward earnings after 182% YTD rally; buyback average price $765; record revenue $63.6bn, non-GAAP EPS $39.93",
+   "thesis": "Positive semiconductor stance and continuing semiconductor investment; memory supply shortage, HBM4 ramp and 10x internal AI token payback support demand.",
+   "base_case": "AI servers keep absorbing memory supply; consumer weakness reflects prioritisation, not weak AI demand.",
+   "bull_case": "2027-2028 supply stays short, HBM4 overtakes HBM3E in early 2027 and token budgets rise on ROI.",
+   "bear_case": "Consumer memory turning cheap from excess supply would falsify thesis; clean-room bottlenecks limit supply.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-21T05:05:00+00:00"
+  },
+  {
+   "video_id": "n-I_1ACpsGU",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "BUY HEAVY! These 7 Stocks Will Print Millionaires",
+   "published_at": "2026-12-20T17:55:42.773413+00:00",
+   "ticker": "MU",
+   "direction": "BUY",
+   "stated_price": null,
+   "thesis": "Picking up shares after a 10% Friday drop despite strong earnings; sales up about fourfold, gross margin 86%, capacity sold out amid DRAM shortage for AI buildout. Forward revenue growth 103%, EBITDA growth 147% and PEG of 0.07x. Caption earnings figure of $47 billion appears garbled.",
+   "base_case": "Memory shortage persists, supporting pricing power and margins.",
+   "bull_case": "Revenue doubles again with earnings growing faster through operating leverage.",
+   "bear_case": "Revenue growth slows from 4x to about 2x and outlook disappointed investors after a 224% yearly rise.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-21T05:05:00+00:00"
+  },
+  {
    "video_id": "UUmgZxCTcU4",
    "channel": "Brian Feroldi",
    "handle": "@BrianFeroldiYT",
@@ -37,6 +73,42 @@
    "price_at_call": null,
    "price": null,
    "analyzed_at": "2026-12-18T05:05:00+00:00"
+  },
+  {
+   "video_id": "JbjUbxKrGAo",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "BUY HEAVY! 6 Stocks I'm Buying December to 2X My Money",
+   "published_at": "2026-12-17T04:55:42.773413+00:00",
+   "ticker": "MU",
+   "direction": "BUY",
+   "stated_price": "$1,500 avg target (111% upside)",
+   "thesis": "Micron HBM/DRAM for data centres; capacity sold out for two years with no big capacity increase, physical AI may need 10x DRAM. Revenue est. $275B (+107%), EPS $75 to $175 (+133%), about 4.3x earnings at $766.",
+   "base_case": "Average target $1,500 / 111% upside per FactSet; E-Trade average about 93-94% higher.",
+   "bull_case": "High target $3,000, about 4x current price.",
+   "bear_case": "Low target $760, about current price.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-21T05:05:00+00:00"
+  },
+  {
+   "video_id": "6gmnB4ioXXI",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "The AI Stock Sell-Off May Have Been a Massive Mistake",
+   "published_at": "2026-12-17T04:55:42.773413+00:00",
+   "ticker": "MU",
+   "direction": "BUY",
+   "stated_price": "Q1 revenue expected about $62B vs $61.5B guide; Q2 revenue expected about $68B, he expects higher guidance; buyback authorization about $35B, wants +$20B to $55B",
+   "thesis": "Very excited into earnings; expects Micron to beat Q1 guidance as it has historically beaten by at least 8.5%, guide Q2 above $68B on demand, yields and pricing, and sees the Apple memory deal as bullish for memory demand.",
+   "base_case": "Using half of expected FY2027-28 free cash flow, Micron could buy back roughly $165B over two years and still retain $68B net cash, per captions.",
+   "bull_case": "Margins flatline in the 80s, guidance exceeds expectations, and buyback authorization rises by $20B to $55B, signalling confidence.",
+   "bear_case": "Market fears falling DRAM/NAND spot pricing and gross-margin decline from the roughly 87% peak; he wants Micron to explain why spot pricing differs from long-term contracts.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-21T05:05:00+00:00"
   },
   {
    "video_id": "4wxWUK6P5mQ",
@@ -195,28 +267,28 @@
  ],
  "byInf": [
   {
-   "channel": "Brian Feroldi",
+   "channel": "Jose Najarro Stocks",
    "idx": 0
   },
   {
-   "channel": "Tom Nash",
+   "channel": "Joseph Hogue, CFA",
    "idx": 1
   },
   {
-   "channel": "Daniel Pronk",
+   "channel": "Brian Feroldi",
    "idx": 2
   },
   {
-   "channel": "Joseph Hogue, CFA",
+   "channel": "Tom Nash",
    "idx": 3
   },
   {
-   "channel": "Jose Najarro Stocks",
-   "idx": 8
+   "channel": "Daniel Pronk",
+   "idx": 6
   },
   {
    "channel": "Asymmetric Investing",
-   "idx": 12
+   "idx": 16
   }
  ]
 }
