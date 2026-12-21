@@ -4,6 +4,14 @@
  "slug": "Parkevtate_Vosianc_CFA",
  "calls": [
   {
+   "ticker": "UBER",
+   "tickerSlug": "UBER",
+   "direction": "BUY",
+   "date": "2026-12-21T12:55:48.920193+00:00",
+   "price": "$57 stated; DCF fair value $119; forward P/E 13 (vs 25-35 in 2024-25)",
+   "video_id": "pmWSRairoVk"
+  },
+  {
    "ticker": "SERV",
    "tickerSlug": "SERV",
    "direction": "BUY",
@@ -92,6 +100,14 @@
    "video_id": "3m4WBhyMwIo"
   },
   {
+   "ticker": "AVGO",
+   "tickerSlug": "AVGO",
+   "direction": "BUY",
+   "date": "2026-12-19T11:02:38.835615+00:00",
+   "price": "$384 stated; DCF fair value $539 (~40% undervalued); forward P/E 12.44",
+   "video_id": "nLGY77L11FY"
+  },
+  {
    "ticker": "NKE",
    "tickerSlug": "NKE",
    "direction": "AVOID",
@@ -170,6 +186,22 @@
    "date": "2026-12-17T12:55:40.465974+00:00",
    "price": "Fair value $1,422; market ~$1,272 (~12% below fair value)",
    "video_id": "Lj4a-XKI1LI"
+  },
+  {
+   "ticker": "CVX",
+   "tickerSlug": "CVX",
+   "direction": "BUY",
+   "date": "2026-12-17T11:02:38.835615+00:00",
+   "price": "$191 stated; DCF fair value $264; forward P/E 11.6",
+   "video_id": "_nSmSXMYkns"
+  },
+  {
+   "ticker": "XOM",
+   "tickerSlug": "XOM",
+   "direction": "BUY",
+   "date": "2026-12-17T11:02:38.835615+00:00",
+   "price": "DCF fair value $220; current price garbled/missing in captions; forward P/E 11.9",
+   "video_id": "_nSmSXMYkns"
   },
   {
    "ticker": "PANW",
