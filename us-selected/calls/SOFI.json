@@ -3,6 +3,24 @@
  "slug": "SOFI",
  "calls": [
   {
+   "video_id": "J1_2m3XYmo4",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "I Can't Stay Quiet About SoFi Anymore",
+   "published_at": "2026-12-21T17:58:25.640645+00:00",
+   "analyzed_at": "2026-12-21T23:00:00+00:00",
+   "collab": false,
+   "ticker": "SOFI",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "$13.16 stated (down 52% YTD, from ~$30); weighted fair value $21.95 (bear $10.53 / base $21.13 / bull ~$31); trailing P/E 24.2, forward 15.7",
+   "thesis": "BUY reiterated (was BUY 20 Dec above $13, no flip) — extremely bullish, business firing on all cylinders while stock does not reflect it; will continue to own and cover it until proven wrong. Q3 revenue $1.39bn +44%, members 17.1m, deposits $51.3bn, profit $241m +73%; pressure is macro/rates, not the business.",
+   "base_case": "50% probability: revenue growth steps down 40% to ~27% then 20/15/10/8/6/5/3.5%, EBITDA margin 33-35%; fair value $21.13.",
+   "bull_case": "30% probability: beats guidance again, margin to 36%; fair value almost $31.",
+   "bear_case": "20% probability: misses across the board, recession/bad loans in high-rate environment; fair value $10.53. Dilution: shares +57% since 2021, +18% since end-2024."
+  },
+  {
    "video_id": "usRKlmPj97I",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -321,15 +339,15 @@
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 1
+   "idx": 2
   },
   {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 5
+   "idx": 6
   },
   {
    "channel": "MarketBeat",
-   "idx": 15
+   "idx": 16
   }
  ]
 }
