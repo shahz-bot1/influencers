@@ -1,0 +1,45 @@
+{
+ "video_id": "_nSmSXMYkns",
+ "title": "Should Investors Buy Chevron Stock Instead of ExxonMobil Stock? | CVX Stock Analaysis | XOM Stock",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-17T11:02:38.835615+00:00",
+ "summary": "Parkevtate compares Chevron and ExxonMobil after a wild decade of pandemic, Ukraine war and the US/Israel-Iran war disrupting Hormuz. He bought ExxonMobil in the March 2020 crash and has taken profits for 18-24 months while still owning some. Analysts forecast double-digit EPS growth for both, over 16% a year for Chevron, which is the bigger Venezuela beneficiary and expects to nearly double output there. Both use AI scouting; trailing free cash flow is $43 billion for ExxonMobil and $34.5 billion for Chevron, up sharply this year but below 2022 records. Revenue per employee has roughly doubled since 2017, to $5.44 million (ExxonMobil) and $4.2 million (Chevron). Forward P/E is 11.9 versus 11.6; his DCF fair values are $220 for ExxonMobil (current price missing/garbled in captions) and $264 for Chevron against $191 stated. Verdict: both are buying opportunities, ExxonMobil the slightly better business and pick if forced to choose one. Calls: CVX BUY and XOM BUY, both first tracked, no flips.",
+ "calls": [
+  {
+   "video_id": "_nSmSXMYkns",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Should Investors Buy Chevron Stock Instead of ExxonMobil Stock? | CVX Stock Analaysis | XOM Stock",
+   "published_at": "2026-12-17T11:02:38.835615+00:00",
+   "analyzed_at": "2026-12-21T23:00:00+00:00",
+   "collab": false,
+   "ticker": "CVX",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "$191 stated; DCF fair value $264; forward P/E 11.6",
+   "thesis": "BUY first tracked — both oil majors are buying opportunities, no need to pick one; Chevron has better EPS growth prospects (analysts >16%/yr), bigger Venezuela beneficiary (expects to nearly double output there), FCF $34.5bn TTM up from ~$15bn earlier this year, revenue/employee $4.2m more than doubled since 2017.",
+   "base_case": "Double-digit EPS growth, AI-improved scouting, Venezuela output growth; undervalued on forward P/E and DCF.",
+   "bull_case": "Oil price strength after Hormuz disruption sustains FCF toward 2022 record levels.",
+   "bear_case": "Oil-price volatility, capital intensity, FCF below 2022 records; slightly worse metrics than ExxonMobil."
+  },
+  {
+   "video_id": "_nSmSXMYkns",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Should Investors Buy Chevron Stock Instead of ExxonMobil Stock? | CVX Stock Analaysis | XOM Stock",
+   "published_at": "2026-12-17T11:02:38.835615+00:00",
+   "analyzed_at": "2026-12-21T23:00:00+00:00",
+   "collab": false,
+   "ticker": "XOM",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "DCF fair value $220; current price garbled/missing in captions; forward P/E 11.9",
+   "thesis": "BUY first tracked — preferred pick by a slight margin if forced to choose one: slightly better business, better revenue/employee ($5.44m, nearly doubled since 2017), slightly better DCF valuation, FCF $43bn TTM up from ~$20bn. He bought in Mar 2020 crash, has trimmed/profit-taken 18-24 months, still owns some.",
+   "base_case": "Double-digit EPS growth, efficiency gains, undervalued on forward P/E and DCF; more undervalued than Chevron on his DCF.",
+   "bull_case": "Oil price strength sustains FCF toward ~$60bn 2022 record.",
+   "bear_case": "Oil shocks and price drops hit revenue/profit; capital intensive; he has been liquidating into strength."
+  }
+ ]
+}
