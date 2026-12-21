@@ -1,0 +1,30 @@
+{
+ "ticker": "6690.HK",
+ "slug": "6690_HK",
+ "calls": [
+  {
+   "video_id": "DmJdFAzN4u0",
+   "channel": "Sven Carlin",
+   "handle": "@value-investing",
+   "video_title": "Michael Burry Deep Dive - Strategy, Stocks, Short - Good for you?",
+   "published_at": "2026-12-17T04:55:42.773413+00:00",
+   "ticker": "6690.HK",
+   "direction": "HOLD",
+   "stated_price": null,
+   "thesis": "Sven bought a little Haier Smart Home (caption garbled as 'Higher Smart') for its good dividend and manufacturing quality; he will see over the long term.",
+   "base_case": "Small long-term holding.",
+   "bull_case": null,
+   "bear_case": null,
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-21T05:05:00+00:00"
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Sven Carlin",
+   "idx": 0
+  }
+ ]
+}
