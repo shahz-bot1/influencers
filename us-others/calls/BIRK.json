@@ -3,6 +3,24 @@
  "slug": "BIRK",
  "calls": [
   {
+   "video_id": "DmJdFAzN4u0",
+   "channel": "Sven Carlin",
+   "handle": "@value-investing",
+   "video_title": "Michael Burry Deep Dive - Strategy, Stocks, Short - Good for you?",
+   "published_at": "2026-12-17T04:55:42.773413+00:00",
+   "ticker": "BIRK",
+   "direction": "AVOID",
+   "stated_price": null,
+   "thesis": "Birkenstock's quality and narrative have changed after private-equity ownership: price up, quality down, inventory risk rising and guidance cut from 13-15% growth to 5-6%.",
+   "base_case": "Avoid fashion bets where historical return on capital no longer describes the business.",
+   "bull_case": null,
+   "bear_case": "Retailers may pause orders, revenue/profit decline could deepen and the story could worsen.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-21T05:05:00+00:00"
+  },
+  {
    "video_id": "1Js-3kgdOMw",
    "channel": "Sven Carlin",
    "handle": "@value-investing",
