@@ -3,6 +3,24 @@
  "slug": "FTNT",
  "calls": [
   {
+   "video_id": "JbjUbxKrGAo",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "BUY HEAVY! 6 Stocks I'm Buying December to 2X My Money",
+   "published_at": "2026-12-17T04:55:42.773413+00:00",
+   "ticker": "FTNT",
+   "direction": "CONDITIONAL_BUY",
+   "stated_price": "Buy zone ~$145-150 after a 10-15% fall",
+   "thesis": "Fortinet (caption 'Fortnet') too expensive now, analysts see -15%, but he would load up if it falls 10-15% to around $145-150; still a believer in cybersecurity stocks.",
+   "base_case": "Buy zone around $145-150 after a 10-15% fall.",
+   "bull_case": null,
+   "bear_case": "Analyst target implies about 15% downside from current price.",
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-21T05:05:00+00:00"
+  },
+  {
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
    "video_id": "vN_BQtriM-Q",
@@ -154,7 +172,7 @@
   },
   {
    "channel": "Daniel Pronk",
-   "idx": 5
+   "idx": 6
   }
  ]
 }
