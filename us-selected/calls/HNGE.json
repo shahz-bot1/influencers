@@ -1,0 +1,31 @@
+{
+ "ticker": "HNGE",
+ "slug": "HNGE",
+ "calls": [
+  {
+   "video_id": "zEwkAeIHVps",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "guest": "Matt McCall (Innovation Report)",
+   "video_title": "The Biggest Investment Opportunity Since 2023 (3 Stocks to Buy Now)",
+   "published_at": "2026-12-20T23:55:44.328012+00:00",
+   "analyzed_at": "2026-12-21T07:00:00+00:00",
+   "collab": false,
+   "flip": false,
+   "stance_flip": "",
+   "ticker": "HNGE",
+   "direction": "BUY",
+   "price_at_call": "~$120 (stated: $30 a year and a half ago, now 120, up 175% this year)",
+   "thesis": "BUY first tracked (guest Matt McCall) — Hinge Health AI computer-vision physical therapy at home, Q3 revenue +52%, 48% FCF margin, GAAP operating income >$50m, 2026 guidance raised to ~$880m (+50%); still big upside, has not missed it despite run; expanding via Cylinder Health into digestive/migraine.",
+   "base_case": "Clients +28% y/y and wider addressable market beyond physical therapy sustain 50% growth.",
+   "bull_case": "Could double again; telehealth access for rural/older patients.",
+   "bear_case": "Near all-time highs after 175% run; recent 2025 IPO."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "MarketBeat",
+   "idx": 0
+  }
+ ]
+}
