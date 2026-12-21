@@ -1,0 +1,27 @@
+{
+ "video_id": "pmWSRairoVk",
+ "title": "Why Is Uber Stock Crashing, and is it a Generational Buying Opportunity Before 2027?",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-21T12:55:48.920193+00:00",
+ "summary": "Parkevtate answers the driverless and food-delivery fears weighing on Uber into 2027 and updates his valuation. At $57 stated, with a DCF fair value of $119 and forward P/E of 13 against 25-35 in 2024-25, he calls it one of the best stocks to buy at these prices, is not selling one share and is adding to make it a larger position. His argument is that the market prices only the driverless downside, not lower cost per ride expanding the market: analysts forecast EPS growth of about 30% a year, the $10 billion autonomous-vehicle commitment is covered by one year of free cash flow ($10.4 billion trailing), excess auto capacity gives Uber advantaged Lucid/Rivian-type vehicle pricing, and it brings shared fleet infrastructure plus over 200 million monthly customers. Bull case: driverless margins beat human-driver trips and lower prices expand the market. Bear case, stated plainly: driverless could crush the model if management fails to adapt, plus delivery competition. Call: UBER BUY reiterated, no flip.",
+ "calls": [
+  {
+   "video_id": "pmWSRairoVk",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Why Is Uber Stock Crashing, and is it a Generational Buying Opportunity Before 2027?",
+   "published_at": "2026-12-21T12:55:48.920193+00:00",
+   "analyzed_at": "2026-12-21T15:00:00+00:00",
+   "collab": false,
+   "ticker": "UBER",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "$57 stated; DCF fair value $119; forward P/E 13 (vs 25-35 in 2024-25)",
+   "thesis": "BUY reiterated (last explicit BUY 2 Dec, FV $107 at ~$66; no flip) — one of the best stocks to buy at these prices, not selling one share, adding to make it a larger position; market prices only the driverless downside, not the chance AV lowers cost per ride and expands the market.",
+   "base_case": "Analysts forecast EPS +30%/yr; $10bn AV commitment fundable from one year of FCF ($10.4bn TTM); excess auto capacity (120-140m units vs ~90m sales) gives Uber advantaged vehicle pricing via Lucid/Rivian-type partnerships, plus shared charging/maintenance/fleet infrastructure and 200m+ monthly customers.",
+   "bull_case": "Driverless margins reach then beat human-driver trips, savings shared via lower prices expand TAM (fewer second cars); Waymo/Zoox/Tesla may yet put vehicles on Uber and keep it asset-light.",
+   "bear_case": "He states it plainly: driverless could crush the business model if management fails to adapt, plus food-delivery competition; early Waymo/Tesla utilisation (low teens trips/vehicle/day in new markets vs high 20s on Uber) may not hold in less tech-savvy markets — risk/reward at $57 is the compensation."
+  }
+ ]
+}
