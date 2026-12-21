@@ -3,6 +3,24 @@
  "slug": "MRVL",
  "calls": [
   {
+   "video_id": "n-I_1ACpsGU",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "BUY HEAVY! These 7 Stocks Will Print Millionaires",
+   "published_at": "2026-12-20T17:55:42.773413+00:00",
+   "ticker": "MRVL",
+   "direction": "CONDITIONAL_BUY",
+   "stated_price": null,
+   "thesis": "Secondary mention: he says he might also pick up some Marvell alongside the seven main picks; no price or detailed thesis stated.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null,
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-21T05:05:00+00:00"
+  },
+  {
    "video_id": "hHfRmmHuGyg",
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
@@ -109,7 +127,7 @@
   },
   {
    "channel": "Jose Najarro Stocks",
-   "idx": 3
+   "idx": 4
   }
  ]
 }
