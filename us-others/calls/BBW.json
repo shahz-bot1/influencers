@@ -1,0 +1,30 @@
+{
+ "ticker": "BBW",
+ "slug": "BBW",
+ "calls": [
+  {
+   "video_id": "DmJdFAzN4u0",
+   "channel": "Sven Carlin",
+   "handle": "@value-investing",
+   "video_title": "Michael Burry Deep Dive - Strategy, Stocks, Short - Good for you?",
+   "published_at": "2026-12-17T04:55:42.773413+00:00",
+   "ticker": "BBW",
+   "direction": "AVOID",
+   "stated_price": null,
+   "thesis": "Build-A-Bear has strong past growth/returns but Sven finds it extremely difficult to know it will be there in 5-10 years after revenue decline and profits more than halving; such gambles are not his style.",
+   "base_case": "Avoid microcap retail gambles.",
+   "bull_case": null,
+   "bear_case": "It could fall another 50% and only be useful for tax-loss harvesting.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-21T05:05:00+00:00"
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Sven Carlin",
+   "idx": 0
+  }
+ ]
+}
