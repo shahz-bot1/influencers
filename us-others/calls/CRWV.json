@@ -3,6 +3,24 @@
  "slug": "CRWV",
  "calls": [
   {
+   "video_id": "4hR4_2yDPV0",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "The Biggest AI Investing Opportunity of 2027 or a Massive Trap?",
+   "published_at": "2026-12-21T03:55:42.773413+00:00",
+   "ticker": "CRWV",
+   "direction": "BUY",
+   "stated_price": "Down 60-80% group range; 2027E revenue $27bn vs capex $38bn; $133bn backlog",
+   "thesis": "One of his favourites and bullish on all three neo-clouds; active power, backlog and a $4.3bn investment-grade loan ease lender-freeze fears.",
+   "base_case": "Winners borrow successfully and scale revenue rapidly as GPU demand/pricing stay high.",
+   "bull_case": "Borrowing costs fall as utilisation scales and operating income rises above interest expense.",
+   "bear_case": "Q3 interest expense $846m was over double adjusted operating income; projected 2027 FCF about -$22bn.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-21T05:05:00+00:00"
+  },
+  {
    "channel": "Jose Najarro Stocks",
    "handle": "@josenajarrostocks",
    "video_id": "cfSSmfGZIhA",
@@ -140,15 +158,15 @@
   },
   {
    "channel": "Asymmetric Investing",
-   "idx": 4
+   "idx": 5
   },
   {
    "channel": "Daniel Pronk",
-   "idx": 7
+   "idx": 8
   },
   {
    "channel": "Joseph Hogue, CFA",
-   "idx": 11
+   "idx": 12
   }
  ]
 }
