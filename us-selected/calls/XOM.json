@@ -1,0 +1,30 @@
+{
+ "ticker": "XOM",
+ "slug": "XOM",
+ "calls": [
+  {
+   "video_id": "_nSmSXMYkns",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Should Investors Buy Chevron Stock Instead of ExxonMobil Stock? | CVX Stock Analaysis | XOM Stock",
+   "published_at": "2026-12-17T11:02:38.835615+00:00",
+   "analyzed_at": "2026-12-21T23:00:00+00:00",
+   "collab": false,
+   "ticker": "XOM",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "DCF fair value $220; current price garbled/missing in captions; forward P/E 11.9",
+   "thesis": "BUY first tracked — preferred pick by a slight margin if forced to choose one: slightly better business, better revenue/employee ($5.44m, nearly doubled since 2017), slightly better DCF valuation, FCF $43bn TTM up from ~$20bn. He bought in Mar 2020 crash, has trimmed/profit-taken 18-24 months, still owns some.",
+   "base_case": "Double-digit EPS growth, efficiency gains, undervalued on forward P/E and DCF; more undervalued than Chevron on his DCF.",
+   "bull_case": "Oil price strength sustains FCF toward ~$60bn 2022 record.",
+   "bear_case": "Oil shocks and price drops hit revenue/profit; capital intensive; he has been liquidating into strength."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 0
+  }
+ ]
+}
