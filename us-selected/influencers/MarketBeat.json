@@ -4,6 +4,38 @@
  "slug": "MarketBeat",
  "calls": [
   {
+   "ticker": "GRAL",
+   "tickerSlug": "GRAL",
+   "direction": "BUY",
+   "date": "2026-12-20T23:55:44.328012+00:00",
+   "price": "no price stated (pulled back after secondary offering)",
+   "video_id": "zEwkAeIHVps"
+  },
+  {
+   "ticker": "HTFL",
+   "tickerSlug": "HTFL",
+   "direction": "BUY",
+   "date": "2026-12-20T23:55:44.328012+00:00",
+   "price": "~$40 (stated: $20 in Mar to $60, pulled back ~$20 from high)",
+   "video_id": "zEwkAeIHVps"
+  },
+  {
+   "ticker": "HNGE",
+   "tickerSlug": "HNGE",
+   "direction": "BUY",
+   "date": "2026-12-20T23:55:44.328012+00:00",
+   "price": "~$120 (stated: $30 a year and a half ago, now 120, up 175% this year)",
+   "video_id": "zEwkAeIHVps"
+  },
+  {
+   "ticker": "TEM",
+   "tickerSlug": "TEM",
+   "direction": "BUY",
+   "date": "2026-12-20T23:55:44.328012+00:00",
+   "price": "down ~20% in last 3 months (stated, no price; $10bn mkt cap)",
+   "video_id": "zEwkAeIHVps"
+  },
+  {
    "ticker": "RKLB",
    "tickerSlug": "RKLB",
    "direction": "BUY",
