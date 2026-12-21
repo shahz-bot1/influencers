@@ -3,6 +3,24 @@
  "slug": "JD",
  "calls": [
   {
+   "video_id": "DmJdFAzN4u0",
+   "channel": "Sven Carlin",
+   "handle": "@value-investing",
+   "video_title": "Michael Burry Deep Dive - Strategy, Stocks, Short - Good for you?",
+   "published_at": "2026-12-17T04:55:42.773413+00:00",
+   "ticker": "JD",
+   "direction": "HOLD",
+   "stated_price": null,
+   "thesis": "Sven owns JD.com in his diversified portfolio for huge cash per share, strong balance sheet, 3.6% dividend yield and buybacks; he has followed it for almost a decade, not copied Burry.",
+   "base_case": "Hold as a cheap China value position with shareholder returns.",
+   "bull_case": "Chinese stimulus and possible government limits on delivery competition could improve margins/earnings.",
+   "bear_case": null,
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-21T05:05:00+00:00"
+  },
+  {
    "channel": "Sven Carlin",
    "handle": "@value-investing",
    "ticker": "JD",
