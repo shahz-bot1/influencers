@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-19T04:58:14.093456+00:00",
+ "updated": "2026-12-21T05:08:05.833986+00:00",
  "tickers": [
+  {
+   "ticker": "6690.HK",
+   "slug": "6690_HK",
+   "lastDate": "2026-12-17T04:55:42.773413+00:00",
+   "chips": [
+    {
+     "dir": "HOLD",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Sven Carlin"
+   ],
+   "lastStated": "",
+   "nCalls": 1
+  },
   {
    "ticker": "AAOI",
    "slug": "AAOI",
@@ -55,7 +72,7 @@
   {
    "ticker": "ADBE",
    "slug": "ADBE",
-   "lastDate": "2026-10-08T05:10:00+00:00",
+   "lastDate": "2026-12-17T04:55:42.773413+00:00",
    "chips": [
     {
      "dir": "AVOID",
@@ -68,7 +85,7 @@
     "Joseph Hogue, CFA"
    ],
    "lastStated": "",
-   "nCalls": 2
+   "nCalls": 3
   },
   {
    "ticker": "ALAB",
@@ -205,11 +222,16 @@
   {
    "ticker": "AMZN",
    "slug": "AMZN",
-   "lastDate": "2026-12-17T23:55:59.640085+00:00",
+   "lastDate": "2026-12-21T03:55:42.773413+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 2,
+     "avg": null
+    },
+    {
+     "dir": "CONDITIONAL_BUY",
+     "n": 1,
      "avg": null
     },
     {
@@ -224,21 +246,22 @@
     }
    ],
    "influencers": [
+    "Jose Najarro Stocks",
     "Daniel Pronk",
     "Joseph Hogue, CFA",
     "Tom Nash",
     "Asymmetric Investing"
    ],
    "lastStated": "No stated price",
-   "nCalls": 15
+   "nCalls": 16
   },
   {
    "ticker": "ANET",
    "slug": "ANET",
-   "lastDate": "2026-12-02T16:55:26.704229+00:00",
+   "lastDate": "2026-12-20T17:55:42.773413+00:00",
    "chips": [
     {
-     "dir": "BUY",
+     "dir": "AVOID",
      "n": 1,
      "avg": null
     }
@@ -247,7 +270,7 @@
     "Joseph Hogue, CFA"
    ],
    "lastStated": "No price stated",
-   "nCalls": 5
+   "nCalls": 6
   },
   {
    "ticker": "ANT",
@@ -345,7 +368,7 @@
   {
    "ticker": "AVGO",
    "slug": "AVGO",
-   "lastDate": "2026-12-17T23:55:59.640085+00:00",
+   "lastDate": "2026-12-20T17:55:42.773413+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -354,12 +377,12 @@
     }
    ],
    "influencers": [
-    "Daniel Pronk",
     "Joseph Hogue, CFA",
+    "Daniel Pronk",
     "Jose Najarro Stocks"
    ],
    "lastStated": "No stated price",
-   "nCalls": 11
+   "nCalls": 12
   },
   {
    "ticker": "AXON",
@@ -428,6 +451,23 @@
    ],
    "lastStated": "4.4% yield; fwd P/E 21.7 (~30x+ historically); >6% of his portfolio",
    "nCalls": 4
+  },
+  {
+   "ticker": "BBW",
+   "slug": "BBW",
+   "lastDate": "2026-12-17T04:55:42.773413+00:00",
+   "chips": [
+    {
+     "dir": "AVOID",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Sven Carlin"
+   ],
+   "lastStated": "",
+   "nCalls": 1
   },
   {
    "ticker": "BE",
@@ -501,7 +541,7 @@
   {
    "ticker": "BIRK",
    "slug": "BIRK",
-   "lastDate": "2026-10-08T05:10:00+00:00",
+   "lastDate": "2026-12-17T04:55:42.773413+00:00",
    "chips": [
     {
      "dir": "AVOID",
@@ -513,7 +553,7 @@
     "Sven Carlin"
    ],
    "lastStated": "",
-   "nCalls": 1
+   "nCalls": 2
   },
   {
    "ticker": "BKNG",
@@ -895,7 +935,7 @@
   {
    "ticker": "CRWV",
    "slug": "CRWV",
-   "lastDate": "2026-12-06T22:55:25.676219+00:00",
+   "lastDate": "2026-12-21T03:55:42.773413+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -915,7 +955,24 @@
     "Joseph Hogue, CFA"
    ],
    "lastStated": "Latest buys in the $44-48 range",
-   "nCalls": 12
+   "nCalls": 13
+  },
+  {
+   "ticker": "DECK",
+   "slug": "DECK",
+   "lastDate": "2026-12-17T04:55:42.773413+00:00",
+   "chips": [
+    {
+     "dir": "AVOID",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Sven Carlin"
+   ],
+   "lastStated": "",
+   "nCalls": 1
   },
   {
    "ticker": "DHI",
@@ -1105,6 +1162,23 @@
    "nCalls": 1
   },
   {
+   "ticker": "FI",
+   "slug": "FI",
+   "lastDate": "2026-12-17T04:55:42.773413+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Sven Carlin"
+   ],
+   "lastStated": "",
+   "nCalls": 1
+  },
+  {
    "ticker": "FICO",
    "slug": "FICO",
    "lastDate": "2026-10-23T03:56:53.103854+00:00",
@@ -1139,6 +1213,23 @@
    "nCalls": 2
   },
   {
+   "ticker": "FLEX",
+   "slug": "FLEX",
+   "lastDate": "2026-12-20T17:55:42.773413+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Joseph Hogue, CFA"
+   ],
+   "lastStated": "",
+   "nCalls": 2
+  },
+  {
    "ticker": "FORM",
    "slug": "FORM",
    "lastDate": "2026-10-19T04:01:40.277005+00:00",
@@ -1158,10 +1249,10 @@
   {
    "ticker": "FTNT",
    "slug": "FTNT",
-   "lastDate": "2026-12-06T17:55:25.676219+00:00",
+   "lastDate": "2026-12-17T04:55:42.773413+00:00",
    "chips": [
     {
-     "dir": "BUY",
+     "dir": "CONDITIONAL_BUY",
      "n": 1,
      "avg": null
     },
@@ -1176,7 +1267,7 @@
     "Daniel Pronk"
    ],
    "lastStated": "27x free cash flow (was ~40x before earnings); no share price stated; down 35% f",
-   "nCalls": 11
+   "nCalls": 12
   },
   {
    "ticker": "GDS",
@@ -1247,6 +1338,23 @@
    "nCalls": 1
   },
   {
+   "ticker": "GLEN.L",
+   "slug": "GLEN_L",
+   "lastDate": "2026-12-17T04:55:42.773413+00:00",
+   "chips": [
+    {
+     "dir": "AVOID",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Sven Carlin"
+   ],
+   "lastStated": "",
+   "nCalls": 1
+  },
+  {
    "ticker": "GOOG",
    "slug": "GOOG",
    "lastDate": "2026-12-10T04:58:21.494667+00:00",
@@ -1266,11 +1374,11 @@
   {
    "ticker": "GOOGL",
    "slug": "GOOGL",
-   "lastDate": "2026-12-17T23:55:59.640085+00:00",
+   "lastDate": "2026-12-21T03:55:42.773413+00:00",
    "chips": [
     {
      "dir": "BUY",
-     "n": 3,
+     "n": 4,
      "avg": null
     },
     {
@@ -1285,6 +1393,7 @@
     }
    ],
    "influencers": [
+    "Jose Najarro Stocks",
     "Daniel Pronk",
     "Tom Nash",
     "Asymmetric Investing",
@@ -1292,7 +1401,7 @@
     "Sven Carlin"
    ],
    "lastStated": "Down ~7-8% after hours; ~22x forward earnings; $265bn cash vs $125bn debt",
-   "nCalls": 10
+   "nCalls": 11
   },
   {
    "ticker": "GRAB",
@@ -1433,6 +1542,23 @@
    "nCalls": 2
   },
   {
+   "ticker": "INTU",
+   "slug": "INTU",
+   "lastDate": "2026-12-17T04:55:42.773413+00:00",
+   "chips": [
+    {
+     "dir": "AVOID",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Sven Carlin"
+   ],
+   "lastStated": "",
+   "nCalls": 1
+  },
+  {
    "ticker": "IQQI",
    "slug": "IQQI",
    "lastDate": "2026-11-20T16:55:17.826180+00:00",
@@ -1452,12 +1578,12 @@
   {
    "ticker": "IREN",
    "slug": "IREN",
-   "lastDate": "2026-11-07T04:58:21.218742+00:00",
+   "lastDate": "2026-12-21T03:55:42.773413+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 1,
-     "avg": "$48"
+     "avg": null
     },
     {
      "dir": "AVOID",
@@ -1471,7 +1597,7 @@
     "Daniel Pronk"
    ],
    "lastStated": "No price stated; neoclouds sharply down (Nebius ~48% in 5 months)",
-   "nCalls": 5
+   "nCalls": 6
   },
   {
    "ticker": "JBLU",
@@ -1493,10 +1619,10 @@
   {
    "ticker": "JD",
    "slug": "JD",
-   "lastDate": "2026-09-30T16:55:34.672871+00:00",
+   "lastDate": "2026-12-17T04:55:42.773413+00:00",
    "chips": [
     {
-     "dir": "BUY",
+     "dir": "HOLD",
      "n": 1,
      "avg": null
     }
@@ -1505,7 +1631,7 @@
     "Sven Carlin"
    ],
    "lastStated": "",
-   "nCalls": 1
+   "nCalls": 2
   },
   {
    "ticker": "JDHEALTH",
@@ -1712,6 +1838,23 @@
    "nCalls": 1
   },
   {
+   "ticker": "LULU",
+   "slug": "LULU",
+   "lastDate": "2026-12-17T04:55:42.773413+00:00",
+   "chips": [
+    {
+     "dir": "AVOID",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Sven Carlin"
+   ],
+   "lastStated": "",
+   "nCalls": 1
+  },
+  {
    "ticker": "LYFT",
    "slug": "LYFT",
    "lastDate": "2026-10-09T04:01:30.944983+00:00",
@@ -1731,24 +1874,30 @@
   {
    "ticker": "MELI",
    "slug": "MELI",
-   "lastDate": "2026-11-25T22:55:38.246952+00:00",
+   "lastDate": "2026-12-17T04:55:42.773413+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 1,
      "avg": null
+    },
+    {
+     "dir": "HOLD",
+     "n": 1,
+     "avg": null
     }
    ],
    "influencers": [
+    "Sven Carlin",
     "Daniel Pronk"
    ],
    "lastStated": "No price stated",
-   "nCalls": 3
+   "nCalls": 4
   },
   {
    "ticker": "META",
    "slug": "META",
-   "lastDate": "2026-12-17T23:55:59.640085+00:00",
+   "lastDate": "2026-12-21T03:55:42.773413+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -1762,12 +1911,12 @@
     }
    ],
    "influencers": [
-    "Daniel Pronk",
     "Jose Najarro Stocks",
+    "Daniel Pronk",
     "Joseph Hogue, CFA"
    ],
    "lastStated": "~$660 at recording; forward P/E ~20 (COVID-crash low ~17.6); no target stated",
-   "nCalls": 10
+   "nCalls": 12
   },
   {
    "ticker": "MGM",
@@ -1806,12 +1955,17 @@
   {
    "ticker": "MRVL",
    "slug": "MRVL",
-   "lastDate": "2026-12-10T04:58:21.494667+00:00",
+   "lastDate": "2026-12-20T17:55:42.773413+00:00",
    "chips": [
     {
      "dir": "BUY",
-     "n": 2,
-     "avg": "$220"
+     "n": 1,
+     "avg": null
+    },
+    {
+     "dir": "CONDITIONAL_BUY",
+     "n": 1,
+     "avg": null
     }
    ],
    "influencers": [
@@ -1819,25 +1973,26 @@
     "Jose Najarro Stocks"
    ],
    "lastStated": "Fair value ~$220bn market cap, +61% upside (10x sales on 2027E $22bn revenue; cu",
-   "nCalls": 8
+   "nCalls": 9
   },
   {
    "ticker": "MSFT",
    "slug": "MSFT",
-   "lastDate": "2026-12-06T17:55:25.676219+00:00",
+   "lastDate": "2026-12-21T03:55:42.773413+00:00",
    "chips": [
     {
      "dir": "BUY",
-     "n": 2,
+     "n": 3,
      "avg": "$1,800"
     }
    ],
    "influencers": [
+    "Jose Najarro Stocks",
     "Joseph Hogue, CFA",
     "Tom Nash"
    ],
    "lastStated": "+1,800% over 15 years; dropped 30% twice, 20% twice, 10% nine times",
-   "nCalls": 2
+   "nCalls": 3
   },
   {
    "ticker": "MTCH",
@@ -1859,12 +2014,12 @@
   {
    "ticker": "MU",
    "slug": "MU",
-   "lastDate": "2026-12-18T21:55:37.469311+00:00",
+   "lastDate": "2026-12-21T03:55:42.773413+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 3,
-     "avg": "$14.6"
+     "avg": null
     },
     {
      "dir": "CONDITIONAL_BUY",
@@ -1883,20 +2038,20 @@
     }
    ],
    "influencers": [
+    "Jose Najarro Stocks",
+    "Joseph Hogue, CFA",
     "Brian Feroldi",
     "Tom Nash",
     "Daniel Pronk",
-    "Joseph Hogue, CFA",
-    "Jose Najarro Stocks",
     "Asymmetric Investing"
    ],
    "lastStated": "$782bn market cap",
-   "nCalls": 13
+   "nCalls": 17
   },
   {
    "ticker": "NBIS",
    "slug": "NBIS",
-   "lastDate": "2026-11-23T04:57:30.925161+00:00",
+   "lastDate": "2026-12-21T03:55:42.773413+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -1921,7 +2076,7 @@
     "Joseph Hogue, CFA"
    ],
    "lastStated": "No price stated",
-   "nCalls": 6
+   "nCalls": 7
   },
   {
    "ticker": "NET",
@@ -1943,12 +2098,12 @@
   {
    "ticker": "NFLX",
    "slug": "NFLX",
-   "lastDate": "2026-12-10T17:55:23.069223+00:00",
+   "lastDate": "2026-12-20T17:55:42.773413+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 1,
-     "avg": "$4,000"
+     "avg": null
     },
     {
      "dir": "AVOID",
@@ -1957,12 +2112,12 @@
     }
    ],
    "influencers": [
-    "Asymmetric Investing",
     "Joseph Hogue, CFA",
+    "Asymmetric Investing",
     "Daniel Pronk"
    ],
    "lastStated": "Opened 4,000 shares at $65 (synthetic cost ~$68.59); 18.7x this year's expected ",
-   "nCalls": 3
+   "nCalls": 4
   },
   {
    "ticker": "NOK",
@@ -1984,7 +2139,7 @@
   {
    "ticker": "NOW",
    "slug": "NOW",
-   "lastDate": "2026-11-27T16:55:26.285315+00:00",
+   "lastDate": "2026-12-17T04:55:42.773413+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -2002,7 +2157,7 @@
     "Daniel Pronk"
    ],
    "lastStated": "~24x free cash flow; no share price stated; down 31% after earnings",
-   "nCalls": 8
+   "nCalls": 9
   },
   {
    "ticker": "NTES",
@@ -2041,11 +2196,11 @@
   {
    "ticker": "NVDA",
    "slug": "NVDA",
-   "lastDate": "2026-12-17T16:55:59.640085+00:00",
+   "lastDate": "2026-12-21T03:55:42.773413+00:00",
    "chips": [
     {
      "dir": "BUY",
-     "n": 2,
+     "n": 3,
      "avg": null
     },
     {
@@ -2054,25 +2209,20 @@
      "avg": "$3.6"
     },
     {
-     "dir": "HOLD",
-     "n": 1,
-     "avg": null
-    },
-    {
      "dir": "AVOID",
      "n": 1,
      "avg": null
     }
    ],
    "influencers": [
-    "Tom Nash",
     "Jose Najarro Stocks",
     "Joseph Hogue, CFA",
+    "Tom Nash",
     "Asymmetric Investing",
     "Daniel Pronk"
    ],
    "lastStated": "No price target; stock in correction after the late 10-Q filing",
-   "nCalls": 32
+   "nCalls": 35
   },
   {
    "ticker": "NVDY",
@@ -2133,11 +2283,16 @@
     {
      "dir": "BUY",
      "n": 1,
-     "avg": "$250"
+     "avg": null
     },
     {
      "dir": "CONDITIONAL_BUY",
-     "n": 2,
+     "n": 1,
+     "avg": null
+    },
+    {
+     "dir": "HOLD",
+     "n": 1,
      "avg": null
     },
     {
@@ -2148,12 +2303,12 @@
    ],
    "influencers": [
     "Daniel Pronk",
-    "Jose Najarro Stocks",
     "Joseph Hogue, CFA",
+    "Jose Najarro Stocks",
     "Asymmetric Investing"
    ],
    "lastStated": "Fair value ~$250/share, +158% (6x sales on 2027E $131bn revenue; $786bn market c",
-   "nCalls": 7
+   "nCalls": 9
   },
   {
    "ticker": "PANW",
@@ -2352,19 +2507,25 @@
   {
    "ticker": "PYPL",
    "slug": "PYPL",
-   "lastDate": "2026-10-08T05:10:00+00:00",
+   "lastDate": "2026-12-17T04:55:42.773413+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 1,
      "avg": null
+    },
+    {
+     "dir": "HOLD",
+     "n": 1,
+     "avg": null
     }
    ],
    "influencers": [
+    "Sven Carlin",
     "Joseph Hogue, CFA"
    ],
    "lastStated": "~$50 (bought when it cratered back to ~$50/share)",
-   "nCalls": 2
+   "nCalls": 3
   },
   {
    "ticker": "QVOL",
@@ -2596,7 +2757,7 @@
   {
    "ticker": "SMCI",
    "slug": "SMCI",
-   "lastDate": "2026-11-30T04:55:25.110596+00:00",
+   "lastDate": "2026-12-17T04:55:42.773413+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -2608,24 +2769,24 @@
     "Joseph Hogue, CFA"
    ],
    "lastStated": "$18.9bn market cap",
-   "nCalls": 4
+   "nCalls": 5
   },
   {
    "ticker": "SNDK",
    "slug": "SNDK",
-   "lastDate": "2026-11-09T05:10:39.474328+00:00",
+   "lastDate": "2026-12-20T17:55:42.773413+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 1,
-     "avg": "$0.09"
+     "avg": null
     }
    ],
    "influencers": [
     "Joseph Hogue, CFA"
    ],
    "lastStated": "0.09x PEG",
-   "nCalls": 2
+   "nCalls": 4
   },
   {
    "ticker": "SNOW",
@@ -2664,7 +2825,7 @@
   {
    "ticker": "SOFI",
    "slug": "SOFI",
-   "lastDate": "2026-12-01T04:55:25.110596+00:00",
+   "lastDate": "2026-12-20T17:55:42.773413+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -2673,11 +2834,11 @@
     }
    ],
    "influencers": [
-    "Asymmetric Investing",
-    "Joseph Hogue, CFA"
+    "Joseph Hogue, CFA",
+    "Asymmetric Investing"
    ],
    "lastStated": "$20 average analyst target; holds 6,000 shares",
-   "nCalls": 8
+   "nCalls": 9
   },
   {
    "ticker": "SOUN",
@@ -2765,6 +2926,23 @@
    "nCalls": 6
   },
   {
+   "ticker": "STX",
+   "slug": "STX",
+   "lastDate": "2026-12-17T04:55:42.773413+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Joseph Hogue, CFA"
+   ],
+   "lastStated": "",
+   "nCalls": 1
+  },
+  {
    "ticker": "SYM",
    "slug": "SYM",
    "lastDate": "2026-10-19T04:01:40.277005+00:00",
@@ -2784,7 +2962,7 @@
   {
    "ticker": "TCEHY",
    "slug": "TCEHY",
-   "lastDate": "2026-09-30T16:55:34.672871+00:00",
+   "lastDate": "2026-12-17T04:55:42.773413+00:00",
    "chips": [
     {
      "dir": "CONDITIONAL_BUY",
@@ -2796,7 +2974,7 @@
     "Sven Carlin"
    ],
    "lastStated": "",
-   "nCalls": 1
+   "nCalls": 2
   },
   {
    "ticker": "TCOM",
@@ -2901,6 +3079,23 @@
    "nCalls": 1
   },
   {
+   "ticker": "TPW.AX",
+   "slug": "TPW_AX",
+   "lastDate": "2026-12-17T04:55:42.773413+00:00",
+   "chips": [
+    {
+     "dir": "AVOID",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Sven Carlin"
+   ],
+   "lastStated": "",
+   "nCalls": 1
+  },
+  {
    "ticker": "TRIP",
    "slug": "TRIP",
    "lastDate": "2026-09-28T03:57:07.794861+00:00",
@@ -2954,20 +3149,25 @@
   {
    "ticker": "TSM",
    "slug": "TSM",
-   "lastDate": "2026-12-17T23:55:59.640085+00:00",
+   "lastDate": "2026-12-20T17:55:42.773413+00:00",
    "chips": [
     {
      "dir": "BUY",
-     "n": 2,
+     "n": 1,
+     "avg": null
+    },
+    {
+     "dir": "CONDITIONAL_BUY",
+     "n": 1,
      "avg": null
     }
    ],
    "influencers": [
-    "Daniel Pronk",
-    "Joseph Hogue, CFA"
+    "Joseph Hogue, CFA",
+    "Daniel Pronk"
    ],
    "lastStated": "",
-   "nCalls": 6
+   "nCalls": 7
   },
   {
    "ticker": "UBER",
@@ -3093,6 +3293,23 @@
     "Joseph Hogue, CFA"
    ],
    "lastStated": "Up 14% over the last year, 6.3% dividend yield",
+   "nCalls": 1
+  },
+  {
+   "ticker": "WDC",
+   "slug": "WDC",
+   "lastDate": "2026-12-17T04:55:42.773413+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Joseph Hogue, CFA"
+   ],
+   "lastStated": "",
    "nCalls": 1
   },
   {
@@ -3238,15 +3455,15 @@
    "name": "Jose Najarro Stocks",
    "handle": "@josenajarrostocks",
    "slug": "Jose_Najarro_Stocks",
-   "nCalls": 55,
-   "nVideos": 28
+   "nCalls": 68,
+   "nVideos": 30
   },
   {
    "name": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
    "slug": "Joseph_Hogue_CFA",
-   "nCalls": 238,
-   "nVideos": 32
+   "nCalls": 257,
+   "nVideos": 34
   },
   {
    "name": "Patient Investor",
@@ -3259,8 +3476,8 @@
    "name": "Sven Carlin",
    "handle": "@value-investing",
    "slug": "Sven_Carlin",
-   "nCalls": 25,
-   "nVideos": 7
+   "nCalls": 39,
+   "nVideos": 8
   },
   {
    "name": "Tom Nash",
@@ -3278,6 +3495,26 @@
   }
  ],
  "videos": [
+  {
+   "id": "4hR4_2yDPV0",
+   "title": "The Biggest AI Investing Opportunity of 2027 or a Massive Trap?",
+   "creator": "Jose Najarro Stocks",
+   "channels": [
+    "Jose Najarro Stocks"
+   ],
+   "published_at": "2026-12-21T03:55:42.773413+00:00",
+   "nCalls": 9
+  },
+  {
+   "id": "n-I_1ACpsGU",
+   "title": "BUY HEAVY! These 7 Stocks Will Print Millionaires",
+   "creator": "Joseph Hogue, CFA",
+   "channels": [
+    "Joseph Hogue, CFA"
+   ],
+   "published_at": "2026-12-20T17:55:42.773413+00:00",
+   "nCalls": 10
+  },
   {
    "id": "UUmgZxCTcU4",
    "title": "Peter Lynch: Micron Looks STUPID Cheap… It Isn't",
@@ -3307,6 +3544,36 @@
    ],
    "published_at": "2026-12-17T16:55:59.640085+00:00",
    "nCalls": 6
+  },
+  {
+   "id": "DmJdFAzN4u0",
+   "title": "Michael Burry Deep Dive - Strategy, Stocks, Short - Good for you?",
+   "creator": "Sven Carlin",
+   "channels": [
+    "Sven Carlin"
+   ],
+   "published_at": "2026-12-17T04:55:42.773413+00:00",
+   "nCalls": 14
+  },
+  {
+   "id": "JbjUbxKrGAo",
+   "title": "BUY HEAVY! 6 Stocks I'm Buying December to 2X My Money",
+   "creator": "Joseph Hogue, CFA",
+   "channels": [
+    "Joseph Hogue, CFA"
+   ],
+   "published_at": "2026-12-17T04:55:42.773413+00:00",
+   "nCalls": 9
+  },
+  {
+   "id": "6gmnB4ioXXI",
+   "title": "The AI Stock Sell-Off May Have Been a Massive Mistake",
+   "creator": "Jose Najarro Stocks",
+   "channels": [
+    "Jose Najarro Stocks"
+   ],
+   "published_at": "2026-12-17T04:55:42.773413+00:00",
+   "nCalls": 4
   },
   {
    "id": "2nXkZyZHfLw",
