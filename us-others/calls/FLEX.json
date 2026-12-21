@@ -1,0 +1,48 @@
+{
+ "ticker": "FLEX",
+ "slug": "FLEX",
+ "calls": [
+  {
+   "video_id": "n-I_1ACpsGU",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "BUY HEAVY! These 7 Stocks Will Print Millionaires",
+   "published_at": "2026-12-20T17:55:42.773413+00:00",
+   "ticker": "FLEX",
+   "direction": "BUY",
+   "stated_price": null,
+   "thesis": "Buying before the AI infrastructure spinoff (caption name 'Axium', likely garbled); due-bill settlement means buying by 31 December still gets spinoff shares plus Flex shares. Leader in complex manufacturing including medical devices, robotics and AI, with 28% revenue growth expected, even after rising 30% last week.",
+   "base_case": null,
+   "bull_case": "Two stocks for the price of one if owned by 31 December, with spinoff upside beyond the recent rally.",
+   "bear_case": null,
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-21T05:05:00+00:00"
+  },
+  {
+   "video_id": "JbjUbxKrGAo",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "BUY HEAVY! 6 Stocks I'm Buying December to 2X My Money",
+   "published_at": "2026-12-17T04:55:42.773413+00:00",
+   "ticker": "FLEX",
+   "direction": "BUY",
+   "stated_price": "$150 FactSet target (125% upside; E-Trade avg $127)",
+   "thesis": "Flex complex/regulated-market manufacturing plus data-centre power, cooling and compute business to be spun off (name garbled 'axiom/Axium'); holders as of Dec 21 get both stocks. Revenue est. $35B (+27%, +32% next year), earnings +52%, 80% free-cash-flow conversion; shares $74 vs $166 June peak.",
+   "base_case": "FactSet target $150 / 125% upside; E-Trade average $127 / about 80% upside.",
+   "bull_case": "High target $160 / 125% upside as stated.",
+   "bear_case": "Low target $84 / 18% upside.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-21T05:05:00+00:00"
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Joseph Hogue, CFA",
+   "idx": 0
+  }
+ ]
+}
