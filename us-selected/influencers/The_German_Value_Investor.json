@@ -4,6 +4,14 @@
  "slug": "The_German_Value_Investor",
  "calls": [
   {
+   "ticker": "BYD",
+   "tickerSlug": "BYD",
+   "direction": "AVOID",
+   "date": "2026-12-21T16:58:25.640645+00:00",
+   "price": "47 CNY stated (Hong Kong share; ~€6.50, down from ~€12 Sep 2025); his buy limit just under 29 CNY; adjusted P/E 11.7",
+   "video_id": "3UsO4re--xs"
+  },
+  {
    "ticker": "NESN",
    "tickerSlug": "NESN",
    "direction": "SELL",
