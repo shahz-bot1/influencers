@@ -3,6 +3,24 @@
  "slug": "GOOGL",
  "calls": [
   {
+   "video_id": "4hR4_2yDPV0",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "The Biggest AI Investing Opportunity of 2027 or a Massive Trap?",
+   "published_at": "2026-12-21T03:55:42.773413+00:00",
+   "ticker": "GOOGL",
+   "direction": "BUY",
+   "stated_price": "Around 22x forward PE; buying opportunity under low-20s forward PE; 2027 capex projected $290bn",
+   "thesis": "Mag 7 names are the safest AI bet; Google Cloud grew 103% YoY, TPU demand and token volume are strong, and he will continue investing in Mag 7 stocks.",
+   "base_case": "Hyperscalers can fund AI, dial back capex if cycle slows, and fall back on large FCF.",
+   "bull_case": "Cloud backlog converts and Gemini/TPU demand accelerates.",
+   "bear_case": "Projected 2027 FCF about -$5bn, ASIC/power constraints and 2028 digestion fears.",
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-21T05:05:00+00:00"
+  },
+  {
    "video_id": "tu6cJkhp4g4",
    "channel": "Daniel Pronk",
    "handle": "@danielpronk",
@@ -148,24 +166,28 @@
  ],
  "byInf": [
   {
-   "channel": "Daniel Pronk",
+   "channel": "Jose Najarro Stocks",
    "idx": 0
   },
   {
-   "channel": "Tom Nash",
+   "channel": "Daniel Pronk",
    "idx": 1
   },
   {
-   "channel": "Asymmetric Investing",
+   "channel": "Tom Nash",
    "idx": 2
   },
   {
-   "channel": "Joseph Hogue, CFA",
+   "channel": "Asymmetric Investing",
    "idx": 3
   },
   {
+   "channel": "Joseph Hogue, CFA",
+   "idx": 4
+  },
+  {
    "channel": "Sven Carlin",
-   "idx": 9
+   "idx": 10
   }
  ]
 }
