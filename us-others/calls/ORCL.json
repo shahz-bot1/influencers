@@ -21,6 +21,42 @@
    "analyzed_at": "2026-12-18T05:05:00+00:00"
   },
   {
+   "video_id": "JbjUbxKrGAo",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "BUY HEAVY! 6 Stocks I'm Buying December to 2X My Money",
+   "published_at": "2026-12-17T04:55:42.773413+00:00",
+   "ticker": "ORCL",
+   "direction": "BUY",
+   "stated_price": "$225 target (132% upside pre-earnings jump; E-Trade avg $220)",
+   "thesis": "Oracle cloud infrastructure for AI; $600B backlog, cloud revenue +80%, funding secured through 2030. Sales est. $91B (+35%, accelerating to +45% next year) as data centres come online, earnings +7% this year during heavy build-out.",
+   "base_case": "Target $225 / 132% upside before earnings-day jump, about 108% after; E-Trade average $220.",
+   "bull_case": "High target about $400 / about 300% upside.",
+   "bear_case": "Low target $100, about current price.",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-21T05:05:00+00:00"
+  },
+  {
+   "video_id": "6gmnB4ioXXI",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "The AI Stock Sell-Off May Have Been a Massive Mistake",
+   "published_at": "2026-12-17T04:55:42.773413+00:00",
+   "ticker": "ORCL",
+   "direction": "HOLD",
+   "stated_price": null,
+   "thesis": "Reiterates his prior view that Oracle earnings were great bullish sentiment for the AI industry and eliminated much of the bearish thesis, even though the market has not recognised it.",
+   "base_case": null,
+   "bull_case": "Oracle earnings support continued AI demand and weaken bearish arguments.",
+   "bear_case": "Market continues to react with fear and uncertainty despite the earnings signals.",
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-21T05:05:00+00:00"
+  },
+  {
    "video_id": "Ss8Rolax8v8",
    "channel": "Jose Najarro Stocks",
    "handle": "@josenajarrostocks",
@@ -97,16 +133,16 @@
    "idx": 0
   },
   {
-   "channel": "Jose Najarro Stocks",
+   "channel": "Joseph Hogue, CFA",
    "idx": 1
   },
   {
-   "channel": "Joseph Hogue, CFA",
+   "channel": "Jose Najarro Stocks",
    "idx": 2
   },
   {
    "channel": "Asymmetric Investing",
-   "idx": 3
+   "idx": 5
   }
  ]
 }
