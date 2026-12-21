@@ -3,6 +3,22 @@
  "slug": "US_AI_STOCKS",
  "calls": [
   {
+   "video_id": "yGYaeIb_59g",
+   "channel": "Akshat Shrivastava",
+   "handle": "@AkshatZayn",
+   "video_title": "2027 - a good year for investors? (BUT... buy before it's too late)",
+   "published_at": "2026-12-20T15:26:21.917720+00:00",
+   "analyzed_at": "2026-12-21T01:30:00+00:00",
+   "ticker": "US AI STOCKS",
+   "direction": "BUY",
+   "price_at_call": "not stated",
+   "thesis": "His core thesis remains AI: 60-70% of net worth in AI stocks, top tech names (Nvidia, Broadcom, TSMC, Meta, Microsoft, Google) at least ~20-30% below peaks, so margin of safety is built in; he will invest new capital into the thesis until it breaks, diversified across ~20 names.",
+   "base_case": "Double down into AI on dips, sized and diversified, and track whether the AI thesis stays intact weekly.",
+   "bull_case": "AI drives GDP growth and generational wealth can be built over 5-10 years at 15-20% CAGR.",
+   "bear_case": "AI thesis breaks or a single-name concentration wipes out gains; volatility is the price of tech.",
+   "note": "Reiterates his US AI STOCKS BUY of 5 Nov, 23 Nov and 6 Dec 2026. Broadcom/TSMC/Meta/Microsoft/Google named only as drawdown examples, no individual calls recorded. No stance flip."
+  },
+  {
    "video_id": "GB9rg0Kgvpc",
    "channel": "Akshat Shrivastava",
    "handle": "@AkshatZayn",
@@ -73,7 +89,7 @@
   },
   {
    "channel": "Rahul Jain",
-   "idx": 3
+   "idx": 4
   }
  ]
 }
