@@ -3,6 +3,22 @@
  "slug": "NASDAQ_100",
  "calls": [
   {
+   "video_id": "yGYaeIb_59g",
+   "channel": "Akshat Shrivastava",
+   "handle": "@AkshatZayn",
+   "video_title": "2027 - a good year for investors? (BUT... buy before it's too late)",
+   "published_at": "2026-12-20T15:26:21.917720+00:00",
+   "analyzed_at": "2026-12-21T01:30:00+00:00",
+   "ticker": "NASDAQ 100",
+   "direction": "BUY",
+   "price_at_call": "not stated (QQQ forward PE 17-18 stated)",
+   "thesis": "QQQ is undervalued after the 2026 drawdown: forward PE 17-18 vs a 22-23 long-term history, sentiment is fearful and long-term technicals (50/100-week averages) look supportive; he is doubling down, not exiting, and says putting money in at end-2026 is '100% yes' for a 3-year-plus horizon.",
+   "base_case": "Buy/build now and hold at least 3 years; another consolidation year is possible and he cannot predict 2027.",
+   "bull_case": "AI thesis holds and the index compounds at its long-term ~14-16% tech rate.",
+   "bear_case": "AI earnings slow or valuations compress further; drawdowns of 10%+ are normal in QQQ.",
+   "note": "Reiterates his NASDAQ 100 BUY of 23 Nov, 6, 12 and 14 Dec 2026. No stance flip."
+  },
+  {
    "video_id": "5fdzDBvMvRs",
    "channel": "Akshat Shrivastava",
    "handle": "@AkshatZayn",
@@ -120,7 +136,7 @@
   },
   {
    "channel": "Rahul Jain",
-   "idx": 5
+   "idx": 6
   }
  ]
 }
