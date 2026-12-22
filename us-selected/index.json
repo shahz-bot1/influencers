@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:06:45.804143+00:00",
+ "updated": "2026-12-22T23:06:40.368138+00:00",
  "tickers": [
   {
    "ticker": "AAPL",
@@ -23,7 +23,7 @@
   {
    "ticker": "ABBV",
    "slug": "ABBV",
-   "lastDate": "2026-10-20T22:55:26.864305+00:00",
+   "lastDate": "2026-12-22T15:58:03.702145+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -31,17 +31,17 @@
      "avg": null
     },
     {
-     "dir": "CONDITIONAL_BUY",
+     "dir": "HOLD",
      "n": 1,
-     "avg": "$260"
+     "avg": "$317"
     }
    ],
    "influencers": [
-    "MarketBeat",
-    "Mark Roussin CPA"
+    "Mark Roussin CPA",
+    "MarketBeat"
    ],
-   "lastStated": "$260 (stated; was a buy under $200)",
-   "nCalls": 3
+   "lastStated": "Analyst target ~$317 stated, ~10% above current; ~4% weight, up ~113% ex-dividen",
+   "nCalls": 4
   },
   {
    "ticker": "ABNB",
@@ -250,12 +250,12 @@
   {
    "ticker": "AMD",
    "slug": "AMD",
-   "lastDate": "2026-12-20T15:58:30.991471+00:00",
+   "lastDate": "2026-12-22T15:58:03.702145+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 4,
-     "avg": "$458"
+     "avg": "$287.83"
     },
     {
      "dir": "HOLD",
@@ -270,8 +270,8 @@
     "Couch Investor",
     "BWB - Business With Brian"
    ],
-   "lastStated": "~$513 current (stated, ~25% below $658 high); Edge score ~75",
-   "nCalls": 34
+   "lastStated": "No price stated; 2.5% weight, down 3%, Edge score 74",
+   "nCalls": 35
   },
   {
    "ticker": "AMPX",
@@ -293,12 +293,12 @@
   {
    "ticker": "AMZN",
    "slug": "AMZN",
-   "lastDate": "2026-12-16T14:57:54.993582+00:00",
+   "lastDate": "2026-12-22T15:58:03.702145+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 4,
-     "avg": "$686"
+     "avg": "$791"
     },
     {
      "dir": "HOLD",
@@ -307,14 +307,14 @@
     }
    ],
    "influencers": [
+    "Mark Roussin CPA",
     "Parkevtate Vosianc CFA",
     "Joseph Carlson After Hours",
-    "Mark Roussin CPA",
     "Couch Investor",
     "BWB - Business With Brian"
    ],
-   "lastStated": "2027 price target $335-$375; current $252 (stated)",
-   "nCalls": 38
+   "lastStated": "Analyst target ~$323 stated, ~20% above current; 8.4% weight (largest), Edge sco",
+   "nCalls": 39
   },
   {
    "ticker": "ANET",
@@ -558,23 +558,23 @@
   {
    "ticker": "AVGO",
    "slug": "AVGO",
-   "lastDate": "2026-12-20T21:58:30.991471+00:00",
+   "lastDate": "2026-12-22T15:58:03.702145+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 5,
-     "avg": "$391.67"
+     "avg": "$262.7"
     }
    ],
    "influencers": [
-    "Couch Investor",
     "Mark Roussin CPA",
+    "Couch Investor",
     "Parkevtate Vosianc CFA",
     "MarketBeat",
     "BWB - Business With Brian"
    ],
-   "lastStated": "Breakout toward $400 (stated; was just under $300 not long ago)",
-   "nCalls": 39
+   "lastStated": "No price stated; 4.1% weight, Edge score 85",
+   "nCalls": 40
   },
   {
    "ticker": "AXON",
@@ -2197,12 +2197,12 @@
   {
    "ticker": "GOOGL",
    "slug": "GOOGL",
-   "lastDate": "2026-12-20T21:58:30.991471+00:00",
+   "lastDate": "2026-12-22T15:58:03.702145+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 4,
-     "avg": "$233.67"
+     "avg": "$247.75"
     },
     {
      "dir": "CONDITIONAL_BUY",
@@ -2216,16 +2216,16 @@
     }
    ],
    "influencers": [
+    "Mark Roussin CPA",
     "Couch Investor",
     "Parkevtate Vosianc CFA",
-    "Mark Roussin CPA",
     "The German Value Investor",
     "Joseph Carlson After Hours",
     "MarketBeat",
     "BWB - Business With Brian"
    ],
-   "lastStated": "$282 (stated, was $265 intraweek; still under $300)",
-   "nCalls": 46
+   "lastStated": "~$290 stated, down ~7% this year, ~30% below recent highs; ~8% weight, up ~120%,",
+   "nCalls": 47
   },
   {
    "ticker": "GRAL",
@@ -3121,28 +3121,28 @@
   {
    "ticker": "META",
    "slug": "META",
-   "lastDate": "2026-12-20T21:58:30.991471+00:00",
+   "lastDate": "2026-12-22T15:58:03.702145+00:00",
    "chips": [
     {
      "dir": "BUY",
-     "n": 4,
+     "n": 3,
      "avg": "$539"
     },
     {
      "dir": "HOLD",
-     "n": 1,
-     "avg": "$712"
+     "n": 2,
+     "avg": "$357.75"
     }
    ],
    "influencers": [
+    "Mark Roussin CPA",
     "Couch Investor",
     "Joseph Carlson After Hours",
     "Parkevtate Vosianc CFA",
-    "Mark Roussin CPA",
     "BWB - Business With Brian"
    ],
-   "lastStated": "$712 close (stated, breakout); watch $725-$750; floor under $700 at $676",
-   "nCalls": 38
+   "lastStated": "No price stated; 3.5% weight, up ~15%, Edge score 72",
+   "nCalls": 39
   },
   {
    "ticker": "MKC",
@@ -3631,7 +3631,7 @@
   {
    "ticker": "NVDA",
    "slug": "NVDA",
-   "lastDate": "2026-12-20T21:58:30.991471+00:00",
+   "lastDate": "2026-12-22T15:58:03.702145+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -3641,19 +3641,19 @@
     {
      "dir": "HOLD",
      "n": 2,
-     "avg": "$93.5"
+     "avg": "$140.5"
     }
    ],
    "influencers": [
+    "Mark Roussin CPA",
     "Couch Investor",
     "Parkevtate Vosianc CFA",
     "MarketBeat",
-    "Mark Roussin CPA",
     "BWB - Business With Brian",
     "Joseph Carlson After Hours"
    ],
-   "lastStated": "$141 (stated, still very cheap)",
-   "nCalls": 83
+   "lastStated": "$140 stated (he sold half at $170); 3.2% weight, Edge score 97",
+   "nCalls": 84
   },
   {
    "ticker": "NVO",
@@ -4609,20 +4609,20 @@
   {
    "ticker": "SCHD",
    "slug": "SCHD",
-   "lastDate": "2026-12-15T15:00:10.891716+00:00",
+   "lastDate": "2026-12-22T15:58:03.702145+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 2,
-     "avg": "$15"
+     "avg": "$5.4"
     }
    ],
    "influencers": [
     "Mark Roussin CPA",
     "BWB - Business With Brian"
    ],
-   "lastStated": "15% / $15,000; 3.1% yield, 5-yr dividend growth 7%, 0.06% expense ratio",
-   "nCalls": 10
+   "lastStated": "No price stated; 5.4% weight, Edge score 78, +32% YTD with dividends through 9 D",
+   "nCalls": 11
   },
   {
    "ticker": "SE",
@@ -4844,12 +4844,12 @@
   {
    "ticker": "SOFI",
    "slug": "SOFI",
-   "lastDate": "2026-12-21T17:58:25.640645+00:00",
+   "lastDate": "2026-12-22T12:55:55.782217+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 3,
-     "avg": "$9.72"
+     "avg": "$9.39"
     },
     {
      "dir": "HOLD",
@@ -4858,13 +4858,13 @@
     }
    ],
    "influencers": [
+    "Parkevtate Vosianc CFA",
     "Couch Investor",
     "Mark Roussin CPA",
-    "Parkevtate Vosianc CFA",
     "MarketBeat"
    ],
-   "lastStated": "$13.16 stated (down 52% YTD, from ~$30); weighted fair value $21.95 (bear $10.53",
-   "nCalls": 19
+   "lastStated": "Under $12 stated (down over 56% YTD 2026); DCF fair value $21; forward P/E 13.3,",
+   "nCalls": 20
   },
   {
    "ticker": "SOUN",
@@ -5513,6 +5513,23 @@
    "nCalls": 1
   },
   {
+   "ticker": "VDADX",
+   "slug": "VDADX",
+   "lastDate": "2026-12-22T15:58:03.702145+00:00",
+   "chips": [
+    {
+     "dir": "HOLD",
+     "n": 1,
+     "avg": "$5.1"
+    }
+   ],
+   "influencers": [
+    "Mark Roussin CPA"
+   ],
+   "lastStated": "No price stated; 5.1% weight, up 60%, expense ratio garbled in captions",
+   "nCalls": 1
+  },
+  {
    "ticker": "VEEV",
    "slug": "VEEV",
    "lastDate": "2026-11-10T23:57:54.236247+00:00",
@@ -5566,25 +5583,20 @@
   {
    "ticker": "VOO",
    "slug": "VOO",
-   "lastDate": "2026-10-08T19:58:13.710928+00:00",
+   "lastDate": "2026-12-22T15:58:03.702145+00:00",
    "chips": [
     {
      "dir": "BUY",
-     "n": 1,
-     "avg": null
-    },
-    {
-     "dir": "HOLD",
-     "n": 1,
-     "avg": null
+     "n": 2,
+     "avg": "$500"
     }
    ],
    "influencers": [
-    "BWB - Business With Brian",
-    "Mark Roussin CPA"
+    "Mark Roussin CPA",
+    "BWB - Business With Brian"
    ],
-   "lastStated": "",
-   "nCalls": 3
+   "lastStated": "No price stated; S&P 500 fund 7.5% weight, up ~60% (stated for the fund), VOO Ed",
+   "nCalls": 4
   },
   {
    "ticker": "VOYG",
@@ -5986,8 +5998,8 @@
    "name": "Mark Roussin CPA",
    "handle": "@markroussincpa",
    "slug": "Mark_Roussin_CPA",
-   "nCalls": 152,
-   "nVideos": 41
+   "nCalls": 162,
+   "nVideos": 42
   },
   {
    "name": "MarketBeat",
@@ -6000,8 +6012,8 @@
    "name": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
    "slug": "Parkevtate_Vosianc_CFA",
-   "nCalls": 456,
-   "nVideos": 375
+   "nCalls": 457,
+   "nVideos": 377
   },
   {
    "name": "The German Value Investor",
@@ -6012,6 +6024,36 @@
   }
  ],
  "videos": [
+  {
+   "id": "gA1SAJehAT4",
+   "title": "My Portfolio REVEALED: Top 10 Holdings for 2027",
+   "creator": "Mark Roussin CPA",
+   "channels": [
+    "Mark Roussin CPA"
+   ],
+   "published_at": "2026-12-22T15:58:03.702145+00:00",
+   "nCalls": 10
+  },
+  {
+   "id": "M3A283tQsvQ",
+   "title": "Is Michael Burry Right About Nvidia Stock and the AI Bubble? | NVDA Stock Analysis | AI Stock News",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-22T13:55:55.782217+00:00",
+   "nCalls": 0
+  },
+  {
+   "id": "Aun4QtdKJgQ",
+   "title": "Massive Update for SoFi Stock Investors",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-22T12:55:55.782217+00:00",
+   "nCalls": 1
+  },
   {
    "id": "J1_2m3XYmo4",
    "title": "I Can't Stay Quiet About SoFi Anymore",
