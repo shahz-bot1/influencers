@@ -3,6 +3,24 @@
  "slug": "SOFI",
  "calls": [
   {
+   "video_id": "Aun4QtdKJgQ",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Massive Update for SoFi Stock Investors",
+   "published_at": "2026-12-22T12:55:55.782217+00:00",
+   "analyzed_at": "2026-12-22T15:00:00+00:00",
+   "collab": false,
+   "ticker": "SOFI",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "Under $12 stated (down over 56% YTD 2026); DCF fair value $21; forward P/E 13.3, lowest since 2024",
+   "thesis": "BUY reiterated, conviction upgraded to high (last explicit BUY 26 Nov at $13; no flip) — he warned near $30 coming into 2026, upgraded to buy at $18, medium conviction near $15, and now high-conviction buy under $12 (stated 16 Dec). Credit performance improved, personal-loan net charge-offs 3.4%, unemployment near 4%; record $6.9bn originations, loan-platform $3.8bn. Valuation already prices higher-rate risk.",
+   "base_case": "Central bank hikes twice in 2027 rather than the forecast two-to-three, as inflation comes in lower if oil stays put; market pricing ~2.5 hikes, so fewer hikes help SoFi.",
+   "bull_case": "Forward P/E 13.3 is the cheapest since 2024 and DCF fair value $21 vs under $12; loan-platform demand from third-party lenders stays strong (personal loans +45% YoY, student +22%, home +50%).",
+   "bear_case": "Higher rates cut the value of its ~$30bn loan book, contract activity and raise default risk; personal loans are unsecured and riskiest; oil escalation (US/Iran/Israel) could force a third hike."
+  },
+  {
    "video_id": "J1_2m3XYmo4",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -334,20 +352,20 @@
  ],
  "byInf": [
   {
-   "channel": "Couch Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Mark Roussin CPA",
-   "idx": 2
+   "channel": "Couch Investor",
+   "idx": 1
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
-   "idx": 6
+   "channel": "Mark Roussin CPA",
+   "idx": 3
   },
   {
    "channel": "MarketBeat",
-   "idx": 16
+   "idx": 17
   }
  ]
 }
