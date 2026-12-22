@@ -3,6 +3,24 @@
  "slug": "VOO",
  "calls": [
   {
+   "video_id": "gA1SAJehAT4",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "My Portfolio REVEALED: Top 10 Holdings for 2027",
+   "published_at": "2026-12-22T15:58:03.702145+00:00",
+   "analyzed_at": "2026-12-22T23:00:00+00:00",
+   "collab": false,
+   "ticker": "VOO",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "No price stated; S&P 500 fund 7.5% weight, up ~60% (stated for the fund), VOO Edge score 78",
+   "thesis": "ADD / BUY reiterated (BUY Apr, no flip) — holding is the Vanguard S&P 500 index fund, his first investment; new money today goes to VOO. Always adding to the S&P 500 in good, bad and bull markets; key pillar position. Caption ticker for the index fund itself is garbled/missing.",
+   "base_case": "",
+   "bull_case": "",
+   "bear_case": ""
+  },
+  {
    "ticker": "VOO",
    "direction": "BUY",
    "channel": "BWB - Business With Brian",
@@ -49,11 +67,11 @@
  ],
  "byInf": [
   {
-   "channel": "BWB - Business With Brian",
+   "channel": "Mark Roussin CPA",
    "idx": 0
   },
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "BWB - Business With Brian",
    "idx": 1
   }
  ]
