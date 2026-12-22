@@ -3,6 +3,24 @@
  "slug": "TSM",
  "calls": [
   {
+   "video_id": "urGdfeHU9IA",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "The Next Big AI Chip Opportunity — 4 Stocks to Watch Before January",
+   "published_at": "2026-12-22T03:55:32.338654+00:00",
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-22T05:05:00+00:00",
+   "ticker": "TSM",
+   "direction": "BUY",
+   "stated_price": "~$355, ~17x NTM forward PE (mid-Dec); +17% YTD",
+   "thesis": "Ultimate toll collector for the custom-chip vs GPU race: Nvidia GPU, Google TPU, Amazon Trainium or AMD accelerator all go through TSMC wafers and CoWoS at the leading edge. Q3 2026 revenue $46.7bn, Q4 guide $52.3-54.3bn (+58% at midpoint), Nov revenue +63.5% YoY.",
+   "base_case": "2027 consensus revenue $226bn +33.2% with nearly $70bn FCF; N2 capacity more than doubles in 2027.",
+   "bull_case": "CoWoS demand-supply gap still big; AI accelerator growth probably above high-50% CAGR analysts asked about.",
+   "bear_case": "Physical bottlenecks (CoWoS, 2nm wafers, HBM4, power) and 2028 digestion/multiple risk."
+  },
+  {
    "video_id": "n-I_1ACpsGU",
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
@@ -131,12 +149,16 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Hogue, CFA",
+   "channel": "Jose Najarro Stocks",
    "idx": 0
   },
   {
-   "channel": "Daniel Pronk",
+   "channel": "Joseph Hogue, CFA",
    "idx": 1
+  },
+  {
+   "channel": "Daniel Pronk",
+   "idx": 2
   }
  ]
 }
