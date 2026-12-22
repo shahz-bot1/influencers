@@ -3,6 +3,24 @@
  "slug": "SCHD",
  "calls": [
   {
+   "video_id": "gA1SAJehAT4",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "My Portfolio REVEALED: Top 10 Holdings for 2027",
+   "published_at": "2026-12-22T15:58:03.702145+00:00",
+   "analyzed_at": "2026-12-22T23:00:00+00:00",
+   "collab": false,
+   "ticker": "SCHD",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "No price stated; 5.4% weight, Edge score 78, +32% YTD with dividends through 9 Dec (stated)",
+   "thesis": "ADD / BUY reiterated (BUY 15 Dec, no flip) — best complement to an S&P 500 / growth-heavy portfolio in his view; adding because it is different (staples, healthcare, energy), not because it won this year. Full SCHD video promised once new weightings are out.",
+   "base_case": "",
+   "bull_case": "Defensive sectors hold up when tech struggles.",
+   "bear_case": ""
+  },
+  {
    "video_id": "TzOK-m0PiEs",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -176,7 +194,7 @@
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 5
+   "idx": 6
   }
  ]
 }
