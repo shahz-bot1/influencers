@@ -3,6 +3,24 @@
  "slug": "AMZN",
  "calls": [
   {
+   "video_id": "gA1SAJehAT4",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "My Portfolio REVEALED: Top 10 Holdings for 2027",
+   "published_at": "2026-12-22T15:58:03.702145+00:00",
+   "analyzed_at": "2026-12-22T23:00:00+00:00",
+   "collab": false,
+   "ticker": "AMZN",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "Analyst target ~$323 stated, ~20% above current; 8.4% weight (largest), Edge score 74",
+   "thesis": "ADD / BUY reiterated (BUY 15 Dec, no flip) — favourite stock, room under his 10% single-stock cap. Capex over $77bn in a single quarter and negative trailing free cash flow dent the score, but AWS grew 39% last quarter, management expects >40% growth in 2027 and 2028, AWS backlog ~$578bn. Scarce data-centre capacity favours whoever already has it.",
+   "base_case": "",
+   "bull_case": "AWS growth and backlog; capacity scarcity advantage.",
+   "bear_case": "Execution risk on huge capex with negative free cash flow."
+  },
+  {
    "video_id": "qpac5i0hjGo",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -650,24 +668,24 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Mark Roussin CPA",
    "idx": 0
   },
   {
-   "channel": "Joseph Carlson After Hours",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 1
   },
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Joseph Carlson After Hours",
    "idx": 2
   },
   {
    "channel": "Couch Investor",
-   "idx": 5
+   "idx": 6
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 16
+   "idx": 17
   }
  ]
 }
