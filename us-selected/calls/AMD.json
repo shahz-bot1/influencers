@@ -3,6 +3,24 @@
  "slug": "AMD",
  "calls": [
   {
+   "video_id": "gA1SAJehAT4",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "My Portfolio REVEALED: Top 10 Holdings for 2027",
+   "published_at": "2026-12-22T15:58:03.702145+00:00",
+   "analyzed_at": "2026-12-22T23:00:00+00:00",
+   "collab": false,
+   "ticker": "AMD",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "No price stated; 2.5% weight, down 3%, Edge score 74",
+   "thesis": "ADD / BUY reiterated (BUY 20 Dec, no flip) — building the position in 2026, layering in more aggressively after the pullback into a top-10 holding. Revenue up 45% last quarter, data-centre revenue nearly doubled; AI builders want a second supplier besides Nvidia and AMD is that. Patient, leaving room to add.",
+   "base_case": "",
+   "bull_case": "Second-source AI demand as buyers avoid single-supplier dependence on Nvidia.",
+   "bear_case": ""
+  },
+  {
    "video_id": "Iwb_JMy--hI",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -578,19 +596,19 @@
   },
   {
    "channel": "MarketBeat",
-   "idx": 3
+   "idx": 4
   },
   {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 5
+   "idx": 6
   },
   {
    "channel": "Couch Investor",
-   "idx": 7
+   "idx": 8
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 12
+   "idx": 13
   }
  ]
 }
