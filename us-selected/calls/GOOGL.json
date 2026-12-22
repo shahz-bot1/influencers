@@ -3,6 +3,24 @@
  "slug": "GOOGL",
  "calls": [
   {
+   "video_id": "gA1SAJehAT4",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "My Portfolio REVEALED: Top 10 Holdings for 2027",
+   "published_at": "2026-12-22T15:58:03.702145+00:00",
+   "analyzed_at": "2026-12-22T23:00:00+00:00",
+   "collab": false,
+   "ticker": "GOOGL",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "~$290 stated, down ~7% this year, ~30% below recent highs; ~8% weight, up ~120%, Edge score 79",
+   "thesis": "ADD / BUY reiterated (BUY 9 Dec, no flip) — biggest winner, formerly largest holding, has not sold in years. Too cheap, well diversified; Google Cloud revenue up 103%, backlog figure garbled in captions. Watching capex ($51bn in one quarter, stated), negative free cash flow and AI creeping into ads.",
+   "base_case": "",
+   "bull_case": "",
+   "bear_case": "If AI spending does not pay off, the thesis changes."
+  },
+  {
    "video_id": "usRKlmPj97I",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -774,32 +792,32 @@
  ],
  "byInf": [
   {
-   "channel": "Couch Investor",
+   "channel": "Mark Roussin CPA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Couch Investor",
    "idx": 1
   },
   {
-   "channel": "Mark Roussin CPA",
-   "idx": 3
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 2
   },
   {
    "channel": "The German Value Investor",
-   "idx": 4
+   "idx": 5
   },
   {
    "channel": "Joseph Carlson After Hours",
-   "idx": 13
+   "idx": 14
   },
   {
    "channel": "MarketBeat",
-   "idx": 16
+   "idx": 17
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 29
+   "idx": 30
   }
  ]
 }
