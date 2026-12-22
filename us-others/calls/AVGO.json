@@ -3,6 +3,24 @@
  "slug": "AVGO",
  "calls": [
   {
+   "video_id": "urGdfeHU9IA",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "The Next Big AI Chip Opportunity — 4 Stocks to Watch Before January",
+   "published_at": "2026-12-22T03:55:32.338654+00:00",
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-22T05:05:00+00:00",
+   "ticker": "AVGO",
+   "direction": "BUY",
+   "stated_price": "~$391, ~20x NTM forward PE (mid-Dec, per captions); +13% YTD, within 19-50% off 52-week high group range",
+   "thesis": "Clear current winner in custom silicon and one of four ways to own the expanding custom-silicon pie alongside Nvidia (watchlist framing; he states he does not do buy/sell calls). Q4 FY26 revenue $35.4bn +97% YoY, AI semi revenue $22.3bn +245%, XPU revenue +270% and ~75% of AI revenue; FY27 AI revenue guide raised $115bn to $125bn, Q1 guide $26bn.",
+   "base_case": "Four XPUs in high-volume production for four customers in FY27, at least five next-gen in 2028; engaged with all five frontier model builders.",
+   "bull_case": "Anthropic custom ASIC lead (JPMorgan note, Samsung 2nm) plus Tomahawk networking tailwind and $8.9bn/qtr software at 94% gross margin.",
+   "bear_case": "Gross margin dilution as custom mix rises (68.5% to 65.7% projected), customer concentration/dual-sourcing, and stranded custom-chip inventory if a lab like OpenAI cancels."
+  },
+  {
    "video_id": "n-I_1ACpsGU",
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
@@ -190,16 +208,16 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Hogue, CFA",
+   "channel": "Jose Najarro Stocks",
    "idx": 0
   },
   {
-   "channel": "Daniel Pronk",
+   "channel": "Joseph Hogue, CFA",
    "idx": 1
   },
   {
-   "channel": "Jose Najarro Stocks",
-   "idx": 9
+   "channel": "Daniel Pronk",
+   "idx": 2
   }
  ]
 }
