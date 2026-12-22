@@ -3,6 +3,24 @@
  "slug": "ABBV",
  "calls": [
   {
+   "video_id": "gA1SAJehAT4",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "My Portfolio REVEALED: Top 10 Holdings for 2027",
+   "published_at": "2026-12-22T15:58:03.702145+00:00",
+   "analyzed_at": "2026-12-22T23:00:00+00:00",
+   "collab": false,
+   "ticker": "ABBV",
+   "direction": "HOLD",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "Analyst target ~$317 stated, ~10% above current; ~4% weight, up ~113% ex-dividends, Edge score 81",
+   "thesis": "HOLD reiterated (HOLD Apr, no flip) — longest-held name, already doubled the position. Skyrizi +23% and Rinvoq +24% last quarter, ~$8.5bn combined in one quarter, dividend raised 5.2%. Stock up ~30% this year and fairly valued; would get more interested on a pullback.",
+   "base_case": "",
+   "bull_case": "Post-Humira growth drugs replacing lost patent revenue; dividend growth.",
+   "bear_case": ""
+  },
+  {
    "video_id": "FFArRRXrliA",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
@@ -54,11 +72,11 @@
  ],
  "byInf": [
   {
-   "channel": "MarketBeat",
+   "channel": "Mark Roussin CPA",
    "idx": 0
   },
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "MarketBeat",
    "idx": 1
   }
  ]
