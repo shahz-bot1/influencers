@@ -1,0 +1,30 @@
+{
+ "ticker": "VDADX",
+ "slug": "VDADX",
+ "calls": [
+  {
+   "video_id": "gA1SAJehAT4",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "My Portfolio REVEALED: Top 10 Holdings for 2027",
+   "published_at": "2026-12-22T15:58:03.702145+00:00",
+   "analyzed_at": "2026-12-22T23:00:00+00:00",
+   "collab": false,
+   "ticker": "VDADX",
+   "direction": "HOLD",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "No price stated; 5.1% weight, up 60%, expense ratio garbled in captions",
+   "thesis": "HOLD, first tracked — Vanguard Dividend Appreciation Index Fund, one of his first investments; owns dividend growers (Microsoft, Apple, Broadcom, JPMorgan, Eli Lilly). Many holdings already big weights elsewhere; prefers ETFs over index funds now and would put new dividend money into SCHD instead. Happy to let it compound.",
+   "base_case": "",
+   "bull_case": "",
+   "bear_case": ""
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Mark Roussin CPA",
+   "idx": 0
+  }
+ ]
+}
