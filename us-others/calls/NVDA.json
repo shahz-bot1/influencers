@@ -3,6 +3,24 @@
  "slug": "NVDA",
  "calls": [
   {
+   "video_id": "urGdfeHU9IA",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "The Next Big AI Chip Opportunity — 4 Stocks to Watch Before January",
+   "published_at": "2026-12-22T03:55:32.338654+00:00",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-22T05:05:00+00:00",
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "stated_price": "~$141, 9.5x NTM forward PE (mid-Dec); -41% off highs",
+   "thesis": "Not a GPU funeral: custom chips taking 54% of 2027 accelerator units does not crush Nvidia dollars, as it sells full rack-scale systems. Consensus has Nvidia growing 85.5% in calendar 2027 to $671bn (caption truncated), adding over $309bn incremental revenue; he expects Nvidia to keep ~70-75% of AI chip dollars at low-70% gross margins over three years.",
+   "base_case": "Demand still outpaces supply (Kress, Nov 17 call and Dec 1 UBS); fiscal 2028 outlook raised to ~75% growth, cloud backlog $2.5tn.",
+   "bull_case": "Pie grows fast enough for GPUs and ASICs to post very high growth simultaneously; multi-sourcing only crushes margins once compute is unconstrained, which he does not see in 2027-28.",
+   "bear_case": "Niche-chip fragmentation, margin dilution, customer dual-sourcing, bottlenecks and 2028 capex-breather discounting."
+  },
+  {
    "video_id": "4hR4_2yDPV0",
    "channel": "Jose Najarro Stocks",
    "handle": "@josenajarrostocks",
@@ -501,19 +519,19 @@
   },
   {
    "channel": "Joseph Hogue, CFA",
-   "idx": 1
-  },
-  {
-   "channel": "Tom Nash",
    "idx": 2
   },
   {
+   "channel": "Tom Nash",
+   "idx": 3
+  },
+  {
    "channel": "Asymmetric Investing",
-   "idx": 7
+   "idx": 8
   },
   {
    "channel": "Daniel Pronk",
-   "idx": 10
+   "idx": 11
   }
  ]
 }
