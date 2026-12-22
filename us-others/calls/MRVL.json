@@ -3,6 +3,24 @@
  "slug": "MRVL",
  "calls": [
   {
+   "video_id": "urGdfeHU9IA",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "The Next Big AI Chip Opportunity — 4 Stocks to Watch Before January",
+   "published_at": "2026-12-22T03:55:32.338654+00:00",
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-22T05:05:00+00:00",
+   "ticker": "MRVL",
+   "direction": "BUY",
+   "stated_price": "~$175, 22.6x NTM forward PE (mid-Dec); +106% YTD, ~$158bn market cap vs Broadcom $1.87tn",
+   "thesis": "Number-two custom ASIC player and one he likes a lot; highest 2027 growth rate on his chart. Q3 FY27 revenue $3.1bn +52%, data centre $2.6bn +75% (84% of business); FY28 revenue outlook raised $18bn to $20bn to over $22bn in one quarter, data centre +100% and custom silicon more than doubling expected.",
+   "base_case": "Google TPU-ecosystem attachment plus optical DSP / Ethernet switching strength converts raised outlook into real quarters.",
+   "bull_case": "Calendar 2027 consensus revenue $19.6bn, +86.1% (caption figure garbled in places).",
+   "bear_case": "Pending ~$115bn all-stock Lumentum acquisition: size, integration execution risk, deeper FTC review, close targeted end-2027."
+  },
+  {
    "video_id": "n-I_1ACpsGU",
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
@@ -122,12 +140,12 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Hogue, CFA",
+   "channel": "Jose Najarro Stocks",
    "idx": 0
   },
   {
-   "channel": "Jose Najarro Stocks",
-   "idx": 4
+   "channel": "Joseph Hogue, CFA",
+   "idx": 1
   }
  ]
 }
