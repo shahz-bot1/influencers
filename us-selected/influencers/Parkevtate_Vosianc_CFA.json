@@ -4,6 +4,14 @@
  "slug": "Parkevtate_Vosianc_CFA",
  "calls": [
   {
+   "ticker": "SOFI",
+   "tickerSlug": "SOFI",
+   "direction": "BUY",
+   "date": "2026-12-22T12:55:55.782217+00:00",
+   "price": "Under $12 stated (down over 56% YTD 2026); DCF fair value $21; forward P/E 13.3, lowest since 2024",
+   "video_id": "Aun4QtdKJgQ"
+  },
+  {
    "ticker": "UBER",
    "tickerSlug": "UBER",
    "direction": "BUY",
