@@ -3,6 +3,24 @@
  "slug": "ALAB",
  "calls": [
   {
+   "video_id": "urGdfeHU9IA",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "The Next Big AI Chip Opportunity — 4 Stocks to Watch Before January",
+   "published_at": "2026-12-22T03:55:32.338654+00:00",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-22T05:05:00+00:00",
+   "ticker": "ALAB",
+   "direction": "BUY",
+   "stated_price": "~$240, 34.1x forward PE (down from ~66x in October); +45% YTD, ~50% off summer high",
+   "thesis": "One of his favourite ways to play AI infrastructure without guessing which compute chip wins. Q3 2026 revenue $584.9m +154% YoY, +49% sequential; Scorpio fabric switches now largest family at over $1bn ARR; path to doubling silicon dollar content per XPU each generation.",
+   "base_case": "Consensus models 67% revenue growth to $3.45bn in 2027; networking overlooked and older PCIe generations keep selling.",
+   "bull_case": "Scorpio/Aries 7/UALink diversify across hyperscalers; content per accelerator reaching thousands of dollars.",
+   "bear_case": "Premium 34x multiple and hyperscaler concentration: slips get punished fast; falsifier is non-GAAP gross margin holding above ~70% (caption garbled)."
+  },
+  {
    "video_id": "KB6BUs0VDrE",
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
@@ -63,11 +81,11 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Hogue, CFA",
+   "channel": "Jose Najarro Stocks",
    "idx": 0
   },
   {
-   "channel": "Jose Najarro Stocks",
+   "channel": "Joseph Hogue, CFA",
    "idx": 1
   }
  ]
