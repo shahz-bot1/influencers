@@ -3,6 +3,24 @@
  "slug": "META",
  "calls": [
   {
+   "video_id": "gA1SAJehAT4",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "My Portfolio REVEALED: Top 10 Holdings for 2027",
+   "published_at": "2026-12-22T15:58:03.702145+00:00",
+   "analyzed_at": "2026-12-22T23:00:00+00:00",
+   "collab": false,
+   "ticker": "META",
+   "direction": "HOLD",
+   "flip": true,
+   "stance_flip": "BUY -> HOLD",
+   "price_at_call": "No price stated; 3.5% weight, up ~15%, Edge score 72",
+   "thesis": "HOLD — FLIP from BUY 22 Nov. Great ad business, revenue up 26% last quarter, but capex $135-145bn this year and possibly more in 2027, free cash flow negative ~$2bn last quarter. Unlike Amazon/Alphabet he has no cloud business renting capacity out, so payoff must come through his own apps. Happy to own, new money elsewhere.",
+   "base_case": "",
+   "bull_case": "",
+   "bear_case": ""
+  },
+  {
    "video_id": "usRKlmPj97I",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -649,24 +667,24 @@
  ],
  "byInf": [
   {
-   "channel": "Couch Investor",
+   "channel": "Mark Roussin CPA",
    "idx": 0
   },
   {
-   "channel": "Joseph Carlson After Hours",
+   "channel": "Couch Investor",
    "idx": 1
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Joseph Carlson After Hours",
    "idx": 2
   },
   {
-   "channel": "Mark Roussin CPA",
-   "idx": 10
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 3
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 12
+   "idx": 13
   }
  ]
 }
