@@ -7,6 +7,86 @@
    "ticker": "AMD",
    "tickerSlug": "AMD",
    "direction": "BUY",
+   "date": "2026-12-22T15:58:03.702145+00:00",
+   "price": "No price stated; 2.5% weight, down 3%, Edge score 74",
+   "video_id": "gA1SAJehAT4"
+  },
+  {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "HOLD",
+   "date": "2026-12-22T15:58:03.702145+00:00",
+   "price": "$140 stated (he sold half at $170); 3.2% weight, Edge score 97",
+   "video_id": "gA1SAJehAT4"
+  },
+  {
+   "ticker": "META",
+   "tickerSlug": "META",
+   "direction": "HOLD",
+   "date": "2026-12-22T15:58:03.702145+00:00",
+   "price": "No price stated; 3.5% weight, up ~15%, Edge score 72",
+   "video_id": "gA1SAJehAT4"
+  },
+  {
+   "ticker": "ABBV",
+   "tickerSlug": "ABBV",
+   "direction": "HOLD",
+   "date": "2026-12-22T15:58:03.702145+00:00",
+   "price": "Analyst target ~$317 stated, ~10% above current; ~4% weight, up ~113% ex-dividends, Edge score 81",
+   "video_id": "gA1SAJehAT4"
+  },
+  {
+   "ticker": "AVGO",
+   "tickerSlug": "AVGO",
+   "direction": "BUY",
+   "date": "2026-12-22T15:58:03.702145+00:00",
+   "price": "No price stated; 4.1% weight, Edge score 85",
+   "video_id": "gA1SAJehAT4"
+  },
+  {
+   "ticker": "VDADX",
+   "tickerSlug": "VDADX",
+   "direction": "HOLD",
+   "date": "2026-12-22T15:58:03.702145+00:00",
+   "price": "No price stated; 5.1% weight, up 60%, expense ratio garbled in captions",
+   "video_id": "gA1SAJehAT4"
+  },
+  {
+   "ticker": "SCHD",
+   "tickerSlug": "SCHD",
+   "direction": "BUY",
+   "date": "2026-12-22T15:58:03.702145+00:00",
+   "price": "No price stated; 5.4% weight, Edge score 78, +32% YTD with dividends through 9 Dec (stated)",
+   "video_id": "gA1SAJehAT4"
+  },
+  {
+   "ticker": "VOO",
+   "tickerSlug": "VOO",
+   "direction": "BUY",
+   "date": "2026-12-22T15:58:03.702145+00:00",
+   "price": "No price stated; S&P 500 fund 7.5% weight, up ~60% (stated for the fund), VOO Edge score 78",
+   "video_id": "gA1SAJehAT4"
+  },
+  {
+   "ticker": "GOOGL",
+   "tickerSlug": "GOOGL",
+   "direction": "BUY",
+   "date": "2026-12-22T15:58:03.702145+00:00",
+   "price": "~$290 stated, down ~7% this year, ~30% below recent highs; ~8% weight, up ~120%, Edge score 79",
+   "video_id": "gA1SAJehAT4"
+  },
+  {
+   "ticker": "AMZN",
+   "tickerSlug": "AMZN",
+   "direction": "BUY",
+   "date": "2026-12-22T15:58:03.702145+00:00",
+   "price": "Analyst target ~$323 stated, ~20% above current; 8.4% weight (largest), Edge score 74",
+   "video_id": "gA1SAJehAT4"
+  },
+  {
+   "ticker": "AMD",
+   "tickerSlug": "AMD",
+   "direction": "BUY",
    "date": "2026-12-20T15:58:30.991471+00:00",
    "price": "~$513 current (stated, ~25% below $658 high); Edge score ~75",
    "video_id": "Iwb_JMy--hI"
