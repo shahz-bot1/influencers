@@ -3,6 +3,24 @@
  "slug": "AVGO",
  "calls": [
   {
+   "video_id": "gA1SAJehAT4",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "My Portfolio REVEALED: Top 10 Holdings for 2027",
+   "published_at": "2026-12-22T15:58:03.702145+00:00",
+   "analyzed_at": "2026-12-22T23:00:00+00:00",
+   "collab": false,
+   "ticker": "AVGO",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "No price stated; 4.1% weight, Edge score 85",
+   "thesis": "ADD / BUY reiterated (BUY 20 Dec, no flip) — his favourite high-quality chip stock, added more in past few weeks, loves the valuation. AI chip revenue up 245% last quarter, 2027 AI revenue outlook raised to $125bn, dividend raised 11%.",
+   "base_case": "",
+   "bull_case": "AI revenue growth plus dividend growth at a valuation he likes.",
+   "bear_case": ""
+  },
+  {
    "video_id": "usRKlmPj97I",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -658,24 +676,24 @@
  ],
  "byInf": [
   {
-   "channel": "Couch Investor",
+   "channel": "Mark Roussin CPA",
    "idx": 0
   },
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Couch Investor",
    "idx": 1
   },
   {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 2
+   "idx": 3
   },
   {
    "channel": "MarketBeat",
-   "idx": 10
+   "idx": 11
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 11
+   "idx": 12
   }
  ]
 }
