@@ -3,6 +3,24 @@
  "slug": "NVDA",
  "calls": [
   {
+   "video_id": "gA1SAJehAT4",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "My Portfolio REVEALED: Top 10 Holdings for 2027",
+   "published_at": "2026-12-22T15:58:03.702145+00:00",
+   "analyzed_at": "2026-12-22T23:00:00+00:00",
+   "collab": false,
+   "ticker": "NVDA",
+   "direction": "HOLD",
+   "flip": false,
+   "stance_flip": "",
+   "price_at_call": "$140 stated (he sold half at $170); 3.2% weight, Edge score 97",
+   "thesis": "HOLD reiterated (HOLD 9 Dec, no flip) — cut half the position over the 'Jensen saga' overhang, not long-term belief; still well above his $170 sale price vs $140 now (stated). Proceeds went to SOXX, QQQ and XLG. Not adding, not selling more; wants them to clean things up. Score measures numbers, not trust.",
+   "base_case": "",
+   "bull_case": "",
+   "bear_case": "Overhang/trust issue the Edge score cannot measure."
+  },
+  {
    "video_id": "usRKlmPj97I",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -1434,28 +1452,28 @@
  ],
  "byInf": [
   {
-   "channel": "Couch Investor",
+   "channel": "Mark Roussin CPA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Couch Investor",
    "idx": 1
   },
   {
-   "channel": "MarketBeat",
-   "idx": 8
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 2
   },
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "MarketBeat",
    "idx": 9
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 23
+   "idx": 24
   },
   {
    "channel": "Joseph Carlson After Hours",
-   "idx": 28
+   "idx": 29
   }
  ]
 }
