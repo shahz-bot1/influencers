@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:08:05.833986+00:00",
+ "updated": "2026-12-22T04:59:04.218199+00:00",
  "tickers": [
   {
    "ticker": "6690.HK",
@@ -90,20 +90,20 @@
   {
    "ticker": "ALAB",
    "slug": "ALAB",
-   "lastDate": "2026-11-11T16:55:34.790305+00:00",
+   "lastDate": "2026-12-22T03:55:32.338654+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 2,
-     "avg": "$49.6"
+     "avg": "$33.2"
     }
    ],
    "influencers": [
-    "Joseph Hogue, CFA",
-    "Jose Najarro Stocks"
+    "Jose Najarro Stocks",
+    "Joseph Hogue, CFA"
    ],
    "lastStated": "$33.2bn market cap",
-   "nCalls": 5
+   "nCalls": 6
   },
   {
    "ticker": "ALL",
@@ -368,7 +368,7 @@
   {
    "ticker": "AVGO",
    "slug": "AVGO",
-   "lastDate": "2026-12-20T17:55:42.773413+00:00",
+   "lastDate": "2026-12-22T03:55:32.338654+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -377,12 +377,12 @@
     }
    ],
    "influencers": [
+    "Jose Najarro Stocks",
     "Joseph Hogue, CFA",
-    "Daniel Pronk",
-    "Jose Najarro Stocks"
+    "Daniel Pronk"
    ],
    "lastStated": "No stated price",
-   "nCalls": 12
+   "nCalls": 13
   },
   {
    "ticker": "AXON",
@@ -1955,7 +1955,7 @@
   {
    "ticker": "MRVL",
    "slug": "MRVL",
-   "lastDate": "2026-12-20T17:55:42.773413+00:00",
+   "lastDate": "2026-12-22T03:55:32.338654+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -1969,11 +1969,11 @@
     }
    ],
    "influencers": [
-    "Joseph Hogue, CFA",
-    "Jose Najarro Stocks"
+    "Jose Najarro Stocks",
+    "Joseph Hogue, CFA"
    ],
    "lastStated": "Fair value ~$220bn market cap, +61% upside (10x sales on 2027E $22bn revenue; cu",
-   "nCalls": 9
+   "nCalls": 10
   },
   {
    "ticker": "MSFT",
@@ -2196,7 +2196,7 @@
   {
    "ticker": "NVDA",
    "slug": "NVDA",
-   "lastDate": "2026-12-21T03:55:42.773413+00:00",
+   "lastDate": "2026-12-22T03:55:32.338654+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -2222,7 +2222,7 @@
     "Daniel Pronk"
    ],
    "lastStated": "No price target; stock in correction after the late 10-Q filing",
-   "nCalls": 35
+   "nCalls": 36
   },
   {
    "ticker": "NVDY",
@@ -3149,11 +3149,11 @@
   {
    "ticker": "TSM",
    "slug": "TSM",
-   "lastDate": "2026-12-20T17:55:42.773413+00:00",
+   "lastDate": "2026-12-22T03:55:32.338654+00:00",
    "chips": [
     {
      "dir": "BUY",
-     "n": 1,
+     "n": 2,
      "avg": null
     },
     {
@@ -3163,11 +3163,12 @@
     }
    ],
    "influencers": [
+    "Jose Najarro Stocks",
     "Joseph Hogue, CFA",
     "Daniel Pronk"
    ],
    "lastStated": "",
-   "nCalls": 7
+   "nCalls": 8
   },
   {
    "ticker": "UBER",
@@ -3455,8 +3456,8 @@
    "name": "Jose Najarro Stocks",
    "handle": "@josenajarrostocks",
    "slug": "Jose_Najarro_Stocks",
-   "nCalls": 68,
-   "nVideos": 30
+   "nCalls": 73,
+   "nVideos": 31
   },
   {
    "name": "Joseph Hogue, CFA",
@@ -3495,6 +3496,16 @@
   }
  ],
  "videos": [
+  {
+   "id": "urGdfeHU9IA",
+   "title": "The Next Big AI Chip Opportunity — 4 Stocks to Watch Before January",
+   "creator": "Jose Najarro Stocks",
+   "channels": [
+    "Jose Najarro Stocks"
+   ],
+   "published_at": "2026-12-22T03:55:32.338654+00:00",
+   "nCalls": 5
+  },
   {
    "id": "4hR4_2yDPV0",
    "title": "The Biggest AI Investing Opportunity of 2027 or a Massive Trap?",
