@@ -3,6 +3,24 @@
  "slug": "DELL",
  "calls": [
   {
+   "video_id": "lBnUjkG25pI",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "They're About To Make A Lot Of Regular People Rich",
+   "published_at": "2026-12-22T23:55:13.966966+00:00",
+   "analyzed_at": "2026-12-23T07:00:00+00:00",
+   "collab": false,
+   "ticker": "DELL",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated at channel level (BUY Oct, no flip); guests Spivey/Litman",
+   "price_at_call": "Right at $340 stated; was comfortably cheap at $600; P/E ~14, down ~38% in recent months (stated)",
+   "thesis": "Dominant high-end AI-server supplier, uniform ROA ~40% claimed; market prices ~$11bn earnings vs $17.5bn forecast cited.",
+   "base_case": "",
+   "bull_case": "",
+   "bear_case": ""
+  },
+  {
    "video_id": "znm98foYb8I",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -42,11 +60,11 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "MarketBeat",
    "idx": 0
   },
   {
-   "channel": "MarketBeat",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 1
   }
  ]
