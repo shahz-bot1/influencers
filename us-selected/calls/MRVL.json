@@ -3,6 +3,25 @@
  "slug": "MRVL",
  "calls": [
   {
+   "video_id": "spOj1gQAyxM",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Is Marvell Stock an Undervalued Semiconductor Stock to Buy Right Now? | MRVL Stock Analysis",
+   "published_at": "2026-12-23T14:45:46.099611+00:00",
+   "analyzed_at": "2026-12-23T15:00:00+00:00",
+   "collab": false,
+   "ticker": "MRVL",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "$175 (stated market); DCF fair value $235 (revised down from $248)",
+   "fair_value": "$235",
+   "thesis": "BUY reiterated, medium conviction (was BUY 2 Dec; no flip). Q revenue $3.155B +52% YoY, EPS $1.11 beat guidance midpoint; FY2028 revenue outlook raised again to >$22B (>80% growth, from $18B then $20B); forward P/E 20 vs >61%/yr forecast EPS growth, PEG ~0.33.",
+   "base_case": "Data-centre interconnect/switching demand accelerates; combined co ~$115B revenue by 2031 incl ~$11B revenue synergies, >$1B run-rate COGS synergies ~1yr after close.",
+   "bull_case": "AI/semiconductor structural growth for 10-20 years; cycle waves rise higher over time.",
+   "bear_case": "Acquisition (Inphi per captions) all-stock dilution and price concerns; investors pricing a cyclical drawdown near a wave top."
+  },
+  {
    "video_id": "VXljUB4f0vE",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -208,16 +227,16 @@
  ],
  "byInf": [
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Mark Roussin CPA",
    "idx": 1
   },
   {
    "channel": "MarketBeat",
-   "idx": 9
+   "idx": 10
   }
  ]
 }
