@@ -3,6 +3,24 @@
  "slug": "CRWV",
  "calls": [
   {
+   "video_id": "lBnUjkG25pI",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "They're About To Make A Lot Of Regular People Rich",
+   "published_at": "2026-12-22T23:55:13.966966+00:00",
+   "analyzed_at": "2026-12-23T07:00:00+00:00",
+   "collab": false,
+   "ticker": "CRWV",
+   "direction": "AVOID",
+   "flip": false,
+   "stance_flip": "AVOID reiterated at channel level (AVOID 5 Dec, no flip); guests Spivey/Litman",
+   "price_at_call": "No guest price/target; not a bargain even at this price (stated)",
+   "thesis": "CoreWeave: commodity compute, no durable advantage, high financing/build costs, forecast ROA ~3% below cost of capital.",
+   "base_case": "",
+   "bull_case": "Short-term sentiment pop possible",
+   "bear_case": "Long-term underperformance expected"
+  },
+  {
    "video_id": "6J5aTS68EXc",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -381,20 +399,20 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "MarketBeat",
    "idx": 0
   },
   {
-   "channel": "MarketBeat",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 1
   },
   {
    "channel": "Couch Investor",
-   "idx": 3
+   "idx": 4
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 9
+   "idx": 10
   }
  ]
 }
