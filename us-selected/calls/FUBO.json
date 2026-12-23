@@ -1,0 +1,30 @@
+{
+ "ticker": "FUBO",
+ "slug": "FUBO",
+ "calls": [
+  {
+   "video_id": "cVTNRTIRQZo",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Fubo Stock Analysis: Buy the Dip?",
+   "published_at": "2026-12-18T11:02:38.835615+00:00",
+   "analyzed_at": "2026-12-23T07:00:00+00:00",
+   "collab": false,
+   "ticker": "FUBO",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "First tracked call; conviction upgraded low -> medium on 16 Dec (stated)",
+   "price_at_call": "$4.50 stated; DCF fair value $9.55; forward P/E captioned 4.382, likely ~4.38x",
+   "thesis": "Disney/Hulu integration and positive FCF ($36m in Q4, positive FCF forecast FY27/28) make depressed valuation attractive despite flat subscribers, no 2027 guidance, end of subscriber reporting and risky balance sheet.",
+   "base_case": "",
+   "bull_case": "",
+   "bear_case": ""
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 0
+  }
+ ]
+}
