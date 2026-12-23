@@ -1,0 +1,28 @@
+{
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-23T12:55:46.099611+00:00",
+ "summary": "Parkevtate reviews Micron (MU) after record quarterly revenue and EPS beat the high end of guidance, yet the stock fell almost 6% as investors looked toward an expected 2028-29 sales and profit collapse. Operating margin exceeded 80% for a third straight quarter and management guided to another strong quarter. He argues conditions get better before they worsen: memory should be tighter in 2027 and 2028 than in 2026, storage similarly tight, high-bandwidth memory is sold out for 2027 with pricing and volumes set, and the HBM market may triple in 2027 toward $200 billion. Other drivers include server growth, HBM4E content in 2028 accelerators, a first custom HBM5 programme that could support higher prices, edge inference memory for robots and vehicles, replacement demand, and possible physical or consumer agentic AI. OpenAI, Meta, Broadcom, SK hynix and Apple are discussed as context; Apple signed a stated $8.5 billion longer-term supply agreement. He nevertheless cut 2029 free-cash-flow expectations to $151 billion from $171 billion in 2028 before growth resumes. Call: BUY reiterated; he owns Micron and is interested in adding, not selling unless it exceeds $1,000 in the next few weeks. Stated price $807, forward P/E 3.9. Fair value was lowered by about $100 from about $1,243, but the exact new figure is missing/garbled in captions; a revenue-increase figure is also unclear.",
+ "title": "What's Going on With Micron Stock? | MU Stock Analysis",
+ "video_id": "F3eIxOszVIo",
+ "calls": [
+  {
+   "video_id": "F3eIxOszVIo",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "What's Going on With Micron Stock? | MU Stock Analysis",
+   "published_at": "2026-12-23T12:55:46.099611+00:00",
+   "analyzed_at": "2026-12-23T15:00:00+00:00",
+   "collab": false,
+   "ticker": "MU",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "$807 (stated); forward P/E 3.9",
+   "fair_value": "Lowered ~$100 from ~$1,243 (exact new figure garbled in captions)",
+   "thesis": "BUY reiterated (was BUY 18 Dec; no flip), owns it and interested in adding, not selling unless >$1,000 in next few weeks. Record quarter, operating margin >80% for 3rd straight quarter, HBM sold out for 2027, memory tighter in 2027-28 than 2026; valuation already prices a profit collapse.",
+   "base_case": "2029 FCF estimate cut to $151B from $171B in 2028, then growth resumes on physical/consumer agentic AI; long-term contracts incl Apple $8.5B.",
+   "bull_case": "Custom HBM5 program and edge inference memory lift pricing/demand; HBM TAM tripling in 2027 toward $200B.",
+   "bear_case": "Market expects 2028-29 sales/profit collapse; 2029 growth slows sharply in his own forecast."
+  }
+ ]
+}
