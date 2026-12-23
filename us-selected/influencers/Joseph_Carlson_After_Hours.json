@@ -4,6 +4,38 @@
  "slug": "Joseph_Carlson_After_Hours",
  "calls": [
   {
+   "ticker": "UBER",
+   "tickerSlug": "UBER",
+   "direction": "BUY",
+   "date": "2026-12-22T21:58:03.702145+00:00",
+   "price": "$60 stated; 14x forward P/E",
+   "video_id": "FQKwrjniEWw"
+  },
+  {
+   "ticker": "INTU",
+   "tickerSlug": "INTU",
+   "direction": "AVOID",
+   "date": "2026-12-22T21:58:03.702145+00:00",
+   "price": "No price stated; 11-12x P/E",
+   "video_id": "FQKwrjniEWw"
+  },
+  {
+   "ticker": "NFLX",
+   "tickerSlug": "NFLX",
+   "direction": "BUY",
+   "date": "2026-12-22T21:58:03.702145+00:00",
+   "price": "$63 stated, was $130 late 2025; 16.8x forward P/E, 4.4% FCF yield",
+   "video_id": "FQKwrjniEWw"
+  },
+  {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-22T21:58:03.702145+00:00",
+   "price": "No price stated; down 28% YTD (stated)",
+   "video_id": "FQKwrjniEWw"
+  },
+  {
    "ticker": "META",
    "tickerSlug": "META",
    "direction": "BUY",
