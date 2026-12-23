@@ -3,6 +3,25 @@
  "slug": "ASTS",
  "calls": [
   {
+   "video_id": "qrRYey9b1_A",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Massive News for AST SpaceMobile Stock Investors | ASTS Stock Analysis",
+   "published_at": "2026-12-23T13:55:46.099611+00:00",
+   "analyzed_at": "2026-12-23T15:00:00+00:00",
+   "collab": false,
+   "ticker": "ASTS",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "$33 (stated, after ~17-20% jump); DCF fair value $40",
+   "fair_value": "$40",
+   "thesis": "BUY reiterated (upgraded to BUY 3 Dec per video; last tracked BUY 8 Dec; no flip) after AT&T/Verizon/T-Mobile JV partnership for rural satellite connectivity. 13 satellites, commercial service next year, revenue $143M TTM vs ~$10M in 2025. High-risk-tolerance only; would include in a hypothetical home-run portfolio.",
+   "base_case": "Carrier deal aids capital raising; cash $2.8B vs long-term debt $4.1B; government support as alternative to SpaceX dominance.",
+   "bull_case": "Outcome range huge — he cites $500-$1,000/share possible if plans succeed.",
+   "bear_case": "Could go to zero; capital-intensive vertical integration, stretched balance sheet, execution/launch risk."
+  },
+  {
    "video_id": "6G-Oa6_YK8Q",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
