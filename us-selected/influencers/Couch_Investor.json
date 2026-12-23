@@ -4,6 +4,30 @@
  "slug": "Couch_Investor",
  "calls": [
   {
+   "ticker": "GOOGL",
+   "tickerSlug": "GOOGL",
+   "direction": "BUY",
+   "date": "2026-12-22T22:01:03.702145+00:00",
+   "price": "Under $300 stated as a steal; forward P/E 20.7x, down 9.5% YTD (stated); DCF per-share figure garbled in captions",
+   "video_id": "IUc1Nzw5uww"
+  },
+  {
+   "ticker": "META",
+   "tickerSlug": "META",
+   "direction": "BUY",
+   "date": "2026-12-22T22:01:03.702145+00:00",
+   "price": "~12% upside to fair value stated; trailing P/E 25x, forward 22.5x, up 12.6% YTD (stated)",
+   "video_id": "IUc1Nzw5uww"
+  },
+  {
+   "ticker": "AMZN",
+   "tickerSlug": "AMZN",
+   "direction": "HOLD",
+   "date": "2026-12-22T22:01:03.702145+00:00",
+   "price": "$271 stated, up 20% YTD, forward P/E 27.5x; only 8.6% upside on his conservative DCF",
+   "video_id": "IUc1Nzw5uww"
+  },
+  {
    "ticker": "SOFI",
    "tickerSlug": "SOFI",
    "direction": "BUY",
