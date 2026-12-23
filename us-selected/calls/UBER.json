@@ -3,6 +3,24 @@
  "slug": "UBER",
  "calls": [
   {
+   "video_id": "FQKwrjniEWw",
+   "channel": "Joseph Carlson After Hours",
+   "handle": "@JosephCarlsonAfterHours",
+   "video_title": "These Four Stocks Terrify Investors",
+   "published_at": "2026-12-22T21:58:03.702145+00:00",
+   "analyzed_at": "2026-12-23T07:00:00+00:00",
+   "collab": false,
+   "ticker": "UBER",
+   "direction": "BUY",
+   "flip": true,
+   "stance_flip": "CONDITIONAL_BUY (18 Nov) -> BUY (upgrade)",
+   "price_at_call": "$60 stated; 14x forward P/E",
+   "thesis": "Overwhelmingly likely positive return: hybrid human-plus-AV network handles variable ride-share demand better than pure AV networks.",
+   "base_case": "Positive return despite AV competition",
+   "bull_case": "AV partners cover stable demand, humans flex for peaks",
+   "bear_case": "Cybercab/Waymo may bypass Uber as aggregator"
+  },
+  {
    "video_id": "pmWSRairoVk",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -318,24 +336,24 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Joseph Carlson After Hours",
    "idx": 0
   },
   {
-   "channel": "Couch Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 1
   },
   {
-   "channel": "Joseph Carlson After Hours",
-   "idx": 4
+   "channel": "Couch Investor",
+   "idx": 2
   },
   {
    "channel": "MarketBeat",
-   "idx": 6
+   "idx": 7
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 15
+   "idx": 16
   }
  ]
 }
