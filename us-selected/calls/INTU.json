@@ -3,6 +3,24 @@
  "slug": "INTU",
  "calls": [
   {
+   "video_id": "FQKwrjniEWw",
+   "channel": "Joseph Carlson After Hours",
+   "handle": "@JosephCarlsonAfterHours",
+   "video_title": "These Four Stocks Terrify Investors",
+   "published_at": "2026-12-22T21:58:03.702145+00:00",
+   "analyzed_at": "2026-12-23T07:00:00+00:00",
+   "collab": false,
+   "ticker": "INTU",
+   "direction": "AVOID",
+   "flip": false,
+   "stance_flip": "SELL (15 Dec) -> AVOID, same bearish stance, not a reversal",
+   "price_at_call": "No price stated; 11-12x P/E",
+   "thesis": "Increasingly negative, agrees with bears: AI infiltrating QuickBooks/TurboTax, SaaS-apocalypse risk; previously owned and sold.",
+   "base_case": "Bear case right, story too difficult",
+   "bull_case": "Better-than-expected news could pop 20-30% at 11-12x",
+   "bear_case": "AI pressure (e.g. Claude); Mailchimp sold for ~1/3 of 2021 price"
+  },
+  {
    "video_id": "pQyMFO41RBs",
    "channel": "Joseph Carlson After Hours",
    "handle": "@JosephCarlsonAfterHours",
@@ -47,7 +65,7 @@
   },
   {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 1
+   "idx": 2
   }
  ]
 }
