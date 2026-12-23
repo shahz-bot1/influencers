@@ -1,0 +1,63 @@
+{
+ "creator": "Couch Investor",
+ "published_at": "2026-12-22T22:01:03.702145+00:00",
+ "summary": "Couch Investor argues big tech, not semiconductors or neoclouds, is the right exposure going into 2027 after a deep correction in chip names. He cites export controls on advanced chips to China, fears capex growth has peaked, AI labs' ability to meet commitments, and more efficient models and chips needing fewer units, while noting growth and chip demand should still continue. Alphabet is his highest-conviction name: Search remains highly profitable despite tougher comparisons, FX headwinds and AI Mode monetisation only starting, Gemini should help subscriptions and enterprise, and Google Cloud more than doubled year over year and could overtake Search revenue within 12-18 months. He calls GOOGL a BUY and a steal under $300, at 20.7x forward earnings and down 9.5% year to date stated, with a longer-term scenario approaching $1tn revenue and $300bn free cash flow to firm. META is also a BUY, up 12.6% year to date stated, 22.5x forward earnings, about 12% upside to his fair value, base case closer to $800, bull above $1,000 and bear closer to $500; roughly 80% gross margin and record operating cash flow outweigh negative near-term free cash flow and AI monetisation uncertainty. AMZN is HOLD at $271 stated, 27.5x forward earnings, only 8.6% conservative-DCF upside despite AWS growth, robotics efficiencies and a $415 bull case. Other tickers mentioned include NVDA, AMD, AVGO, INTC, MSFT, AAPL and NFLX. Captions garble several names and figures, including the Alphabet DCF per-share value, some fiscal-year numbers and Amazon cash-flow units.",
+ "title": "The Most Obvious AI Buy Going Into 2027",
+ "video_id": "IUc1Nzw5uww",
+ "calls": [
+  {
+   "video_id": "IUc1Nzw5uww",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "The Most Obvious AI Buy Going Into 2027",
+   "published_at": "2026-12-22T22:01:03.702145+00:00",
+   "analyzed_at": "2026-12-23T07:00:00+00:00",
+   "collab": false,
+   "ticker": "GOOGL",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (BUY 20 Dec, no flip)",
+   "price_at_call": "Under $300 stated as a steal; forward P/E 20.7x, down 9.5% YTD (stated); DCF per-share figure garbled in captions",
+   "thesis": "Highest-conviction 2027 name: Search highly profitable, AI-mode monetisation improving, Gemini subscriptions/enterprise, Cloud more than doubling and could overtake Search revenue in 12-18 months.",
+   "base_case": "",
+   "bull_case": "Longer-term scenario approaches $1tn revenue and $300bn free cash flow to firm (stated).",
+   "bear_case": ""
+  },
+  {
+   "video_id": "IUc1Nzw5uww",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "The Most Obvious AI Buy Going Into 2027",
+   "published_at": "2026-12-22T22:01:03.702145+00:00",
+   "analyzed_at": "2026-12-23T07:00:00+00:00",
+   "collab": false,
+   "ticker": "META",
+   "direction": "BUY",
+   "flip": true,
+   "stance_flip": "HOLD (20 Dec) -> BUY",
+   "price_at_call": "~12% upside to fair value stated; trailing P/E 25x, forward 22.5x, up 12.6% YTD (stated)",
+   "thesis": "Favourite for 2027: rapid revenue growth, ~80% gross margin and record operating cash flow outweigh negative near-term FCF and AI monetisation uncertainty.",
+   "base_case": "Closer to $800",
+   "bull_case": "Above $1,000",
+   "bear_case": "Closer to $500"
+  },
+  {
+   "video_id": "IUc1Nzw5uww",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "The Most Obvious AI Buy Going Into 2027",
+   "published_at": "2026-12-22T22:01:03.702145+00:00",
+   "analyzed_at": "2026-12-23T07:00:00+00:00",
+   "collab": false,
+   "ticker": "AMZN",
+   "direction": "HOLD",
+   "flip": false,
+   "stance_flip": "HOLD reiterated (HOLD 10 Dec, no flip)",
+   "price_at_call": "$271 stated, up 20% YTD, forward P/E 27.5x; only 8.6% upside on his conservative DCF",
+   "thesis": "AWS growth, robotics efficiency and eventual trillion-dollar revenue make it a future cash generator, but insufficient upside for a stronger call.",
+   "base_case": "",
+   "bull_case": " $415, ~53% above stated price",
+   "bear_case": ""
+  }
+ ]
+}
