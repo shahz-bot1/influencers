@@ -4,6 +4,46 @@
  "slug": "MarketBeat",
  "calls": [
   {
+   "ticker": "URI",
+   "tickerSlug": "URI",
+   "direction": "BUY",
+   "date": "2026-12-22T23:55:13.966966+00:00",
+   "price": "No entry/target; $600/$700/$800 mentioned illustratively only",
+   "video_id": "lBnUjkG25pI"
+  },
+  {
+   "ticker": "DELL",
+   "tickerSlug": "DELL",
+   "direction": "BUY",
+   "date": "2026-12-22T23:55:13.966966+00:00",
+   "price": "Right at $340 stated; was comfortably cheap at $600; P/E ~14, down ~38% in recent months (stated)",
+   "video_id": "lBnUjkG25pI"
+  },
+  {
+   "ticker": "MTZ",
+   "tickerSlug": "MTZ",
+   "direction": "BUY",
+   "date": "2026-12-22T23:55:13.966966+00:00",
+   "price": "No price stated; down over 50% since June highs (stated)",
+   "video_id": "lBnUjkG25pI"
+  },
+  {
+   "ticker": "CRWV",
+   "tickerSlug": "CRWV",
+   "direction": "AVOID",
+   "date": "2026-12-22T23:55:13.966966+00:00",
+   "price": "No guest price/target; not a bargain even at this price (stated)",
+   "video_id": "lBnUjkG25pI"
+  },
+  {
+   "ticker": "ORCL",
+   "tickerSlug": "ORCL",
+   "direction": "AVOID",
+   "date": "2026-12-22T23:55:13.966966+00:00",
+   "price": "No price stated",
+   "video_id": "lBnUjkG25pI"
+  },
+  {
    "ticker": "GRAL",
    "tickerSlug": "GRAL",
    "direction": "BUY",
