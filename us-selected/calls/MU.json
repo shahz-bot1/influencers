@@ -3,6 +3,25 @@
  "slug": "MU",
  "calls": [
   {
+   "video_id": "F3eIxOszVIo",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "What's Going on With Micron Stock? | MU Stock Analysis",
+   "published_at": "2026-12-23T12:55:46.099611+00:00",
+   "analyzed_at": "2026-12-23T15:00:00+00:00",
+   "collab": false,
+   "ticker": "MU",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "$807 (stated); forward P/E 3.9",
+   "fair_value": "Lowered ~$100 from ~$1,243 (exact new figure garbled in captions)",
+   "thesis": "BUY reiterated (was BUY 18 Dec; no flip), owns it and interested in adding, not selling unless >$1,000 in next few weeks. Record quarter, operating margin >80% for 3rd straight quarter, HBM sold out for 2027, memory tighter in 2027-28 than 2026; valuation already prices a profit collapse.",
+   "base_case": "2029 FCF estimate cut to $151B from $171B in 2028, then growth resumes on physical/consumer agentic AI; long-term contracts incl Apple $8.5B.",
+   "bull_case": "Custom HBM5 program and edge inference memory lift pricing/demand; HBM TAM tripling in 2027 toward $200B.",
+   "bear_case": "Market expects 2028-29 sales/profit collapse; 2029 growth slows sharply in his own forecast."
+  },
+  {
    "video_id": "usRKlmPj97I",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -761,24 +780,24 @@
  ],
  "byInf": [
   {
-   "channel": "Couch Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Couch Investor",
    "idx": 1
   },
   {
    "channel": "MarketBeat",
-   "idx": 3
+   "idx": 4
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 5
+   "idx": 6
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 14
+   "idx": 15
   }
  ]
 }
