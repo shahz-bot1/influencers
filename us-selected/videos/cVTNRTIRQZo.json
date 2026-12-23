@@ -1,0 +1,27 @@
+{
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-18T11:02:38.835615+00:00",
+ "summary": "Parkevtate asks whether Fubo is a buying opportunity into 2027 after a fall of nearly 85% year to date in 2026 stated. Management reiterated at least $300m of 2028 adjusted earnings, with the exact metric garbled in captions, but gave no 2027 guidance. Subscribers were flat quarter on quarter at 5.75m and down year over year, as the company prioritises efficiency over growth at any cost. Disney integration helped North America revenue rise 22% through better advertising prices and fill rates, and Hulu Live TV is to integrate into Disney+ by December 2026, with ESPN commerce flows in the first half of calendar 2027, but he warns this needs testing and will not lift results suddenly. He criticises ending quarterly subscriber reporting, comparing it with Netflix, as less transparency adds risk. The main positive is cash generation: $36m free cash flow in Q4 and positive free cash flow forecast for fiscal 2027 and 2028, reducing desperation for external capital. Against that sit $351m long-term debt, about $266m cash and short-term investments and a risky balance sheet. He rates FUBO a BUY at $4.50 stated, with DCF fair value $9.55 and forward P/E captioned as 4.382, likely about 4.38x, and says conviction was upgraded from low to medium on 16 December. Netflix and Disney are the other companies discussed; caption figures for cash differ slightly between passages.",
+ "title": "Fubo Stock Analysis: Buy the Dip?",
+ "video_id": "cVTNRTIRQZo",
+ "calls": [
+  {
+   "video_id": "cVTNRTIRQZo",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Fubo Stock Analysis: Buy the Dip?",
+   "published_at": "2026-12-18T11:02:38.835615+00:00",
+   "analyzed_at": "2026-12-23T07:00:00+00:00",
+   "collab": false,
+   "ticker": "FUBO",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "First tracked call; conviction upgraded low -> medium on 16 Dec (stated)",
+   "price_at_call": "$4.50 stated; DCF fair value $9.55; forward P/E captioned 4.382, likely ~4.38x",
+   "thesis": "Disney/Hulu integration and positive FCF ($36m in Q4, positive FCF forecast FY27/28) make depressed valuation attractive despite flat subscribers, no 2027 guidance, end of subscriber reporting and risky balance sheet.",
+   "base_case": "",
+   "bull_case": "",
+   "bear_case": ""
+  }
+ ]
+}
