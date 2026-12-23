@@ -3,6 +3,24 @@
  "slug": "ORCL",
  "calls": [
   {
+   "video_id": "lBnUjkG25pI",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "They're About To Make A Lot Of Regular People Rich",
+   "published_at": "2026-12-22T23:55:13.966966+00:00",
+   "analyzed_at": "2026-12-23T07:00:00+00:00",
+   "collab": false,
+   "ticker": "ORCL",
+   "direction": "AVOID",
+   "flip": false,
+   "stance_flip": "AVOID reiterated at channel level (AVOID mid-Dec, no flip); guests Spivey/Litman",
+   "price_at_call": "No price stated",
+   "thesis": "Shifting from 40%-ROA software to low-return bare-metal neo-cloud for OpenAI/others; ROA reportedly 10% and may fall further.",
+   "base_case": "",
+   "bull_case": "Short-term bounce possible",
+   "bear_case": "Lag higher-return AI infrastructure over 6 months to 5 years"
+  },
+  {
    "video_id": "O51F6aULF6w",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -197,20 +215,20 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "MarketBeat",
    "idx": 0
   },
   {
-   "channel": "MarketBeat",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 1
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 3
+   "idx": 4
   },
   {
    "channel": "Couch Investor",
-   "idx": 11
+   "idx": 12
   }
  ]
 }
