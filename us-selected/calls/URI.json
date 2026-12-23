@@ -3,6 +3,24 @@
  "slug": "URI",
  "calls": [
   {
+   "video_id": "lBnUjkG25pI",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "They're About To Make A Lot Of Regular People Rich",
+   "published_at": "2026-12-22T23:55:13.966966+00:00",
+   "analyzed_at": "2026-12-23T07:00:00+00:00",
+   "collab": false,
+   "ticker": "URI",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated at channel level (BUY Oct, no flip); guests Rob Spivey and Joel Litman, Altimetry",
+   "price_at_call": "No entry/target; $600/$700/$800 mentioned illustratively only",
+   "thesis": "United Rentals: AI data-centre and reindustrialisation equipment demand, higher uniform ROA and acquisition growth not in expectations.",
+   "base_case": "",
+   "bull_case": "",
+   "bear_case": ""
+  },
+  {
    "video_id": "Wq3qfQnevls",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
