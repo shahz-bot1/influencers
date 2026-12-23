@@ -3,6 +3,24 @@
  "slug": "NFLX",
  "calls": [
   {
+   "video_id": "FQKwrjniEWw",
+   "channel": "Joseph Carlson After Hours",
+   "handle": "@JosephCarlsonAfterHours",
+   "video_title": "These Four Stocks Terrify Investors",
+   "published_at": "2026-12-22T21:58:03.702145+00:00",
+   "analyzed_at": "2026-12-23T07:00:00+00:00",
+   "collab": false,
+   "ticker": "NFLX",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (BUY 18 Nov, no flip)",
+   "price_at_call": "$63 stated, was $130 late 2025; 16.8x forward P/E, 4.4% FCF yield",
+   "thesis": "Cheapest in about a decade; professionally produced series/films remain part of media diets and Netflix keeps people paying, valuation leaves margin.",
+   "base_case": "Subscriber base durable despite YouTube growth",
+   "bull_case": "Strong base at decade-low valuation, negative sentiment priced in",
+   "bear_case": "YouTube double Netflix TV engagement; younger viewers prefer UGC"
+  },
+  {
    "video_id": "usRKlmPj97I",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -544,24 +562,24 @@
  ],
  "byInf": [
   {
-   "channel": "Couch Investor",
+   "channel": "Joseph Carlson After Hours",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Couch Investor",
    "idx": 1
   },
   {
-   "channel": "The German Value Investor",
-   "idx": 4
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 2
   },
   {
-   "channel": "MarketBeat",
+   "channel": "The German Value Investor",
    "idx": 5
   },
   {
-   "channel": "Joseph Carlson After Hours",
-   "idx": 9
+   "channel": "MarketBeat",
+   "idx": 6
   }
  ]
 }
