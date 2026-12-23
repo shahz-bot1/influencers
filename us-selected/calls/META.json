@@ -3,6 +3,24 @@
  "slug": "META",
  "calls": [
   {
+   "video_id": "IUc1Nzw5uww",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "The Most Obvious AI Buy Going Into 2027",
+   "published_at": "2026-12-22T22:01:03.702145+00:00",
+   "analyzed_at": "2026-12-23T07:00:00+00:00",
+   "collab": false,
+   "ticker": "META",
+   "direction": "BUY",
+   "flip": true,
+   "stance_flip": "HOLD (20 Dec) -> BUY",
+   "price_at_call": "~12% upside to fair value stated; trailing P/E 25x, forward 22.5x, up 12.6% YTD (stated)",
+   "thesis": "Favourite for 2027: rapid revenue growth, ~80% gross margin and record operating cash flow outweigh negative near-term FCF and AI monetisation uncertainty.",
+   "base_case": "Closer to $800",
+   "bull_case": "Above $1,000",
+   "bear_case": "Closer to $500"
+  },
+  {
    "video_id": "gA1SAJehAT4",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -667,24 +685,24 @@
  ],
  "byInf": [
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Couch Investor",
    "idx": 0
   },
   {
-   "channel": "Couch Investor",
+   "channel": "Mark Roussin CPA",
    "idx": 1
   },
   {
    "channel": "Joseph Carlson After Hours",
-   "idx": 2
-  },
-  {
-   "channel": "Parkevtate Vosianc CFA",
    "idx": 3
   },
   {
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 4
+  },
+  {
    "channel": "BWB - Business With Brian",
-   "idx": 13
+   "idx": 14
   }
  ]
 }
