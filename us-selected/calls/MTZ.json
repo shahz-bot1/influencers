@@ -3,6 +3,24 @@
  "slug": "MTZ",
  "calls": [
   {
+   "video_id": "lBnUjkG25pI",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "They're About To Make A Lot Of Regular People Rich",
+   "published_at": "2026-12-22T23:55:13.966966+00:00",
+   "analyzed_at": "2026-12-23T07:00:00+00:00",
+   "collab": false,
+   "ticker": "MTZ",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated at channel level (BUY Nov, no flip); guests Spivey/Litman",
+   "price_at_call": "No price stated; down over 50% since June highs (stated)",
+   "thesis": "MasTec builds power/data-centre infrastructure; behind-the-meter power demand should benefit it despite election-driven selling; time to leg back in.",
+   "base_case": "",
+   "bull_case": "",
+   "bear_case": ""
+  },
+  {
    "video_id": "JnSUQqufpGk",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
