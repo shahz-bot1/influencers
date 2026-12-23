@@ -1,0 +1,28 @@
+{
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-23T14:45:46.099611+00:00",
+ "summary": "Parkevtate revisits Marvell (MRVL) after semiconductor and AI stocks fell from recent highs and investors reacted negatively to its all-stock acquisition offer for Inphi, citing price and potential dilution. He argues Marvell has the right data-centre supply and is adding capacity to gain share. Latest-quarter revenue was $3.155 billion, up 15% sequentially and 52% year over year, with non-GAAP EPS of $1.11, both above guidance midpoints. Management raised fiscal 2028 revenue guidance again, from $18 billion to $20 billion and now over $22 billion, implying more than 80% growth, as interconnect and switching demand accelerated and data-centre revenue is expected to roughly double. He explains generic cost synergies from combining departments, plus claimed strategic benefits: over $1 billion of run-rate COGS synergies about a year after closing, roughly $115 billion of combined revenue by 2031 including about $11 billion of revenue synergies, against an approximately $550 billion combined addressable market. Warner Bros. and Paramount are mentioned only as a bundling example. He frames semiconductors as cyclical waves within 10-20 years of structural AI growth. Call: BUY reiterated, medium conviction, at a stated $175 market price; updated DCF fair value $235, forward P/E 20 versus forecast EPS growth above 61% a year, PEG about 0.333. Captions repeatedly render Marvell as 'Marvel' and truncate one market-size sentence.",
+ "title": "Is Marvell Stock an Undervalued Semiconductor Stock to Buy Right Now? | MRVL Stock Analysis",
+ "video_id": "spOj1gQAyxM",
+ "calls": [
+  {
+   "video_id": "spOj1gQAyxM",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Is Marvell Stock an Undervalued Semiconductor Stock to Buy Right Now? | MRVL Stock Analysis",
+   "published_at": "2026-12-23T14:45:46.099611+00:00",
+   "analyzed_at": "2026-12-23T15:00:00+00:00",
+   "collab": false,
+   "ticker": "MRVL",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "$175 (stated market); DCF fair value $235 (revised down from $248)",
+   "fair_value": "$235",
+   "thesis": "BUY reiterated, medium conviction (was BUY 2 Dec; no flip). Q revenue $3.155B +52% YoY, EPS $1.11 beat guidance midpoint; FY2028 revenue outlook raised again to >$22B (>80% growth, from $18B then $20B); forward P/E 20 vs >61%/yr forecast EPS growth, PEG ~0.33.",
+   "base_case": "Data-centre interconnect/switching demand accelerates; combined co ~$115B revenue by 2031 incl ~$11B revenue synergies, >$1B run-rate COGS synergies ~1yr after close.",
+   "bull_case": "AI/semiconductor structural growth for 10-20 years; cycle waves rise higher over time.",
+   "bear_case": "Acquisition (Inphi per captions) all-stock dilution and price concerns; investors pricing a cyclical drawdown near a wave top."
+  }
+ ]
+}
