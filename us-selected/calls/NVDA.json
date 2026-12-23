@@ -3,6 +3,24 @@
  "slug": "NVDA",
  "calls": [
   {
+   "video_id": "FQKwrjniEWw",
+   "channel": "Joseph Carlson After Hours",
+   "handle": "@JosephCarlsonAfterHours",
+   "video_title": "These Four Stocks Terrify Investors",
+   "published_at": "2026-12-22T21:58:03.702145+00:00",
+   "analyzed_at": "2026-12-23T07:00:00+00:00",
+   "collab": false,
+   "ticker": "NVDA",
+   "direction": "CONDITIONAL_BUY",
+   "flip": true,
+   "stance_flip": "BUY (23 Nov) -> CONDITIONAL_BUY (softening; sentiment-conditional, no price target stated)",
+   "price_at_call": "No price stated; down 28% YTD (stated)",
+   "thesis": "Sentiment/news flow persistently bad, so even slight sentiment improvement should cause a big rally. Least explicit of the four calls.",
+   "base_case": "Bad news largely run its course; sentiment improvement drives rally",
+   "bull_case": "Slightly favourable developments, outsized move",
+   "bear_case": "Bigger chip restrictions, penalties, downgrade, regulation"
+  },
+  {
    "video_id": "gA1SAJehAT4",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -1452,28 +1470,28 @@
  ],
  "byInf": [
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Joseph Carlson After Hours",
    "idx": 0
   },
   {
-   "channel": "Couch Investor",
+   "channel": "Mark Roussin CPA",
    "idx": 1
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Couch Investor",
    "idx": 2
   },
   {
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 3
+  },
+  {
    "channel": "MarketBeat",
-   "idx": 9
+   "idx": 10
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 24
-  },
-  {
-   "channel": "Joseph Carlson After Hours",
-   "idx": 29
+   "idx": 25
   }
  ]
 }
