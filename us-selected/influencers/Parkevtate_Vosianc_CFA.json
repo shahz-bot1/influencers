@@ -4,6 +4,30 @@
  "slug": "Parkevtate_Vosianc_CFA",
  "calls": [
   {
+   "ticker": "MRVL",
+   "tickerSlug": "MRVL",
+   "direction": "BUY",
+   "date": "2026-12-23T14:45:46.099611+00:00",
+   "price": "$175 (stated market); DCF fair value $235 (revised down from $248)",
+   "video_id": "spOj1gQAyxM"
+  },
+  {
+   "ticker": "ASTS",
+   "tickerSlug": "ASTS",
+   "direction": "BUY",
+   "date": "2026-12-23T13:55:46.099611+00:00",
+   "price": "$33 (stated, after ~17-20% jump); DCF fair value $40",
+   "video_id": "qrRYey9b1_A"
+  },
+  {
+   "ticker": "MU",
+   "tickerSlug": "MU",
+   "direction": "BUY",
+   "date": "2026-12-23T12:55:46.099611+00:00",
+   "price": "$807 (stated); forward P/E 3.9",
+   "video_id": "F3eIxOszVIo"
+  },
+  {
    "ticker": "SOFI",
    "tickerSlug": "SOFI",
    "direction": "BUY",
@@ -130,6 +154,14 @@
    "date": "2026-12-18T18:00:01.884677+00:00",
    "price": "~$859 market / ~$800 after hours, down ~7% (stated)",
    "video_id": "JIVD_-J5Mjc"
+  },
+  {
+   "ticker": "FUBO",
+   "tickerSlug": "FUBO",
+   "direction": "BUY",
+   "date": "2026-12-18T11:02:38.835615+00:00",
+   "price": "$4.50 stated; DCF fair value $9.55; forward P/E captioned 4.382, likely ~4.38x",
+   "video_id": "cVTNRTIRQZo"
   },
   {
    "ticker": "MU",
