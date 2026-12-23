@@ -3,6 +3,24 @@
  "slug": "GOOGL",
  "calls": [
   {
+   "video_id": "IUc1Nzw5uww",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "The Most Obvious AI Buy Going Into 2027",
+   "published_at": "2026-12-22T22:01:03.702145+00:00",
+   "analyzed_at": "2026-12-23T07:00:00+00:00",
+   "collab": false,
+   "ticker": "GOOGL",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (BUY 20 Dec, no flip)",
+   "price_at_call": "Under $300 stated as a steal; forward P/E 20.7x, down 9.5% YTD (stated); DCF per-share figure garbled in captions",
+   "thesis": "Highest-conviction 2027 name: Search highly profitable, AI-mode monetisation improving, Gemini subscriptions/enterprise, Cloud more than doubling and could overtake Search revenue in 12-18 months.",
+   "base_case": "",
+   "bull_case": "Longer-term scenario approaches $1tn revenue and $300bn free cash flow to firm (stated).",
+   "bear_case": ""
+  },
+  {
    "video_id": "gA1SAJehAT4",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -792,32 +810,32 @@
  ],
  "byInf": [
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Couch Investor",
    "idx": 0
   },
   {
-   "channel": "Couch Investor",
+   "channel": "Mark Roussin CPA",
    "idx": 1
   },
   {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 2
+   "idx": 3
   },
   {
    "channel": "The German Value Investor",
-   "idx": 5
+   "idx": 6
   },
   {
    "channel": "Joseph Carlson After Hours",
-   "idx": 14
+   "idx": 15
   },
   {
    "channel": "MarketBeat",
-   "idx": 17
+   "idx": 18
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 30
+   "idx": 31
   }
  ]
 }
