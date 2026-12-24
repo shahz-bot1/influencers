@@ -3,6 +3,24 @@
  "slug": "APP",
  "calls": [
   {
+   "video_id": "y3QxiBUS-oY",
+   "channel": "Daniel Pronk",
+   "handle": "@danielpronk",
+   "video_title": "How We're Preparing For 2027 & What You Need To Know",
+   "published_at": "2026-12-23T19:55:28.882859+00:00",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-24T05:05:00+00:00",
+   "ticker": "APP",
+   "direction": "HOLD",
+   "stated_price": "First buy $450",
+   "thesis": "Daniel recounts purchasing AppLovin at $450, watching it fall another ~50% in two weeks and later rise over 100%; no fresh buy/sell stance stated.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null
+  },
+  {
    "video_id": "ZEImdkhIF6g",
    "channel": "Tom Nash",
    "handle": "@TomNashTV",
@@ -15,8 +33,12 @@
  ],
  "byInf": [
   {
-   "channel": "Tom Nash",
+   "channel": "Daniel Pronk",
    "idx": 0
+  },
+  {
+   "channel": "Tom Nash",
+   "idx": 1
   }
  ]
 }
