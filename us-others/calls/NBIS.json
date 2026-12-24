@@ -3,6 +3,24 @@
  "slug": "NBIS",
  "calls": [
   {
+   "video_id": "y3QxiBUS-oY",
+   "channel": "Daniel Pronk",
+   "handle": "@danielpronk",
+   "video_title": "How We're Preparing For 2027 & What You Need To Know",
+   "published_at": "2026-12-23T19:55:28.882859+00:00",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-24T05:05:00+00:00",
+   "ticker": "NBIS",
+   "direction": "AVOID",
+   "stated_price": null,
+   "thesis": "Covered by Daniel's sector-wide bearishness on neoclouds: he stays away from the entire sector because compute is a commodity with weak lock-in versus hyperscalers.",
+   "base_case": null,
+   "bull_case": "Works while AI compute demand exceeds supply.",
+   "bear_case": "Customers can shop for cheapest compute; pricing power and renewals at risk when supply catches up, leaving debt."
+  },
+  {
    "video_id": "4hR4_2yDPV0",
    "channel": "Jose Najarro Stocks",
    "handle": "@josenajarrostocks",
@@ -85,20 +103,20 @@
  ],
  "byInf": [
   {
-   "channel": "Jose Najarro Stocks",
+   "channel": "Daniel Pronk",
    "idx": 0
   },
   {
-   "channel": "Asymmetric Investing",
-   "idx": 3
+   "channel": "Jose Najarro Stocks",
+   "idx": 1
   },
   {
-   "channel": "Daniel Pronk",
-   "idx": 5
+   "channel": "Asymmetric Investing",
+   "idx": 4
   },
   {
    "channel": "Joseph Hogue, CFA",
-   "idx": 6
+   "idx": 7
   }
  ]
 }
