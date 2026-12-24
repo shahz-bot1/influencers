@@ -4,6 +4,62 @@
  "slug": "Daniel_Pronk",
  "calls": [
   {
+   "ticker": "APP",
+   "tickerSlug": "APP",
+   "direction": "HOLD",
+   "date": "2026-12-23T19:55:28.882859+00:00",
+   "price": null,
+   "video_id": "y3QxiBUS-oY"
+  },
+  {
+   "ticker": "ASML",
+   "tickerSlug": "ASML",
+   "direction": "BUY",
+   "date": "2026-12-23T19:55:28.882859+00:00",
+   "price": null,
+   "video_id": "y3QxiBUS-oY"
+  },
+  {
+   "ticker": "AMZN",
+   "tickerSlug": "AMZN",
+   "direction": "HOLD",
+   "date": "2026-12-23T19:55:28.882859+00:00",
+   "price": null,
+   "video_id": "y3QxiBUS-oY"
+  },
+  {
+   "ticker": "CSU.TO",
+   "tickerSlug": "CSU_TO",
+   "direction": "HOLD",
+   "date": "2026-12-23T19:55:28.882859+00:00",
+   "price": null,
+   "video_id": "y3QxiBUS-oY"
+  },
+  {
+   "ticker": "AAPL",
+   "tickerSlug": "AAPL",
+   "direction": "AVOID",
+   "date": "2026-12-23T19:55:28.882859+00:00",
+   "price": null,
+   "video_id": "y3QxiBUS-oY"
+  },
+  {
+   "ticker": "CRWV",
+   "tickerSlug": "CRWV",
+   "direction": "AVOID",
+   "date": "2026-12-23T19:55:28.882859+00:00",
+   "price": null,
+   "video_id": "y3QxiBUS-oY"
+  },
+  {
+   "ticker": "NBIS",
+   "tickerSlug": "NBIS",
+   "direction": "AVOID",
+   "date": "2026-12-23T19:55:28.882859+00:00",
+   "price": null,
+   "video_id": "y3QxiBUS-oY"
+  },
+  {
    "ticker": "ASML",
    "tickerSlug": "ASML",
    "direction": "BUY",
