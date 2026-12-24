@@ -1,0 +1,31 @@
+{
+ "ticker": "RPRX",
+ "slug": "RPRX",
+ "calls": [
+  {
+   "video_id": "TAadimLhnfk",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "GET READY! The Market is About to Get a Massive RESET",
+   "published_at": "2026-12-23T23:55:26.760391+00:00",
+   "analyzed_at": "2026-12-24T07:00:00+00:00",
+   "collab": false,
+   "ticker": "RPRX",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "No price given in this video",
+   "fair_value": "",
+   "thesis": "BUY, first tracked. Guest Dr Mark Skousen recommends Royalty Pharma as diversified way into drug development: royalty agreements with ~60 drug producers, revenues already coming in, pays dividend, up ~80% this year; trend to continue.",
+   "base_case": "Diversified royalties avoid single-drug binary risk; not a home run but double/triple potential.",
+   "bull_case": "AI-driven breakthroughs in cancer/heart/diabetes/obesity; FDA accommodating; bipartisan support.",
+   "bear_case": "Single-drug names can halve on phase-2 rejection — he avoids those; RPRX already up 80%."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "MarketBeat",
+   "idx": 0
+  }
+ ]
+}
