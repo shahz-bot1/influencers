@@ -3,6 +3,24 @@
  "slug": "AMZN",
  "calls": [
   {
+   "video_id": "y3QxiBUS-oY",
+   "channel": "Daniel Pronk",
+   "handle": "@danielpronk",
+   "video_title": "How We're Preparing For 2027 & What You Need To Know",
+   "published_at": "2026-12-23T19:55:28.882859+00:00",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-24T05:05:00+00:00",
+   "ticker": "AMZN",
+   "direction": "HOLD",
+   "stated_price": "Second-largest position; only holding above 10% on cost basis",
+   "thesis": "Daniel reiterates Amazon is his second-largest position in portfolio-sizing discussion; no fresh buy/sell stated.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null
+  },
+  {
    "video_id": "4hR4_2yDPV0",
    "channel": "Jose Najarro Stocks",
    "handle": "@josenajarrostocks",
@@ -233,24 +251,24 @@
  ],
  "byInf": [
   {
-   "channel": "Jose Najarro Stocks",
+   "channel": "Daniel Pronk",
    "idx": 0
   },
   {
-   "channel": "Daniel Pronk",
+   "channel": "Jose Najarro Stocks",
    "idx": 1
   },
   {
    "channel": "Joseph Hogue, CFA",
-   "idx": 2
+   "idx": 3
   },
   {
    "channel": "Tom Nash",
-   "idx": 6
+   "idx": 7
   },
   {
    "channel": "Asymmetric Investing",
-   "idx": 15
+   "idx": 16
   }
  ]
 }
