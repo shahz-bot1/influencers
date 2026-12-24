@@ -3,6 +3,24 @@
  "slug": "PFE",
  "calls": [
   {
+   "video_id": "i0K9qtBbbeA",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "BUY HEAVY? Wall Street is Underestimating These Stocks",
+   "published_at": "2026-12-23T16:55:28.882859+00:00",
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-24T05:05:00+00:00",
+   "ticker": "PFE",
+   "direction": "HOLD",
+   "stated_price": null,
+   "thesis": "Scorecard hold 63/100 and not picking up new shares despite 8.5x P/E, due to falling revenue, low net margin/ROIC and heavy debt.",
+   "base_case": null,
+   "bull_case": "Cheap valuation would be a steal if revenue growth can be boosted.",
+   "bear_case": "Revenue expected down 2%, weak financial health and 0.75x debt-to-equity versus 0.515x industry average."
+  },
+  {
    "video_id": "MEcTLSQUA1s",
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
