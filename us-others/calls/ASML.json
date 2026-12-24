@@ -3,6 +3,24 @@
  "slug": "ASML",
  "calls": [
   {
+   "video_id": "y3QxiBUS-oY",
+   "channel": "Daniel Pronk",
+   "handle": "@danielpronk",
+   "video_title": "How We're Preparing For 2027 & What You Need To Know",
+   "published_at": "2026-12-23T19:55:28.882859+00:00",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-24T05:05:00+00:00",
+   "ticker": "ASML",
+   "direction": "BUY",
+   "stated_price": "Very small position recently bought; no current price stated (covered around $650 in 2025, later ran to $2,000)",
+   "thesis": "Recently started a small position; impenetrable/widest semiconductor moat, durable long-term chip demand including physical AI, forward multiple lower than at $650-$700 despite higher price; largest holding in his personal semiconductor basket.",
+   "base_case": "As long as more chips are needed and used worldwide, ASML keeps growing.",
+   "bull_case": "Physical AI/robots require many more chips, extending growth.",
+   "bear_case": "Business will seesaw and is somewhat cyclical."
+  },
+  {
    "video_id": "tu6cJkhp4g4",
    "channel": "Daniel Pronk",
    "handle": "@danielpronk",
