@@ -4,6 +4,14 @@
  "slug": "Couch_Investor",
  "calls": [
   {
+   "ticker": "NOW",
+   "tickerSlug": "NOW",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-24T19:58:26.507300+00:00",
+   "price": "$79.62 (stated current market price)",
+   "video_id": "0fmjqAjptKk"
+  },
+  {
    "ticker": "GOOGL",
    "tickerSlug": "GOOGL",
    "direction": "BUY",
