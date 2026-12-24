@@ -1,0 +1,47 @@
+{
+ "video_id": "BkGIf_tPbKM",
+ "title": "Should Investors Buy Amazon Stock Instead of Shopify Stock? | AMZN Stock Analysis | SHOP Stock",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-24T13:55:48.208522+00:00",
+ "summary": "Parkevtate compares Amazon and Shopify head to head on EPS growth, margins, business model and DCF valuation, and picks Amazon. Calls: AMZN BUY reiterated at a stated $273, fair value $334, about 20% undervalued, forward P/E 25; he owns it. The bull case is operating cash flow above $100bn and e-commerce market growth; the bear case is capex above operating cash flow, leaving free cash flow negative on AI spend. SHOP AVOID reiterated at a stated $176, fair value $87, forward P/E 71, a premium valuation as usual. Shopify's asset-light model and record 18.1% operating margin are acknowledged, but he prefers Amazon's scale and cheaper multiple. No stance flips in either name.",
+ "calls": [
+  {
+   "video_id": "BkGIf_tPbKM",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Should Investors Buy Amazon Stock Instead of Shopify Stock? | AMZN Stock Analysis | SHOP Stock",
+   "published_at": "2026-12-24T13:55:48.208522+00:00",
+   "analyzed_at": "2026-12-24T15:00:00+00:00",
+   "collab": false,
+   "ticker": "AMZN",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "$273 (stated current market price)",
+   "fair_value": "$334",
+   "thesis": "BUY reiterated (was BUY; no flip). Head-to-head vs Shopify: 'If I had to pick only one, I would pick Amazon... I own Amazon stock'; ~20% undervalued on DCF, forward P/E 25 vs SHOP 71, EPS growth >24%/yr expected, operating margin record 13.3%.",
+   "base_case": "E-commerce TAM $7T in 2026 to $8.9T by 2030; Amazon approaching $1T trailing sales; cost-to-serve falling as inventory placed closer to customers.",
+   "bull_case": "Cash-from-operations >$100B/yr and growing; AI data-centre investment beyond that cash flow.",
+   "bear_case": "Most capital-intensive model; capex above operating cash flow so FCF negative; AI-spend concerns weigh on valuation."
+  },
+  {
+   "video_id": "BkGIf_tPbKM",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Should Investors Buy Amazon Stock Instead of Shopify Stock? | AMZN Stock Analysis | SHOP Stock",
+   "published_at": "2026-12-24T13:55:48.208522+00:00",
+   "analyzed_at": "2026-12-24T15:00:00+00:00",
+   "collab": false,
+   "ticker": "SHOP",
+   "direction": "AVOID",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "$176 (stated current market price)",
+   "fair_value": "$87",
+   "thesis": "AVOID reiterated (was AVOID 17 Oct at $177, FV $66; no flip). Opposite conclusion to Amazon: DCF fair value $87 vs $176 market, forward P/E 71 (2-3x Amazon), premium valuation as usual; pick Amazon instead.",
+   "base_case": "EPS growth expected 33.5%/yr, operating margin record 18.1%, asset-light model preferred by investors.",
+   "bull_case": "Asset-light, higher margin upside, lower reinvestment risk; premium names (like Costco/Tesla) rarely trade cheap.",
+   "bear_case": "Super-premium valuation almost always; Deliverr/logistics detour showed margin can collapse when model shifts."
+  }
+ ]
+}
