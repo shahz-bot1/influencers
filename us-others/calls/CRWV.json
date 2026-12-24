@@ -3,6 +3,24 @@
  "slug": "CRWV",
  "calls": [
   {
+   "video_id": "y3QxiBUS-oY",
+   "channel": "Daniel Pronk",
+   "handle": "@danielpronk",
+   "video_title": "How We're Preparing For 2027 & What You Need To Know",
+   "published_at": "2026-12-23T19:55:28.882859+00:00",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-24T05:05:00+00:00",
+   "ticker": "CRWV",
+   "direction": "AVOID",
+   "stated_price": null,
+   "thesis": "Daniel reiterates he is pretty bearish on CoreWeave and the neocloud model, does not know what these businesses look like in five years, and stays away from the entire sector.",
+   "base_case": null,
+   "bull_case": "Model works while compute demand exceeds supply.",
+   "bear_case": "Commodity compute, low customer lock-in and pricing pressure when supply/demand flips."
+  },
+  {
    "video_id": "4hR4_2yDPV0",
    "channel": "Jose Najarro Stocks",
    "handle": "@josenajarrostocks",
@@ -153,20 +171,20 @@
  ],
  "byInf": [
   {
-   "channel": "Jose Najarro Stocks",
+   "channel": "Daniel Pronk",
    "idx": 0
   },
   {
-   "channel": "Asymmetric Investing",
-   "idx": 5
+   "channel": "Jose Najarro Stocks",
+   "idx": 1
   },
   {
-   "channel": "Daniel Pronk",
-   "idx": 8
+   "channel": "Asymmetric Investing",
+   "idx": 6
   },
   {
    "channel": "Joseph Hogue, CFA",
-   "idx": 12
+   "idx": 13
   }
  ]
 }
