@@ -4,6 +4,38 @@
  "slug": "MarketBeat",
  "calls": [
   {
+   "ticker": "RPRX",
+   "tickerSlug": "RPRX",
+   "direction": "BUY",
+   "date": "2026-12-23T23:55:26.760391+00:00",
+   "price": "No price given in this video",
+   "video_id": "TAadimLhnfk"
+  },
+  {
+   "ticker": "PANW",
+   "tickerSlug": "PANW",
+   "direction": "BUY",
+   "date": "2026-12-23T23:55:26.760391+00:00",
+   "price": "No price given in this video",
+   "video_id": "TAadimLhnfk"
+  },
+  {
+   "ticker": "FRVO",
+   "tickerSlug": "FRVO",
+   "direction": "BUY",
+   "date": "2026-12-23T23:55:26.760391+00:00",
+   "price": "No price given in this video",
+   "video_id": "TAadimLhnfk"
+  },
+  {
+   "ticker": "SHOP",
+   "tickerSlug": "SHOP",
+   "direction": "BUY",
+   "date": "2026-12-23T23:55:26.760391+00:00",
+   "price": "No price given in this video",
+   "video_id": "TAadimLhnfk"
+  },
+  {
    "ticker": "URI",
    "tickerSlug": "URI",
    "direction": "BUY",
