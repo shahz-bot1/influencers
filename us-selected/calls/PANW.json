@@ -3,6 +3,25 @@
  "slug": "PANW",
  "calls": [
   {
+   "video_id": "TAadimLhnfk",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "GET READY! The Market is About to Get a Massive RESET",
+   "published_at": "2026-12-23T23:55:26.760391+00:00",
+   "analyzed_at": "2026-12-24T07:00:00+00:00",
+   "collab": false,
+   "ticker": "PANW",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "No price given in this video",
+   "fair_value": "",
+   "thesis": "BUY reiterated (was BUY 16 Dec; no flip). Guest recommends Palo Alto Networks, largest cybersecurity company, more conservative play than CrowdStrike; up >160% this year but problem worsening, backlog tremendous.",
+   "base_case": "Hacking events up fivefold in 5 years; AI-vs-AI defence; bipartisan agreement.",
+   "bull_case": "Revenue growth, non-discretionary security spend, money rotating from data centres.",
+   "bear_case": "High premium/PE; broad tech selloff could pull it down."
+  },
+  {
    "video_id": "wh36p_CisDY",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -144,16 +163,16 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "MarketBeat",
    "idx": 0
   },
   {
-   "channel": "MarketBeat",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 1
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 5
+   "idx": 6
   }
  ]
 }
