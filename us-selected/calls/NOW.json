@@ -3,6 +3,25 @@
  "slug": "NOW",
  "calls": [
   {
+   "video_id": "0fmjqAjptKk",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "The AI Stock I Never Thought Would Get This Cheap",
+   "published_at": "2026-12-24T19:58:26.507300+00:00",
+   "analyzed_at": "2026-12-24T23:00:00+00:00",
+   "collab": false,
+   "ticker": "NOW",
+   "direction": "CONDITIONAL_BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "$79.62 (stated current market price)",
+   "fair_value": "~$110 weighted (base ~$111, bull ~$170, bear ~$47)",
+   "thesis": "CONDITIONAL_BUY, first tracked for Couch Investor (no flip); no explicit 'buy' word, but he leans positive after the stock was cut in half: weighted value ~$110 vs $79.62 (~38-40% upside), better placed than Adobe/Salesforce to reaccelerate, conditional on proving margins and growth after acquisitions.",
+   "base_case": "Revenue growth 19.5%/18%/16%, margins recover toward 27% by fiscal 2036, FCF margin toward 20-21%; base value ~$111, ~40% upside; DCF upside ~38%.",
+   "bull_case": "Acquisitions (Armis, Moveworks, Veza) integrate well, AI becomes a tailwind and cost-to-serve falls; bull value ~$170, over 100% upside.",
+   "bear_case": "AI destroys SaaS economics: growth falls to 15%/11%/9%/8% and lower, margins barely improve; bear value ~$47, ~41% downside. Competitors empowered by AI are a bigger threat than vibe coders."
+  },
+  {
    "video_id": "Xqx0cewxjiE",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -125,20 +144,24 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Couch Investor",
    "idx": 0
   },
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 1
   },
   {
-   "channel": "The German Value Investor",
+   "channel": "Mark Roussin CPA",
    "idx": 2
   },
   {
+   "channel": "The German Value Investor",
+   "idx": 3
+  },
+  {
    "channel": "MarketBeat",
-   "idx": 4
+   "idx": 5
   }
  ]
 }
