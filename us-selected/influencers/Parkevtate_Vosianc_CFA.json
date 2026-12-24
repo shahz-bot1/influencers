@@ -4,6 +4,38 @@
  "slug": "Parkevtate_Vosianc_CFA",
  "calls": [
   {
+   "ticker": "AXON",
+   "tickerSlug": "AXON",
+   "direction": "AVOID",
+   "date": "2026-12-24T15:59:58.773128+00:00",
+   "price": "$432 (stated current market price)",
+   "video_id": "jD2SWIQtIRQ"
+  },
+  {
+   "ticker": "SNDK",
+   "tickerSlug": "SNDK",
+   "direction": "BUY",
+   "date": "2026-12-24T14:45:48.208522+00:00",
+   "price": "$86 (stated, down $5 today; ~$91 before, ATH >$235 / intraday $291 earlier this year, -58% in 3 months)",
+   "video_id": "JlzOSx8hKvA"
+  },
+  {
+   "ticker": "AMZN",
+   "tickerSlug": "AMZN",
+   "direction": "BUY",
+   "date": "2026-12-24T13:55:48.208522+00:00",
+   "price": "$273 (stated current market price)",
+   "video_id": "BkGIf_tPbKM"
+  },
+  {
+   "ticker": "SHOP",
+   "tickerSlug": "SHOP",
+   "direction": "AVOID",
+   "date": "2026-12-24T13:55:48.208522+00:00",
+   "price": "$176 (stated current market price)",
+   "video_id": "BkGIf_tPbKM"
+  },
+  {
    "ticker": "MRVL",
    "tickerSlug": "MRVL",
    "direction": "BUY",
