@@ -1,0 +1,28 @@
+{
+ "video_id": "JlzOSx8hKvA",
+ "title": "Why Is Sandisk Stock Falling and is it a Buying Opportunity? | SNDK Stock Analysis",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-24T14:45:48.208522+00:00",
+ "summary": "Parkevtate asks why Sandisk is down 58% in three months and whether it is a buying opportunity or a falling knife, using an updated DCF dated 22 Dec. Call: SNDK BUY reiterated at a stated $86, fair value $117, about 35% undervalued, forward P/E 2.4 and operating margin above 80%, aimed at long-term investors with higher AI risk tolerance. His base case has free cash flow of $30bn next year and $38bn in 2028 before a cycle downturn, with tight memory supply through 2027-28. The bull case is that longer-term customer deals floor revenue above fixed Kioxia payments while AI storage demand stays strong. The bear case is cyclicality: fixed Kioxia payments remain due if revenue drops, and margins above 80% are unsustainable. No stance flip.",
+ "calls": [
+  {
+   "video_id": "JlzOSx8hKvA",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Why Is Sandisk Stock Falling and is it a Buying Opportunity? | SNDK Stock Analysis",
+   "published_at": "2026-12-24T14:45:48.208522+00:00",
+   "analyzed_at": "2026-12-24T15:00:00+00:00",
+   "collab": false,
+   "ticker": "SNDK",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "$86 (stated, down $5 today; ~$91 before, ATH >$235 / intraday $291 earlier this year, -58% in 3 months)",
+   "fair_value": "$117",
+   "thesis": "BUY reiterated (was BUY 14 Dec; no flip). 'Attractive buying opportunity for long-term investors who have a higher risk tolerance for AI stocks'; ~35% undervalued on his DCF, forward P/E just 2.4, operating margin >80% last quarter, triple-digit revenue growth.",
+   "base_case": "FCF $30B next year, $38B 2028, then cycle down $27B 2029 / $24B 2030, slow growth from 2031; analysts see >80% adj. operating margin through 2027-28 and Micron guides tight supply/demand 2027-28.",
+   "bull_case": "Longer-term customer agreements floor revenue above fixed Kioxia payments; AI/inference storage demand and Anthropic IPO cash support component buying; extremely bullish semis long term.",
+   "bear_case": "Cyclical: fixed payments to Kioxia due even if revenue drops; AI-trade scepticism, Nvidia/export-restriction headlines; >80% margins not sustainable."
+  }
+ ]
+}
