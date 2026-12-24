@@ -3,6 +3,24 @@
  "slug": "AAPL",
  "calls": [
   {
+   "video_id": "y3QxiBUS-oY",
+   "channel": "Daniel Pronk",
+   "handle": "@danielpronk",
+   "video_title": "How We're Preparing For 2027 & What You Need To Know",
+   "published_at": "2026-12-23T19:55:28.882859+00:00",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-24T05:05:00+00:00",
+   "ticker": "AAPL",
+   "direction": "AVOID",
+   "stated_price": null,
+   "thesis": "Daniel has never owned Apple and does not understand continued multiple expansion on low earnings growth, viewing returns as largely speculation on the multiple staying high/expanding.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": "Returns driven by multiple expansion rather than underlying business improvement."
+  },
+  {
    "video_id": "p4kKV0VEMks",
    "channel": "Daniel Pronk",
    "handle": "@danielpronk",
