@@ -4,6 +4,70 @@
  "slug": "Joseph_Hogue_CFA",
  "calls": [
   {
+   "ticker": "IHI",
+   "tickerSlug": "IHI",
+   "direction": "BUY",
+   "date": "2026-12-23T16:55:28.882859+00:00",
+   "price": null,
+   "video_id": "i0K9qtBbbeA"
+  },
+  {
+   "ticker": "IHE",
+   "tickerSlug": "IHE",
+   "direction": "BUY",
+   "date": "2026-12-23T16:55:28.882859+00:00",
+   "price": null,
+   "video_id": "i0K9qtBbbeA"
+  },
+  {
+   "ticker": "ABT",
+   "tickerSlug": "ABT",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-23T16:55:28.882859+00:00",
+   "price": null,
+   "video_id": "i0K9qtBbbeA"
+  },
+  {
+   "ticker": "ISRG",
+   "tickerSlug": "ISRG",
+   "direction": "BUY",
+   "date": "2026-12-23T16:55:28.882859+00:00",
+   "price": null,
+   "video_id": "i0K9qtBbbeA"
+  },
+  {
+   "ticker": "SYK",
+   "tickerSlug": "SYK",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-23T16:55:28.882859+00:00",
+   "price": null,
+   "video_id": "i0K9qtBbbeA"
+  },
+  {
+   "ticker": "LLY",
+   "tickerSlug": "LLY",
+   "direction": "BUY",
+   "date": "2026-12-23T16:55:28.882859+00:00",
+   "price": null,
+   "video_id": "i0K9qtBbbeA"
+  },
+  {
+   "ticker": "PFE",
+   "tickerSlug": "PFE",
+   "direction": "HOLD",
+   "date": "2026-12-23T16:55:28.882859+00:00",
+   "price": null,
+   "video_id": "i0K9qtBbbeA"
+  },
+  {
+   "ticker": "BMY",
+   "tickerSlug": "BMY",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-23T16:55:28.882859+00:00",
+   "price": null,
+   "video_id": "i0K9qtBbbeA"
+  },
+  {
    "ticker": "FLEX",
    "tickerSlug": "FLEX",
    "direction": "BUY",
