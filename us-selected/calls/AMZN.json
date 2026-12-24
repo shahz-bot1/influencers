@@ -3,6 +3,25 @@
  "slug": "AMZN",
  "calls": [
   {
+   "video_id": "BkGIf_tPbKM",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Should Investors Buy Amazon Stock Instead of Shopify Stock? | AMZN Stock Analysis | SHOP Stock",
+   "published_at": "2026-12-24T13:55:48.208522+00:00",
+   "analyzed_at": "2026-12-24T15:00:00+00:00",
+   "collab": false,
+   "ticker": "AMZN",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "$273 (stated current market price)",
+   "fair_value": "$334",
+   "thesis": "BUY reiterated (was BUY; no flip). Head-to-head vs Shopify: 'If I had to pick only one, I would pick Amazon... I own Amazon stock'; ~20% undervalued on DCF, forward P/E 25 vs SHOP 71, EPS growth >24%/yr expected, operating margin record 13.3%.",
+   "base_case": "E-commerce TAM $7T in 2026 to $8.9T by 2030; Amazon approaching $1T trailing sales; cost-to-serve falling as inventory placed closer to customers.",
+   "bull_case": "Cash-from-operations >$100B/yr and growing; AI data-centre investment beyond that cash flow.",
+   "bear_case": "Most capital-intensive model; capex above operating cash flow so FCF negative; AI-spend concerns weigh on valuation."
+  },
+  {
    "video_id": "IUc1Nzw5uww",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -686,24 +705,24 @@
  ],
  "byInf": [
   {
-   "channel": "Couch Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Couch Investor",
    "idx": 1
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Mark Roussin CPA",
    "idx": 2
   },
   {
    "channel": "Joseph Carlson After Hours",
-   "idx": 3
+   "idx": 4
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 18
+   "idx": 19
   }
  ]
 }
