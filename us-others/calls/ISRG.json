@@ -1,0 +1,30 @@
+{
+ "ticker": "ISRG",
+ "slug": "ISRG",
+ "calls": [
+  {
+   "video_id": "i0K9qtBbbeA",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "BUY HEAVY? Wall Street is Underestimating These Stocks",
+   "published_at": "2026-12-23T16:55:28.882859+00:00",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-24T05:05:00+00:00",
+   "ticker": "ISRG",
+   "direction": "BUY",
+   "stated_price": null,
+   "thesis": "Scorecard buy rating 81/100; 17% expected revenue growth, 29% operating margin and strong ROIC outweigh an expensive 38x P/E / 2.6x PEG.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": "Valuation is extremely expensive versus industry and its own three-year averages, keeping it out of strong-buy territory."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Joseph Hogue, CFA",
+   "idx": 0
+  }
+ ]
+}
