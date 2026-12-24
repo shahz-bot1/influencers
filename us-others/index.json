@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T04:59:04.218199+00:00",
+ "updated": "2026-12-24T05:02:59.598573+00:00",
  "tickers": [
   {
    "ticker": "6690.HK",
@@ -38,7 +38,7 @@
   {
    "ticker": "AAPL",
    "slug": "AAPL",
-   "lastDate": "2026-12-04T21:55:21.254476+00:00",
+   "lastDate": "2026-12-23T19:55:28.882859+00:00",
    "chips": [
     {
      "dir": "AVOID",
@@ -50,7 +50,7 @@
     "Daniel Pronk"
    ],
    "lastStated": "",
-   "nCalls": 1
+   "nCalls": 2
   },
   {
    "ticker": "ABNB",
@@ -59,6 +59,23 @@
    "chips": [
     {
      "dir": "AVOID",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Joseph Hogue, CFA"
+   ],
+   "lastStated": "",
+   "nCalls": 1
+  },
+  {
+   "ticker": "ABT",
+   "slug": "ABT",
+   "lastDate": "2026-12-23T16:55:28.882859+00:00",
+   "chips": [
+    {
+     "dir": "CONDITIONAL_BUY",
      "n": 1,
      "avg": null
     }
@@ -222,7 +239,7 @@
   {
    "ticker": "AMZN",
    "slug": "AMZN",
-   "lastDate": "2026-12-21T03:55:42.773413+00:00",
+   "lastDate": "2026-12-23T19:55:28.882859+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -246,14 +263,14 @@
     }
    ],
    "influencers": [
-    "Jose Najarro Stocks",
     "Daniel Pronk",
+    "Jose Najarro Stocks",
     "Joseph Hogue, CFA",
     "Tom Nash",
     "Asymmetric Investing"
    ],
    "lastStated": "No stated price",
-   "nCalls": 16
+   "nCalls": 17
   },
   {
    "ticker": "ANET",
@@ -300,19 +317,25 @@
   {
    "ticker": "APP",
    "slug": "APP",
-   "lastDate": "2026-10-26T04:58:06.524826+00:00",
+   "lastDate": "2026-12-23T19:55:28.882859+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 1,
      "avg": "$65"
+    },
+    {
+     "dir": "HOLD",
+     "n": 1,
+     "avg": null
     }
    ],
    "influencers": [
+    "Daniel Pronk",
     "Tom Nash"
    ],
    "lastStated": "Down ~65% (no dollar price stated); revenue ~$7bn, FCF $4.5bn",
-   "nCalls": 1
+   "nCalls": 2
   },
   {
    "ticker": "ARM",
@@ -334,7 +357,7 @@
   {
    "ticker": "ASML",
    "slug": "ASML",
-   "lastDate": "2026-12-17T23:55:59.640085+00:00",
+   "lastDate": "2026-12-23T19:55:28.882859+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -346,7 +369,7 @@
     "Daniel Pronk"
    ],
    "lastStated": "",
-   "nCalls": 2
+   "nCalls": 3
   },
   {
    "ticker": "AVAV",
@@ -639,6 +662,23 @@
     "Asymmetric Investing"
    ],
    "lastStated": "sellable ~$5.95 vs buyout offer ~10c higher per captions; captions garble the he",
+   "nCalls": 1
+  },
+  {
+   "ticker": "BMY",
+   "slug": "BMY",
+   "lastDate": "2026-12-23T16:55:28.882859+00:00",
+   "chips": [
+    {
+     "dir": "CONDITIONAL_BUY",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Joseph Hogue, CFA"
+   ],
+   "lastStated": "",
    "nCalls": 1
   },
   {
@@ -935,7 +975,7 @@
   {
    "ticker": "CRWV",
    "slug": "CRWV",
-   "lastDate": "2026-12-21T03:55:42.773413+00:00",
+   "lastDate": "2026-12-23T19:55:28.882859+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -945,17 +985,34 @@
     {
      "dir": "AVOID",
      "n": 3,
-     "avg": "$21"
+     "avg": "$9"
     }
    ],
    "influencers": [
+    "Daniel Pronk",
     "Jose Najarro Stocks",
     "Asymmetric Investing",
-    "Daniel Pronk",
     "Joseph Hogue, CFA"
    ],
    "lastStated": "Latest buys in the $44-48 range",
-   "nCalls": 13
+   "nCalls": 14
+  },
+  {
+   "ticker": "CSU.TO",
+   "slug": "CSU_TO",
+   "lastDate": "2026-12-23T19:55:28.882859+00:00",
+   "chips": [
+    {
+     "dir": "HOLD",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Daniel Pronk"
+   ],
+   "lastStated": "",
+   "nCalls": 1
   },
   {
    "ticker": "DECK",
@@ -1524,6 +1581,40 @@
    "nCalls": 1
   },
   {
+   "ticker": "IHE",
+   "slug": "IHE",
+   "lastDate": "2026-12-23T16:55:28.882859+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Joseph Hogue, CFA"
+   ],
+   "lastStated": "",
+   "nCalls": 1
+  },
+  {
+   "ticker": "IHI",
+   "slug": "IHI",
+   "lastDate": "2026-12-23T16:55:28.882859+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Joseph Hogue, CFA"
+   ],
+   "lastStated": "",
+   "nCalls": 1
+  },
+  {
    "ticker": "INTC",
    "slug": "INTC",
    "lastDate": "2026-11-09T05:10:39.474328+00:00",
@@ -1598,6 +1689,23 @@
    ],
    "lastStated": "No price stated; neoclouds sharply down (Nebius ~48% in 5 months)",
    "nCalls": 6
+  },
+  {
+   "ticker": "ISRG",
+   "slug": "ISRG",
+   "lastDate": "2026-12-23T16:55:28.882859+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Joseph Hogue, CFA"
+   ],
+   "lastStated": "",
+   "nCalls": 1
   },
   {
    "ticker": "JBLU",
@@ -1801,6 +1909,23 @@
     "Joseph Hogue, CFA"
    ],
    "lastStated": "no price stated",
+   "nCalls": 1
+  },
+  {
+   "ticker": "LLY",
+   "slug": "LLY",
+   "lastDate": "2026-12-23T16:55:28.882859+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Joseph Hogue, CFA"
+   ],
+   "lastStated": "",
    "nCalls": 1
   },
   {
@@ -2051,7 +2176,7 @@
   {
    "ticker": "NBIS",
    "slug": "NBIS",
-   "lastDate": "2026-12-21T03:55:42.773413+00:00",
+   "lastDate": "2026-12-23T19:55:28.882859+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -2066,17 +2191,17 @@
     {
      "dir": "AVOID",
      "n": 2,
-     "avg": "$59"
+     "avg": "$85"
     }
    ],
    "influencers": [
+    "Daniel Pronk",
     "Jose Najarro Stocks",
     "Asymmetric Investing",
-    "Daniel Pronk",
     "Joseph Hogue, CFA"
    ],
    "lastStated": "No price stated",
-   "nCalls": 7
+   "nCalls": 8
   },
   {
    "ticker": "NET",
@@ -2381,19 +2506,19 @@
   {
    "ticker": "PFE",
    "slug": "PFE",
-   "lastDate": "2026-11-13T04:59:10.909488+00:00",
+   "lastDate": "2026-12-23T16:55:28.882859+00:00",
    "chips": [
     {
-     "dir": "BUY",
+     "dir": "HOLD",
      "n": 1,
-     "avg": "$23"
+     "avg": null
     }
    ],
    "influencers": [
     "Joseph Hogue, CFA"
    ],
    "lastStated": "Up 23% over the last year, 5.6% dividend yield",
-   "nCalls": 1
+   "nCalls": 2
   },
   {
    "ticker": "PGR",
@@ -2943,6 +3068,23 @@
    "nCalls": 1
   },
   {
+   "ticker": "SYK",
+   "slug": "SYK",
+   "lastDate": "2026-12-23T16:55:28.882859+00:00",
+   "chips": [
+    {
+     "dir": "CONDITIONAL_BUY",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Joseph Hogue, CFA"
+   ],
+   "lastStated": "",
+   "nCalls": 1
+  },
+  {
    "ticker": "SYM",
    "slug": "SYM",
    "lastDate": "2026-10-19T04:01:40.277005+00:00",
@@ -3436,14 +3578,14 @@
    "handle": "@BrianFeroldiYT",
    "slug": "Brian_Feroldi",
    "nCalls": 3,
-   "nVideos": 4
+   "nVideos": 5
   },
   {
    "name": "Daniel Pronk",
    "handle": "@danielpronk",
    "slug": "Daniel_Pronk",
-   "nCalls": 61,
-   "nVideos": 24
+   "nCalls": 68,
+   "nVideos": 25
   },
   {
    "name": "Everything Money",
@@ -3457,14 +3599,14 @@
    "handle": "@josenajarrostocks",
    "slug": "Jose_Najarro_Stocks",
    "nCalls": 73,
-   "nVideos": 31
+   "nVideos": 33
   },
   {
    "name": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
    "slug": "Joseph_Hogue_CFA",
-   "nCalls": 257,
-   "nVideos": 34
+   "nCalls": 265,
+   "nVideos": 35
   },
   {
    "name": "Patient Investor",
@@ -3496,6 +3638,56 @@
   }
  ],
  "videos": [
+  {
+   "id": "qvQ1WIhchx4",
+   "title": "Oracle Stock Crashed: Opportunity or Value Trap? (ORCL)",
+   "creator": "Brian Feroldi",
+   "channels": [
+    "Brian Feroldi"
+   ],
+   "published_at": "2026-12-24T03:55:28.882859+00:00",
+   "nCalls": 0
+  },
+  {
+   "id": "y2XzHua92qM",
+   "title": "The Fastest-Growing AI Giant Could Have a Serious 2027 Problem",
+   "creator": "Jose Najarro Stocks",
+   "channels": [
+    "Jose Najarro Stocks"
+   ],
+   "published_at": "2026-12-24T01:55:28.882859+00:00",
+   "nCalls": 0
+  },
+  {
+   "id": "y3QxiBUS-oY",
+   "title": "How We're Preparing For 2027 & What You Need To Know",
+   "creator": "Daniel Pronk",
+   "channels": [
+    "Daniel Pronk"
+   ],
+   "published_at": "2026-12-23T19:55:28.882859+00:00",
+   "nCalls": 7
+  },
+  {
+   "id": "i0K9qtBbbeA",
+   "title": "BUY HEAVY? Wall Street is Underestimating These Stocks",
+   "creator": "Joseph Hogue, CFA",
+   "channels": [
+    "Joseph Hogue, CFA"
+   ],
+   "published_at": "2026-12-23T16:55:28.882859+00:00",
+   "nCalls": 8
+  },
+  {
+   "id": "V-NIW-86FlY",
+   "title": "New AI Regulations Could Change Semiconductor Investing in 2027!!",
+   "creator": "Jose Najarro Stocks",
+   "channels": [
+    "Jose Najarro Stocks"
+   ],
+   "published_at": "2026-12-23T04:55:28.882859+00:00",
+   "nCalls": 0
+  },
   {
    "id": "urGdfeHU9IA",
    "title": "The Next Big AI Chip Opportunity — 4 Stocks to Watch Before January",
