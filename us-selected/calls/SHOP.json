@@ -3,6 +3,44 @@
  "slug": "SHOP",
  "calls": [
   {
+   "video_id": "BkGIf_tPbKM",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Should Investors Buy Amazon Stock Instead of Shopify Stock? | AMZN Stock Analysis | SHOP Stock",
+   "published_at": "2026-12-24T13:55:48.208522+00:00",
+   "analyzed_at": "2026-12-24T15:00:00+00:00",
+   "collab": false,
+   "ticker": "SHOP",
+   "direction": "AVOID",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "$176 (stated current market price)",
+   "fair_value": "$87",
+   "thesis": "AVOID reiterated (was AVOID 17 Oct at $177, FV $66; no flip). Opposite conclusion to Amazon: DCF fair value $87 vs $176 market, forward P/E 71 (2-3x Amazon), premium valuation as usual; pick Amazon instead.",
+   "base_case": "EPS growth expected 33.5%/yr, operating margin record 18.1%, asset-light model preferred by investors.",
+   "bull_case": "Asset-light, higher margin upside, lower reinvestment risk; premium names (like Costco/Tesla) rarely trade cheap.",
+   "bear_case": "Super-premium valuation almost always; Deliverr/logistics detour showed margin can collapse when model shifts."
+  },
+  {
+   "video_id": "TAadimLhnfk",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "GET READY! The Market is About to Get a Massive RESET",
+   "published_at": "2026-12-23T23:55:26.760391+00:00",
+   "analyzed_at": "2026-12-24T07:00:00+00:00",
+   "collab": false,
+   "ticker": "SHOP",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "No price given in this video",
+   "fair_value": "",
+   "thesis": "BUY reiterated (was BUY 10 Nov; no flip). Guest: 'SHOP is my recommendation for Shopify', e-commerce growing rapidly, no legislative barrier from either side, winner in his Future Tech Trader, can do well into 2027; consumer spending holding up.",
+   "base_case": "E-commerce expansion, resilient consumer spending.",
+   "bull_case": "No Congress barrier; possible 10% credit-card cap could lift spending.",
+   "bear_case": "Wild 2026 ride, software-story downturn earlier; higher rates hurt autos/housing (less so retail)."
+  },
+  {
    "video_id": "bmefL0adiZ4",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
@@ -41,11 +79,11 @@
  ],
  "byInf": [
   {
-   "channel": "MarketBeat",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "MarketBeat",
    "idx": 1
   }
  ]
