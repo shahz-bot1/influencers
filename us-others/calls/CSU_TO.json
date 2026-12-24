@@ -1,0 +1,30 @@
+{
+ "ticker": "CSU.TO",
+ "slug": "CSU_TO",
+ "calls": [
+  {
+   "video_id": "y3QxiBUS-oY",
+   "channel": "Daniel Pronk",
+   "handle": "@danielpronk",
+   "video_title": "How We're Preparing For 2027 & What You Need To Know",
+   "published_at": "2026-12-23T19:55:28.882859+00:00",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-24T05:05:00+00:00",
+   "ticker": "CSU.TO",
+   "direction": "HOLD",
+   "stated_price": "Held at about $5,000-$5,200 peak, fell to about $2,200; currency not stated",
+   "thesis": "Reluctant hold/not adding: believed in Mark Leonard and called it the best-managed software company, but thought it overvalued and unlikely to deliver 10% CAGR from $5,000, yet held to try not trimming too soon.",
+   "base_case": null,
+   "bull_case": "Highest-conviction management quality.",
+   "bear_case": "Overvalued at peak; DCF/reverse DCF did not support even 10% CAGR."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Daniel Pronk",
+   "idx": 0
+  }
+ ]
+}
