@@ -1,0 +1,31 @@
+{
+ "ticker": "FRVO",
+ "slug": "FRVO",
+ "calls": [
+  {
+   "video_id": "TAadimLhnfk",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "GET READY! The Market is About to Get a Massive RESET",
+   "published_at": "2026-12-23T23:55:26.760391+00:00",
+   "analyzed_at": "2026-12-24T07:00:00+00:00",
+   "collab": false,
+   "ticker": "FRVO",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "No price given in this video",
+   "fair_value": "",
+   "thesis": "BUY, first tracked. Guest recommends Fervo Energy (captions: Pharaoh Energy, FRVO), geothermal, $4.6bn DOE loan funding, stock up ~50% on news; long-term play, 24/7 reliable power, Beaver County Utah facility ready to provide revenues.",
+   "base_case": "Geothermal is 24/7 unlike solar/wind; AI helps locate steam.",
+   "bull_case": "Bipartisan alternative-energy support; data-centre power demand.",
+   "bear_case": "Development takes long; already up 50%, news out."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "MarketBeat",
+   "idx": 0
+  }
+ ]
+}
