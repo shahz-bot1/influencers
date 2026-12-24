@@ -1,0 +1,30 @@
+{
+ "ticker": "BMY",
+ "slug": "BMY",
+ "calls": [
+  {
+   "video_id": "i0K9qtBbbeA",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "BUY HEAVY? Wall Street is Underestimating These Stocks",
+   "published_at": "2026-12-23T16:55:28.882859+00:00",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-24T05:05:00+00:00",
+   "ticker": "BMY",
+   "direction": "CONDITIONAL_BUY",
+   "stated_price": null,
+   "thesis": "Most interested alongside PFE only if he believed revenue growth could increase; extremely cheap at 8.6x P/E but growth is roughly flat.",
+   "base_case": null,
+   "bull_case": "A steal at this valuation if revenue and earnings growth come up.",
+   "bear_case": null
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Joseph Hogue, CFA",
+   "idx": 0
+  }
+ ]
+}
