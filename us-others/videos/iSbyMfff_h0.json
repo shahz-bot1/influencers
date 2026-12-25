@@ -1,0 +1,8 @@
+{
+ "video_id": "iSbyMfff_h0",
+ "title": "2 AI Stocks Just Crashed — A Massive Opportunity for 2027?",
+ "creator": "Jose Najarro Stocks",
+ "published_at": "2026-12-24T20:55:29.834821+00:00",
+ "summary": "Jose Najarro examines Cadence Design Systems (CDNS), down nearly 14% in its worst session since December 2008 and about a third from its high, and Synopsys (SNPS, spelled 'Synopsis' in captions), down almost 11% and about 20% from its high, arguing the crash is headline fear rather than fundamentals, though he gives no explicit buy call on either. Two fears drove the sell-off: frontier models such as OpenAI's GPT-Ada (caption also garbles it as GPT-8) designing a 64-bit RISC-V core in simulation, and Senate Bill 6088 export controls, which he notes never mentions design software and mainly hits equipment makers such as ASML, Applied Materials and Lam Research. GPT-Ada covered only front-end architecture and RTL, used EDA tools to check designs, and published no synthesis, timing, power or tape-out results; OpenAI is partnering with Synopsys. Cadence's own case study matched frontier-model accuracy about 10x cheaper using proprietary data. Fundamentals cited: Cadence Q3 revenue up 22% to about $1.6 billion with record $8.2 billion backlog; Synopsys fiscal 2026 revenue nearly $9.8 billion, up almost 40%, with record roughly $14 billion backlog. Valuations: CDNS about 31x forward earnings versus a 42x five-year average, SNPS about 23x versus 37x. Risks: unquantified agentic-AI revenue, China exposure (16% CDNS, 10% SNPS), multiple compression, and Synopsys Ansys debt. A paid RoboStrategy segment is included. Calls: CDNS and SNPS UNCERTAIN, bullish-leaning.",
+ "calls": []
+}
