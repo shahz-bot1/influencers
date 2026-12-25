@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:09:47.375090+00:00",
+ "updated": "2026-12-25T23:05:40.397291+00:00",
  "tickers": [
   {
    "ticker": "AAPL",
@@ -3677,12 +3677,12 @@
   {
    "ticker": "NVDA",
    "slug": "NVDA",
-   "lastDate": "2026-12-22T21:58:03.702145+00:00",
+   "lastDate": "2026-12-24T19:57:43.519422+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 3,
-     "avg": null
+     "avg": "$135"
     },
     {
      "dir": "CONDITIONAL_BUY",
@@ -3696,15 +3696,15 @@
     }
    ],
    "influencers": [
+    "Parkevtate Vosianc CFA",
     "Joseph Carlson After Hours",
     "Mark Roussin CPA",
     "Couch Investor",
-    "Parkevtate Vosianc CFA",
     "MarketBeat",
     "BWB - Business With Brian"
    ],
-   "lastStated": "No price stated; down 28% YTD (stated)",
-   "nCalls": 85
+   "lastStated": "$135 stated (down 4.6% on added export restrictions, stated); fair-value figure ",
+   "nCalls": 86
   },
   {
    "ticker": "NVO",
@@ -4083,12 +4083,12 @@
   {
    "ticker": "PLTR",
    "slug": "PLTR",
-   "lastDate": "2026-12-09T23:55:09.087247+00:00",
+   "lastDate": "2026-12-24T20:58:26.507300+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 3,
-     "avg": "$182"
+     "avg": "$205"
     },
     {
      "dir": "CONDITIONAL_BUY",
@@ -4097,13 +4097,13 @@
     }
    ],
    "influencers": [
-    "MarketBeat",
     "Parkevtate Vosianc CFA",
+    "MarketBeat",
     "BWB - Business With Brian",
     "Couch Investor"
    ],
-   "lastStated": "Market ~$182 (stated); DCF fair value $232 (~27% undervalued); forward PE 71 vs ",
-   "nCalls": 15
+   "lastStated": "Market $205 stated (near 52-week high $213); DCF fair value $237",
+   "nCalls": 16
   },
   {
    "ticker": "PLUG",
@@ -6069,14 +6069,14 @@
    "handle": "@marketbeatmedia",
    "slug": "MarketBeat",
    "nCalls": 225,
-   "nVideos": 74
+   "nVideos": 75
   },
   {
    "name": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
    "slug": "Parkevtate_Vosianc_CFA",
-   "nCalls": 465,
-   "nVideos": 386
+   "nCalls": 467,
+   "nVideos": 388
   },
   {
    "name": "The German Value Investor",
@@ -6088,6 +6088,26 @@
  ],
  "videos": [
   {
+   "id": "EsXIp_eaNU8",
+   "title": "GET READY! The Next 6 Days of Trading Could RESET the Entire Market",
+   "creator": "MarketBeat",
+   "channels": [
+    "MarketBeat"
+   ],
+   "published_at": "2026-12-25T00:01:34.894179+00:00",
+   "nCalls": 0
+  },
+  {
+   "id": "FJc4auQFcJI",
+   "title": "Is it Time to Take Profits and Sell Palantir Stock? | PLTR Stock Analysis",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-24T20:58:26.507300+00:00",
+   "nCalls": 1
+  },
+  {
    "id": "0fmjqAjptKk",
    "title": "The AI Stock I Never Thought Would Get This Cheap",
    "creator": "Couch Investor",
@@ -6095,6 +6115,16 @@
     "Couch Investor"
    ],
    "published_at": "2026-12-24T19:58:26.507300+00:00",
+   "nCalls": 1
+  },
+  {
+   "id": "4SrKw8CJ1fE",
+   "title": "You Won't Believe What Jensen Huang Just Said! | NVDA Stock Analysis",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-24T19:57:43.519422+00:00",
    "nCalls": 1
   },
   {
