@@ -1,0 +1,27 @@
+{
+ "video_id": "pZgviCyUKNQ",
+ "title": "Nvidia / The Bull vs. Bear Thesis - Is it a bet or long-term value?",
+ "creator": "Sven Carlin",
+ "published_at": "2026-12-24T18:55:29.834821+00:00",
+ "summary": "Sven Carlin asks whether Nvidia (NVDA) is a gamble or a great long-term value buy, and lands firmly on gamble. Bulls, he notes, call it disconnected from fundamentals at a stated P/E of 14 and forward P/E of 7, down from 7% to about 5% of the S&P 500, with projected 75% revenue growth in fiscal 2028 if hyperscaler spending continues. Bears point to circular financing, the 'Bank of Nvidia', and Ed Zitron and Michael Burry commentary (Burry reportedly now long via LEAPs). Sven's core argument is cyclicality: revenues grew 12 times and profits 50 times in four years, and what rose that fast can revert. If profits keep growing toward $600 billion, a 10x multiple gives a $6 trillion market cap and an easy double; if the semi cycle reverts, peak profits near $400 billion could fall toward $100 billion, or in an AI slowdown profits could vanish as chip oversupply floods the market. He contrasts Apple (AAPL), a great ecosystem business but also a gamble at a stated P/E of 37, and mentions Microsoft building its own chips. Call: NVDA AVOID as a long-term value buy (no share price stated); AAPL UNCERTAIN. Some figures in captions are loosely stated.",
+ "calls": [
+  {
+   "video_id": "pZgviCyUKNQ",
+   "channel": "Sven Carlin",
+   "handle": "@value-investing",
+   "video_title": "Nvidia / The Bull vs. Bear Thesis - Is it a bet or long-term value?",
+   "published_at": "2026-12-24T18:55:29.834821+00:00",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-25T05:05:00+00:00",
+   "ticker": "NVDA",
+   "direction": "AVOID",
+   "stated_price": "P/E 14, forward P/E 7 (as stated); no share price",
+   "thesis": "Not a long-term value buy: a gamble on hyperscaler spending continuing; profits up 50x in four years can revert with the semi cycle, so he prefers his value investments.",
+   "base_case": "Peak profitability around $400B then drop toward $100B as cycle reverts (his scenario).",
+   "bull_case": "If profits keep growing toward $600B x10, $6tn market cap, an easy double.",
+   "bear_case": "AI slowdown: circular financing busts, chip oversupply, margins collapse, profits could go to zero / $30-50B x15 = under $1tn."
+  }
+ ]
+}
