@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T01:29:27.003820+00:00",
+ "updated": "2026-12-25T01:33:15.495606+00:00",
  "tickers": [
   {
    "ticker": "AVGO",
@@ -254,29 +254,12 @@
   {
    "ticker": "NIFTY 50",
    "slug": "NIFTY_50",
-   "lastDate": "2026-11-21T14:26:32.145084+00:00",
+   "lastDate": "2026-12-23T14:26:25.940271+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 1,
-     "avg": null
-    }
-   ],
-   "influencers": [
-    "Rahul Jain"
-   ],
-   "lastStated": "",
-   "nCalls": 2
-  },
-  {
-   "ticker": "NIFTY BANK",
-   "slug": "NIFTY_BANK",
-   "lastDate": "2026-11-21T14:26:32.145084+00:00",
-   "chips": [
-    {
-     "dir": "BUY",
-     "n": 1,
-     "avg": null
+     "avg": "₹2,027"
     }
    ],
    "influencers": [
@@ -284,6 +267,40 @@
    ],
    "lastStated": "",
    "nCalls": 3
+  },
+  {
+   "ticker": "NIFTY BANK",
+   "slug": "NIFTY_BANK",
+   "lastDate": "2026-12-23T14:26:25.940271+00:00",
+   "chips": [
+    {
+     "dir": "HOLD",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Rahul Jain"
+   ],
+   "lastStated": "",
+   "nCalls": 4
+  },
+  {
+   "ticker": "NIFTY DEFENCE",
+   "slug": "NIFTY_DEFENCE",
+   "lastDate": "2026-12-23T14:26:25.940271+00:00",
+   "chips": [
+    {
+     "dir": "AVOID",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Rahul Jain"
+   ],
+   "lastStated": "",
+   "nCalls": 1
   },
   {
    "ticker": "NIFTY ENERGY",
@@ -305,10 +322,10 @@
   {
    "ticker": "NIFTY FMCG",
    "slug": "NIFTY_FMCG",
-   "lastDate": "2026-11-21T14:26:32.145084+00:00",
+   "lastDate": "2026-12-23T14:26:25.940271+00:00",
    "chips": [
     {
-     "dir": "AVOID",
+     "dir": "CONDITIONAL_BUY",
      "n": 1,
      "avg": null
     }
@@ -317,12 +334,29 @@
     "Rahul Jain"
    ],
    "lastStated": "",
-   "nCalls": 2
+   "nCalls": 3
   },
   {
-   "ticker": "NIFTY IT",
-   "slug": "NIFTY_IT",
-   "lastDate": "2026-11-21T14:26:32.145084+00:00",
+   "ticker": "NIFTY HOUSING",
+   "slug": "NIFTY_HOUSING",
+   "lastDate": "2026-12-23T14:26:25.940271+00:00",
+   "chips": [
+    {
+     "dir": "CONDITIONAL_BUY",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Rahul Jain"
+   ],
+   "lastStated": "",
+   "nCalls": 1
+  },
+  {
+   "ticker": "NIFTY INDIA TOURISM",
+   "slug": "NIFTY_INDIA_TOURISM",
+   "lastDate": "2026-12-23T14:26:25.940271+00:00",
    "chips": [
     {
      "dir": "AVOID",
@@ -337,9 +371,9 @@
    "nCalls": 1
   },
   {
-   "ticker": "NIFTY MIDCAP 150",
-   "slug": "NIFTY_MIDCAP_150",
-   "lastDate": "2026-10-29T14:26:32.491135+00:00",
+   "ticker": "NIFTY IT",
+   "slug": "NIFTY_IT",
+   "lastDate": "2026-12-23T14:26:25.940271+00:00",
    "chips": [
     {
      "dir": "CONDITIONAL_BUY",
@@ -354,12 +388,97 @@
    "nCalls": 2
   },
   {
+   "ticker": "NIFTY METAL",
+   "slug": "NIFTY_METAL",
+   "lastDate": "2026-12-23T14:26:25.940271+00:00",
+   "chips": [
+    {
+     "dir": "CONDITIONAL_BUY",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Rahul Jain"
+   ],
+   "lastStated": "",
+   "nCalls": 1
+  },
+  {
+   "ticker": "NIFTY MICROCAP 250",
+   "slug": "NIFTY_MICROCAP_250",
+   "lastDate": "2026-12-23T14:26:25.940271+00:00",
+   "chips": [
+    {
+     "dir": "CONDITIONAL_BUY",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Rahul Jain"
+   ],
+   "lastStated": "",
+   "nCalls": 1
+  },
+  {
+   "ticker": "NIFTY MIDCAP 150",
+   "slug": "NIFTY_MIDCAP_150",
+   "lastDate": "2026-12-23T14:26:25.940271+00:00",
+   "chips": [
+    {
+     "dir": "CONDITIONAL_BUY",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Rahul Jain"
+   ],
+   "lastStated": "",
+   "nCalls": 3
+  },
+  {
+   "ticker": "NIFTY MOBILITY",
+   "slug": "NIFTY_MOBILITY",
+   "lastDate": "2026-12-23T14:26:25.940271+00:00",
+   "chips": [
+    {
+     "dir": "AVOID",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Rahul Jain"
+   ],
+   "lastStated": "",
+   "nCalls": 1
+  },
+  {
    "ticker": "NIFTY NEXT 50",
    "slug": "NIFTY_NEXT_50",
-   "lastDate": "2026-09-27T20:54:12.349385+00:00",
+   "lastDate": "2026-12-23T14:26:25.940271+00:00",
    "chips": [
     {
      "dir": "BUY",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Rahul Jain"
+   ],
+   "lastStated": "",
+   "nCalls": 2
+  },
+  {
+   "ticker": "NIFTY PHARMA",
+   "slug": "NIFTY_PHARMA",
+   "lastDate": "2026-12-23T14:26:25.940271+00:00",
+   "chips": [
+    {
+     "dir": "AVOID",
      "n": 1,
      "avg": null
     }
@@ -373,7 +492,24 @@
   {
    "ticker": "NIFTY SMALLCAP 250",
    "slug": "NIFTY_SMALLCAP_250",
-   "lastDate": "2026-09-27T20:54:12.349385+00:00",
+   "lastDate": "2026-12-23T14:26:25.940271+00:00",
+   "chips": [
+    {
+     "dir": "AVOID",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Rahul Jain"
+   ],
+   "lastStated": "",
+   "nCalls": 2
+  },
+  {
+   "ticker": "NIFTY TRANSPORTATION & LOGISTICS",
+   "slug": "NIFTY_TRANSPORTATION_LOGISTICS",
+   "lastDate": "2026-12-23T14:26:25.940271+00:00",
    "chips": [
     {
      "dir": "AVOID",
@@ -525,8 +661,8 @@
    "name": "Rahul Jain",
    "handle": "@torahulj",
    "slug": "Rahul_Jain",
-   "nCalls": 27,
-   "nVideos": 36
+   "nCalls": 42,
+   "nVideos": 37
   },
   {
    "name": "Rahul Jain - Hindi",
@@ -537,6 +673,16 @@
   }
  ],
  "videos": [
+  {
+   "id": "XcaeAyk9YIU",
+   "title": "Don’t Ignore These 5 GREAT Investment Opportunities For 2027 | MUST WATCH | Rahul Jain",
+   "creator": "Rahul Jain",
+   "channels": [
+    "Rahul Jain"
+   ],
+   "published_at": "2026-12-23T14:26:25.940271+00:00",
+   "nCalls": 15
+  },
   {
    "id": "yGYaeIb_59g",
    "title": "2027 - a good year for investors? (BUT... buy before it's too late)",
