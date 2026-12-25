@@ -3,6 +3,22 @@
  "slug": "NIFTY_MIDCAP_150",
  "calls": [
   {
+   "video_id": "XcaeAyk9YIU",
+   "channel": "Rahul Jain",
+   "handle": "@torahulj",
+   "video_title": "Don’t Ignore These 5 GREAT Investment Opportunities For 2027 | MUST WATCH | Rahul Jain",
+   "published_at": "2026-12-23T14:26:25.940271+00:00",
+   "analyzed_at": "2026-12-25T01:30:00+00:00",
+   "ticker": "NIFTY MIDCAP 150",
+   "direction": "CONDITIONAL_BUY",
+   "price_at_call": "not stated",
+   "thesis": "For growth investors: PE ~28 vs 5-year median 28.97 (vs ~45 two years ago) with ~20% LTM earnings growth; valuations now supported by earnings.",
+   "base_case": "Better than smallcap for growth investors who can withstand volatility.",
+   "bull_case": "Earnings growth holds near 20% and valuations stay near median.",
+   "bear_case": "Volatility and an earnings miss in Q3.",
+   "note": "Reiterates CONDITIONAL_BUY of 29 Oct 2026. No stance flip."
+  },
+  {
    "video_id": "QROoS9b-RWc",
    "channel": "Rahul Jain",
    "handle": "@torahulj",
