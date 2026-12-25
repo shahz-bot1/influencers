@@ -1,0 +1,28 @@
+{
+ "ticker": "NIFTY INDIA TOURISM",
+ "slug": "NIFTY_INDIA_TOURISM",
+ "calls": [
+  {
+   "video_id": "XcaeAyk9YIU",
+   "channel": "Rahul Jain",
+   "handle": "@torahulj",
+   "video_title": "Don’t Ignore These 5 GREAT Investment Opportunities For 2027 | MUST WATCH | Rahul Jain",
+   "published_at": "2026-12-23T14:26:25.940271+00:00",
+   "analyzed_at": "2026-12-25T01:30:00+00:00",
+   "ticker": "NIFTY INDIA TOURISM",
+   "direction": "AVOID",
+   "price_at_call": "not stated",
+   "thesis": "PE very high vs 5-year median and LTM earnings down, even though a few hotel companies have done phenomenally well; caution on valuations.",
+   "base_case": "Avoid chasing; valuations on the higher side.",
+   "bull_case": "Hotel earnings strength continues.",
+   "bear_case": "Valuations correct toward median without earnings support.",
+   "note": "First tracked call on this ticker. One of his five bearish sectors."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Rahul Jain",
+   "idx": 0
+  }
+ ]
+}
