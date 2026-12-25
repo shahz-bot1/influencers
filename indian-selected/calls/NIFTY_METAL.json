@@ -1,0 +1,28 @@
+{
+ "ticker": "NIFTY METAL",
+ "slug": "NIFTY_METAL",
+ "calls": [
+  {
+   "video_id": "XcaeAyk9YIU",
+   "channel": "Rahul Jain",
+   "handle": "@torahulj",
+   "video_title": "Don’t Ignore These 5 GREAT Investment Opportunities For 2027 | MUST WATCH | Rahul Jain",
+   "published_at": "2026-12-23T14:26:25.940271+00:00",
+   "analyzed_at": "2026-12-25T01:30:00+00:00",
+   "ticker": "NIFTY METAL",
+   "direction": "CONDITIONAL_BUY",
+   "price_at_call": "not stated",
+   "thesis": "PE 13.55 vs 5-year median 19.07, EPS growth ~50%, index down ~18% from its top after a strong first half of 2026.",
+   "base_case": "Wait until February, after Q3 results: if earnings sustain and maximum drawdown has happened, metals could become a buzzing 2027 sector again.",
+   "bull_case": "Earnings sustain and profit booking ends.",
+   "bear_case": "Future earnings look bleaker; profit booking continues.",
+   "note": "First tracked call on this ticker. Timing-conditional, not a buy-now call."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Rahul Jain",
+   "idx": 0
+  }
+ ]
+}
