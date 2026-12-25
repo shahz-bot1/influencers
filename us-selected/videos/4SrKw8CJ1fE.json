@@ -1,0 +1,27 @@
+{
+ "video_id": "4SrKw8CJ1fE",
+ "title": "You Won't Believe What Jensen Huang Just Said! | NVDA Stock Analysis",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-24T19:57:43.519422+00:00",
+ "summary": "Parkevtate covers Jensen Huang's No Priors interview and Nvidia's plan to rent hardware to certain regional cloud providers instead of selling it, so Nvidia knows where each asset is physically and digitally for its whole life — a national-security answer to export restrictions and diversion to countries such as China. He argues renting also makes business sense on its own: like car leasing, it monetizes compute over the asset's life, could build one of the largest recurring-revenue businesses in the world, and captures margin now taken by middlemen — Amazon, Alphabet, Microsoft, Oracle and neo-clouds such as CoreWeave and Nebius, whose cloud operating margins run 30–40% including services. SpaceX already rents clusters to Anthropic and Alphabet for tens of billions a year. Renting also fits customers whose capital to buy chips outright is dwindling, as hyperscalers face negative cash flow and heavy borrowing. He expects a limited regional rollout first, possibly expanding. Call: NVDA BUY reiterated at a stated $135, down 4.6% on added export restrictions, no flip; one of his largest positions, added below $140 after a first tranche at $93–$95, significantly undervalued on his DCF, but risks are elevated for the longest stretch and it suits only medium-to-high risk tolerance. His updated fair-value figure is missing/garbled in the captions, and the opening personal-life framing is caption text, not verified here.",
+ "calls": [
+  {
+   "video_id": "4SrKw8CJ1fE",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "You Won't Believe What Jensen Huang Just Said! | NVDA Stock Analysis",
+   "published_at": "2026-12-24T19:57:43.519422+00:00",
+   "analyzed_at": "2026-12-25T15:00:00+00:00",
+   "collab": false,
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "$135 stated (down 4.6% on added export restrictions, stated); fair-value figure missing/garbled in captions; he added below $140 recently, first tranche $93-$95",
+   "thesis": "BUY reiterated, no flip (last explicit BUY 20 Dec; 23 Dec mention was UNCERTAIN/no-call): one of the more attractive investments available, one of his largest positions, significantly undervalued on DCF, risk/reward attractive for medium-to-high risk tolerance. Huang No Priors interview: renting hardware to regional cloud providers could build one of the largest recurring-revenue businesses, capture middleman margin and fit customers capital constraints.",
+   "base_case": "Renting to certain regions/segments first; could expand if it works, as hyperscaler capital to buy chips outright dwindles.",
+   "bull_case": "Recurring rental monetizes compute longer and captures cloud-provider margin (30-40% operating margins cited for MSFT/Alphabet/AWS cloud).",
+   "bear_case": "Risks higher than in a long time / elevated for longest stretch: export restrictions limiting Chinese access, capital constraint, not for low risk tolerance."
+  }
+ ]
+}
