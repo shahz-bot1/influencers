@@ -3,6 +3,22 @@
  "slug": "NIFTY_50",
  "calls": [
   {
+   "video_id": "XcaeAyk9YIU",
+   "channel": "Rahul Jain",
+   "handle": "@torahulj",
+   "video_title": "Don’t Ignore These 5 GREAT Investment Opportunities For 2027 | MUST WATCH | Rahul Jain",
+   "published_at": "2026-12-23T14:26:25.940271+00:00",
+   "analyzed_at": "2026-12-25T01:30:00+00:00",
+   "ticker": "NIFTY 50",
+   "direction": "BUY",
+   "price_at_call": "not stated (brokerage 2027 target 28,000-30,000 stated)",
+   "thesis": "Still undervalued at PE ~20.82 vs 5-year median 21.85, but LTM EPS growth only ~6.9% explains the range-bound market; four brokerages (ICICI Direct, JPMorgan, Goldman Sachs, Nomura) see 28,000-30,000 by 2027, though he prefers Nifty Next 50 for conservative investors.",
+   "base_case": "Trade-deal stability, returning FII flows and ~15% consensus FY27/28 EPS growth support the index.",
+   "bull_case": "FII buying sustains if US bond yields calm; earnings hit ~15%.",
+   "bear_case": "Crude-oil volatility (swings $85-94, could reach $100) and yields above 5% keep investors away.",
+   "note": "Reiterates BUY of 21 Nov 2026, but softer: Next 50 is his preferred conservative pocket. No stance flip. Brokerage target 28,000-30,000 by 2027 stated; no current ₹ level stated."
+  },
+  {
    "video_id": "Zy4UsEQTe9c",
    "channel": "Rahul Jain",
    "handle": "@torahulj",
