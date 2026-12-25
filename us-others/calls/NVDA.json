@@ -3,6 +3,42 @@
  "slug": "NVDA",
  "calls": [
   {
+   "video_id": "Lc5oDCNFR4s",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "If You Own Nvidia Stock... Get Ready for These 2 Changes in 2027",
+   "published_at": "2026-12-25T00:55:29.834821+00:00",
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-25T05:05:00+00:00",
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "stated_price": "~8x forward earnings, ~40% below 52-week high; no share price",
+   "thesis": "Explicitly bullish: reported ~$250B SpaceX chip spend in 2027 proves Vera Rubin demand and adds a mega-hyperscaler customer; GPU rental pivot could unlock recurring revenue at a fraction of neocloud hardware cost, despite concentration/rebate/utilisation risks.",
+   "base_case": "Rental grows in small steps: under 5% of revenue initially, ~10% over a year, ~15% over two years (his norm, 25-30% max).",
+   "bull_case": "Bernstein model: 5-year rental of 1GW = $52.12B discounted FCF vs $24.07B outright sale (2.17x).",
+   "bear_case": "SpaceX = ~1/3 of 2027 revenue; rebates pressure 74.8% gross margin (guided 71-72%); rental rates falling toward $5/GPU-hour leave Nvidia holding hardware risk; receivables +143% YoY."
+  },
+  {
+   "video_id": "pZgviCyUKNQ",
+   "channel": "Sven Carlin",
+   "handle": "@value-investing",
+   "video_title": "Nvidia / The Bull vs. Bear Thesis - Is it a bet or long-term value?",
+   "published_at": "2026-12-24T18:55:29.834821+00:00",
+   "stance_flip": false,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-25T05:05:00+00:00",
+   "ticker": "NVDA",
+   "direction": "AVOID",
+   "stated_price": "P/E 14, forward P/E 7 (as stated); no share price",
+   "thesis": "Not a long-term value buy: a gamble on hyperscaler spending continuing; profits up 50x in four years can revert with the semi cycle, so he prefers his value investments.",
+   "base_case": "Peak profitability around $400B then drop toward $100B as cycle reverts (his scenario).",
+   "bull_case": "If profits keep growing toward $600B x10, $6tn market cap, an easy double.",
+   "bear_case": "AI slowdown: circular financing busts, chip oversupply, margins collapse, profits could go to zero / $30-50B x15 = under $1tn."
+  },
+  {
    "video_id": "urGdfeHU9IA",
    "channel": "Jose Najarro Stocks",
    "handle": "@josenajarrostocks",
@@ -518,20 +554,24 @@
    "idx": 0
   },
   {
+   "channel": "Sven Carlin",
+   "idx": 1
+  },
+  {
    "channel": "Joseph Hogue, CFA",
-   "idx": 2
+   "idx": 4
   },
   {
    "channel": "Tom Nash",
-   "idx": 3
+   "idx": 5
   },
   {
    "channel": "Asymmetric Investing",
-   "idx": 8
+   "idx": 10
   },
   {
    "channel": "Daniel Pronk",
-   "idx": 11
+   "idx": 13
   }
  ]
 }
