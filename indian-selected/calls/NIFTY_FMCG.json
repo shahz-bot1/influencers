@@ -3,6 +3,23 @@
  "slug": "NIFTY_FMCG",
  "calls": [
   {
+   "video_id": "XcaeAyk9YIU",
+   "channel": "Rahul Jain",
+   "handle": "@torahulj",
+   "video_title": "Don’t Ignore These 5 GREAT Investment Opportunities For 2027 | MUST WATCH | Rahul Jain",
+   "published_at": "2026-12-23T14:26:25.940271+00:00",
+   "analyzed_at": "2026-12-25T01:30:00+00:00",
+   "ticker": "NIFTY FMCG",
+   "direction": "CONDITIONAL_BUY",
+   "price_at_call": "not stated",
+   "thesis": "PE ~34 vs 5-year median 41 (high ~65), so decent correction after damage over two years, but earnings growth has not been there; pockets can be explored.",
+   "base_case": "Selective pockets only, not the whole sector.",
+   "bull_case": "Earnings return in selected pockets at corrected valuations.",
+   "bear_case": "No earnings growth; quick-commerce derating continues.",
+   "note": "FLIP: was AVOID on 21 Nov 2026 (quick-commerce derating); now conditional buy on pockets after the correction.",
+   "flip": true
+  },
+  {
    "video_id": "Zy4UsEQTe9c",
    "channel": "Rahul Jain",
    "handle": "@torahulj",
