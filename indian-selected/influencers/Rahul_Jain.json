@@ -7,6 +7,126 @@
    "ticker": "NIFTY 50",
    "tickerSlug": "NIFTY_50",
    "direction": "BUY",
+   "date": "2026-12-23T14:26:25.940271+00:00",
+   "price": "not stated (brokerage 2027 target 28,000-30,000 stated)",
+   "video_id": "XcaeAyk9YIU"
+  },
+  {
+   "ticker": "NIFTY NEXT 50",
+   "tickerSlug": "NIFTY_NEXT_50",
+   "direction": "BUY",
+   "date": "2026-12-23T14:26:25.940271+00:00",
+   "price": "not stated",
+   "video_id": "XcaeAyk9YIU"
+  },
+  {
+   "ticker": "NIFTY MIDCAP 150",
+   "tickerSlug": "NIFTY_MIDCAP_150",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-23T14:26:25.940271+00:00",
+   "price": "not stated",
+   "video_id": "XcaeAyk9YIU"
+  },
+  {
+   "ticker": "NIFTY MICROCAP 250",
+   "tickerSlug": "NIFTY_MICROCAP_250",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-23T14:26:25.940271+00:00",
+   "price": "not stated",
+   "video_id": "XcaeAyk9YIU"
+  },
+  {
+   "ticker": "NIFTY SMALLCAP 250",
+   "tickerSlug": "NIFTY_SMALLCAP_250",
+   "direction": "AVOID",
+   "date": "2026-12-23T14:26:25.940271+00:00",
+   "price": "not stated",
+   "video_id": "XcaeAyk9YIU"
+  },
+  {
+   "ticker": "NIFTY METAL",
+   "tickerSlug": "NIFTY_METAL",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-23T14:26:25.940271+00:00",
+   "price": "not stated",
+   "video_id": "XcaeAyk9YIU"
+  },
+  {
+   "ticker": "NIFTY IT",
+   "tickerSlug": "NIFTY_IT",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-23T14:26:25.940271+00:00",
+   "price": "not stated",
+   "video_id": "XcaeAyk9YIU"
+  },
+  {
+   "ticker": "NIFTY HOUSING",
+   "tickerSlug": "NIFTY_HOUSING",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-23T14:26:25.940271+00:00",
+   "price": "not stated",
+   "video_id": "XcaeAyk9YIU"
+  },
+  {
+   "ticker": "NIFTY FMCG",
+   "tickerSlug": "NIFTY_FMCG",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-23T14:26:25.940271+00:00",
+   "price": "not stated",
+   "video_id": "XcaeAyk9YIU"
+  },
+  {
+   "ticker": "NIFTY PHARMA",
+   "tickerSlug": "NIFTY_PHARMA",
+   "direction": "AVOID",
+   "date": "2026-12-23T14:26:25.940271+00:00",
+   "price": "not stated",
+   "video_id": "XcaeAyk9YIU"
+  },
+  {
+   "ticker": "NIFTY INDIA TOURISM",
+   "tickerSlug": "NIFTY_INDIA_TOURISM",
+   "direction": "AVOID",
+   "date": "2026-12-23T14:26:25.940271+00:00",
+   "price": "not stated",
+   "video_id": "XcaeAyk9YIU"
+  },
+  {
+   "ticker": "NIFTY DEFENCE",
+   "tickerSlug": "NIFTY_DEFENCE",
+   "direction": "AVOID",
+   "date": "2026-12-23T14:26:25.940271+00:00",
+   "price": "not stated",
+   "video_id": "XcaeAyk9YIU"
+  },
+  {
+   "ticker": "NIFTY TRANSPORTATION & LOGISTICS",
+   "tickerSlug": "NIFTY_TRANSPORTATION_LOGISTICS",
+   "direction": "AVOID",
+   "date": "2026-12-23T14:26:25.940271+00:00",
+   "price": "not stated",
+   "video_id": "XcaeAyk9YIU"
+  },
+  {
+   "ticker": "NIFTY MOBILITY",
+   "tickerSlug": "NIFTY_MOBILITY",
+   "direction": "AVOID",
+   "date": "2026-12-23T14:26:25.940271+00:00",
+   "price": "not stated",
+   "video_id": "XcaeAyk9YIU"
+  },
+  {
+   "ticker": "NIFTY BANK",
+   "tickerSlug": "NIFTY_BANK",
+   "direction": "HOLD",
+   "date": "2026-12-23T14:26:25.940271+00:00",
+   "price": "not stated",
+   "video_id": "XcaeAyk9YIU"
+  },
+  {
+   "ticker": "NIFTY 50",
+   "tickerSlug": "NIFTY_50",
+   "direction": "BUY",
    "date": "2026-11-21T14:26:32.145084+00:00",
    "price": "not stated",
    "video_id": "Zy4UsEQTe9c"
