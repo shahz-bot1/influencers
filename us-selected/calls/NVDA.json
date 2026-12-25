@@ -3,6 +3,24 @@
  "slug": "NVDA",
  "calls": [
   {
+   "video_id": "4SrKw8CJ1fE",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "You Won't Believe What Jensen Huang Just Said! | NVDA Stock Analysis",
+   "published_at": "2026-12-24T19:57:43.519422+00:00",
+   "analyzed_at": "2026-12-25T15:00:00+00:00",
+   "collab": false,
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "$135 stated (down 4.6% on added export restrictions, stated); fair-value figure missing/garbled in captions; he added below $140 recently, first tranche $93-$95",
+   "thesis": "BUY reiterated, no flip (last explicit BUY 20 Dec; 23 Dec mention was UNCERTAIN/no-call): one of the more attractive investments available, one of his largest positions, significantly undervalued on DCF, risk/reward attractive for medium-to-high risk tolerance. Huang No Priors interview: renting hardware to regional cloud providers could build one of the largest recurring-revenue businesses, capture middleman margin and fit customers capital constraints.",
+   "base_case": "Renting to certain regions/segments first; could expand if it works, as hyperscaler capital to buy chips outright dwindles.",
+   "bull_case": "Recurring rental monetizes compute longer and captures cloud-provider margin (30-40% operating margins cited for MSFT/Alphabet/AWS cloud).",
+   "bear_case": "Risks higher than in a long time / elevated for longest stretch: export restrictions limiting Chinese access, capital constraint, not for low risk tolerance."
+  },
+  {
    "video_id": "FQKwrjniEWw",
    "channel": "Joseph Carlson After Hours",
    "handle": "@JosephCarlsonAfterHours",
@@ -1470,28 +1488,28 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Carlson After Hours",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Joseph Carlson After Hours",
    "idx": 1
   },
   {
-   "channel": "Couch Investor",
+   "channel": "Mark Roussin CPA",
    "idx": 2
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Couch Investor",
    "idx": 3
   },
   {
    "channel": "MarketBeat",
-   "idx": 10
+   "idx": 11
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 25
+   "idx": 26
   }
  ]
 }
