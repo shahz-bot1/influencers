@@ -4,6 +4,22 @@
  "slug": "Parkevtate_Vosianc_CFA",
  "calls": [
   {
+   "ticker": "PLTR",
+   "tickerSlug": "PLTR",
+   "direction": "BUY",
+   "date": "2026-12-24T20:58:26.507300+00:00",
+   "price": "Market $205 stated (near 52-week high $213); DCF fair value $237",
+   "video_id": "FJc4auQFcJI"
+  },
+  {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "BUY",
+   "date": "2026-12-24T19:57:43.519422+00:00",
+   "price": "$135 stated (down 4.6% on added export restrictions, stated); fair-value figure missing/garbled in captions; he added below $140 recently, first tranche $93-$95",
+   "video_id": "4SrKw8CJ1fE"
+  },
+  {
    "ticker": "AXON",
    "tickerSlug": "AXON",
    "direction": "AVOID",
