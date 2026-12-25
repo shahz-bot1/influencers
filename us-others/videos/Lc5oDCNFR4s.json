@@ -1,0 +1,27 @@
+{
+ "video_id": "Lc5oDCNFR4s",
+ "title": "If You Own Nvidia Stock... Get Ready for These 2 Changes in 2027",
+ "creator": "Jose Najarro Stocks",
+ "published_at": "2026-12-25T00:55:29.834821+00:00",
+ "summary": "Jose Najarro is explicitly bullish on Nvidia (NVDA), about 40% below its 52-week high at roughly 8x forward earnings after over $115 billion of quarterly revenue, based on two stories. First, the New York Times reportedly has SpaceX spending about $250 billion on Nvidia chips in 2027, roughly a third of the roughly $750 billion consensus revenue, with larger rebates than other customers combined, priority delivery, and Nvidia owning nearly $20 billion of SpaceX stock (40.7% of its $48.3 billion public portfolio, alongside Intel at $19.37 billion and CoreWeave at $4.1 billion). He argues SpaceX is becoming another mega-hyperscaler customer rather than pure concentration risk, while flagging rebates, gross margin pressure from 74.8% toward the 71-72% guide, price-dispute pauses and receivables up almost 143% year on year. Second, Jensen Huang's GPU rental model for regional clouds — Nvidia keeps ownership, takes roughly the first $5 per GPU-hour, partners keep $5-8 and split above $8 — could, on Bernstein's illustrative model, yield $52.12 billion discounted free cash flow per gigawatt over five years versus $24.07 billion from outright sale. He expects rental to stay under 5% of revenue initially, rising toward 15%, and discusses CoreWeave (CRWV) and Nebius (NBIS) as operators exposed to the $5 floor, plus AMD, Intel, Microsoft, Google, Amazon and Oracle mentions. Calls: NVDA BUY (no share price stated); CRWV and NBIS UNCERTAIN. Some names and figures are garbled in captions.",
+ "calls": [
+  {
+   "video_id": "Lc5oDCNFR4s",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "If You Own Nvidia Stock... Get Ready for These 2 Changes in 2027",
+   "published_at": "2026-12-25T00:55:29.834821+00:00",
+   "stance_flip": true,
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-25T05:05:00+00:00",
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "stated_price": "~8x forward earnings, ~40% below 52-week high; no share price",
+   "thesis": "Explicitly bullish: reported ~$250B SpaceX chip spend in 2027 proves Vera Rubin demand and adds a mega-hyperscaler customer; GPU rental pivot could unlock recurring revenue at a fraction of neocloud hardware cost, despite concentration/rebate/utilisation risks.",
+   "base_case": "Rental grows in small steps: under 5% of revenue initially, ~10% over a year, ~15% over two years (his norm, 25-30% max).",
+   "bull_case": "Bernstein model: 5-year rental of 1GW = $52.12B discounted FCF vs $24.07B outright sale (2.17x).",
+   "bear_case": "SpaceX = ~1/3 of 2027 revenue; rebates pressure 74.8% gross margin (guided 71-72%); rental rates falling toward $5/GPU-hour leave Nvidia holding hardware risk; receivables +143% YoY."
+  }
+ ]
+}
