@@ -3,6 +3,23 @@
  "slug": "NIFTY_BANK",
  "calls": [
   {
+   "video_id": "XcaeAyk9YIU",
+   "channel": "Rahul Jain",
+   "handle": "@torahulj",
+   "video_title": "Don’t Ignore These 5 GREAT Investment Opportunities For 2027 | MUST WATCH | Rahul Jain",
+   "published_at": "2026-12-23T14:26:25.940271+00:00",
+   "analyzed_at": "2026-12-25T01:30:00+00:00",
+   "ticker": "NIFTY BANK",
+   "direction": "HOLD",
+   "price_at_call": "not stated",
+   "thesis": "Banking looked very cheap two-three months ago and FIIs put ~₹83,300 crore (almost 50% of November net buying) into financial services, but after the rally much of the comfort has gone and banking is now fairly valued.",
+   "base_case": "No major rallies unless FIIs continue to pour money; three months back was the good time, now may not be the great time.",
+   "bull_case": "FII flows continue and banks rally further.",
+   "bear_case": "Bond yields stay above 5% and FII flows fade.",
+   "note": "FLIP: was BUY on 21 Nov 2026; now HOLD — fairly valued after the rally, not a sell call.",
+   "flip": true
+  },
+  {
    "video_id": "Zy4UsEQTe9c",
    "channel": "Rahul Jain",
    "handle": "@torahulj",
