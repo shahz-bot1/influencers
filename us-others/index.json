@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:02:59.598573+00:00",
+ "updated": "2026-12-25T04:59:42.272112+00:00",
  "tickers": [
   {
    "ticker": "6690.HK",
@@ -2321,7 +2321,7 @@
   {
    "ticker": "NVDA",
    "slug": "NVDA",
-   "lastDate": "2026-12-22T03:55:32.338654+00:00",
+   "lastDate": "2026-12-25T00:55:29.834821+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -2335,19 +2335,20 @@
     },
     {
      "dir": "AVOID",
-     "n": 1,
+     "n": 2,
      "avg": null
     }
    ],
    "influencers": [
     "Jose Najarro Stocks",
+    "Sven Carlin",
     "Joseph Hogue, CFA",
     "Tom Nash",
     "Asymmetric Investing",
     "Daniel Pronk"
    ],
    "lastStated": "No price target; stock in correction after the late 10-Q filing",
-   "nCalls": 36
+   "nCalls": 38
   },
   {
    "ticker": "NVDY",
@@ -3578,7 +3579,7 @@
    "handle": "@BrianFeroldiYT",
    "slug": "Brian_Feroldi",
    "nCalls": 3,
-   "nVideos": 5
+   "nVideos": 7
   },
   {
    "name": "Daniel Pronk",
@@ -3598,8 +3599,8 @@
    "name": "Jose Najarro Stocks",
    "handle": "@josenajarrostocks",
    "slug": "Jose_Najarro_Stocks",
-   "nCalls": 73,
-   "nVideos": 33
+   "nCalls": 74,
+   "nVideos": 35
   },
   {
    "name": "Joseph Hogue, CFA",
@@ -3619,8 +3620,8 @@
    "name": "Sven Carlin",
    "handle": "@value-investing",
    "slug": "Sven_Carlin",
-   "nCalls": 39,
-   "nVideos": 8
+   "nCalls": 40,
+   "nVideos": 9
   },
   {
    "name": "Tom Nash",
@@ -3638,6 +3639,56 @@
   }
  ],
  "videos": [
+  {
+   "id": "Lc5oDCNFR4s",
+   "title": "If You Own Nvidia Stock... Get Ready for These 2 Changes in 2027",
+   "creator": "Jose Najarro Stocks",
+   "channels": [
+    "Jose Najarro Stocks"
+   ],
+   "published_at": "2026-12-25T00:55:29.834821+00:00",
+   "nCalls": 1
+  },
+  {
+   "id": "LTlOPVJx0Iw",
+   "title": "Don't Buy Google Stock Until You See This (Analyst Explains)",
+   "creator": "Brian Feroldi",
+   "channels": [
+    "Brian Feroldi"
+   ],
+   "published_at": "2026-12-24T22:55:29.834821+00:00",
+   "nCalls": 0
+  },
+  {
+   "id": "iSbyMfff_h0",
+   "title": "2 AI Stocks Just Crashed — A Massive Opportunity for 2027?",
+   "creator": "Jose Najarro Stocks",
+   "channels": [
+    "Jose Najarro Stocks"
+   ],
+   "published_at": "2026-12-24T20:55:29.834821+00:00",
+   "nCalls": 0
+  },
+  {
+   "id": "pZgviCyUKNQ",
+   "title": "Nvidia / The Bull vs. Bear Thesis - Is it a bet or long-term value?",
+   "creator": "Sven Carlin",
+   "channels": [
+    "Sven Carlin"
+   ],
+   "published_at": "2026-12-24T18:55:29.834821+00:00",
+   "nCalls": 1
+  },
+  {
+   "id": "btRnhWgxsMw",
+   "title": "ServiceNow Stock Crashed: Opportunity or Value Trap? (NOW)",
+   "creator": "Brian Feroldi",
+   "channels": [
+    "Brian Feroldi"
+   ],
+   "published_at": "2026-12-24T17:55:29.834821+00:00",
+   "nCalls": 0
+  },
   {
    "id": "qvQ1WIhchx4",
    "title": "Oracle Stock Crashed: Opportunity or Value Trap? (ORCL)",
