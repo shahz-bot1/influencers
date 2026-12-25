@@ -1,0 +1,28 @@
+{
+ "ticker": "NIFTY TRANSPORTATION & LOGISTICS",
+ "slug": "NIFTY_TRANSPORTATION_LOGISTICS",
+ "calls": [
+  {
+   "video_id": "XcaeAyk9YIU",
+   "channel": "Rahul Jain",
+   "handle": "@torahulj",
+   "video_title": "Don’t Ignore These 5 GREAT Investment Opportunities For 2027 | MUST WATCH | Rahul Jain",
+   "published_at": "2026-12-23T14:26:25.940271+00:00",
+   "analyzed_at": "2026-12-25T01:30:00+00:00",
+   "ticker": "NIFTY TRANSPORTATION & LOGISTICS",
+   "direction": "AVOID",
+   "price_at_call": "not stated",
+   "thesis": "PE 42 vs 5-year median 35 and earnings growth not great; be really careful.",
+   "base_case": "Bearish until earnings justify the premium to median.",
+   "bull_case": "Earnings growth returns.",
+   "bear_case": "Valuation premium compresses.",
+   "note": "First tracked call on this ticker. One of his five bearish sectors."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Rahul Jain",
+   "idx": 0
+  }
+ ]
+}
