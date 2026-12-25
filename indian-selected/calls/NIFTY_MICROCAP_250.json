@@ -1,0 +1,28 @@
+{
+ "ticker": "NIFTY MICROCAP 250",
+ "slug": "NIFTY_MICROCAP_250",
+ "calls": [
+  {
+   "video_id": "XcaeAyk9YIU",
+   "channel": "Rahul Jain",
+   "handle": "@torahulj",
+   "video_title": "Don’t Ignore These 5 GREAT Investment Opportunities For 2027 | MUST WATCH | Rahul Jain",
+   "published_at": "2026-12-23T14:26:25.940271+00:00",
+   "analyzed_at": "2026-12-25T01:30:00+00:00",
+   "ticker": "NIFTY MICROCAP 250",
+   "direction": "CONDITIONAL_BUY",
+   "price_at_call": "not stated",
+   "thesis": "PE 24.34 vs 5-year median 28.59 with 24% earnings growth; trade deals should help MSME exports, giving comfort, but huge swings and circuits are routine.",
+   "base_case": "Suitable only for highly risk-taking investors; better than smallcap on valuation plus EPS.",
+   "bull_case": "MSME exporters capitalise on the trade deals.",
+   "bear_case": "Extreme volatility; not for a normal investor.",
+   "note": "First tracked call on this ticker."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Rahul Jain",
+   "idx": 0
+  }
+ ]
+}
