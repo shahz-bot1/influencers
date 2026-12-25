@@ -494,7 +494,7 @@
   "channel": "Asymmetric Investing",
   "title": "Asymmetric Portfolio Buys - November 2026",
   "published_at": "2026-11-19T04:55:37.469311+00:00",
-  "analyzed_at": "2026-12-24T05:05:00+00:00",
+  "analyzed_at": "2026-12-25T05:05:00+00:00",
   "alerted": false,
   "skipped": "This video is available to this channel's members on level: Billionaire (or any higher priced level)."
  },
@@ -962,9 +962,9 @@
  },
  "q6lZ2bpIYtU": {
   "channel": "Asymmetric Investing",
-  "title": "Why You Should Be Watching Zeta Global Right Now",
+  "title": "The Truth About Zeta Global \u2014 Why It's My Largest Holding",
   "published_at": "2026-12-18T21:55:37.469311+00:00",
-  "analyzed_at": "2026-12-24T05:05:00+00:00",
+  "analyzed_at": "2026-12-25T05:05:00+00:00",
   "alerted": false,
   "skipped": "This video is available to this channel's members on level: Billionaire (or any higher priced level)."
  },
@@ -1043,6 +1043,41 @@
   "title": "Oracle Stock Crashed: Opportunity or Value Trap? (ORCL)",
   "published_at": "2026-12-24T03:55:28.882859+00:00",
   "analyzed_at": "2026-12-24T05:05:00+00:00",
+  "alerted": true
+ },
+ "pZgviCyUKNQ": {
+  "channel": "Sven Carlin",
+  "title": "Nvidia / The Bull vs. Bear Thesis - Is it a bet or long-term value?",
+  "published_at": "2026-12-24T18:55:29.834821+00:00",
+  "analyzed_at": "2026-12-25T05:05:00+00:00",
+  "alerted": true
+ },
+ "LTlOPVJx0Iw": {
+  "channel": "Brian Feroldi",
+  "title": "Don't Buy Google Stock Until You See This (Analyst Explains)",
+  "published_at": "2026-12-24T22:55:29.834821+00:00",
+  "analyzed_at": "2026-12-25T05:05:00+00:00",
+  "alerted": true
+ },
+ "btRnhWgxsMw": {
+  "channel": "Brian Feroldi",
+  "title": "ServiceNow Stock Crashed: Opportunity or Value Trap? (NOW)",
+  "published_at": "2026-12-24T17:55:29.834821+00:00",
+  "analyzed_at": "2026-12-25T05:05:00+00:00",
+  "alerted": true
+ },
+ "Lc5oDCNFR4s": {
+  "channel": "Jose Najarro Stocks",
+  "title": "If You Own Nvidia Stock... Get Ready for These 2 Changes in 2027",
+  "published_at": "2026-12-25T00:55:29.834821+00:00",
+  "analyzed_at": "2026-12-25T05:05:00+00:00",
+  "alerted": true
+ },
+ "iSbyMfff_h0": {
+  "channel": "Jose Najarro Stocks",
+  "title": "2 AI Stocks Just Crashed \u2014 A Massive Opportunity for 2027?",
+  "published_at": "2026-12-24T20:55:29.834821+00:00",
+  "analyzed_at": "2026-12-25T05:05:00+00:00",
   "alerted": true
  }
 }
