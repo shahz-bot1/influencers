@@ -3,6 +3,25 @@
  "slug": "PLTR",
  "calls": [
   {
+   "video_id": "FJc4auQFcJI",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Is it Time to Take Profits and Sell Palantir Stock? | PLTR Stock Analysis",
+   "published_at": "2026-12-24T20:58:26.507300+00:00",
+   "analyzed_at": "2026-12-25T11:00:00+00:00",
+   "collab": false,
+   "ticker": "PLTR",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "Market $205 stated (near 52-week high $213); DCF fair value $237",
+   "fair_value": "$237",
+   "thesis": "BUY reiterated (was BUY 7 Dec, fair value then $232; no flip): still attractive and a buying opportunity at $205 vs $237 fair value, not interested in selling the position he bought near the ~$106 crash low; estimates revised higher every quarter for 2-3 years as enterprise/FDE expansion unlocked growth, <1,500 customers at ~$500bn market cap, excellent retention.",
+   "base_case": "Trades toward $237 fair value; 2027 likely more positive than negative (caption ends mid-sentence).",
+   "bull_case": "Lower cost of service could make Palantir affordable to more businesses, unlocking another customer group; long enterprise runway.",
+   "bear_case": "Valuation not as cheap as earlier, super-premium multiple; expensive services restrict it to relatively few businesses."
+  },
+  {
    "video_id": "HjgSoxJ7EZU",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
@@ -260,20 +279,20 @@
  ],
  "byInf": [
   {
-   "channel": "MarketBeat",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "MarketBeat",
    "idx": 1
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 4
+   "idx": 5
   },
   {
    "channel": "Couch Investor",
-   "idx": 6
+   "idx": 7
   }
  ]
 }
