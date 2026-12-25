@@ -3,6 +3,23 @@
  "slug": "NIFTY_IT",
  "calls": [
   {
+   "video_id": "XcaeAyk9YIU",
+   "channel": "Rahul Jain",
+   "handle": "@torahulj",
+   "video_title": "Don’t Ignore These 5 GREAT Investment Opportunities For 2027 | MUST WATCH | Rahul Jain",
+   "published_at": "2026-12-23T14:26:25.940271+00:00",
+   "analyzed_at": "2026-12-25T01:30:00+00:00",
+   "ticker": "NIFTY IT",
+   "direction": "CONDITIONAL_BUY",
+   "price_at_call": "not stated",
+   "thesis": "PE 19.98 (caption drops the 5-year median figure), EPS growth ~16%; not a long-term growth story, but presents short-term swing-trade opportunities, especially smallcap IT names corrected 50-60% if earnings return.",
+   "base_case": "Swing trades only; FII flows already returned (₹13,300 crore in Nov, ₹14,400 crore in Oct, stated) and Nifty IT recovered from ~23,000-24,000 to ~31,000.",
+   "bull_case": "Earnings come back in corrected smallcap IT names and they rebound.",
+   "bear_case": "Long-term AI headwinds persist; no long-term case.",
+   "note": "FLIP: was AVOID on 21 Nov 2026 (long-term problem); now conditional swing-trade opportunity only — long-term view unchanged.",
+   "flip": true
+  },
+  {
    "video_id": "Zy4UsEQTe9c",
    "channel": "Rahul Jain",
    "handle": "@torahulj",
