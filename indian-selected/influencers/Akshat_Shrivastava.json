@@ -4,6 +4,86 @@
  "slug": "Akshat_Shrivastava",
  "calls": [
   {
+   "ticker": "GOLD",
+   "tickerSlug": "GOLD",
+   "direction": "BUY",
+   "date": "2026-12-25T15:26:11.432649+00:00",
+   "price": "not stated (gold corrected ~35-40% from peak, stated)",
+   "video_id": "qckNXVLtmjc"
+  },
+  {
+   "ticker": "XUS",
+   "tickerSlug": "XUS",
+   "direction": "BUY",
+   "date": "2026-12-25T15:26:11.432649+00:00",
+   "price": "not stated",
+   "video_id": "qckNXVLtmjc"
+  },
+  {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "BUY",
+   "date": "2026-12-25T15:26:11.432649+00:00",
+   "price": "not stated (down 40-50% from peak, stated; chart example ~250 to ~120)",
+   "video_id": "qckNXVLtmjc"
+  },
+  {
+   "ticker": "US AI STOCKS",
+   "tickerSlug": "US_AI_STOCKS",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-25T15:26:11.432649+00:00",
+   "price": "not stated",
+   "video_id": "qckNXVLtmjc"
+  },
+  {
+   "ticker": "NASDAQ 100",
+   "tickerSlug": "NASDAQ_100",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-25T15:26:11.432649+00:00",
+   "price": "not stated",
+   "video_id": "qckNXVLtmjc"
+  },
+  {
+   "ticker": "NIFTY 50",
+   "tickerSlug": "NIFTY_50",
+   "direction": "BUY",
+   "date": "2026-12-25T15:26:11.432649+00:00",
+   "price": "not stated (index ~25,446 stated; 2027 target range 26,500-29,000, +4% to +14%)",
+   "video_id": "qckNXVLtmjc"
+  },
+  {
+   "ticker": "S&P 500",
+   "tickerSlug": "S_P_500",
+   "direction": "BUY",
+   "date": "2026-12-25T15:26:11.432649+00:00",
+   "price": "not stated (2027 target range 7,500-8,300, +2% to +13% in local currency)",
+   "video_id": "qckNXVLtmjc"
+  },
+  {
+   "ticker": "INDIA SMALL/MID CAPS",
+   "tickerSlug": "INDIA_SMALL_MID_CAPS",
+   "direction": "AVOID",
+   "date": "2026-12-25T15:26:11.432649+00:00",
+   "price": "not stated",
+   "video_id": "qckNXVLtmjc"
+  },
+  {
+   "ticker": "SILVER",
+   "tickerSlug": "SILVER",
+   "direction": "AVOID",
+   "date": "2026-12-25T15:26:11.432649+00:00",
+   "price": "not stated",
+   "video_id": "qckNXVLtmjc"
+  },
+  {
+   "ticker": "INDIA REAL ESTATE",
+   "tickerSlug": "INDIA_REAL_ESTATE",
+   "direction": "AVOID",
+   "date": "2026-12-25T15:26:11.432649+00:00",
+   "price": "not stated",
+   "video_id": "qckNXVLtmjc"
+  },
+  {
    "ticker": "NASDAQ 100",
    "tickerSlug": "NASDAQ_100",
    "direction": "BUY",
