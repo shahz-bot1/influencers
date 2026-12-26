@@ -1,0 +1,28 @@
+{
+ "ticker": "INDIA SMALL/MID CAPS",
+ "slug": "INDIA_SMALL_MID_CAPS",
+ "calls": [
+  {
+   "video_id": "qckNXVLtmjc",
+   "channel": "Akshat Shrivastava",
+   "handle": "@AkshatZayn",
+   "video_title": "Market outlook for 2027 (best investments!)",
+   "published_at": "2026-12-25T15:26:11.432649+00:00",
+   "analyzed_at": "2026-12-26T01:30:00+00:00",
+   "ticker": "INDIA SMALL/MID CAPS",
+   "direction": "AVOID",
+   "price_at_call": "not stated",
+   "thesis": "\"Will I buy small mid caps in India? Absolutely not, it's madness\" when high-quality names like Nvidia/Google offer the risk; 100% equity in small/mid caps chasing the next multibagger has no risk-management framework.",
+   "base_case": "Avoid; take equity risk in high-quality global names instead.",
+   "bull_case": "A freak India rally lifts small/mid caps.",
+   "bear_case": "No cash or framework to survive a massive correction.",
+   "note": "First tracked call on this ticker."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Akshat Shrivastava",
+   "idx": 0
+  }
+ ]
+}
