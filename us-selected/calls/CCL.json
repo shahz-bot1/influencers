@@ -3,6 +3,25 @@
  "slug": "CCL",
  "calls": [
   {
+   "video_id": "PzvIPT7BZjc",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Great News for Micron Stock Investors! | MU Stock Analysis",
+   "published_at": "2026-12-26T12:55:32.139682+00:00",
+   "analyzed_at": "2026-12-26T15:00:00+00:00",
+   "collab": false,
+   "ticker": "CCL",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "Reiterated BUY in brief closing mention (was BUY previously; no flip)",
+   "price_at_call": "No price stated",
+   "fair_value": "",
+   "thesis": "BUY reiterated in passing at the end of the Micron video: Carnival reported great results that morning, stock up, and he has had it ranked as a buying opportunity. No price or thesis given in this video.",
+   "base_case": "",
+   "bull_case": "",
+   "bear_case": ""
+  },
+  {
    "video_id": "oz5PKccN5Gw",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
