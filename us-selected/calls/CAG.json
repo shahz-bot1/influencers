@@ -1,0 +1,31 @@
+{
+ "ticker": "CAG",
+ "slug": "CAG",
+ "calls": [
+  {
+   "video_id": "744NFXGg8Rc",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "guest": "Thomas Hughes (MarketBeat analyst)",
+   "video_title": "The 3 Biggest Investing Opportunities of 2027",
+   "published_at": "2026-12-25T23:56:03.889281+00:00",
+   "analyzed_at": "2026-12-26T07:00:00+00:00",
+   "collab": false,
+   "ticker": "CAG",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "First tracked; no flip",
+   "price_at_call": "No price stated; yielding about 5% stated",
+   "thesis": "BUY, first tracked. Conagra named in consumer-staples broadening theme: dividend cut was a reset/repositioning, still ~5% yield, good value, turnaround in place; staples at historically low valuations / high yields, buy cheap now and build positions.",
+   "base_case": "Staples sell food, guard margins, pay dividends/buybacks; valuations reinflate over 4-10 years for buy-and-hold.",
+   "bull_case": "Dividend kings/growers compound; money rotating from tech/AI into blue-chip value/dividends.",
+   "bear_case": "Watch costs; dividend already cut once; slow multi-year payoff, trim when they peak."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "MarketBeat",
+   "idx": 0
+  }
+ ]
+}
