@@ -3,6 +3,25 @@
  "slug": "AMD",
  "calls": [
   {
+   "video_id": "744NFXGg8Rc",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "guest": "Thomas Hughes (MarketBeat analyst)",
+   "video_title": "The 3 Biggest Investing Opportunities of 2027",
+   "published_at": "2026-12-25T23:56:03.889281+00:00",
+   "analyzed_at": "2026-12-26T07:00:00+00:00",
+   "collab": false,
+   "ticker": "AMD",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (was BUY 10 Dec); no flip",
+   "price_at_call": "No price stated",
+   "thesis": "BUY reiterated. MI450 line launching; neo-clouds and Oracle deploying AMD products, amplifying capacity build-out and backlog conversion.",
+   "base_case": "AMD capacity helps neo-clouds/hyperscalers convert backlogs.",
+   "bull_case": "More AMD product availability in 2027 build-out.",
+   "bear_case": "Sector correction; only embedded winners outperform, laggards left behind."
+  },
+  {
    "video_id": "gA1SAJehAT4",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -591,24 +610,24 @@
  ],
  "byInf": [
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "MarketBeat",
    "idx": 0
   },
   {
-   "channel": "MarketBeat",
-   "idx": 4
+   "channel": "Mark Roussin CPA",
+   "idx": 1
   },
   {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 6
+   "idx": 7
   },
   {
    "channel": "Couch Investor",
-   "idx": 8
+   "idx": 9
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 13
+   "idx": 14
   }
  ]
 }
