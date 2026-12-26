@@ -4,6 +4,70 @@
  "slug": "MarketBeat",
  "calls": [
   {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "BUY",
+   "date": "2026-12-25T23:56:03.889281+00:00",
+   "price": "No price stated",
+   "video_id": "744NFXGg8Rc"
+  },
+  {
+   "ticker": "CRDO",
+   "tickerSlug": "CRDO",
+   "direction": "BUY",
+   "date": "2026-12-25T23:56:03.889281+00:00",
+   "price": "No price stated",
+   "video_id": "744NFXGg8Rc"
+  },
+  {
+   "ticker": "ALAB",
+   "tickerSlug": "ALAB",
+   "direction": "BUY",
+   "date": "2026-12-25T23:56:03.889281+00:00",
+   "price": "No price stated",
+   "video_id": "744NFXGg8Rc"
+  },
+  {
+   "ticker": "AMD",
+   "tickerSlug": "AMD",
+   "direction": "BUY",
+   "date": "2026-12-25T23:56:03.889281+00:00",
+   "price": "No price stated",
+   "video_id": "744NFXGg8Rc"
+  },
+  {
+   "ticker": "CRWD",
+   "tickerSlug": "CRWD",
+   "direction": "BUY",
+   "date": "2026-12-25T23:56:03.889281+00:00",
+   "price": "No price stated",
+   "video_id": "744NFXGg8Rc"
+  },
+  {
+   "ticker": "PANW",
+   "tickerSlug": "PANW",
+   "direction": "BUY",
+   "date": "2026-12-25T23:56:03.889281+00:00",
+   "price": "No price stated",
+   "video_id": "744NFXGg8Rc"
+  },
+  {
+   "ticker": "SNOW",
+   "tickerSlug": "SNOW",
+   "direction": "BUY",
+   "date": "2026-12-25T23:56:03.889281+00:00",
+   "price": "No price stated",
+   "video_id": "744NFXGg8Rc"
+  },
+  {
+   "ticker": "CAG",
+   "tickerSlug": "CAG",
+   "direction": "BUY",
+   "date": "2026-12-25T23:56:03.889281+00:00",
+   "price": "No price stated; yielding about 5% stated",
+   "video_id": "744NFXGg8Rc"
+  },
+  {
    "ticker": "RPRX",
    "tickerSlug": "RPRX",
    "direction": "BUY",
