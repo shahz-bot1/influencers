@@ -3,6 +3,25 @@
  "slug": "PYPL",
  "calls": [
   {
+   "video_id": "OOwzCSC21vM",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "2 FinTech Stocks Investors Can Buy for 2027 and Beyond",
+   "published_at": "2026-12-26T15:58:15.620275+00:00",
+   "analyzed_at": "2026-12-26T23:00:00+00:00",
+   "collab": false,
+   "ticker": "PYPL",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "Reiterated BUY (was BUY 30 Sep; no flip)",
+   "price_at_call": "$55 (stated); forward P/E 9.4",
+   "fair_value": "Over $78 (DCF, stated)",
+   "thesis": "BUY reiterated: PayPal at $55 vs DCF fair value over $78, forward P/E 9.4, meaningful upside; he used to own it and sold to allocate elsewhere. Benefits from online shopping growth and 400m monthly active accounts (caption first garbles as 4m, then corrects), $34bn TTM revenue, but no real in-person advantage and competition is rising. Caption file ends mid-sentence during his rate forecast.",
+   "base_case": "Online-shopping tailwind and huge account base support checkout share.",
+   "bull_case": "Large DCF discount and single-digit forward P/E.",
+   "bear_case": "Competition, weak in-person position, higher rates/macro; two Fed hikes forecast for 2027 before possible H2 cuts."
+  },
+  {
    "video_id": "ZYeZiDarwGw",
    "channel": "The German Value Investor",
    "handle": "@TheGermanValueInvestor",
@@ -50,16 +69,16 @@
  ],
  "byInf": [
   {
-   "channel": "The German Value Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "The German Value Investor",
    "idx": 1
   },
   {
    "channel": "Couch Investor",
-   "idx": 2
+   "idx": 3
   }
  ]
 }
