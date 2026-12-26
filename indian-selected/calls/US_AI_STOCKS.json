@@ -3,6 +3,23 @@
  "slug": "US_AI_STOCKS",
  "calls": [
   {
+   "video_id": "qckNXVLtmjc",
+   "channel": "Akshat Shrivastava",
+   "handle": "@AkshatZayn",
+   "video_title": "Market outlook for 2027 (best investments!)",
+   "published_at": "2026-12-25T15:26:11.432649+00:00",
+   "analyzed_at": "2026-12-26T01:30:00+00:00",
+   "ticker": "US AI STOCKS",
+   "direction": "CONDITIONAL_BUY",
+   "price_at_call": "not stated",
+   "thesis": "Highest growth but widest range (-25% to +35%): buy only on dips/crashes, never after a 40-50% run; Broadcom, Meta, Google, Microsoft have seen 30-50% drawdowns and some he is buying aggressively are still down 35-40%. Keep 20-30% cash to exploit drawdowns.",
+   "base_case": "Wait for deep corrections, then add aggressively; otherwise wait.",
+   "bull_case": "Deep-drawdown quality names re-rate as earnings-slowdown panic fades.",
+   "bear_case": "Earnings shrink more than priced; buying high destroys returns.",
+   "note": "FLIP (qualification): was BUY on 20 Dec 2026; now explicitly CONDITIONAL_BUY — only on deep dips/crashes, with 20-30% cash held back.",
+   "flip": true
+  },
+  {
    "video_id": "yGYaeIb_59g",
    "channel": "Akshat Shrivastava",
    "handle": "@AkshatZayn",
@@ -89,7 +106,7 @@
   },
   {
    "channel": "Rahul Jain",
-   "idx": 4
+   "idx": 5
   }
  ]
 }
