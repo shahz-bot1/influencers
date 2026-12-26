@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:05:40.397291+00:00",
+ "updated": "2026-12-26T23:06:11.481012+00:00",
  "tickers": [
   {
    "ticker": "AAPL",
@@ -129,19 +129,19 @@
   {
    "ticker": "AFRM",
    "slug": "AFRM",
-   "lastDate": "2026-10-19T17:02:54.535429+00:00",
+   "lastDate": "2026-12-26T15:58:15.620275+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 1,
-     "avg": "$74"
+     "avg": "$68"
     }
    ],
    "influencers": [
     "Parkevtate Vosianc CFA"
    ],
-   "lastStated": "$74 (stated current); DCF fair value $73.16",
-   "nCalls": 1
+   "lastStated": "$68 (stated); forward P/E 13.9",
+   "nCalls": 2
   },
   {
    "ticker": "AIPO",
@@ -180,20 +180,20 @@
   {
    "ticker": "ALAB",
    "slug": "ALAB",
-   "lastDate": "2026-12-01T23:55:15.652640+00:00",
+   "lastDate": "2026-12-25T23:56:03.889281+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 2,
-     "avg": "$230"
+     "avg": "$20"
     }
    ],
    "influencers": [
     "MarketBeat",
     "BWB - Business With Brian"
    ],
-   "lastStated": "Expects a revert to the $440 region, then higher",
-   "nCalls": 3
+   "lastStated": "No price stated",
+   "nCalls": 4
   },
   {
    "ticker": "ALM",
@@ -250,7 +250,7 @@
   {
    "ticker": "AMD",
    "slug": "AMD",
-   "lastDate": "2026-12-22T15:58:03.702145+00:00",
+   "lastDate": "2026-12-25T23:56:03.889281+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -264,14 +264,14 @@
     }
    ],
    "influencers": [
-    "Mark Roussin CPA",
     "MarketBeat",
+    "Mark Roussin CPA",
     "Parkevtate Vosianc CFA",
     "Couch Investor",
     "BWB - Business With Brian"
    ],
-   "lastStated": "No price stated; 2.5% weight, down 3%, Edge score 74",
-   "nCalls": 35
+   "lastStated": "No price stated",
+   "nCalls": 36
   },
   {
    "ticker": "AMPX",
@@ -820,6 +820,23 @@
    "nCalls": 1
   },
   {
+   "ticker": "CAG",
+   "slug": "CAG",
+   "lastDate": "2026-12-25T23:56:03.889281+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": "$5"
+    }
+   ],
+   "influencers": [
+    "MarketBeat"
+   ],
+   "lastStated": "No price stated; yielding about 5% stated",
+   "nCalls": 1
+  },
+  {
    "ticker": "CASY",
    "slug": "CASY",
    "lastDate": "2026-10-07T05:56:37.005034+00:00",
@@ -913,19 +930,19 @@
   {
    "ticker": "CCL",
    "slug": "CCL",
-   "lastDate": "2026-10-07T05:56:37.005034+00:00",
+   "lastDate": "2026-12-26T12:55:32.139682+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 1,
-     "avg": "$26"
+     "avg": null
     }
    ],
    "influencers": [
     "Parkevtate Vosianc CFA"
    ],
-   "lastStated": "26.0",
-   "nCalls": 1
+   "lastStated": "No price stated",
+   "nCalls": 2
   },
   {
    "ticker": "CEG",
@@ -1199,28 +1216,23 @@
   {
    "ticker": "CRDO",
    "slug": "CRDO",
-   "lastDate": "2026-12-13T14:59:44.114649+00:00",
+   "lastDate": "2026-12-25T23:56:03.889281+00:00",
    "chips": [
     {
      "dir": "BUY",
-     "n": 4,
+     "n": 5,
      "avg": "$66"
-    },
-    {
-     "dir": "CONDITIONAL_BUY",
-     "n": 1,
-     "avg": "$30"
     }
    ],
    "influencers": [
+    "MarketBeat",
     "Mark Roussin CPA",
     "Parkevtate Vosianc CFA",
     "Couch Investor",
-    "MarketBeat",
     "BWB - Business With Brian"
    ],
-   "lastStated": "Down ~70% from ~$309 highs (stated)",
-   "nCalls": 10
+   "lastStated": "No price stated",
+   "nCalls": 11
   },
   {
    "ticker": "CRM",
@@ -1255,7 +1267,7 @@
   {
    "ticker": "CRWD",
    "slug": "CRWD",
-   "lastDate": "2026-12-19T12:55:40.561388+00:00",
+   "lastDate": "2026-12-25T23:56:03.889281+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -1279,13 +1291,13 @@
     }
    ],
    "influencers": [
-    "Parkevtate Vosianc CFA",
     "MarketBeat",
+    "Parkevtate Vosianc CFA",
     "BWB - Business With Brian",
     "Mark Roussin CPA"
    ],
-   "lastStated": "$232 current (stated); fair value $119; forward PE 140",
-   "nCalls": 8
+   "lastStated": "No price stated",
+   "nCalls": 9
   },
   {
    "ticker": "CRWV",
@@ -2114,6 +2126,23 @@
    ],
    "lastStated": "No price given; layer in",
    "nCalls": 5
+  },
+  {
+   "ticker": "GE",
+   "slug": "GE",
+   "lastDate": "2026-12-26T16:58:15.620275+00:00",
+   "chips": [
+    {
+     "dir": "AVOID",
+     "n": 1,
+     "avg": "$349"
+    }
+   ],
+   "influencers": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "lastStated": "Over $349 (stated)",
+   "nCalls": 1
   },
   {
    "ticker": "GH",
@@ -2957,12 +2986,12 @@
   {
    "ticker": "LRCX",
    "slug": "LRCX",
-   "lastDate": "2026-11-20T14:45:42.402720+00:00",
+   "lastDate": "2026-12-26T14:45:32.139682+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 2,
-     "avg": "$111"
+     "avg": "$98"
     },
     {
      "dir": "CONDITIONAL_BUY",
@@ -2975,8 +3004,8 @@
     "BWB - Business With Brian",
     "Mark Roussin CPA"
    ],
-   "lastStated": "~$206 (stated); DCF fair value ~$198; forward P/E 16.8",
-   "nCalls": 3
+   "lastStated": "$180 (stated); forward P/E 14.8",
+   "nCalls": 4
   },
   {
    "ticker": "LSCC",
@@ -3390,12 +3419,12 @@
   {
    "ticker": "MU",
    "slug": "MU",
-   "lastDate": "2026-12-23T12:55:46.099611+00:00",
+   "lastDate": "2026-12-26T12:55:32.139682+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 5,
-     "avg": "$423.5"
+     "avg": "$420"
     }
    ],
    "influencers": [
@@ -3405,8 +3434,8 @@
     "Mark Roussin CPA",
     "BWB - Business With Brian"
    ],
-   "lastStated": "$807 (stated); forward P/E 3.9",
-   "nCalls": 45
+   "lastStated": "$800 (stated)",
+   "nCalls": 46
   },
   {
    "ticker": "NBIS",
@@ -3677,7 +3706,7 @@
   {
    "ticker": "NVDA",
    "slug": "NVDA",
-   "lastDate": "2026-12-24T19:57:43.519422+00:00",
+   "lastDate": "2026-12-25T23:56:03.889281+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -3696,15 +3725,15 @@
     }
    ],
    "influencers": [
+    "MarketBeat",
     "Parkevtate Vosianc CFA",
     "Joseph Carlson After Hours",
     "Mark Roussin CPA",
     "Couch Investor",
-    "MarketBeat",
     "BWB - Business With Brian"
    ],
-   "lastStated": "$135 stated (down 4.6% on added export restrictions, stated); fair-value figure ",
-   "nCalls": 86
+   "lastStated": "No price stated",
+   "nCalls": 87
   },
   {
    "ticker": "NVO",
@@ -3928,7 +3957,7 @@
   {
    "ticker": "PANW",
    "slug": "PANW",
-   "lastDate": "2026-12-23T23:55:26.760391+00:00",
+   "lastDate": "2026-12-25T23:56:03.889281+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -3951,8 +3980,8 @@
     "Parkevtate Vosianc CFA",
     "BWB - Business With Brian"
    ],
-   "lastStated": "No price given in this video",
-   "nCalls": 10
+   "lastStated": "No price stated",
+   "nCalls": 11
   },
   {
    "ticker": "PAYS",
@@ -4194,7 +4223,7 @@
   {
    "ticker": "PYPL",
    "slug": "PYPL",
-   "lastDate": "2026-11-12T11:55:40.914585+00:00",
+   "lastDate": "2026-12-26T15:58:15.620275+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -4208,12 +4237,12 @@
     }
    ],
    "influencers": [
-    "The German Value Investor",
     "Parkevtate Vosianc CFA",
+    "The German Value Investor",
     "Couch Investor"
    ],
-   "lastStated": "~$60 (as captioned)",
-   "nCalls": 3
+   "lastStated": "$55 (stated); forward P/E 9.4",
+   "nCalls": 4
   },
   {
    "ticker": "QCOM",
@@ -4908,6 +4937,23 @@
    ],
    "lastStated": "$86 (stated, down $5 today; ~$91 before, ATH >$235 / intraday $291 earlier this ",
    "nCalls": 12
+  },
+  {
+   "ticker": "SNOW",
+   "slug": "SNOW",
+   "lastDate": "2026-12-25T23:56:03.889281+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "MarketBeat"
+   ],
+   "lastStated": "No price stated",
+   "nCalls": 1
   },
   {
    "ticker": "SOFI",
@@ -6068,15 +6114,15 @@
    "name": "MarketBeat",
    "handle": "@marketbeatmedia",
    "slug": "MarketBeat",
-   "nCalls": 225,
-   "nVideos": 75
+   "nCalls": 233,
+   "nVideos": 76
   },
   {
    "name": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
    "slug": "Parkevtate_Vosianc_CFA",
-   "nCalls": 467,
-   "nVideos": 388
+   "nCalls": 473,
+   "nVideos": 392
   },
   {
    "name": "The German Value Investor",
@@ -6087,6 +6133,56 @@
   }
  ],
  "videos": [
+  {
+   "id": "mdZZYhPyIaM",
+   "title": "Is GE Aerospace an Undervalued Stock to Buy Before 2027? | GE Stock Analysis",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-26T16:58:15.620275+00:00",
+   "nCalls": 1
+  },
+  {
+   "id": "OOwzCSC21vM",
+   "title": "2 FinTech Stocks Investors Can Buy for 2027 and Beyond",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-26T15:58:15.620275+00:00",
+   "nCalls": 2
+  },
+  {
+   "id": "PvW_hge-Rn8",
+   "title": "Is Lam Research Stock an Undervalued Semiconductor Stock to Buy? | LCRX Stock Analysis",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-26T14:45:32.139682+00:00",
+   "nCalls": 1
+  },
+  {
+   "id": "PzvIPT7BZjc",
+   "title": "Great News for Micron Stock Investors! | MU Stock Analysis",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-26T12:55:32.139682+00:00",
+   "nCalls": 2
+  },
+  {
+   "id": "744NFXGg8Rc",
+   "title": "The 3 Biggest Investing Opportunities of 2027",
+   "creator": "MarketBeat",
+   "channels": [
+    "MarketBeat"
+   ],
+   "published_at": "2026-12-25T23:56:03.889281+00:00",
+   "nCalls": 8
+  },
   {
    "id": "EsXIp_eaNU8",
    "title": "GET READY! The Next 6 Days of Trading Could RESET the Entire Market",
