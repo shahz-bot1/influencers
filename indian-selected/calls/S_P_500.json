@@ -3,6 +3,22 @@
  "slug": "S_P_500",
  "calls": [
   {
+   "video_id": "qckNXVLtmjc",
+   "channel": "Akshat Shrivastava",
+   "handle": "@AkshatZayn",
+   "video_title": "Market outlook for 2027 (best investments!)",
+   "published_at": "2026-12-25T15:26:11.432649+00:00",
+   "analyzed_at": "2026-12-26T01:30:00+00:00",
+   "ticker": "S&P 500",
+   "direction": "BUY",
+   "price_at_call": "not stated (2027 target range 7,500-8,300, +2% to +13% in local currency)",
+   "thesis": "SPY band is typically narrow, so SIP/dollar-cost-average monthly; ~10-11% expected returns, better than Nifty on a currency-adjusted basis after INR depreciation. Great diversification instrument.",
+   "base_case": "SIP through 2027.",
+   "bull_case": "Currency-adjusted return beats Nifty 50.",
+   "bear_case": "Local-currency gain at the low end (+2%) disappoints.",
+   "note": "Reiterated BUY (12 Dec 2026)."
+  },
+  {
    "video_id": "pU9L9LXgkdo",
    "channel": "Akshat Shrivastava",
    "handle": "@AkshatZayn",
