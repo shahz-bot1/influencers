@@ -3,6 +3,22 @@
  "slug": "NVDA",
  "calls": [
   {
+   "video_id": "qckNXVLtmjc",
+   "channel": "Akshat Shrivastava",
+   "handle": "@AkshatZayn",
+   "video_title": "Market outlook for 2027 (best investments!)",
+   "published_at": "2026-12-25T15:26:11.432649+00:00",
+   "analyzed_at": "2026-12-26T01:30:00+00:00",
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "price_at_call": "not stated (down 40-50% from peak, stated; chart example ~250 to ~120)",
+   "thesis": "High-quality AI stock available 40-50% from peak: \"Is it a buy? 100% for me.\" AI earnings growth must slow (a $4 trillion company cannot grow 70% CAGR forever, maybe 40-50%), and the 30-50% drawdowns already price that slowdown in; great time to add chip stocks.",
+   "base_case": "Buy the deep correction; AI stocks volatile for 2-3 years, returns depend on buying level.",
+   "bull_case": "Earnings slowdown is priced in and the stock runs up even on negative news.",
+   "bear_case": "AI range is -25% to +35% for 2027; bought at the top, drawdowns are severe.",
+   "note": "Reiterated BUY (20 Dec 2026 @ $140 stated then)."
+  },
+  {
    "video_id": "yGYaeIb_59g",
    "channel": "Akshat Shrivastava",
    "handle": "@AkshatZayn",
