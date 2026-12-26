@@ -1,0 +1,47 @@
+{
+ "video_id": "OOwzCSC21vM",
+ "title": "2 FinTech Stocks Investors Can Buy for 2027 and Beyond",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-26T15:58:15.620275+00:00",
+ "summary": "Parkevtate highlights two fintech buying opportunities despite higher rates, slowing macro growth and weaker consumer sentiment, arguing rate rises will be short-lived. Affirm, the buy-now-pay-later company, trades at a stated $68 versus DCF fair value over $76 even with a beta of 2.75, and at forward P/E 13.9; he calls BNPL a two-sided win for consumers and merchants, with $4.3bn trailing revenue and faster growth than PayPal. PayPal trades at $55 versus fair value over $78 and forward P/E 9.4; he used to own it and sold to allocate elsewhere. PayPal benefits as shopping moves online and has 400m monthly active accounts (captions first garble this as 4m, then correct it) and $34bn trailing revenue, but has no real in-person advantage and faces rising competition. He forecasts two Fed rate increases in 2027, with cuts possibly discussed in the second half; the caption file ends mid-sentence there, so any closing remarks are missing. Calls: AFRM BUY reiterated at $68, fair value over $76, no flip; PYPL BUY reiterated at $55, fair value over $78, no flip.",
+ "calls": [
+  {
+   "video_id": "OOwzCSC21vM",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "2 FinTech Stocks Investors Can Buy for 2027 and Beyond",
+   "published_at": "2026-12-26T15:58:15.620275+00:00",
+   "analyzed_at": "2026-12-26T23:00:00+00:00",
+   "collab": false,
+   "ticker": "AFRM",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "Reiterated BUY (was BUY 19 Oct; no flip)",
+   "price_at_call": "$68 (stated); forward P/E 13.9",
+   "fair_value": "Over $76 (DCF, stated)",
+   "thesis": "BUY reiterated: Affirm at $68 vs DCF fair value over $76, even with beta 2.75 and higher rates/risk embedded; forward P/E 13.9. Buy-now-pay-later is a two-sided win for consumers and merchants. Revenue $4.3bn TTM, growing faster than PayPal. Caption file ends mid-sentence during his rate forecast, so closing remarks are missing.",
+   "base_case": "BNPL helps consumers buy larger items and merchants make sales they otherwise would not; online shopping tailwind.",
+   "bull_case": "Undervalued on DCF and forward P/E despite high beta; faster growth than PayPal.",
+   "bear_case": "Beta 2.75, higher rates and slowing macro/consumer sentiment; he forecasts two Fed hikes in 2027 before possible cuts in H2."
+  },
+  {
+   "video_id": "OOwzCSC21vM",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "2 FinTech Stocks Investors Can Buy for 2027 and Beyond",
+   "published_at": "2026-12-26T15:58:15.620275+00:00",
+   "analyzed_at": "2026-12-26T23:00:00+00:00",
+   "collab": false,
+   "ticker": "PYPL",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "Reiterated BUY (was BUY 30 Sep; no flip)",
+   "price_at_call": "$55 (stated); forward P/E 9.4",
+   "fair_value": "Over $78 (DCF, stated)",
+   "thesis": "BUY reiterated: PayPal at $55 vs DCF fair value over $78, forward P/E 9.4, meaningful upside; he used to own it and sold to allocate elsewhere. Benefits from online shopping growth and 400m monthly active accounts (caption first garbles as 4m, then corrects), $34bn TTM revenue, but no real in-person advantage and competition is rising. Caption file ends mid-sentence during his rate forecast.",
+   "base_case": "Online-shopping tailwind and huge account base support checkout share.",
+   "bull_case": "Large DCF discount and single-digit forward P/E.",
+   "bear_case": "Competition, weak in-person position, higher rates/macro; two Fed hikes forecast for 2027 before possible H2 cuts."
+  }
+ ]
+}
