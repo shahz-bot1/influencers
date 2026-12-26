@@ -3,6 +3,25 @@
  "slug": "NVDA",
  "calls": [
   {
+   "video_id": "744NFXGg8Rc",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "guest": "Thomas Hughes (MarketBeat analyst)",
+   "video_title": "The 3 Biggest Investing Opportunities of 2027",
+   "published_at": "2026-12-25T23:56:03.889281+00:00",
+   "analyzed_at": "2026-12-26T07:00:00+00:00",
+   "collab": false,
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "flip": true,
+   "stance_flip": "UNCERTAIN (25 Dec, Chris Markoch) -> BUY (Thomas Hughes); guest change, channel-level flip",
+   "price_at_call": "No price stated",
+   "thesis": "BUY, flip at channel level from UNCERTAIN 25 Dec (different guest). Thomas Hughes: AI infrastructure rebounds as primary 2027 story after severe correction; Nvidia amid fastest product ramp in history, Blackwell/Rubin deploying faster, huge capacity ramp coming.",
+   "base_case": "Winners embedded in multi-year product cycles show accelerating results and margin expansion over next 3-5 quarters.",
+   "bull_case": "Capacity coming online converts backlogs to revenue/earnings; triple-digit growth cited for winners.",
+   "bear_case": "China import/export restrictions force revenue outlook reset; data-centre backlash and rates are headwinds, though he says fears are priced in."
+  },
+  {
    "video_id": "4SrKw8CJ1fE",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -1488,28 +1507,28 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "MarketBeat",
    "idx": 0
   },
   {
-   "channel": "Joseph Carlson After Hours",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 1
   },
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Joseph Carlson After Hours",
    "idx": 2
   },
   {
-   "channel": "Couch Investor",
+   "channel": "Mark Roussin CPA",
    "idx": 3
   },
   {
-   "channel": "MarketBeat",
-   "idx": 11
+   "channel": "Couch Investor",
+   "idx": 4
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 26
+   "idx": 27
   }
  ]
 }
