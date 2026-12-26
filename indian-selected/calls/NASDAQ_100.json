@@ -3,6 +3,23 @@
  "slug": "NASDAQ_100",
  "calls": [
   {
+   "video_id": "qckNXVLtmjc",
+   "channel": "Akshat Shrivastava",
+   "handle": "@AkshatZayn",
+   "video_title": "Market outlook for 2027 (best investments!)",
+   "published_at": "2026-12-25T15:26:11.432649+00:00",
+   "analyzed_at": "2026-12-26T01:30:00+00:00",
+   "ticker": "NASDAQ 100",
+   "direction": "CONDITIONAL_BUY",
+   "price_at_call": "not stated",
+   "thesis": "QQQ is a very good asset but channel-trade it, do not SIP: wide ~20% range, clearly over/undervalued at extremes. Buy in bulk below the 200 DMA / at support (50/200 DMA), or simply only when 15% down from the top; exit some capital at the top of the range. ~18% dollar CAGR since 2007 vs ~9% for Nifty 50.",
+   "base_case": "Rotate capital in the channel; bulk-buy supports, trim range tops.",
+   "bull_case": "Long-run ~18% CAGR trend continues for those who buy supports.",
+   "bear_case": "SIPing a volatile asset at highs; range tops give back gains.",
+   "note": "FLIP (qualification): was BUY on 20 Dec 2026; now CONDITIONAL_BUY — channel-trade only, no SIP, buy 15% down / below 200 DMA.",
+   "flip": true
+  },
+  {
    "video_id": "yGYaeIb_59g",
    "channel": "Akshat Shrivastava",
    "handle": "@AkshatZayn",
@@ -136,7 +153,7 @@
   },
   {
    "channel": "Rahul Jain",
-   "idx": 6
+   "idx": 7
   }
  ]
 }
