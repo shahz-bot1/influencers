@@ -4,6 +4,54 @@
  "slug": "Parkevtate_Vosianc_CFA",
  "calls": [
   {
+   "ticker": "GE",
+   "tickerSlug": "GE",
+   "direction": "AVOID",
+   "date": "2026-12-26T16:58:15.620275+00:00",
+   "price": "Over $349 (stated)",
+   "video_id": "mdZZYhPyIaM"
+  },
+  {
+   "ticker": "AFRM",
+   "tickerSlug": "AFRM",
+   "direction": "BUY",
+   "date": "2026-12-26T15:58:15.620275+00:00",
+   "price": "$68 (stated); forward P/E 13.9",
+   "video_id": "OOwzCSC21vM"
+  },
+  {
+   "ticker": "PYPL",
+   "tickerSlug": "PYPL",
+   "direction": "BUY",
+   "date": "2026-12-26T15:58:15.620275+00:00",
+   "price": "$55 (stated); forward P/E 9.4",
+   "video_id": "OOwzCSC21vM"
+  },
+  {
+   "ticker": "LRCX",
+   "tickerSlug": "LRCX",
+   "direction": "BUY",
+   "date": "2026-12-26T14:45:32.139682+00:00",
+   "price": "$180 (stated); forward P/E 14.8",
+   "video_id": "PvW_hge-Rn8"
+  },
+  {
+   "ticker": "MU",
+   "tickerSlug": "MU",
+   "direction": "BUY",
+   "date": "2026-12-26T12:55:32.139682+00:00",
+   "price": "$800 (stated)",
+   "video_id": "PzvIPT7BZjc"
+  },
+  {
+   "ticker": "CCL",
+   "tickerSlug": "CCL",
+   "direction": "BUY",
+   "date": "2026-12-26T12:55:32.139682+00:00",
+   "price": "No price stated",
+   "video_id": "PzvIPT7BZjc"
+  },
+  {
    "ticker": "PLTR",
    "tickerSlug": "PLTR",
    "direction": "BUY",
