@@ -1,0 +1,31 @@
+{
+ "ticker": "GE",
+ "slug": "GE",
+ "calls": [
+  {
+   "video_id": "mdZZYhPyIaM",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Is GE Aerospace an Undervalued Stock to Buy Before 2027? | GE Stock Analysis",
+   "published_at": "2026-12-26T16:58:15.620275+00:00",
+   "analyzed_at": "2026-12-26T23:00:00+00:00",
+   "collab": false,
+   "ticker": "GE",
+   "direction": "AVOID",
+   "flip": false,
+   "stance_flip": "First tracked; no flip",
+   "price_at_call": "Over $349 (stated)",
+   "fair_value": "$204 (DCF, stated)",
+   "thesis": "AVOID, first tracked: not a buying opportunity going into 2027. Forward P/E over 37 (30-40 range in 2026) is too much for ~16% forecast EPS growth, and his DCF puts fair value at about $204 vs a market price over $349. Durable, visible earnings from long engine/service contracts and >18% operating margin, but 2026 end-market demand is struggling, takeoffs were flat, oil/geopolitics limit 2027 airline growth, margin guided flat, and balance sheet has almost $20bn long-term debt vs over $8.7bn cash/short-term holdings (caption cuts off).",
+   "base_case": "Analysts forecast ~16% EPS growth for several years; long contracts give earnings visibility.",
+   "bull_case": "Durable service revenue, >18% operating margin, rotation from AI/semiconductors into non-AI names supports valuation.",
+   "bear_case": "Forward P/E >37 and DCF $204 vs >$349; flat takeoffs, high oil, geopolitical conflict, flat 2027 margin guide, sizeable debt/obligations."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 0
+  }
+ ]
+}
