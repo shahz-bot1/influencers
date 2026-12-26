@@ -1,0 +1,28 @@
+{
+ "video_id": "PvW_hge-Rn8",
+ "title": "Is Lam Research Stock an Undervalued Semiconductor Stock to Buy? | LCRX Stock Analysis",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-26T14:45:32.139682+00:00",
+ "summary": "Parkevtate checks whether Lam Research (title ticker 'LCRX' is LRCX) still has a margin of safety after new US export-restriction legislation, passed unanimously but not yet signed, puts its China business at risk. The stock is back to a stated $180 from a $433 peak, about 20% below his $218 DCF fair value, with forward P/E 14.8 near lows, record 37% operating margin and net cash ($7.4bn cash vs about $3.7bn long-term debt). Analysts forecast about 30% EPS growth for several years and fab spending by Micron, Samsung, SK Hynix and TSMC supports demand. The catch is that about 35% of September-quarter revenue is China and his DCF excludes the legislation's impact; if a third of profits are hit, EPS growth estimates could halve, so the safety margin is thin. Call: LRCX BUY reiterated with low conviction at $180 stated, fair value $218, no flip (was BUY 20 Nov).",
+ "calls": [
+  {
+   "video_id": "PvW_hge-Rn8",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Is Lam Research Stock an Undervalued Semiconductor Stock to Buy? | LCRX Stock Analysis",
+   "published_at": "2026-12-26T14:45:32.139682+00:00",
+   "analyzed_at": "2026-12-26T15:00:00+00:00",
+   "collab": false,
+   "ticker": "LRCX",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "Reiterated BUY (was BUY 20 Nov; no flip), low conviction",
+   "price_at_call": "$180 (stated); forward P/E 14.8",
+   "fair_value": "$218 (DCF, stated, excl. China export-law impact)",
+   "thesis": "BUY reiterated with low conviction (was BUY 20 Nov; no flip). Stock back to $180 from $433 peak, ~20% below $218 DCF fair value and forward P/E 14.8 near lows, record 37% operating margin and net cash; but ~35% of revenue is China and new US export-restriction legislation (passed unanimously, not yet signed) is not in his valuation, so margin of safety is thin.",
+   "base_case": "Analysts forecast ~30% EPS growth for several years before the legislation; fab spending by Micron/Samsung/SK Hynix/TSMC supports demand.",
+   "bull_case": "Forward P/E 14.8 vs ~30% growth; $7.4bn cash vs ~$3.7bn long-term debt gives flexibility; law may be softened before signing.",
+   "bear_case": "China ~35% of Sep-quarter revenue at risk; if a third of profits are hit, EPS growth estimates could halve; DCF excludes this risk."
+  }
+ ]
+}
