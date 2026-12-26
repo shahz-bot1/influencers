@@ -1,0 +1,28 @@
+{
+ "ticker": "XUS",
+ "slug": "XUS",
+ "calls": [
+  {
+   "video_id": "qckNXVLtmjc",
+   "channel": "Akshat Shrivastava",
+   "handle": "@AkshatZayn",
+   "video_title": "Market outlook for 2027 (best investments!)",
+   "published_at": "2026-12-25T15:26:11.432649+00:00",
+   "analyzed_at": "2026-12-26T01:30:00+00:00",
+   "ticker": "XUS",
+   "direction": "BUY",
+   "price_at_call": "not stated",
+   "thesis": "Developed-markets ex-US index (Australia, Japan etc., no emerging-market exposure; captions render it XUS/EXUS): did well last year, expected to be a good defence in 2027 and diversifies away from over-investment in S&P 500/QQQ. \"It's a clear buy for me.\"",
+   "base_case": "Add in 2027 as a diversifier/defence alongside US exposure.",
+   "bull_case": "Developed ex-US keeps outperforming as a defensive diversifier.",
+   "bear_case": "US tech runs again and ex-US lags.",
+   "note": "First tracked call on this ticker. Ticker as stated in captions (XUS/EXUS); exact fund not named."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Akshat Shrivastava",
+   "idx": 0
+  }
+ ]
+}
