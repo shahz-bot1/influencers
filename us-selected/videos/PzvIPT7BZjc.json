@@ -1,0 +1,47 @@
+{
+ "video_id": "PzvIPT7BZjc",
+ "title": "Great News for Micron Stock Investors! | MU Stock Analysis",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-26T12:55:32.139682+00:00",
+ "summary": "Parkevtate updates Micron after another record quarter: 87% gross margin for a third straight quarter, revenue $63.6bn up 366% year on year, 29 strategic customer agreements and a $172bn RPO floor that he says extend the memory cycle, with floor/ceiling long-term pricing locking in capacity near current levels for years. He highlights aggressive buybacks, about $19bn in eight days to 17 Dec with about $52bn authorisation remaining, as a signal to competitors. He owns shares, is interested in adding, and is not selling near the stated $800, though he might sell at $1,000-$1,100. The bear case is that near-90% margins are unsustainable and a sales/profit drop is inevitable in a couple of years as capacity builds, though he expects a temporary drawdown rather than a permanent one. Calls: MU BUY reiterated at highest conviction, $800 stated, fair value $1,150, no flip; CCL BUY reiterated in a brief closing mention after Carnival's results, no price stated.",
+ "calls": [
+  {
+   "video_id": "PzvIPT7BZjc",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Great News for Micron Stock Investors! | MU Stock Analysis",
+   "published_at": "2026-12-26T12:55:32.139682+00:00",
+   "analyzed_at": "2026-12-26T15:00:00+00:00",
+   "collab": false,
+   "ticker": "MU",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "Reiterated BUY, highest conviction (last explicit BUY 23 Dec; 24 Dec was a no-call update; no flip)",
+   "price_at_call": "$800 (stated)",
+   "fair_value": "$1,150 (stated)",
+   "thesis": "BUY reiterated at highest conviction, owns shares and interested in adding, not selling near $800 (might sell at $1,000-$1,100). Gross margin 87% for a third straight quarter, revenue $63.6bn +366% YoY, 29 strategic customer agreements and $172bn RPO floor extend the cycle; ~$19bn buyback in 8 days to 17 Dec, ~$52bn authorisation remaining.",
+   "base_case": "Another record quarter guided; long-term agreements with floor/ceiling pricing lock in capacity and pricing near current levels for years.",
+   "bull_case": "Buybacks at undervalued prices, capacity expansion signalling competitors, demand certainty from strategic agreements.",
+   "bear_case": "Margins near 90% are unsustainable; sales/profit drop is inevitable in a couple of years as capacity builds, though he expects a temporary drawdown, not permanent."
+  },
+  {
+   "video_id": "PzvIPT7BZjc",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Great News for Micron Stock Investors! | MU Stock Analysis",
+   "published_at": "2026-12-26T12:55:32.139682+00:00",
+   "analyzed_at": "2026-12-26T15:00:00+00:00",
+   "collab": false,
+   "ticker": "CCL",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "Reiterated BUY in brief closing mention (was BUY previously; no flip)",
+   "price_at_call": "No price stated",
+   "fair_value": "",
+   "thesis": "BUY reiterated in passing at the end of the Micron video: Carnival reported great results that morning, stock up, and he has had it ranked as a buying opportunity. No price or thesis given in this video.",
+   "base_case": "",
+   "bull_case": "",
+   "bear_case": ""
+  }
+ ]
+}
