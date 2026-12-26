@@ -1,0 +1,31 @@
+{
+ "ticker": "SNOW",
+ "slug": "SNOW",
+ "calls": [
+  {
+   "video_id": "744NFXGg8Rc",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "guest": "Thomas Hughes (MarketBeat analyst)",
+   "video_title": "The 3 Biggest Investing Opportunities of 2027",
+   "published_at": "2026-12-25T23:56:03.889281+00:00",
+   "analyzed_at": "2026-12-26T07:00:00+00:00",
+   "collab": false,
+   "ticker": "SNOW",
+   "direction": "BUY",
+   "flip": true,
+   "stance_flip": "UNCERTAIN (10 Dec) -> BUY; channel-level flip",
+   "price_at_call": "No price stated",
+   "thesis": "BUY, flip from UNCERTAIN 10 Dec. Snowflake fits orchestration/data layer: data moat/lake, lets enterprises use outside models safely inside its ecosystem with compliance control.",
+   "base_case": "Enterprises need control over data given to AI; orchestration ties into cyber theme.",
+   "bull_case": "Compliant, safe AI adoption drives demand.",
+   "bear_case": "Software names lagging AI capacity or without proprietary data can be disrupted / fall by wayside."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "MarketBeat",
+   "idx": 0
+  }
+ ]
+}
