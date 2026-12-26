@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:34:15.341639+00:00",
+ "updated": "2026-12-26T01:29:22.896043+00:00",
  "tickers": [
   {
    "ticker": "AVGO",
@@ -38,12 +38,12 @@
   {
    "ticker": "GOLD",
    "slug": "GOLD",
-   "lastDate": "2026-12-20T15:26:21.917720+00:00",
+   "lastDate": "2026-12-25T15:26:11.432649+00:00",
    "chips": [
     {
-     "dir": "CONDITIONAL_BUY",
+     "dir": "BUY",
      "n": 1,
-     "avg": null
+     "avg": "₹35"
     },
     {
      "dir": "AVOID",
@@ -56,7 +56,7 @@
     "Rahul Jain"
    ],
    "lastStated": "Rs 1,50,000 (stated as current price)",
-   "nCalls": 6
+   "nCalls": 7
   },
   {
    "ticker": "GOOGL",
@@ -144,6 +144,40 @@
    "nCalls": 1
   },
   {
+   "ticker": "INDIA REAL ESTATE",
+   "slug": "INDIA_REAL_ESTATE",
+   "lastDate": "2026-12-25T15:26:11.432649+00:00",
+   "chips": [
+    {
+     "dir": "AVOID",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Akshat Shrivastava"
+   ],
+   "lastStated": "",
+   "nCalls": 1
+  },
+  {
+   "ticker": "INDIA SMALL/MID CAPS",
+   "slug": "INDIA_SMALL_MID_CAPS",
+   "lastDate": "2026-12-25T15:26:11.432649+00:00",
+   "chips": [
+    {
+     "dir": "AVOID",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Akshat Shrivastava"
+   ],
+   "lastStated": "",
+   "nCalls": 1
+  },
+  {
    "ticker": "INDIA SMALL/MIDCAP",
    "slug": "INDIA_SMALL_MIDCAP",
    "lastDate": "2026-09-23T20:54:12.349385+00:00",
@@ -197,12 +231,12 @@
   {
    "ticker": "NASDAQ 100",
    "slug": "NASDAQ_100",
-   "lastDate": "2026-12-20T15:26:21.917720+00:00",
+   "lastDate": "2026-12-25T15:26:11.432649+00:00",
    "chips": [
     {
-     "dir": "BUY",
+     "dir": "CONDITIONAL_BUY",
      "n": 1,
-     "avg": "₹17"
+     "avg": null
     },
     {
      "dir": "HOLD",
@@ -215,7 +249,7 @@
     "Rahul Jain"
    ],
    "lastStated": "",
-   "nCalls": 8
+   "nCalls": 9
   },
   {
    "ticker": "NIFTY 100",
@@ -254,19 +288,20 @@
   {
    "ticker": "NIFTY 50",
    "slug": "NIFTY_50",
-   "lastDate": "2026-12-23T14:26:25.940271+00:00",
+   "lastDate": "2026-12-25T15:26:11.432649+00:00",
    "chips": [
     {
      "dir": "BUY",
-     "n": 1,
-     "avg": "₹2,027"
+     "n": 2,
+     "avg": "₹13,736.5"
     }
    ],
    "influencers": [
+    "Akshat Shrivastava",
     "Rahul Jain"
    ],
    "lastStated": "",
-   "nCalls": 3
+   "nCalls": 4
   },
   {
    "ticker": "NIFTY BANK",
@@ -526,19 +561,19 @@
   {
    "ticker": "NVDA",
    "slug": "NVDA",
-   "lastDate": "2026-12-20T15:26:21.917720+00:00",
+   "lastDate": "2026-12-25T15:26:11.432649+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 1,
-     "avg": "₹140"
+     "avg": "₹40"
     }
    ],
    "influencers": [
     "Akshat Shrivastava"
    ],
    "lastStated": "$140 (stated current; peak ~$220-230 stated)",
-   "nCalls": 4
+   "nCalls": 5
   },
   {
    "ticker": "PHYSICAL AI",
@@ -560,19 +595,36 @@
   {
    "ticker": "S&P 500",
    "slug": "S_P_500",
-   "lastDate": "2026-12-12T15:26:22.089702+00:00",
+   "lastDate": "2026-12-25T15:26:11.432649+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 1,
-     "avg": "₹14"
+     "avg": "₹2,027"
     }
    ],
    "influencers": [
     "Akshat Shrivastava"
    ],
    "lastStated": "",
-   "nCalls": 3
+   "nCalls": 4
+  },
+  {
+   "ticker": "SILVER",
+   "slug": "SILVER",
+   "lastDate": "2026-12-25T15:26:11.432649+00:00",
+   "chips": [
+    {
+     "dir": "AVOID",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Akshat Shrivastava"
+   ],
+   "lastStated": "",
+   "nCalls": 1
   },
   {
    "ticker": "SOXX",
@@ -611,10 +663,10 @@
   {
    "ticker": "US AI STOCKS",
    "slug": "US_AI_STOCKS",
-   "lastDate": "2026-12-20T15:26:21.917720+00:00",
+   "lastDate": "2026-12-25T15:26:11.432649+00:00",
    "chips": [
     {
-     "dir": "BUY",
+     "dir": "CONDITIONAL_BUY",
      "n": 1,
      "avg": null
     },
@@ -629,7 +681,7 @@
     "Rahul Jain"
    ],
    "lastStated": "",
-   "nCalls": 5
+   "nCalls": 6
   },
   {
    "ticker": "WEALTH MANAGEMENT / CAPITAL MARKET STOCKS",
@@ -647,6 +699,23 @@
    ],
    "lastStated": "",
    "nCalls": 1
+  },
+  {
+   "ticker": "XUS",
+   "slug": "XUS",
+   "lastDate": "2026-12-25T15:26:11.432649+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Akshat Shrivastava"
+   ],
+   "lastStated": "",
+   "nCalls": 1
   }
  ],
  "influencers": [
@@ -654,8 +723,8 @@
    "name": "Akshat Shrivastava",
    "handle": "@AkshatZayn",
    "slug": "Akshat_Shrivastava",
-   "nCalls": 33,
-   "nVideos": 18
+   "nCalls": 43,
+   "nVideos": 19
   },
   {
    "name": "Rahul Jain",
@@ -673,6 +742,16 @@
   }
  ],
  "videos": [
+  {
+   "id": "qckNXVLtmjc",
+   "title": "Market outlook for 2027 (best investments!)",
+   "creator": "Akshat Shrivastava",
+   "channels": [
+    "Akshat Shrivastava"
+   ],
+   "published_at": "2026-12-25T15:26:11.432649+00:00",
+   "nCalls": 10
+  },
   {
    "id": "XcaeAyk9YIU",
    "title": "Don’t Ignore These 5 GREAT Investment Opportunities For 2027 | MUST WATCH | Rahul Jain",
