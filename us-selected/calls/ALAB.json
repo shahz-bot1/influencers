@@ -3,6 +3,25 @@
  "slug": "ALAB",
  "calls": [
   {
+   "video_id": "744NFXGg8Rc",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "guest": "Thomas Hughes (MarketBeat analyst)",
+   "video_title": "The 3 Biggest Investing Opportunities of 2027",
+   "published_at": "2026-12-25T23:56:03.889281+00:00",
+   "analyzed_at": "2026-12-26T07:00:00+00:00",
+   "collab": false,
+   "ticker": "ALAB",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (was BUY 2 Dec); no flip",
+   "price_at_call": "No price stated",
+   "thesis": "BUY reiterated. Astera Labs named with Credo for critical rack/server/data-centre connectivity, forecasting business acceleration over next 2-3 quarters.",
+   "base_case": "Connectivity demand rises with GPU capacity ramp.",
+   "bull_case": "Forecast acceleration through year-end.",
+   "bear_case": "Same AI correction / design-win risk as sector."
+  },
+  {
    "video_id": "j0KBL2vYb6w",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
@@ -57,7 +76,7 @@
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 1
+   "idx": 2
   }
  ]
 }
