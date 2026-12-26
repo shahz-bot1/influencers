@@ -3,6 +3,23 @@
  "slug": "NIFTY_50",
  "calls": [
   {
+   "video_id": "qckNXVLtmjc",
+   "channel": "Akshat Shrivastava",
+   "handle": "@AkshatZayn",
+   "video_title": "Market outlook for 2027 (best investments!)",
+   "published_at": "2026-12-25T15:26:11.432649+00:00",
+   "analyzed_at": "2026-12-26T01:30:00+00:00",
+   "ticker": "NIFTY 50",
+   "direction": "BUY",
+   "price_at_call": "not stated (index ~25,446 stated; 2027 target range 26,500-29,000, +4% to +14%)",
+   "thesis": "Valuations fair (forward PE ~19-20, profit growth ~13-14% expected); poor last 2.5 years, negative in currency terms. Narrow consolidating band, so SIP works; expect ~10% in dollar terms. \"Nifty 50 is good. Just run your SIPs.\" Pick high-quality stocks with a 3-5 year view.",
+   "base_case": "SIP through 2027 for ~10% dollar returns; diversification instrument, not an 18% compounder.",
+   "bull_case": "Freak event (AI bubble bursts, money flows to India) rallies Nifty hard.",
+   "bear_case": "INR depreciates 3-4% a year; no 18%+ long-run return from Nifty.",
+   "note": "FLIP: was UNCERTAIN on 20 Dec 2026; now BUY via SIP — fair valuation, narrow band suits SIPs.",
+   "flip": true
+  },
+  {
    "video_id": "XcaeAyk9YIU",
    "channel": "Rahul Jain",
    "handle": "@torahulj",
@@ -52,8 +69,12 @@
  ],
  "byInf": [
   {
-   "channel": "Rahul Jain",
+   "channel": "Akshat Shrivastava",
    "idx": 0
+  },
+  {
+   "channel": "Rahul Jain",
+   "idx": 1
   }
  ]
 }
