@@ -1,0 +1,28 @@
+{
+ "ticker": "INDIA REAL ESTATE",
+ "slug": "INDIA_REAL_ESTATE",
+ "calls": [
+  {
+   "video_id": "qckNXVLtmjc",
+   "channel": "Akshat Shrivastava",
+   "handle": "@AkshatZayn",
+   "video_title": "Market outlook for 2027 (best investments!)",
+   "published_at": "2026-12-25T15:26:11.432649+00:00",
+   "analyzed_at": "2026-12-26T01:30:00+00:00",
+   "ticker": "INDIA REAL ESTATE",
+   "direction": "AVOID",
+   "price_at_call": "not stated",
+   "thesis": "India homes: \"not great\" — on an INR-depreciation/USD-adjusted basis the return (capital appreciation plus rental yield combined) is not much.",
+   "base_case": "Avoid as an investment for 2027.",
+   "bull_case": "Local prices/rents surprise up.",
+   "bear_case": "Currency-adjusted return stays poor.",
+   "note": "First tracked call on this ticker."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Akshat Shrivastava",
+   "idx": 0
+  }
+ ]
+}
