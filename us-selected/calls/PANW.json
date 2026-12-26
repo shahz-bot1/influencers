@@ -3,6 +3,25 @@
  "slug": "PANW",
  "calls": [
   {
+   "video_id": "744NFXGg8Rc",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "guest": "Thomas Hughes (MarketBeat analyst)",
+   "video_title": "The 3 Biggest Investing Opportunities of 2027",
+   "published_at": "2026-12-25T23:56:03.889281+00:00",
+   "analyzed_at": "2026-12-26T07:00:00+00:00",
+   "collab": false,
+   "ticker": "PANW",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (was BUY 24 Dec); no flip",
+   "price_at_call": "No price stated",
+   "thesis": "BUY reiterated. Palo Alto platformization for several years, combining services into single pane; largest cyber name by market cap yet only ~7-8% share, so consolidation runway remains.",
+   "base_case": "Platformization is the 2027 driver.",
+   "bull_case": "Share gains as hundreds of legacy vendors consolidate.",
+   "bear_case": "Even leaders hold small share; competition intense."
+  },
+  {
    "video_id": "TAadimLhnfk",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
@@ -168,11 +187,11 @@
   },
   {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 1
+   "idx": 2
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 6
+   "idx": 7
   }
  ]
 }
