@@ -3,6 +3,25 @@
  "slug": "CRDO",
  "calls": [
   {
+   "video_id": "744NFXGg8Rc",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "guest": "Thomas Hughes (MarketBeat analyst)",
+   "video_title": "The 3 Biggest Investing Opportunities of 2027",
+   "published_at": "2026-12-25T23:56:03.889281+00:00",
+   "analyzed_at": "2026-12-26T07:00:00+00:00",
+   "collab": false,
+   "ticker": "CRDO",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "CONDITIONAL_BUY (28 Nov) -> BUY; bullish upgrade, not a stance flip",
+   "price_at_call": "No price stated",
+   "thesis": "BUY. Credo named with Astera Labs: connectivity technology critical inside racks/servers and between data centres; forecasting acceleration over next 2-3 quarters, potentially through year-end.",
+   "base_case": "GPU build-out needs connectivity devices at scale.",
+   "bull_case": "Acceleration in business forecast.",
+   "bear_case": "Companies without secured multi-year design wins get left behind; speculative names must prove scale production."
+  },
+  {
    "video_id": "Ntur-NHiTLw",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -173,24 +192,24 @@
  ],
  "byInf": [
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "MarketBeat",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Mark Roussin CPA",
    "idx": 1
   },
   {
-   "channel": "Couch Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 2
   },
   {
-   "channel": "MarketBeat",
+   "channel": "Couch Investor",
    "idx": 3
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 4
+   "idx": 5
   }
  ]
 }
