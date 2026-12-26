@@ -1,0 +1,28 @@
+{
+ "ticker": "SILVER",
+ "slug": "SILVER",
+ "calls": [
+  {
+   "video_id": "qckNXVLtmjc",
+   "channel": "Akshat Shrivastava",
+   "handle": "@AkshatZayn",
+   "video_title": "Market outlook for 2027 (best investments!)",
+   "published_at": "2026-12-25T15:26:11.432649+00:00",
+   "analyzed_at": "2026-12-26T01:30:00+00:00",
+   "ticker": "SILVER",
+   "direction": "AVOID",
+   "price_at_call": "not stated",
+   "thesis": "\"I don't buy silver. I'm not interested\": industrial demand vanished after last year and it corrected; no investment thesis on tier-B assets. For commodities he would always buy gold; for crypto, only Bitcoin.",
+   "base_case": "Avoid; gold is the commodity to own.",
+   "bull_case": "Industrial demand returns.",
+   "bear_case": "Demand stays vanished; tier-B asset with no thesis.",
+   "note": "First tracked call on this ticker."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Akshat Shrivastava",
+   "idx": 0
+  }
+ ]
+}
