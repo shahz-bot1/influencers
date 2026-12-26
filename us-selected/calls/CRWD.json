@@ -3,6 +3,25 @@
  "slug": "CRWD",
  "calls": [
   {
+   "video_id": "744NFXGg8Rc",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "guest": "Thomas Hughes (MarketBeat analyst)",
+   "video_title": "The 3 Biggest Investing Opportunities of 2027",
+   "published_at": "2026-12-25T23:56:03.889281+00:00",
+   "analyzed_at": "2026-12-26T07:00:00+00:00",
+   "collab": false,
+   "ticker": "CRWD",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (was BUY 16 Dec); no flip",
+   "price_at_call": "No price stated",
+   "thesis": "BUY reiterated. Cybersecurity is number-one software layer for 2027; demand drives consolidation, CrowdStrike named among consolidators (captions say buying Zscaler — unverified) and close behind Palo Alto in share.",
+   "base_case": "Enterprises must protect at all levels/vectors; consolidation to next-gen platforms.",
+   "bull_case": "Cyber demand plus acquisitions; higher-margin next-gen business.",
+   "bear_case": "Fractured market; smaller players without scale struggle or get rolled up."
+  },
+  {
    "video_id": "3m4WBhyMwIo",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -125,20 +144,20 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "MarketBeat",
    "idx": 0
   },
   {
-   "channel": "MarketBeat",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 1
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 3
+   "idx": 4
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 5
+   "idx": 6
   }
  ]
 }
