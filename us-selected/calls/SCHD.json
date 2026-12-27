@@ -3,6 +3,24 @@
  "slug": "SCHD",
  "calls": [
   {
+   "video_id": "gFZlSfWYFR4",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "Buy SCHD Now, Thank Yourself in 10 Years (Here's the Math)",
+   "published_at": "2026-12-27T15:00:48.426473+00:00",
+   "analyzed_at": "2026-12-27T15:00:00+00:00",
+   "collab": false,
+   "ticker": "SCHD",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "Reiterated BUY (was BUY 22 Dec; no flip)",
+   "price_at_call": "~$34 (stated, over $34 and change); 3.1% trailing yield, ~3.3% 30-day SEC yield, 0.06% expense ratio",
+   "thesis": "BUY reiterated: best complement to S&P 500, owns nearly 800 shares and keeps adding; layer in if starting now after a +30% 2026 (with dividends) rather than going all in. Q4 rebalance done (same 102 holdings, top-10 42.19% to slightly less concentrated, staples 20.43%, healthcare 18.91%, tech 11.62%); record Dec dividend 27.98c but 2026 dividend growth only 0.77% ($1.0557 vs $1.0476), slowest ever, after June timing, March reconstitution yield-for-quality trade, and price run $27 to $34+ squeezing yield ~4% to 3.1%. Dec payment annualizes ~6% above 2026; 17 holdings raised dividends in Q4, zero cuts. Base case $100k at 8% dividend growth + 8% price = $257k and ~$8k income in 10 years; conservative 6/6 = $219k/$6.8k, bull 10/10 = $303k/$9.4k.",
+   "base_case": "8% dividend growth + 8% price appreciation: $100k to $257k, income $3,100 to ~$8,000/yr in 10 years.",
+   "bull_case": "10%/10%: $303k, ~$9,400/yr; SEC yield above trailing yield signals income engine picking up.",
+   "bear_case": "Weakest dividend growth ever in 2026, lower yield after huge run vs ~5% 10-yr Treasury, staples/healthcare/energy over half the fund; fell ~21% in Q1 2020."
+  },
+  {
    "video_id": "gA1SAJehAT4",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -194,7 +212,7 @@
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 6
+   "idx": 7
   }
  ]
 }
