@@ -4,6 +4,14 @@
  "slug": "Mark_Roussin_CPA",
  "calls": [
   {
+   "ticker": "SCHD",
+   "tickerSlug": "SCHD",
+   "direction": "BUY",
+   "date": "2026-12-27T15:00:48.426473+00:00",
+   "price": "~$34 (stated, over $34 and change); 3.1% trailing yield, ~3.3% 30-day SEC yield, 0.06% expense ratio",
+   "video_id": "gFZlSfWYFR4"
+  },
+  {
    "ticker": "AMD",
    "tickerSlug": "AMD",
    "direction": "BUY",
