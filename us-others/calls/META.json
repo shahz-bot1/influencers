@@ -3,6 +3,24 @@
  "slug": "META",
  "calls": [
   {
+   "video_id": "Iu5zPWfjb1g",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "Down Nearly 24%, Nvidia Is My #1 Mag 7 Stock for 2027!!",
+   "published_at": "2026-12-26T18:55:26.716083+00:00",
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-27T05:05:00+00:00",
+   "ticker": "META",
+   "direction": "BUY",
+   "stance_flip": false,
+   "stated_price": "No share price stated; up ~12% in 2026, ~5% below 52-week high; 24x next-12-months earnings; ~$1.8tn market cap",
+   "thesis": "#3 for 2027, BUY reiterated: 'massive winner' the market underestimates. Revenue +26% last quarter, ~$315bn consensus 2027 revenue, ~$104bn trailing capex (43% of revenue) funded by advertising; Zuckerberg is driven to own the AI platform after Apple/ATT dependence, via AI glasses, Muse models/agents and eventual token sales.",
+   "base_case": "Ad-funded AI platform push (glasses, Muse models/agents) converts to a new platform position.",
+   "bull_case": null,
+   "bear_case": "Capex intensity (~43% of revenue) with models not yet at complete frontier level."
+  },
+  {
    "video_id": "4hR4_2yDPV0",
    "channel": "Jose Najarro Stocks",
    "handle": "@josenajarrostocks",
@@ -179,11 +197,11 @@
   },
   {
    "channel": "Daniel Pronk",
-   "idx": 1
+   "idx": 2
   },
   {
    "channel": "Joseph Hogue, CFA",
-   "idx": 11
+   "idx": 12
   }
  ]
 }
