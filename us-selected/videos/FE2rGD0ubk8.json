@@ -1,0 +1,28 @@
+{
+ "video_id": "FE2rGD0ubk8",
+ "title": "Is ASML an Undervalued Semiconductor Stock to Buy Right Now? | ASML Stock Analysis",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-27T14:45:48.426473+00:00",
+ "summary": "Parkevtate revisits ASML after US legislation heading to the President aimed at curbing chip exports to China, including via allies, and restricting servicing of machines already sold there. Management expects China to be roughly 20% of 2026 revenue, so that share is at risk; machine sales can partly redirect to Samsung, Intel, TSMC and Micron, but high-margin servicing, spare parts and software upgrades cannot be recovered. Analyst EPS growth estimates have eased from 33% to 31% a year, and he puts the worst case at 20% if the law lands. The balance sheet holds $14bn cash against $2.2bn long-term debt, small versus a market cap over $513bn. At a forward P/E of 22, below EPS growth estimates, and roughly 10% undervalued on his DCF after the drop to a stated $1,350 (10-20% discount by metric; the DCF fair-value figure itself is not stated in captions), he reiterates BUY with medium conviction, calling the dip a buying opportunity. No flip (BUY 17 Dec).",
+ "calls": [
+  {
+   "video_id": "FE2rGD0ubk8",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Is ASML an Undervalued Semiconductor Stock to Buy Right Now? | ASML Stock Analysis",
+   "published_at": "2026-12-27T14:45:48.426473+00:00",
+   "analyzed_at": "2026-12-27T15:00:00+00:00",
+   "collab": false,
+   "ticker": "ASML",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "Reiterated BUY (was BUY 17 Dec; no flip)",
+   "price_at_call": "$1,350 (stated, after today's drop); forward P/E 22",
+   "fair_value": "DCF: undervalued by roughly 10% (fair-value figure not stated in captions); 10-20% discount depending on metric",
+   "thesis": "BUY reiterated, medium conviction, buying opportunity on the dip: US legislation heading to the President could curb chip exports to China via allies and restrict servicing existing machines, putting roughly 20% of 2026 revenue (China share) at risk; machine sales can partly redirect to Samsung/Intel/TSMC/Micron, high-margin servicing/spare parts cannot. EPS growth estimates cut 33% to 31%/yr, worst case 20%/yr. $14bn cash vs $2.2bn long-term debt (market cap over $513bn). Forward P/E 22 below EPS growth estimates is an attractive bargain for long-term investors.",
+   "base_case": "EPS growth ~31%/yr, DCF undervaluation ~10%.",
+   "bull_case": "10-20% discount on a super-premium, high-demand EUV supplier; demand redirected outside China.",
+   "bear_case": "China servicing/upgrade revenue lost; EPS growth could fall to 20%/yr worst case if legislation becomes law."
+  }
+ ]
+}
