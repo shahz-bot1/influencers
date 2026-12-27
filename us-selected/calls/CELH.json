@@ -3,6 +3,24 @@
  "slug": "CELH",
  "calls": [
   {
+   "video_id": "AxPUHp49eCA",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Celsius Stock: Buy or Sell for 2027? | CELH Stock Analysis",
+   "published_at": "2026-12-27T15:59:59.960266+00:00",
+   "analyzed_at": "2026-12-27T19:00:00+00:00",
+   "collab": false,
+   "ticker": "CELH",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "Reiterated BUY (was BUY 3 Dec; no flip)",
+   "price_at_call": "Just over $34 (stated); DCF fair value $45.85, ~30% undervalued; forward P/E just over 20",
+   "thesis": "BUY reiterated, medium conviction: buying opportunity into 2027, not a no-brainer; TTM revenue $3.2B (nearly 6x pre-2023), energy drinks gaining beverage share, Celsius gaining share via Rockstar/Alani Nu acquisitions, PepsiCo distribution backing, international expansion just underway, cash-flow positive since 2023.",
+   "base_case": "Digests acquisitions and expands internationally while energy segment outgrows overall beverages.",
+   "bull_case": "PepsiCo-backed distribution plus early international runway; forward P/E near lowest since 2024.",
+   "bear_case": "Volatile quarters digesting acquisitions; organic growth harder in 2026; $2.4B+ long-term debt vs ~$700M cash/short-term investments, balance sheet not pristine."
+  },
+  {
    "video_id": "vBo53D0agvY",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
