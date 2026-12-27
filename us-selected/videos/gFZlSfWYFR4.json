@@ -1,0 +1,27 @@
+{
+ "video_id": "gFZlSfWYFR4",
+ "title": "Buy SCHD Now, Thank Yourself in 10 Years (Here's the Math)",
+ "creator": "Mark Roussin CPA",
+ "published_at": "2026-12-27T15:00:48.426473+00:00",
+ "summary": "Mark Roussin reiterates SCHD as the best complement to the S&P 500; he owns nearly 800 shares, keeps adding, and says layer in rather than go all in after a +30% 2026 including dividends. The Q4 rebalance kept the same 102 holdings, trimming winners such as Procter & Gamble (4.78% to 4.11%) and lifting Kimberly-Clark after its Kenvue deal; staples are 20.43%, healthcare 18.91% and tech only 11.62%. December paid a record 27.98 cents (captions garble this once as $27.98 per share), yet full-year 2026 dividend growth was just 0.77% ($1.0557 vs $1.0476), the slowest ever, blamed on June timing, the March reconstitution trading yield for quality, and price running $27 to over $34, squeezing yield from near 4% to 3.1%. The December payment annualises about 6% above 2026 and 17 holdings raised dividends in Q4 with no cuts. His $100k base case (8% dividend growth, 8% price) reaches $257k and about $8k income in 10 years; conservative 6/6 gives $219k/$6.8k, bull 10/10 gives $303k/$9.4k. Call: SCHD BUY reiterated at ~$34 stated. No flip (BUY 22 Dec).",
+ "calls": [
+  {
+   "video_id": "gFZlSfWYFR4",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "Buy SCHD Now, Thank Yourself in 10 Years (Here's the Math)",
+   "published_at": "2026-12-27T15:00:48.426473+00:00",
+   "analyzed_at": "2026-12-27T15:00:00+00:00",
+   "collab": false,
+   "ticker": "SCHD",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "Reiterated BUY (was BUY 22 Dec; no flip)",
+   "price_at_call": "~$34 (stated, over $34 and change); 3.1% trailing yield, ~3.3% 30-day SEC yield, 0.06% expense ratio",
+   "thesis": "BUY reiterated: best complement to S&P 500, owns nearly 800 shares and keeps adding; layer in if starting now after a +30% 2026 (with dividends) rather than going all in. Q4 rebalance done (same 102 holdings, top-10 42.19% to slightly less concentrated, staples 20.43%, healthcare 18.91%, tech 11.62%); record Dec dividend 27.98c but 2026 dividend growth only 0.77% ($1.0557 vs $1.0476), slowest ever, after June timing, March reconstitution yield-for-quality trade, and price run $27 to $34+ squeezing yield ~4% to 3.1%. Dec payment annualizes ~6% above 2026; 17 holdings raised dividends in Q4, zero cuts. Base case $100k at 8% dividend growth + 8% price = $257k and ~$8k income in 10 years; conservative 6/6 = $219k/$6.8k, bull 10/10 = $303k/$9.4k.",
+   "base_case": "8% dividend growth + 8% price appreciation: $100k to $257k, income $3,100 to ~$8,000/yr in 10 years.",
+   "bull_case": "10%/10%: $303k, ~$9,400/yr; SEC yield above trailing yield signals income engine picking up.",
+   "bear_case": "Weakest dividend growth ever in 2026, lower yield after huge run vs ~5% 10-yr Treasury, staples/healthcare/energy over half the fund; fell ~21% in Q1 2020."
+  }
+ ]
+}
