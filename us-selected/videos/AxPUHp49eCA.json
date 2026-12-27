@@ -1,0 +1,27 @@
+{
+ "video_id": "AxPUHp49eCA",
+ "title": "Celsius Stock: Buy or Sell for 2027? | CELH Stock Analysis",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-27T15:59:59.960266+00:00",
+ "summary": "Parkevtate asks whether Celsius is a buying opportunity into 2027 after acquiring Rockstar's US/Canadian business in August and Alani Nu in April, with PepsiCo providing principal North American distribution and credibility with other distributors. Trailing revenue is $3.2bn, nearly sixfold the roughly $500m before 2023, though organic growth has been harder in 2026 and international expansion is only just underway. Energy drinks are taking share within a beverage market growing low-to-mid single digits, and Celsius is gaining share mainly via the acquisitions. Cash flow from operations has been positive since 2023, an inflection that de-risks funding, but the balance sheet now carries over $2.4bn long-term debt against just over $700m cash and short-term investments: not pristine, not a major risk. Forward P/E just over 20 is near its lowest since 2024, and his updated DCF fair value is $45.85 versus just over $34 stated, roughly 30% undervalued. He reiterates BUY with medium conviction, warning the next quarters will be volatile as acquisitions are digested. No flip (BUY 3 Dec).",
+ "calls": [
+  {
+   "video_id": "AxPUHp49eCA",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Celsius Stock: Buy or Sell for 2027? | CELH Stock Analysis",
+   "published_at": "2026-12-27T15:59:59.960266+00:00",
+   "analyzed_at": "2026-12-27T19:00:00+00:00",
+   "collab": false,
+   "ticker": "CELH",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "Reiterated BUY (was BUY 3 Dec; no flip)",
+   "price_at_call": "Just over $34 (stated); DCF fair value $45.85, ~30% undervalued; forward P/E just over 20",
+   "thesis": "BUY reiterated, medium conviction: buying opportunity into 2027, not a no-brainer; TTM revenue $3.2B (nearly 6x pre-2023), energy drinks gaining beverage share, Celsius gaining share via Rockstar/Alani Nu acquisitions, PepsiCo distribution backing, international expansion just underway, cash-flow positive since 2023.",
+   "base_case": "Digests acquisitions and expands internationally while energy segment outgrows overall beverages.",
+   "bull_case": "PepsiCo-backed distribution plus early international runway; forward P/E near lowest since 2024.",
+   "bear_case": "Volatile quarters digesting acquisitions; organic growth harder in 2026; $2.4B+ long-term debt vs ~$700M cash/short-term investments, balance sheet not pristine."
+  }
+ ]
+}
