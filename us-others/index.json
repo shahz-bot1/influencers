@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T04:59:42.272112+00:00",
+ "updated": "2026-12-27T05:00:13.838885+00:00",
  "tickers": [
   {
    "ticker": "6690.HK",
@@ -239,16 +239,11 @@
   {
    "ticker": "AMZN",
    "slug": "AMZN",
-   "lastDate": "2026-12-23T19:55:28.882859+00:00",
+   "lastDate": "2026-12-26T18:55:26.716083+00:00",
    "chips": [
     {
      "dir": "BUY",
-     "n": 2,
-     "avg": null
-    },
-    {
-     "dir": "CONDITIONAL_BUY",
-     "n": 1,
+     "n": 3,
      "avg": null
     },
     {
@@ -263,14 +258,14 @@
     }
    ],
    "influencers": [
-    "Daniel Pronk",
     "Jose Najarro Stocks",
+    "Daniel Pronk",
     "Joseph Hogue, CFA",
     "Tom Nash",
     "Asymmetric Investing"
    ],
    "lastStated": "No stated price",
-   "nCalls": 17
+   "nCalls": 18
   },
   {
    "ticker": "ANET",
@@ -1431,7 +1426,7 @@
   {
    "ticker": "GOOGL",
    "slug": "GOOGL",
-   "lastDate": "2026-12-21T03:55:42.773413+00:00",
+   "lastDate": "2026-12-26T18:55:26.716083+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -1458,7 +1453,7 @@
     "Sven Carlin"
    ],
    "lastStated": "Down ~7-8% after hours; ~22x forward earnings; $265bn cash vs $125bn debt",
-   "nCalls": 11
+   "nCalls": 12
   },
   {
    "ticker": "GRAB",
@@ -2022,7 +2017,7 @@
   {
    "ticker": "META",
    "slug": "META",
-   "lastDate": "2026-12-21T03:55:42.773413+00:00",
+   "lastDate": "2026-12-26T18:55:26.716083+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -2041,7 +2036,7 @@
     "Joseph Hogue, CFA"
    ],
    "lastStated": "~$660 at recording; forward P/E ~20 (COVID-crash low ~17.6); no target stated",
-   "nCalls": 12
+   "nCalls": 13
   },
   {
    "ticker": "MGM",
@@ -2103,12 +2098,17 @@
   {
    "ticker": "MSFT",
    "slug": "MSFT",
-   "lastDate": "2026-12-21T03:55:42.773413+00:00",
+   "lastDate": "2026-12-26T18:55:26.716083+00:00",
    "chips": [
     {
      "dir": "BUY",
-     "n": 3,
+     "n": 2,
      "avg": "$1,800"
+    },
+    {
+     "dir": "HOLD",
+     "n": 1,
+     "avg": null
     }
    ],
    "influencers": [
@@ -2117,7 +2117,7 @@
     "Tom Nash"
    ],
    "lastStated": "+1,800% over 15 years; dropped 30% twice, 20% twice, 10% nine times",
-   "nCalls": 3
+   "nCalls": 4
   },
   {
    "ticker": "MTCH",
@@ -2321,7 +2321,7 @@
   {
    "ticker": "NVDA",
    "slug": "NVDA",
-   "lastDate": "2026-12-25T00:55:29.834821+00:00",
+   "lastDate": "2026-12-26T18:55:26.716083+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -2348,7 +2348,7 @@
     "Daniel Pronk"
    ],
    "lastStated": "No price target; stock in correction after the late 10-Q filing",
-   "nCalls": 38
+   "nCalls": 39
   },
   {
    "ticker": "NVDY",
@@ -3599,8 +3599,8 @@
    "name": "Jose Najarro Stocks",
    "handle": "@josenajarrostocks",
    "slug": "Jose_Najarro_Stocks",
-   "nCalls": 74,
-   "nVideos": 35
+   "nCalls": 79,
+   "nVideos": 36
   },
   {
    "name": "Joseph Hogue, CFA",
@@ -3639,6 +3639,16 @@
   }
  ],
  "videos": [
+  {
+   "id": "Iu5zPWfjb1g",
+   "title": "Down Nearly 24%, Nvidia Is My #1 Mag 7 Stock for 2027!!",
+   "creator": "Jose Najarro Stocks",
+   "channels": [
+    "Jose Najarro Stocks"
+   ],
+   "published_at": "2026-12-26T18:55:26.716083+00:00",
+   "nCalls": 5
+  },
   {
    "id": "Lc5oDCNFR4s",
    "title": "If You Own Nvidia Stock... Get Ready for These 2 Changes in 2027",
