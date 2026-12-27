@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:29:22.896043+00:00",
+ "updated": "2026-12-27T01:30:55.136470+00:00",
  "tickers": [
   {
    "ticker": "AVGO",
@@ -14,6 +14,23 @@
    ],
    "influencers": [
     "Akshat Shrivastava"
+   ],
+   "lastStated": "",
+   "nCalls": 1
+  },
+  {
+   "ticker": "CYBERSECURITY THEME",
+   "slug": "CYBERSECURITY_THEME",
+   "lastDate": "2026-12-26T14:26:32.182578+00:00",
+   "chips": [
+    {
+     "dir": "CONDITIONAL_BUY",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Rahul Jain"
    ],
    "lastStated": "",
    "nCalls": 1
@@ -730,8 +747,8 @@
    "name": "Rahul Jain",
    "handle": "@torahulj",
    "slug": "Rahul_Jain",
-   "nCalls": 42,
-   "nVideos": 37
+   "nCalls": 43,
+   "nVideos": 38
   },
   {
    "name": "Rahul Jain - Hindi",
@@ -742,6 +759,16 @@
   }
  ],
  "videos": [
+  {
+   "id": "nE7qUIKtKyA",
+   "title": "Multi-Year Cybersecurity BOOM! Top ETFs & Stocks to Watch in 2027 | Rahul Jain",
+   "creator": "Rahul Jain",
+   "channels": [
+    "Rahul Jain"
+   ],
+   "published_at": "2026-12-26T14:26:32.182578+00:00",
+   "nCalls": 1
+  },
   {
    "id": "qckNXVLtmjc",
    "title": "Market outlook for 2027 (best investments!)",
