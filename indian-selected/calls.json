@@ -1828,5 +1828,21 @@
   "bull_case": "Local prices/rents surprise up.",
   "bear_case": "Currency-adjusted return stays poor.",
   "note": "First tracked call on this ticker."
+ },
+ {
+  "video_id": "nE7qUIKtKyA",
+  "channel": "Rahul Jain",
+  "handle": "@torahulj",
+  "video_title": "Multi-Year Cybersecurity BOOM! Top ETFs & Stocks to Watch in 2027 | Rahul Jain",
+  "published_at": "2026-12-26T14:26:32.182578+00:00",
+  "analyzed_at": "2026-12-27T01:30:00+00:00",
+  "ticker": "CYBERSECURITY THEME",
+  "direction": "CONDITIONAL_BUY",
+  "price_at_call": "not stated",
+  "thesis": "Multi-year theme, not a short-term trend: AI-driven attacks rising (25% via AI tools, per video), global spend could reach $500bn a year by 2032 (~12% CAGR forecast). Only for high-risk/high-return investors: allocate a small slice (2-10% examples, never 20-25% at once), stagger over 3-5 months / SIP / pullbacks, use technicals (10/20/50-day EMA). He explicitly gave no individual stock/ETF recommendations.",
+  "base_case": "Long-term theme with pullbacks; small staggered allocation for risk-tolerant investors only.",
+  "bull_case": "AI-enabled attacks and RSA-2048 fears keep security budgets growing for years/decades.",
+  "bear_case": "Valuations very premium (forward PEs >100 on some US names, high PEG/price-to-sales), volatility high (CIBR std dev ~35, 20% monthly drawdowns possible); individual-company risks (eMudhra -35% in 2 days Oct 2026, SEBI format notice for one Indian name).",
+  "note": "First tracked call on this ticker. No flip. ETFs/stocks discussed for education only: US CIBR, BUG, HACK, IHAK; Palo Alto, CrowdStrike, Fortinet, Cloudflare, Zscaler; India eMudhra, Quick Heal and two names garbled in captions ('tech infosc', 'tech defense labs'). No ₹ price levels stated."
  }
 ]
