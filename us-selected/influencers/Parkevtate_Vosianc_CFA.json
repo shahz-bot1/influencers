@@ -4,6 +4,38 @@
  "slug": "Parkevtate_Vosianc_CFA",
  "calls": [
   {
+   "ticker": "FTNT",
+   "tickerSlug": "FTNT",
+   "direction": "HOLD",
+   "date": "2026-12-27T17:59:59.960266+00:00",
+   "price": "$195 (stated, up 150% in 2026); DCF fair value $123; forward P/E over 50 vs ~16%/yr EPS growth estimates",
+   "video_id": "fOWuEUCjmCY"
+  },
+  {
+   "ticker": "RBLX",
+   "tickerSlug": "RBLX",
+   "direction": "BUY",
+   "date": "2026-12-27T16:59:59.960266+00:00",
+   "price": "$78 (stated); DCF fair value $85, ~9% gap; price/free-cash-flow 35.6",
+   "video_id": "9Nn4V_LJj50"
+  },
+  {
+   "ticker": "CELH",
+   "tickerSlug": "CELH",
+   "direction": "BUY",
+   "date": "2026-12-27T15:59:59.960266+00:00",
+   "price": "Just over $34 (stated); DCF fair value $45.85, ~30% undervalued; forward P/E just over 20",
+   "video_id": "AxPUHp49eCA"
+  },
+  {
+   "ticker": "ASML",
+   "tickerSlug": "ASML",
+   "direction": "BUY",
+   "date": "2026-12-27T14:45:48.426473+00:00",
+   "price": "$1,350 (stated, after today's drop); forward P/E 22",
+   "video_id": "FE2rGD0ubk8"
+  },
+  {
    "ticker": "GE",
    "tickerSlug": "GE",
    "direction": "AVOID",
