@@ -3,6 +3,24 @@
  "slug": "NVDA",
  "calls": [
   {
+   "video_id": "Iu5zPWfjb1g",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "Down Nearly 24%, Nvidia Is My #1 Mag 7 Stock for 2027!!",
+   "published_at": "2026-12-26T18:55:26.716083+00:00",
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-27T05:05:00+00:00",
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "stance_flip": false,
+   "stated_price": "No share price stated; down ~23.5-24% in 2026, ~41% below fall high; 9.9x forward earnings",
+   "thesis": "#1 Mag 7 pick for 2027, reiterated BUY: cheapest on forward earnings (9.9x) yet fastest expected revenue growth (~72.5%), ~$149bn trailing FCF on only ~$10bn capex; says he would still buy even at 10% growth under 10x. Fear over CUDA/custom chips/capex peak/export bills is priced in; DSX pods (captioned 'DXX'), Vera Rubin (captioned 'Veruven'), SpaceX and recurring GPU-rental/refurbishment optionality support it; does not see capex peaking in 2027 or 2028.",
+   "base_case": "Growth can decelerate sharply and still leave the stock cheap under 10x forward earnings; AI capex does not peak in 2027-28.",
+   "bull_case": "Deployment/financing fears ease as DSX pods cut data-centre deployment from ~6 months to 14 days; new recurring revenue streams emerge.",
+   "bear_case": "Market fears AI hurts CUDA, custom chips take share, hyperscaler spending has peaked and export bills slow things; he argues these are priced in."
+  },
+  {
    "video_id": "Lc5oDCNFR4s",
    "channel": "Jose Najarro Stocks",
    "handle": "@josenajarrostocks",
@@ -555,23 +573,23 @@
   },
   {
    "channel": "Sven Carlin",
-   "idx": 1
+   "idx": 2
   },
   {
    "channel": "Joseph Hogue, CFA",
-   "idx": 4
-  },
-  {
-   "channel": "Tom Nash",
    "idx": 5
   },
   {
+   "channel": "Tom Nash",
+   "idx": 6
+  },
+  {
    "channel": "Asymmetric Investing",
-   "idx": 10
+   "idx": 11
   },
   {
    "channel": "Daniel Pronk",
-   "idx": 13
+   "idx": 14
   }
  ]
 }
