@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:06:11.481012+00:00",
+ "updated": "2026-12-27T23:13:27.231823+00:00",
  "tickers": [
   {
    "ticker": "AAPL",
@@ -481,12 +481,12 @@
   {
    "ticker": "ASML",
    "slug": "ASML",
-   "lastDate": "2026-12-17T12:55:40.465974+00:00",
+   "lastDate": "2026-12-27T14:45:48.426473+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 3,
-     "avg": "$1,422"
+     "avg": "$1,350"
     },
     {
      "dir": "SELL",
@@ -500,8 +500,8 @@
     "BWB - Business With Brian",
     "MarketBeat"
    ],
-   "lastStated": "Fair value $1,422; market ~$1,272 (~12% below fair value)",
-   "nCalls": 11
+   "lastStated": "$1,350 (stated, after today's drop); forward P/E 22",
+   "nCalls": 12
   },
   {
    "ticker": "ASTS",
@@ -965,19 +965,19 @@
   {
    "ticker": "CELH",
    "slug": "CELH",
-   "lastDate": "2026-12-03T15:59:59.348896+00:00",
+   "lastDate": "2026-12-27T15:59:59.960266+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 1,
-     "avg": "$32"
+     "avg": "$34"
     }
    ],
    "influencers": [
     "Parkevtate Vosianc CFA"
    ],
-   "lastStated": "Market $32; DCF fair value over $43",
-   "nCalls": 4
+   "lastStated": "Just over $34 (stated); DCF fair value $45.85, ~30% undervalued; forward P/E jus",
+   "nCalls": 5
   },
   {
    "ticker": "CENTA",
@@ -2050,7 +2050,7 @@
   {
    "ticker": "FTNT",
    "slug": "FTNT",
-   "lastDate": "2026-12-16T06:57:32.264497+00:00",
+   "lastDate": "2026-12-27T17:59:59.960266+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -2060,7 +2060,7 @@
     {
      "dir": "HOLD",
      "n": 1,
-     "avg": "$102"
+     "avg": "$195"
     },
     {
      "dir": "SELL",
@@ -2069,12 +2069,12 @@
     }
    ],
    "influencers": [
-    "MarketBeat",
     "Parkevtate Vosianc CFA",
+    "MarketBeat",
     "BWB - Business With Brian"
    ],
-   "lastStated": "DCF fair value $102; market ~$100 (caption garbled, ~$100.36); forward PE 35",
-   "nCalls": 6
+   "lastStated": "$195 (stated, up 150% in 2026); DCF fair value $123; forward P/E over 50 vs ~16%",
+   "nCalls": 7
   },
   {
    "ticker": "FUBO",
@@ -4357,19 +4357,19 @@
   {
    "ticker": "RBLX",
    "slug": "RBLX",
-   "lastDate": "2026-12-17T14:45:40.465974+00:00",
+   "lastDate": "2026-12-27T16:59:59.960266+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 1,
-     "avg": "$81"
+     "avg": "$78"
     }
    ],
    "influencers": [
     "Parkevtate Vosianc CFA"
    ],
-   "lastStated": "Fair value $81; market under $71",
-   "nCalls": 2
+   "lastStated": "$78 (stated); DCF fair value $85, ~9% gap; price/free-cash-flow 35.6",
+   "nCalls": 3
   },
   {
    "ticker": "RBRK",
@@ -4706,20 +4706,20 @@
   {
    "ticker": "SCHD",
    "slug": "SCHD",
-   "lastDate": "2026-12-22T15:58:03.702145+00:00",
+   "lastDate": "2026-12-27T15:00:48.426473+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 2,
-     "avg": "$5.4"
+     "avg": "$34"
     }
    ],
    "influencers": [
     "Mark Roussin CPA",
     "BWB - Business With Brian"
    ],
-   "lastStated": "No price stated; 5.4% weight, Edge score 78, +32% YTD with dividends through 9 D",
-   "nCalls": 11
+   "lastStated": "~$34 (stated, over $34 and change); 3.1% trailing yield, ~3.3% 30-day SEC yield,",
+   "nCalls": 12
   },
   {
    "ticker": "SE",
@@ -6107,8 +6107,8 @@
    "name": "Mark Roussin CPA",
    "handle": "@markroussincpa",
    "slug": "Mark_Roussin_CPA",
-   "nCalls": 162,
-   "nVideos": 43
+   "nCalls": 163,
+   "nVideos": 44
   },
   {
    "name": "MarketBeat",
@@ -6121,8 +6121,8 @@
    "name": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
    "slug": "Parkevtate_Vosianc_CFA",
-   "nCalls": 473,
-   "nVideos": 392
+   "nCalls": 477,
+   "nVideos": 397
   },
   {
    "name": "The German Value Investor",
@@ -6133,6 +6133,66 @@
   }
  ],
  "videos": [
+  {
+   "id": "fOWuEUCjmCY",
+   "title": "Up 150% in 2026, Is it Too Late to Buy Fortinet Stock? | FTNT Stock Analysis",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-27T17:59:59.960266+00:00",
+   "nCalls": 1
+  },
+  {
+   "id": "9Nn4V_LJj50",
+   "title": "Should Investors Buy Roblox Stock Before 2027? | RBLX Stock Analysis",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-27T16:59:59.960266+00:00",
+   "nCalls": 1
+  },
+  {
+   "id": "AxPUHp49eCA",
+   "title": "Celsius Stock: Buy or Sell for 2027? | CELH Stock Analysis",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-27T15:59:59.960266+00:00",
+   "nCalls": 1
+  },
+  {
+   "id": "gFZlSfWYFR4",
+   "title": "Buy SCHD Now, Thank Yourself in 10 Years (Here's the Math)",
+   "creator": "Mark Roussin CPA",
+   "channels": [
+    "Mark Roussin CPA"
+   ],
+   "published_at": "2026-12-27T15:00:48.426473+00:00",
+   "nCalls": 1
+  },
+  {
+   "id": "FE2rGD0ubk8",
+   "title": "Is ASML an Undervalued Semiconductor Stock to Buy Right Now? | ASML Stock Analysis",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-27T14:45:48.426473+00:00",
+   "nCalls": 1
+  },
+  {
+   "id": "5tRYvGRlRaE",
+   "title": "The Next ChatGPT Moment for Nvidia Stock Investors | NVDA Stock Analysis",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-27T13:05:48.426473+00:00",
+   "nCalls": 0
+  },
   {
    "id": "mdZZYhPyIaM",
    "title": "Is GE Aerospace an Undervalued Stock to Buy Before 2027? | GE Stock Analysis",
