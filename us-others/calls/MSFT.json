@@ -3,6 +3,24 @@
  "slug": "MSFT",
  "calls": [
   {
+   "video_id": "Iu5zPWfjb1g",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "Down Nearly 24%, Nvidia Is My #1 Mag 7 Stock for 2027!!",
+   "published_at": "2026-12-26T18:55:26.716083+00:00",
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-27T05:05:00+00:00",
+   "ticker": "MSFT",
+   "direction": "HOLD",
+   "stance_flip": true,
+   "stated_price": "~$467 stated; ~16% below 52-week high; 22.6x next-12-months earnings",
+   "thesis": "#6 for 2027 (flip from UNCERTAIN 24 Dec): still in his portfolio, valuation great, Azure +43% in June quarter, 30m+ paid Copilot seats, ~$136bn trailing capex (~39% of revenue) with ~$60bn FCF — but Copilot does not excite him and leadership looks cautious/stop-start on AI versus Amazon/Meta hunger, possibly leaning on its OpenAI stake. Not broken, just lacks drive. Captions conflict on 2026 return (down ~3% early, +2.8% total return later).",
+   "base_case": "Strong cloud business holds, but no 2027 catalyst/excitement versus peers.",
+   "bull_case": null,
+   "bear_case": "Copilot product weakness and unfocused AI leadership."
+  },
+  {
    "video_id": "4hR4_2yDPV0",
    "channel": "Jose Najarro Stocks",
    "handle": "@josenajarrostocks",
@@ -56,11 +74,11 @@
   },
   {
    "channel": "Joseph Hogue, CFA",
-   "idx": 1
+   "idx": 2
   },
   {
    "channel": "Tom Nash",
-   "idx": 2
+   "idx": 3
   }
  ]
 }
