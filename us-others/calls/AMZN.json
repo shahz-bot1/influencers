@@ -3,6 +3,24 @@
  "slug": "AMZN",
  "calls": [
   {
+   "video_id": "Iu5zPWfjb1g",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "Down Nearly 24%, Nvidia Is My #1 Mag 7 Stock for 2027!!",
+   "published_at": "2026-12-26T18:55:26.716083+00:00",
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-27T05:05:00+00:00",
+   "ticker": "AMZN",
+   "direction": "BUY",
+   "stance_flip": true,
+   "stated_price": "No share price stated; up ~19% in 2026; ~26.9-27x next-12-months earnings",
+   "thesis": "#2 for 2027 (flip from CONDITIONAL_BUY 21 Dec): 'all in' on AI compute — deploying 2m more Nvidia GPUs over two years while pushing Trainium 3/4, with Trainium 4 integrating Nvidia NVLink Fusion; AWS accelerating (~$46bn last quarter, ~$184bn run rate) and e-commerce checkout stays strong even as AI agents change search. Hopes it is 2027's second-biggest Mag 7 performer; FCF negative due to spending. Caption slip calls Amazon 'Apple' once in this section.",
+   "base_case": "AWS acceleration plus all-in compute partnerships drive 2027 performance.",
+   "bull_case": null,
+   "bear_case": "Heavy spending leaves FCF negative; advertising could shift with AI search."
+  },
+  {
    "video_id": "y3QxiBUS-oY",
    "channel": "Daniel Pronk",
    "handle": "@danielpronk",
@@ -251,24 +269,24 @@
  ],
  "byInf": [
   {
-   "channel": "Daniel Pronk",
+   "channel": "Jose Najarro Stocks",
    "idx": 0
   },
   {
-   "channel": "Jose Najarro Stocks",
+   "channel": "Daniel Pronk",
    "idx": 1
   },
   {
    "channel": "Joseph Hogue, CFA",
-   "idx": 3
+   "idx": 4
   },
   {
    "channel": "Tom Nash",
-   "idx": 7
+   "idx": 8
   },
   {
    "channel": "Asymmetric Investing",
-   "idx": 16
+   "idx": 17
   }
  ]
 }
