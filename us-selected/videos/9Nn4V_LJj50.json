@@ -1,0 +1,27 @@
+{
+ "video_id": "9Nn4V_LJj50",
+ "title": "Should Investors Buy Roblox Stock Before 2027? | RBLX Stock Analysis",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-27T16:59:59.960266+00:00",
+ "summary": "Parkevtate checks Roblox after a 67% rise in one month and 51% in six months, driven by creators using AI to build games. The creator model shares revenue only with hits, lowering Roblox's risk but giving it no control over quality. Revenue re-accelerated after the 2022 reopening slowdown to $5.9bn trailing; reported losses are largely accounting, since Robux deposits are recognised over 12-24 months, while cash flow from operations is a robust 33% of sales. R&D has fallen from 45% to 28.6% of revenue as it scales, fuelling enthusiasm. Price/free-cash-flow is 35.6, roughly double last month's ~20, and his updated DCF fair value is $85 versus $78 stated, a 9% gap: fairly valued to slightly undervalued. He reiterates BUY but downgrades conviction, since the price has run ahead of tangible revenue and cash-flow improvement, leaving little margin of safety. Captions garble one date as 21 Dec 2021 before correcting to 2026. No flip (BUY 17 Dec).",
+ "calls": [
+  {
+   "video_id": "9Nn4V_LJj50",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Should Investors Buy Roblox Stock Before 2027? | RBLX Stock Analysis",
+   "published_at": "2026-12-27T16:59:59.960266+00:00",
+   "analyzed_at": "2026-12-27T19:00:00+00:00",
+   "collab": false,
+   "ticker": "RBLX",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "Reiterated BUY with lowered conviction (was BUY 17 Dec; no flip)",
+   "price_at_call": "$78 (stated); DCF fair value $85, ~9% gap; price/free-cash-flow 35.6",
+   "thesis": "BUY reiterated but conviction downgraded: stock up 67% in a month / 51% in 6 months before tangible revenue/FCF improvements; TTM revenue $5.9B, CFO/sales 33%, R&D/revenue down 45% to 28.6%, creator/AI game model; fairly valued to slightly undervalued.",
+   "base_case": "Creator-led model and AI game creation keep revenue and cash flow scaling; deferred Robux recognition understates economics.",
+   "bull_case": "Operating leverage continues as R&D ratio falls and engagement grows.",
+   "bear_case": "Price has run ahead of fundamentals; little margin of safety at $78 vs $85 fair value; creator quality not controlled by Roblox."
+  }
+ ]
+}
