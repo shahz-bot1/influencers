@@ -7,6 +7,46 @@
    "ticker": "NVDA",
    "tickerSlug": "NVDA",
    "direction": "BUY",
+   "date": "2026-12-26T18:55:26.716083+00:00",
+   "price": null,
+   "video_id": "Iu5zPWfjb1g"
+  },
+  {
+   "ticker": "AMZN",
+   "tickerSlug": "AMZN",
+   "direction": "BUY",
+   "date": "2026-12-26T18:55:26.716083+00:00",
+   "price": null,
+   "video_id": "Iu5zPWfjb1g"
+  },
+  {
+   "ticker": "META",
+   "tickerSlug": "META",
+   "direction": "BUY",
+   "date": "2026-12-26T18:55:26.716083+00:00",
+   "price": null,
+   "video_id": "Iu5zPWfjb1g"
+  },
+  {
+   "ticker": "GOOGL",
+   "tickerSlug": "GOOGL",
+   "direction": "BUY",
+   "date": "2026-12-26T18:55:26.716083+00:00",
+   "price": null,
+   "video_id": "Iu5zPWfjb1g"
+  },
+  {
+   "ticker": "MSFT",
+   "tickerSlug": "MSFT",
+   "direction": "HOLD",
+   "date": "2026-12-26T18:55:26.716083+00:00",
+   "price": null,
+   "video_id": "Iu5zPWfjb1g"
+  },
+  {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "BUY",
    "date": "2026-12-25T00:55:29.834821+00:00",
    "price": null,
    "video_id": "Lc5oDCNFR4s"
