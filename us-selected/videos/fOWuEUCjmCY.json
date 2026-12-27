@@ -1,0 +1,27 @@
+{
+ "video_id": "fOWuEUCjmCY",
+ "title": "Up 150% in 2026, Is it Too Late to Buy Fortinet Stock? | FTNT Stock Analysis",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-27T17:59:59.960266+00:00",
+ "summary": "Parkevtate revisits Fortinet, up over 150% in 2026 and back at $195, the level where he downgraded it in October before it crashed to $118 and recovered. Agentic AI and rising cyber attacks are driving urgent enterprise spending and bigger deals, and Fortinet has what he believes is the best operating margin in cybersecurity at 33% trailing, up from about 2% in 2017, with revenue per employee nearly doubling to about $465k. But analysts expect only about 16% EPS growth a year while the forward P/E has more than doubled from 20 entering 2026 to over 50, and his updated DCF fair value is $123 versus $195 stated. CrowdStrike, reviewed days earlier, looked even more overvalued. Headlines should stay positive for cybersecurity, unlike semiconductors, but valuation is now the impediment: he maintains HOLD / not a buy into 2027 and would need a meaningful price drop to upgrade or add. No flip (HOLD 2 Nov).",
+ "calls": [
+  {
+   "video_id": "fOWuEUCjmCY",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Up 150% in 2026, Is it Too Late to Buy Fortinet Stock? | FTNT Stock Analysis",
+   "published_at": "2026-12-27T17:59:59.960266+00:00",
+   "analyzed_at": "2026-12-27T19:00:00+00:00",
+   "collab": false,
+   "ticker": "FTNT",
+   "direction": "HOLD",
+   "flip": false,
+   "stance_flip": "HOLD maintained / not a buy (was HOLD 2 Nov; no flip)",
+   "price_at_call": "$195 (stated, up 150% in 2026); DCF fair value $123; forward P/E over 50 vs ~16%/yr EPS growth estimates",
+   "thesis": "HOLD, too rich to buy into 2027: best-in-class 33% operating margin and agentic-AI cybersecurity demand, but valuation more than doubled (forward P/E 20 to 50+) and price recovered to October downgrade level; needs a meaningful drop to upgrade to buy. CrowdStrike seen even more overvalued.",
+   "base_case": "Positive cybersecurity headlines and bigger deals, but 16%/yr EPS growth does not support forward P/E over 50.",
+   "bull_case": "Agentic-AI attacks drive urgent enterprise cybersecurity spending; margins and revenue/employee (~$465k) keep improving.",
+   "bear_case": "Overvalued on DCF ($123 vs $195); enthusiasm already priced in."
+  }
+ ]
+}
