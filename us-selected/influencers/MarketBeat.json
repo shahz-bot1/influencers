@@ -4,6 +4,54 @@
  "slug": "MarketBeat",
  "calls": [
   {
+   "ticker": "DE",
+   "tickerSlug": "DE",
+   "direction": "BUY",
+   "date": "2026-12-27T23:55:30.267011+00:00",
+   "price": "No price stated; strong 2026 growth noted by host",
+   "video_id": "wMGzPtx7pgQ"
+  },
+  {
+   "ticker": "LMND",
+   "tickerSlug": "LMND",
+   "direction": "BUY",
+   "date": "2026-12-27T23:55:30.267011+00:00",
+   "price": "No price stated; strong 2026 growth noted by host",
+   "video_id": "wMGzPtx7pgQ"
+  },
+  {
+   "ticker": "ETN",
+   "tickerSlug": "ETN",
+   "direction": "BUY",
+   "date": "2026-12-27T23:55:30.267011+00:00",
+   "price": "No price stated; host noted Eaton pulled back 25-30% end of 2026",
+   "video_id": "wMGzPtx7pgQ"
+  },
+  {
+   "ticker": "TER",
+   "tickerSlug": "TER",
+   "direction": "BUY",
+   "date": "2026-12-27T23:55:30.267011+00:00",
+   "price": "No price stated; held since 4 Sep 2024 entry (stated), inexpensive vs peers after pullback",
+   "video_id": "wMGzPtx7pgQ"
+  },
+  {
+   "ticker": "CRWD",
+   "tickerSlug": "CRWD",
+   "direction": "HOLD",
+   "date": "2026-12-27T23:55:30.267011+00:00",
+   "price": "No price stated; forward P/E 200 FY2027, 154 next 12m, 117 to 2029 (stated)",
+   "video_id": "wMGzPtx7pgQ"
+  },
+  {
+   "ticker": "ATEN",
+   "tickerSlug": "ATEN",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-27T23:55:30.267011+00:00",
+   "price": "No price stated; forward P/E 36 (stated), ~1/5-1/6 of CrowdStrike",
+   "video_id": "wMGzPtx7pgQ"
+  },
+  {
    "ticker": "NVDA",
    "tickerSlug": "NVDA",
    "direction": "BUY",
