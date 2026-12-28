@@ -4,6 +4,86 @@
  "slug": "Couch_Investor",
  "calls": [
   {
+   "ticker": "MU",
+   "tickerSlug": "MU",
+   "direction": "BUY",
+   "date": "2026-12-28T20:58:09.558417+00:00",
+   "price": "Around $800 (stated); peaked ~$1,200, dipped under $600; trailing P/E 7.3, forward 4.2",
+   "video_id": "fh9hl-rFowg"
+  },
+  {
+   "ticker": "FIX",
+   "tickerSlug": "FIX",
+   "direction": "BUY",
+   "date": "2026-12-28T20:58:09.558417+00:00",
+   "price": "Around $1,200/share, P/E ~26 (stated); was ~$2,000 in spring; up ~21% YTD",
+   "video_id": "fh9hl-rFowg"
+  },
+  {
+   "ticker": "ADBE",
+   "tickerSlug": "ADBE",
+   "direction": "AVOID",
+   "date": "2026-12-28T20:58:09.558417+00:00",
+   "price": "No price stated; $79bn company, trailing P/E 11, forward 7.3; down close to 40% YTD (stated)",
+   "video_id": "fh9hl-rFowg"
+  },
+  {
+   "ticker": "NKE",
+   "tickerSlug": "NKE",
+   "direction": "AVOID",
+   "date": "2026-12-28T20:58:09.558417+00:00",
+   "price": "Around $31-32/share, down ~50% from ~$63 start of year; trailing P/E ~16 (stated)",
+   "video_id": "fh9hl-rFowg"
+  },
+  {
+   "ticker": "SOFI",
+   "tickerSlug": "SOFI",
+   "direction": "BUY",
+   "date": "2026-12-28T16:58:09.558417+00:00",
+   "price": "No price stated; stock down 51% YTD and 50% over 3 years (stated)",
+   "video_id": "OLCdS4MK_7w"
+  },
+  {
+   "ticker": "GOOGL",
+   "tickerSlug": "GOOGL",
+   "direction": "BUY",
+   "date": "2026-12-28T16:58:09.558417+00:00",
+   "price": "Under $300/share (stated)",
+   "video_id": "OLCdS4MK_7w"
+  },
+  {
+   "ticker": "FICO",
+   "tickerSlug": "FICO",
+   "direction": "BUY",
+   "date": "2026-12-28T16:58:09.558417+00:00",
+   "price": "No price stated; down 63% in 2026 (stated)",
+   "video_id": "OLCdS4MK_7w"
+  },
+  {
+   "ticker": "META",
+   "tickerSlug": "META",
+   "direction": "BUY",
+   "date": "2026-12-28T16:58:09.558417+00:00",
+   "price": "$1,000/share not too crazy in 12-18 months (stated target); up 11% this year",
+   "video_id": "OLCdS4MK_7w"
+  },
+  {
+   "ticker": "NFLX",
+   "tickerSlug": "NFLX",
+   "direction": "BUY",
+   "date": "2026-12-28T16:58:09.558417+00:00",
+   "price": "Price garbled/blank in captions; bounced from high $50s (stated)",
+   "video_id": "OLCdS4MK_7w"
+  },
+  {
+   "ticker": "UBER",
+   "tickerSlug": "UBER",
+   "direction": "BUY",
+   "date": "2026-12-28T16:58:09.558417+00:00",
+   "price": "No price stated",
+   "video_id": "OLCdS4MK_7w"
+  },
+  {
    "ticker": "NOW",
    "tickerSlug": "NOW",
    "direction": "CONDITIONAL_BUY",
