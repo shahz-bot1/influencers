@@ -3,6 +3,43 @@
  "slug": "ADBE",
  "calls": [
   {
+   "video_id": "dpWNclFDakg",
+   "channel": "Joseph Carlson After Hours",
+   "handle": "@JosephCarlsonAfterHours",
+   "video_title": "I Ranked The Top 50 Stocks To Invest In",
+   "published_at": "2026-12-28T21:58:09.558417+00:00",
+   "analyzed_at": "2026-12-28T23:00:00+00:00",
+   "collab": false,
+   "ticker": "ADBE",
+   "direction": "AVOID",
+   "flip": false,
+   "stance_flip": "AVOID reiterated (was AVOID 2026-12-15; no flip)",
+   "price_at_call": "No price stated; extremely low valuation noted",
+   "thesis": "AVOID / pass: changed mind sharply; Anthropic/AI pace threatens Adobe share, pricing and users; darkest before pitch black.",
+   "base_case": "Tier ranking based on his DCFs, exit multiples, disruption risk and story (stated method).",
+   "bull_case": "See thesis.",
+   "bear_case": "See thesis / valuation and disruption risks as stated."
+  },
+  {
+   "video_id": "fh9hl-rFowg",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "2 Stocks to Buy and 2 Stocks to Avoid in 2027",
+   "published_at": "2026-12-28T20:58:09.558417+00:00",
+   "analyzed_at": "2026-12-28T23:00:00+00:00",
+   "collab": true,
+   "ticker": "ADBE",
+   "direction": "AVOID",
+   "flip": true,
+   "stance_flip": "HOLD (2026-07-01) -> AVOID",
+   "price_at_call": "No price stated; $79bn company, trailing P/E 11, forward 7.3; down close to 40% YTD (stated)",
+   "thesis": "AVOID (Couch worst pick): growth slowing from 20%/15%/10% to 5% FY27, 5% FY28, 2.3% FY29 with negative FCF growth by FY29 (stated); AI creative tools arriving weekly; CEO+CFO transition at once; asleep at wheel, Figma $20bn attempt vs $7.8bn now, should have bought Higgsfield (caption: Hickfield); more questions than answers.",
+   "base_case": "Profitable, billions in FCF, buybacks continue.",
+   "bull_case": "Pivot/integration with Claude/ChatGPT connectors restores relevance (pricing/margin unknown).",
+   "bear_case": "AI tools take creative share; business model and margins must change.",
+   "guest": "Couch Investor (collab with The Motley Fool)"
+  },
+  {
    "video_id": "pQyMFO41RBs",
    "channel": "Joseph Carlson After Hours",
    "handle": "@JosephCarlsonAfterHours",
@@ -220,20 +257,20 @@
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Couch Investor",
    "idx": 1
   },
   {
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 3
+  },
+  {
    "channel": "MarketBeat",
-   "idx": 2
+   "idx": 4
   },
   {
    "channel": "The German Value Investor",
-   "idx": 6
-  },
-  {
-   "channel": "Couch Investor",
-   "idx": 11
+   "idx": 8
   }
  ]
 }
