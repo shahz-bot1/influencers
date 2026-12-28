@@ -3,6 +3,42 @@
  "slug": "UBER",
  "calls": [
   {
+   "video_id": "dpWNclFDakg",
+   "channel": "Joseph Carlson After Hours",
+   "handle": "@JosephCarlsonAfterHours",
+   "video_title": "I Ranked The Top 50 Stocks To Invest In",
+   "published_at": "2026-12-28T21:58:09.558417+00:00",
+   "analyzed_at": "2026-12-28T23:00:00+00:00",
+   "collab": false,
+   "ticker": "UBER",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (was BUY 2026-12-22; no flip)",
+   "price_at_call": "~$100bn company, ~1/15th Tesla size (stated)",
+   "thesis": "BUY / S tier exceptional, higher risk: dramatically undervalued if AV bears wrong; integrating AVs, human drivers for volatility, food delivery, low valuation margin of error; massive earnings growth plus multiple expansion possible.",
+   "base_case": "Tier ranking based on his DCFs, exit multiples, disruption risk and story (stated method).",
+   "bull_case": "See thesis.",
+   "bear_case": "See thesis / valuation and disruption risks as stated."
+  },
+  {
+   "video_id": "OLCdS4MK_7w",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "5 Stocks You'll Regret Not Buying Before 2027",
+   "published_at": "2026-12-28T16:58:09.558417+00:00",
+   "analyzed_at": "2026-12-28T23:00:00+00:00",
+   "collab": false,
+   "ticker": "UBER",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (was BUY 2026-12-20; no flip)",
+   "price_at_call": "No price stated",
+   "thesis": "BUY: FCF $10.4bn LTM, very profitable, cheap valuation, growing; robotaxi overhang with no signs Tesla is destroying Uber; driverless cars on Uber ~700 end-2026 to 2,000 target end-2027 (stated); AV fleets will want highest-distribution app; Delivery Hero acquisition integration is the question.",
+   "base_case": "AV partners put fleets on Uber for utilisation; acquisitions integrate into ecosystem.",
+   "bull_case": "Distribution/utilisation flywheel as AVs scale.",
+   "bear_case": "Tesla takes 90%+ of robotaxi market, making Uber/Lyft unnecessary (he does not see it)."
+  },
+  {
    "video_id": "FQKwrjniEWw",
    "channel": "Joseph Carlson After Hours",
    "handle": "@JosephCarlsonAfterHours",
@@ -340,20 +376,20 @@
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Couch Investor",
    "idx": 1
   },
   {
-   "channel": "Couch Investor",
-   "idx": 2
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 3
   },
   {
    "channel": "MarketBeat",
-   "idx": 7
+   "idx": 9
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 16
+   "idx": 18
   }
  ]
 }
