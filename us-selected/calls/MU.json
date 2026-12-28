@@ -3,6 +3,43 @@
  "slug": "MU",
  "calls": [
   {
+   "video_id": "dpWNclFDakg",
+   "channel": "Joseph Carlson After Hours",
+   "handle": "@JosephCarlsonAfterHours",
+   "video_title": "I Ranked The Top 50 Stocks To Invest In",
+   "published_at": "2026-12-28T21:58:09.558417+00:00",
+   "analyzed_at": "2026-12-28T23:00:00+00:00",
+   "collab": false,
+   "ticker": "MU",
+   "direction": "CONDITIONAL_BUY",
+   "flip": false,
+   "stance_flip": "First tracked; no flip",
+   "price_at_call": "Down ~50% (stated), still waiting",
+   "thesis": "CONDITIONAL_BUY / waiting on a dip: Micron volatile, historically commodity cyclical; needs substantial discount / no chance of losing money.",
+   "base_case": "Tier ranking based on his DCFs, exit multiples, disruption risk and story (stated method).",
+   "bull_case": "See thesis.",
+   "bear_case": "See thesis / valuation and disruption risks as stated."
+  },
+  {
+   "video_id": "fh9hl-rFowg",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "2 Stocks to Buy and 2 Stocks to Avoid in 2027",
+   "published_at": "2026-12-28T20:58:09.558417+00:00",
+   "analyzed_at": "2026-12-28T23:00:00+00:00",
+   "collab": true,
+   "ticker": "MU",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (was BUY 2026-12-20; no flip)",
+   "price_at_call": "Around $800 (stated); peaked ~$1,200, dipped under $600; trailing P/E 7.3, forward 4.2",
+   "thesis": "BUY (Couch pick, Motley Fool collab): this time is different; revenue +256% FY26, +110% FY27 expected, market expects only +12.7% FY28 and +1% FY29; close to half a trillion FCF over next 3 fiscal years vs ~$900bn value (stated); only Micron/SK Hynix/Samsung can supply custom HBM; margins may fall from ~86-87% to 70%/high-60s but volume makes it up; down cycle less harsh.",
+   "base_case": "Long-term agreements and HBM scarcity keep profitability elevated.",
+   "bull_case": "Buybacks/dividend from huge FCF; market re-rates from cyclical multiple.",
+   "bear_case": "Memory stays cyclical; margins and growth collapse after FY27.",
+   "guest": "Couch Investor (collab with The Motley Fool)"
+  },
+  {
    "video_id": "PzvIPT7BZjc",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -799,24 +836,28 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Joseph Carlson After Hours",
    "idx": 0
   },
   {
    "channel": "Couch Investor",
+   "idx": 1
+  },
+  {
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 2
   },
   {
    "channel": "MarketBeat",
-   "idx": 5
-  },
-  {
-   "channel": "Mark Roussin CPA",
    "idx": 7
   },
   {
+   "channel": "Mark Roussin CPA",
+   "idx": 9
+  },
+  {
    "channel": "BWB - Business With Brian",
-   "idx": 16
+   "idx": 18
   }
  ]
 }
