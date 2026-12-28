@@ -3,6 +3,42 @@
  "slug": "NFLX",
  "calls": [
   {
+   "video_id": "dpWNclFDakg",
+   "channel": "Joseph Carlson After Hours",
+   "handle": "@JosephCarlsonAfterHours",
+   "video_title": "I Ranked The Top 50 Stocks To Invest In",
+   "published_at": "2026-12-28T21:58:09.558417+00:00",
+   "analyzed_at": "2026-12-28T23:00:00+00:00",
+   "collab": false,
+   "ticker": "NFLX",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (was BUY 2026-12-22; no flip)",
+   "price_at_call": "17 forward P/E, near 10-year low valuation (stated)",
+   "thesis": "BUY / S tier: historically powerful/high quality at cheap valuation; holds every share; ~20% earnings growth plus multiple expansion would outperform.",
+   "base_case": "Tier ranking based on his DCFs, exit multiples, disruption risk and story (stated method).",
+   "bull_case": "See thesis.",
+   "bear_case": "See thesis / valuation and disruption risks as stated."
+  },
+  {
+   "video_id": "OLCdS4MK_7w",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "5 Stocks You'll Regret Not Buying Before 2027",
+   "published_at": "2026-12-28T16:58:09.558417+00:00",
+   "analyzed_at": "2026-12-28T23:00:00+00:00",
+   "collab": false,
+   "ticker": "NFLX",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (was BUY 2026-12-20; no flip)",
+   "price_at_call": "Price garbled/blank in captions; bounced from high $50s (stated)",
+   "thesis": "BUY: very profitable, still growing but slowest pace ever, valuation super cheap / cheapest in a decade; market will look for FCF generators in 2027; ad revenue target cut $3bn to $2.7bn, $2.8bn would please analysts (stated).",
+   "base_case": "Signs of growth acceleration in 2027; new ad target.",
+   "bull_case": "Acceleration plus FCF focus beats market in 2027.",
+   "bear_case": "Growth keeps slowing; no premium justified."
+  },
+  {
    "video_id": "FQKwrjniEWw",
    "channel": "Joseph Carlson After Hours",
    "handle": "@JosephCarlsonAfterHours",
@@ -571,15 +607,15 @@
   },
   {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 2
+   "idx": 4
   },
   {
    "channel": "The German Value Investor",
-   "idx": 5
+   "idx": 7
   },
   {
    "channel": "MarketBeat",
-   "idx": 6
+   "idx": 8
   }
  ]
 }
