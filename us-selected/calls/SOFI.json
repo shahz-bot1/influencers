@@ -3,6 +3,24 @@
  "slug": "SOFI",
  "calls": [
   {
+   "video_id": "OLCdS4MK_7w",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "5 Stocks You'll Regret Not Buying Before 2027",
+   "published_at": "2026-12-28T16:58:09.558417+00:00",
+   "analyzed_at": "2026-12-28T23:00:00+00:00",
+   "collab": false,
+   "ticker": "SOFI",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (was BUY 2026-12-21; no flip)",
+   "price_at_call": "No price stated; stock down 51% YTD and 50% over 3 years (stated)",
+   "thesis": "BUY reiterated: extremely undervalued, huge upside; revenue +44% last quarter despite rate headwinds (planned 2 cuts in 2026, got a hike; expects 2 hikes in 2027); 2027 targets given early shows confidence; revenue targets $5bn 2026, $6.4bn 2027, $7.9bn 2028; EPS $0.61 to $0.90 in 2027, $1.02-1.12 in 2028 (stated).",
+   "base_case": "Meets own targets despite macro headwinds; 2028 plan needs ~30% yearly growth, on track.",
+   "bull_case": "Beats and raises targets, showing Wall Street it should be worth far more.",
+   "bear_case": "Macro/rate pressure persists; stock has not gone up for a year."
+  },
+  {
    "video_id": "Aun4QtdKJgQ",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -352,20 +370,20 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Couch Investor",
    "idx": 0
   },
   {
-   "channel": "Couch Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 1
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 3
+   "idx": 4
   },
   {
    "channel": "MarketBeat",
-   "idx": 17
+   "idx": 18
   }
  ]
 }
