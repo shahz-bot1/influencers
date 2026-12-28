@@ -4,6 +4,38 @@
  "slug": "Parkevtate_Vosianc_CFA",
  "calls": [
   {
+   "ticker": "KLAC",
+   "tickerSlug": "KLAC",
+   "direction": "HOLD",
+   "date": "2026-12-28T16:58:09.558417+00:00",
+   "price": "DCF fair value $115; current price blank/garbled in captions; forward P/E down from ~47 in July to ~20; share price down about two-thirds from peak (stated)",
+   "video_id": "8PQiKy1Ndpc"
+  },
+  {
+   "ticker": "ANT",
+   "tickerSlug": "ANT",
+   "direction": "BUY",
+   "date": "2026-12-28T14:45:36.695574+00:00",
+   "price": "DCF fair value $187; current price garbled/blank in captions; stock +50%+ since November IPO (stated)",
+   "video_id": "syeqJCV1ufA"
+  },
+  {
+   "ticker": "S",
+   "tickerSlug": "S",
+   "direction": "BUY",
+   "date": "2026-12-28T12:55:36.695574+00:00",
+   "price": "DCF fair value $36, ~4% above current price (price blank in captions); forward P/E 71 (stated)",
+   "video_id": "Fsr9PWYGXz0"
+  },
+  {
+   "ticker": "CRWD",
+   "tickerSlug": "CRWD",
+   "direction": "SELL",
+   "date": "2026-12-28T12:55:36.695574+00:00",
+   "price": "Current $260 vs DCF fair value $97 (stated); forward P/E 156",
+   "video_id": "Fsr9PWYGXz0"
+  },
+  {
    "ticker": "FTNT",
    "tickerSlug": "FTNT",
    "direction": "HOLD",
