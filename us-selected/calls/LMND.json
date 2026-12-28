@@ -1,0 +1,31 @@
+{
+ "ticker": "LMND",
+ "slug": "LMND",
+ "calls": [
+  {
+   "video_id": "wMGzPtx7pgQ",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "guest": "Matt McCall (Innovation Report)",
+   "video_title": "Get Ready For The 2027 Market RESET (7 Predictions)",
+   "published_at": "2026-12-27T23:55:30.267011+00:00",
+   "analyzed_at": "2026-12-28T07:00:00+00:00",
+   "collab": false,
+   "ticker": "LMND",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "First tracked; no flip",
+   "price_at_call": "No price stated; strong 2026 growth noted by host",
+   "thesis": "BUY, first tracked. Guest Matt McCall: Lemonade is a non-tech AI winner — ~80% of customer interactions already AI-driven, leader insuring autonomous/robotaxi niche; more AI use lifts margins.",
+   "base_case": "AI-driven insurance model expands, including autonomous-vehicle cover.",
+   "bull_case": "Margin expansion from AI even without large sales growth.",
+   "bear_case": "Already strong 2026 growth; no explicit bear case given."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "MarketBeat",
+   "idx": 0
+  }
+ ]
+}
