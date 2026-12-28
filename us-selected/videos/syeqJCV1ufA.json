@@ -1,0 +1,27 @@
+{
+ "video_id": "syeqJCV1ufA",
+ "title": "Is it Too Late to Buy Anthropic Stock? | ANT Stock Analysis",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-28T14:45:36.695574+00:00",
+ "summary": "Parkevtate asks whether it is too late to buy Anthropic after its November IPO, with the stock up over 50% since listing and revenue growth decelerating from extreme levels. He cites September-quarter revenue of $16.9bn and analyst forecasts rising from $54bn in 2026 to $134bn in 2027, driven by enterprise restructuring and AI adoption that he argues can continue even in a weak macro environment because productivity gains fund the spending. His DCF fair value is $187, with the current price blank/garbled in captions. The cash-flow path is heavily back-ended: free cash flow forecast at -$32bn in 2027 and -$9bn in 2028, then $33bn in 2029 rising to $215bn by 2032, so most value depends on cash flow five or more years out. He reiterates BUY (was BUY 9 Dec) but with low conviction and confidence, for high-risk investors only, warning that growth even slightly below forecast could cause significant downside.",
+ "calls": [
+  {
+   "video_id": "syeqJCV1ufA",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Is it Too Late to Buy Anthropic Stock? | ANT Stock Analysis",
+   "published_at": "2026-12-28T14:45:36.695574+00:00",
+   "analyzed_at": "2026-12-28T15:00:00+00:00",
+   "collab": false,
+   "ticker": "ANT",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "DCF fair value $187; current price garbled/blank in captions; stock +50%+ since November IPO (stated)",
+   "thesis": "BUY reiterated (was BUY 9 Dec), low conviction/confidence, high-risk only: not too late despite +50% post-IPO; revenue $16.9bn in Sep quarter, analysts forecast $54bn 2026 to $134bn 2027; most value depends on cash flow 5+ years out.",
+   "base_case": "FCF -$32bn 2027, -$9bn 2028, then $33bn 2029 rising to $215bn by 2032 (his forecast); DCF FV $187.",
+   "bull_case": "Enterprise restructuring/AI adoption accelerates; productivity gains let firms spend even in weak macro.",
+   "bear_case": "Growth even slightly below forecast could cause significant downside; negative FCF near term; valuation back-ended."
+  }
+ ]
+}
