@@ -1,0 +1,30 @@
+{
+ "ticker": "ISRG",
+ "slug": "ISRG",
+ "calls": [
+  {
+   "video_id": "dpWNclFDakg",
+   "channel": "Joseph Carlson After Hours",
+   "handle": "@JosephCarlsonAfterHours",
+   "video_title": "I Ranked The Top 50 Stocks To Invest In",
+   "published_at": "2026-12-28T21:58:09.558417+00:00",
+   "analyzed_at": "2026-12-28T23:00:00+00:00",
+   "collab": false,
+   "ticker": "ISRG",
+   "direction": "CONDITIONAL_BUY",
+   "flip": false,
+   "stance_flip": "Prior UNCERTAIN 2026-10-21; uncertain transition, not counted as flip",
+   "price_at_call": "No price stated",
+   "thesis": "CONDITIONAL_BUY / too expensive now: Intuitive Surgical huge market position, recurring instruments/supplies like ASML model, plans deep dive.",
+   "base_case": "Tier ranking based on his DCFs, exit multiples, disruption risk and story (stated method).",
+   "bull_case": "See thesis.",
+   "bear_case": "See thesis / valuation and disruption risks as stated."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Joseph Carlson After Hours",
+   "idx": 0
+  }
+ ]
+}
