@@ -3,6 +3,42 @@
  "slug": "ANT",
  "calls": [
   {
+   "video_id": "dpWNclFDakg",
+   "channel": "Joseph Carlson After Hours",
+   "handle": "@JosephCarlsonAfterHours",
+   "video_title": "I Ranked The Top 50 Stocks To Invest In",
+   "published_at": "2026-12-28T21:58:09.558417+00:00",
+   "analyzed_at": "2026-12-28T23:00:00+00:00",
+   "collab": false,
+   "ticker": "ANT",
+   "direction": "CONDITIONAL_BUY",
+   "flip": false,
+   "stance_flip": "First tracked; no flip",
+   "price_at_call": "Up ~80% since his exclusive video (stated)",
+   "thesis": "CONDITIONAL_BUY / waiting for dip: Anthropic one of most incredible companies, destroying Adobe/Intuit; after IPO surge be disciplined, wait for likely dip.",
+   "base_case": "Tier ranking based on his DCFs, exit multiples, disruption risk and story (stated method).",
+   "bull_case": "See thesis.",
+   "bear_case": "See thesis / valuation and disruption risks as stated."
+  },
+  {
+   "video_id": "syeqJCV1ufA",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Is it Too Late to Buy Anthropic Stock? | ANT Stock Analysis",
+   "published_at": "2026-12-28T14:45:36.695574+00:00",
+   "analyzed_at": "2026-12-28T15:00:00+00:00",
+   "collab": false,
+   "ticker": "ANT",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "DCF fair value $187; current price garbled/blank in captions; stock +50%+ since November IPO (stated)",
+   "thesis": "BUY reiterated (was BUY 9 Dec), low conviction/confidence, high-risk only: not too late despite +50% post-IPO; revenue $16.9bn in Sep quarter, analysts forecast $54bn 2026 to $134bn 2027; most value depends on cash flow 5+ years out.",
+   "base_case": "FCF -$32bn 2027, -$9bn 2028, then $33bn 2029 rising to $215bn by 2032 (his forecast); DCF FV $187.",
+   "bull_case": "Enterprise restructuring/AI adoption accelerates; productivity gains let firms spend even in weak macro.",
+   "bear_case": "Growth even slightly below forecast could cause significant downside; negative FCF near term; valuation back-ended."
+  },
+  {
    "video_id": "yvI8XZPXep4",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -80,16 +116,20 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Joseph Carlson After Hours",
    "idx": 0
   },
   {
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 1
+  },
+  {
    "channel": "Couch Investor",
-   "idx": 2
+   "idx": 4
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 3
+   "idx": 5
   }
  ]
 }
