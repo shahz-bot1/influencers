@@ -3,6 +3,42 @@
  "slug": "META",
  "calls": [
   {
+   "video_id": "dpWNclFDakg",
+   "channel": "Joseph Carlson After Hours",
+   "handle": "@JosephCarlsonAfterHours",
+   "video_title": "I Ranked The Top 50 Stocks To Invest In",
+   "published_at": "2026-12-28T21:58:09.558417+00:00",
+   "analyzed_at": "2026-12-28T23:00:00+00:00",
+   "collab": false,
+   "ticker": "META",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (was BUY 2026-12-15; no flip)",
+   "price_at_call": "$731 today, up ~27% in last month from ~$600; ~26x multiple, ~20% earnings growth assumed",
+   "thesis": "BUY / S tier exceptional (softer S after rise): one of best investments in market, still undervalued; AI slop/Reels/Muse benefit Meta, ads/engagement driven, low disruption risk.",
+   "base_case": "Tier ranking based on his DCFs, exit multiples, disruption risk and story (stated method).",
+   "bull_case": "See thesis.",
+   "bear_case": "See thesis / valuation and disruption risks as stated."
+  },
+  {
+   "video_id": "OLCdS4MK_7w",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "5 Stocks You'll Regret Not Buying Before 2027",
+   "published_at": "2026-12-28T16:58:09.558417+00:00",
+   "analyzed_at": "2026-12-28T23:00:00+00:00",
+   "collab": false,
+   "ticker": "META",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (was BUY 2026-12-22; no flip)",
+   "price_at_call": "$1,000/share not too crazy in 12-18 months (stated target); up 11% this year",
+   "thesis": "BUY reiterated: core business very profitable, Q4 revenue +26% y/y, ad prices +14%, ads shown +10% (stated); Muse traction and 3.64bn users give distribution; Meta glasses popular; AI already improving core business.",
+   "base_case": "Muse monetisation signs in 2027, business version H1 2027; cost to serve falls (10x improvement target) as adoption rises.",
+   "bull_case": "Early Muse revenue plus ad growth; one of best businesses to monetise products.",
+   "bear_case": "Capex much higher than street expects, FCF negative, no FCF recovery until H2 2028; Muse popularity fades."
+  },
+  {
    "video_id": "IUc1Nzw5uww",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -685,24 +721,24 @@
  ],
  "byInf": [
   {
-   "channel": "Couch Investor",
+   "channel": "Joseph Carlson After Hours",
    "idx": 0
   },
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Couch Investor",
    "idx": 1
   },
   {
-   "channel": "Joseph Carlson After Hours",
+   "channel": "Mark Roussin CPA",
    "idx": 3
   },
   {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 4
+   "idx": 6
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 14
+   "idx": 16
   }
  ]
 }
