@@ -1,0 +1,27 @@
+{
+ "video_id": "8PQiKy1Ndpc",
+ "title": "Unfortunate News for KLAC Stock Investors",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-28T16:58:09.558417+00:00",
+ "summary": "Parkevtate examines KLA Corporation after US chip export-restriction legislation passed Congress unanimously, with President Trump not yet signing and voicing concerns. KLA helps chipmakers detect defects and raise yields, exactly the capability China wants to build domestically. China was 29.8% of fiscal 2026 revenue, Taiwan 26.8%, and TSMC alone about 19%, so customer and country concentration are both high. Analysts expect about 20% EPS growth a year as constrained supply makes yield tools essential, but he estimates legislation could cut that to 12-15%. Operating margin is a record 42.7% trailing, and the balance sheet holds $5.9bn long-term debt against $4.7bn cash and short-term investments. Valuation has fallen from forward P/E about 47 in July to about 20, with the share price down roughly two-thirds from its peak, yet his updated DCF fair value is $115 (current price blank/garbled in captions) and the stock looks slightly overvalued even before any China hit. Verdict: HOLD, ranking updated 23 Dec 2026, not a buying opportunity. First tracked KLAC call.",
+ "calls": [
+  {
+   "video_id": "8PQiKy1Ndpc",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Unfortunate News for KLAC Stock Investors",
+   "published_at": "2026-12-28T16:58:09.558417+00:00",
+   "analyzed_at": "2026-12-28T23:00:00+00:00",
+   "collab": false,
+   "ticker": "KLAC",
+   "direction": "HOLD",
+   "flip": false,
+   "stance_flip": "First tracked; no flip",
+   "price_at_call": "DCF fair value $115; current price blank/garbled in captions; forward P/E down from ~47 in July to ~20; share price down about two-thirds from peak (stated)",
+   "thesis": "HOLD (ranking updated 23 Dec 2026, stated), not a buying opportunity: China 29.8% of FY2026 revenue, Taiwan 26.8%, TSMC ~19% alone; US chip export-restriction legislation (passed Congress unanimously, Trump not yet signed) could cut EPS growth from ~20%/yr to 12-15%; operating margin record 42.7% TTM; $5.9bn long-term debt vs $4.7bn cash/ST investments; slightly overvalued even before China hit.",
+   "base_case": "Yield/defect tools in high demand while supply is constrained; analysts expect ~20% EPS growth/yr.",
+   "bull_case": "Peak-cycle demand for yield improvement; valuation near low end since 2024 on forward P/E.",
+   "bear_case": "Legislation passes and China revenue (30%) is hit; customer/country concentration."
+  }
+ ]
+}
