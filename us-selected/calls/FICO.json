@@ -3,6 +3,24 @@
  "slug": "FICO",
  "calls": [
   {
+   "video_id": "OLCdS4MK_7w",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "5 Stocks You'll Regret Not Buying Before 2027",
+   "published_at": "2026-12-28T16:58:09.558417+00:00",
+   "analyzed_at": "2026-12-28T23:00:00+00:00",
+   "collab": false,
+   "ticker": "FICO",
+   "direction": "BUY",
+   "flip": true,
+   "stance_flip": "CONDITIONAL_BUY (2026-12-20) -> BUY",
+   "price_at_call": "No price stated; down 63% in 2026 (stated)",
+   "thesis": "BUY (upgrade): unrelated to AI capex cycle; crushed on political/pricing pressure and VantageScore fears with no sign of share loss yet; last quarter revenue $2.5bn +27% y/y, 50% operating margins, record $1bn FCF (stated); still a monopoly, worst behind it at these prices.",
+   "base_case": "No meaningful volume loss to VantageScore over next quarters; 2027 forecast returns; early 10T score success.",
+   "bull_case": "Market re-trusts the monopoly; profitable growth continues despite political pressure.",
+   "bear_case": "VantageScore takes share (about 2% of Oct loans had it and no FICO, stated); cheaper rival at $0.99 vs FICO pricing."
+  },
+  {
    "video_id": "usRKlmPj97I",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -89,7 +107,7 @@
   },
   {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 1
+   "idx": 2
   }
  ]
 }
