@@ -1,0 +1,31 @@
+{
+ "ticker": "DE",
+ "slug": "DE",
+ "calls": [
+  {
+   "video_id": "wMGzPtx7pgQ",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "guest": "Matt McCall (Innovation Report)",
+   "video_title": "Get Ready For The 2027 Market RESET (7 Predictions)",
+   "published_at": "2026-12-27T23:55:30.267011+00:00",
+   "analyzed_at": "2026-12-28T07:00:00+00:00",
+   "collab": false,
+   "ticker": "DE",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "First tracked; no flip",
+   "price_at_call": "No price stated; strong 2026 growth noted by host",
+   "thesis": "BUY, first tracked. Guest Matt McCall: Deere is a non-tech AI winner — See & Spray AI on tractors/combines covered ~12m acres in 2026, ~1/3 of orders include it; upgrade cycle started 2026, EPS growth 31-35% expected by FY Oct 2028 (stated), going from a little pricey to cheap.",
+   "base_case": "AI raises margins even without much sales growth; farm upgrade cycle runs a couple more years.",
+   "bull_case": "See & Spray savings drive adoption across farming; bottom-line growth outruns top line.",
+   "bear_case": "Cyclical business; strong 2026 run already, a little pricey now."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "MarketBeat",
+   "idx": 0
+  }
+ ]
+}
