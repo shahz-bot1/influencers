@@ -3,6 +3,24 @@
  "slug": "MSFT",
  "calls": [
   {
+   "video_id": "dpWNclFDakg",
+   "channel": "Joseph Carlson After Hours",
+   "handle": "@JosephCarlsonAfterHours",
+   "video_title": "I Ranked The Top 50 Stocks To Invest In",
+   "published_at": "2026-12-28T21:58:09.558417+00:00",
+   "analyzed_at": "2026-12-28T23:00:00+00:00",
+   "collab": false,
+   "ticker": "MSFT",
+   "direction": "HOLD",
+   "flip": false,
+   "stance_flip": "HOLD reiterated (was HOLD ; no flip)",
+   "price_at_call": "No price stated; owns it",
+   "thesis": "HOLD / B tier reasonable: Microsoft in portfolio; Office/Excel/Teams bundle hard to uproot but Claude disruption risk higher than Google/Meta/Amazon.",
+   "base_case": "Tier ranking based on his DCFs, exit multiples, disruption risk and story (stated method).",
+   "bull_case": "See thesis.",
+   "bear_case": "See thesis / valuation and disruption risks as stated."
+  },
+  {
    "video_id": "7auRzjlTeNI",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -244,24 +262,24 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Joseph Carlson After Hours",
    "idx": 0
   },
   {
-   "channel": "Mark Roussin CPA",
-   "idx": 4
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 1
   },
   {
-   "channel": "BWB - Business With Brian",
+   "channel": "Mark Roussin CPA",
    "idx": 5
   },
   {
-   "channel": "MarketBeat",
-   "idx": 7
+   "channel": "BWB - Business With Brian",
+   "idx": 6
   },
   {
-   "channel": "Joseph Carlson After Hours",
-   "idx": 14
+   "channel": "MarketBeat",
+   "idx": 8
   }
  ]
 }
