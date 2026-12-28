@@ -3,6 +3,61 @@
  "slug": "CRWD",
  "calls": [
   {
+   "video_id": "dpWNclFDakg",
+   "channel": "Joseph Carlson After Hours",
+   "handle": "@JosephCarlsonAfterHours",
+   "video_title": "I Ranked The Top 50 Stocks To Invest In",
+   "published_at": "2026-12-28T21:58:09.558417+00:00",
+   "analyzed_at": "2026-12-28T23:00:00+00:00",
+   "collab": false,
+   "ticker": "CRWD",
+   "direction": "AVOID",
+   "flip": false,
+   "stance_flip": "First tracked; no flip",
+   "price_at_call": "No price stated",
+   "thesis": "AVOID / pass: CrowdStrike phenomenal, limited AI challenge today, but way too expensive, late to game, valuation already represents greatness.",
+   "base_case": "Tier ranking based on his DCFs, exit multiples, disruption risk and story (stated method).",
+   "bull_case": "See thesis.",
+   "bear_case": "See thesis / valuation and disruption risks as stated."
+  },
+  {
+   "video_id": "Fsr9PWYGXz0",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "The Only Cybersecurity Stock You Need for 2027",
+   "published_at": "2026-12-28T12:55:36.695574+00:00",
+   "analyzed_at": "2026-12-28T15:00:00+00:00",
+   "collab": false,
+   "ticker": "CRWD",
+   "direction": "SELL",
+   "flip": true,
+   "stance_flip": "AVOID (19 Dec) -> SELL; he says sell ranking again, downgrade in tracked stance",
+   "price_at_call": "Current $260 vs DCF fair value $97 (stated); forward P/E 156",
+   "thesis": "SELL (again, per him): >60% overvalued on DCF; all-stock offer for Zscaler signals management may also see shares as overvalued (his speculation). One of few cyber names he ranks sell.",
+   "base_case": "FV $97 vs $260; 31% forecast EPS growth/yr.",
+   "bull_case": "Agentic-AI security demand durable; stock +121% in 2026 despite his caution (he admits missing it).",
+   "bear_case": "Forward P/E 156; valuation far ahead of cash flow."
+  },
+  {
+   "video_id": "wMGzPtx7pgQ",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "guest": "Matt McCall (Innovation Report)",
+   "video_title": "Get Ready For The 2027 Market RESET (7 Predictions)",
+   "published_at": "2026-12-27T23:55:30.267011+00:00",
+   "analyzed_at": "2026-12-28T07:00:00+00:00",
+   "collab": false,
+   "ticker": "CRWD",
+   "direction": "HOLD",
+   "flip": true,
+   "stance_flip": "BUY (26 Dec, Thomas Hughes) -> HOLD (Matt McCall); guest change, channel-level flip",
+   "price_at_call": "No price stated; forward P/E 200 FY2027, 154 next 12m, 117 to 2029 (stated)",
+   "thesis": "HOLD, flip at channel level from BUY 26 Dec (different guest). Matt McCall: CrowdStrike is a great company and he would not say do not own it, but hard to put new money in at P/E ~200; cybersecurity spend stays strong (ransomware +54% Nov y/y, AI-security spend +69% to $4.8bn in 2027, stated) but valuation extreme.",
+   "base_case": "Cyber headlines and spending keep rising in 2027.",
+   "bull_case": "Sector hit all-time high late December; non-discretionary protection spend.",
+   "bear_case": "P/E 200/154/117 leaves little room; cheaper cyber alternatives preferred for new money."
+  },
+  {
    "video_id": "744NFXGg8Rc",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
@@ -144,7 +199,7 @@
  ],
  "byInf": [
   {
-   "channel": "MarketBeat",
+   "channel": "Joseph Carlson After Hours",
    "idx": 0
   },
   {
@@ -152,12 +207,16 @@
    "idx": 1
   },
   {
+   "channel": "MarketBeat",
+   "idx": 2
+  },
+  {
    "channel": "BWB - Business With Brian",
-   "idx": 4
+   "idx": 7
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 6
+   "idx": 9
   }
  ]
 }
