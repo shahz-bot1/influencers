@@ -3,6 +3,25 @@
  "slug": "ETN",
  "calls": [
   {
+   "video_id": "wMGzPtx7pgQ",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "guest": "Matt McCall (Innovation Report)",
+   "video_title": "Get Ready For The 2027 Market RESET (7 Predictions)",
+   "published_at": "2026-12-27T23:55:30.267011+00:00",
+   "analyzed_at": "2026-12-28T07:00:00+00:00",
+   "collab": false,
+   "ticker": "ETN",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (was BUY 20 Nov; no flip)",
+   "price_at_call": "No price stated; host noted Eaton pulled back 25-30% end of 2026",
+   "thesis": "BUY reiterated. Guest Matt McCall: own grid suppliers — Eaton, one of largest transformer makers; grid investment must rise ~50% ($400bn to ~$600bn by 2030, IEA stated), huge cable/transformer/switchgear need; electricity access becomes major 2027 story.",
+   "base_case": "Grid rebuild spending flows to transformer/cable/switchgear makers regardless of AI headlines.",
+   "bull_case": "A blackout/headline energy crisis renews buying in pulled-back energy-infrastructure names.",
+   "bear_case": "Energy stocks dwindled late 2026 as headlines faded; story timing uncertain."
+  },
+  {
    "video_id": "WSpxSDpXmGo",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
