@@ -3,6 +3,42 @@
  "slug": "GOOGL",
  "calls": [
   {
+   "video_id": "dpWNclFDakg",
+   "channel": "Joseph Carlson After Hours",
+   "handle": "@JosephCarlsonAfterHours",
+   "video_title": "I Ranked The Top 50 Stocks To Invest In",
+   "published_at": "2026-12-28T21:58:09.558417+00:00",
+   "analyzed_at": "2026-12-28T23:00:00+00:00",
+   "collab": false,
+   "ticker": "GOOGL",
+   "direction": "BUY",
+   "flip": true,
+   "stance_flip": "CONDITIONAL_BUY (2026-11-18) -> BUY",
+   "price_at_call": "Under 20 forward P/E; his position $166k, +$77k, No.4 holding (stated)",
+   "thesis": "BUY / A tier: massive investment; growing quickly, Google Cloud catching AWS in quarterly revenue added; not S tier only due to lingering search disruption risk.",
+   "base_case": "Tier ranking based on his DCFs, exit multiples, disruption risk and story (stated method).",
+   "bull_case": "See thesis.",
+   "bear_case": "See thesis / valuation and disruption risks as stated."
+  },
+  {
+   "video_id": "OLCdS4MK_7w",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "5 Stocks You'll Regret Not Buying Before 2027",
+   "published_at": "2026-12-28T16:58:09.558417+00:00",
+   "analyzed_at": "2026-12-28T23:00:00+00:00",
+   "collab": false,
+   "ticker": "GOOGL",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (was BUY 2026-12-22; no flip)",
+   "price_at_call": "Under $300/share (stated)",
+   "thesis": "BUY reiterated, owns it: easy buy; search accelerated since 2025 (only +12% last quarter on FX/World Cup pull-forward), Google Cloud growing with expanding margins, TPU chips business forgotten by market; AI monetisation started Q4, early days.",
+   "base_case": "TPU meaningful revenue ramp in 2027; AI monetisation earns closer to search; cloud backlog converts to revenue.",
+   "bull_case": "Cloud/TPU/AI upside while search stays very profitable.",
+   "bear_case": "Search growth falls well below 12% (5% or 3% would worry); capex growth cuts FCF."
+  },
+  {
    "video_id": "IUc1Nzw5uww",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -810,32 +846,32 @@
  ],
  "byInf": [
   {
-   "channel": "Couch Investor",
+   "channel": "Joseph Carlson After Hours",
    "idx": 0
   },
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Couch Investor",
    "idx": 1
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Mark Roussin CPA",
    "idx": 3
   },
   {
-   "channel": "The German Value Investor",
-   "idx": 6
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 5
   },
   {
-   "channel": "Joseph Carlson After Hours",
-   "idx": 15
+   "channel": "The German Value Investor",
+   "idx": 8
   },
   {
    "channel": "MarketBeat",
-   "idx": 18
+   "idx": 20
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 31
+   "idx": 33
   }
  ]
 }
