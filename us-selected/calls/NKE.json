@@ -3,6 +3,25 @@
  "slug": "NKE",
  "calls": [
   {
+   "video_id": "fh9hl-rFowg",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "2 Stocks to Buy and 2 Stocks to Avoid in 2027",
+   "published_at": "2026-12-28T20:58:09.558417+00:00",
+   "analyzed_at": "2026-12-28T23:00:00+00:00",
+   "collab": true,
+   "ticker": "NKE",
+   "direction": "AVOID",
+   "flip": false,
+   "stance_flip": "First tracked; no flip",
+   "price_at_call": "Around $31-32/share, down ~50% from ~$63 start of year; trailing P/E ~16 (stated)",
+   "thesis": "AVOID for new buyers (Motley Fool host; hold if owned): value trap; DTC push handed shelf space to Hoka/On/New Balance, retro colourways over performance innovation; Elliott Hill back-to-basics reset is right but slow multi-year; Greater China sluggish with local competition; falling knife may be justified.",
+   "base_case": "Wholesale repair, inventory clearance, core-sport focus gradually works.",
+   "bull_case": "Unmatched sports marketing assets and supply-chain scale if turnaround sticks.",
+   "bear_case": "Innovation keeps lagging in far more competitive athletic footwear; no evidence yet.",
+   "guest": "The Motley Fool host (collab with Couch Investor)"
+  },
+  {
    "video_id": "s0lMfZ2VYSI",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -117,16 +136,20 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Couch Investor",
    "idx": 0
   },
   {
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 1
+  },
+  {
    "channel": "The German Value Investor",
-   "idx": 2
+   "idx": 3
   },
   {
    "channel": "Joseph Carlson After Hours",
-   "idx": 5
+   "idx": 6
   }
  ]
 }
