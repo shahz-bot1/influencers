@@ -3,6 +3,24 @@
  "slug": "HOOD",
  "calls": [
   {
+   "video_id": "dpWNclFDakg",
+   "channel": "Joseph Carlson After Hours",
+   "handle": "@JosephCarlsonAfterHours",
+   "video_title": "I Ranked The Top 50 Stocks To Invest In",
+   "published_at": "2026-12-28T21:58:09.558417+00:00",
+   "analyzed_at": "2026-12-28T23:00:00+00:00",
+   "collab": false,
+   "ticker": "HOOD",
+   "direction": "CONDITIONAL_BUY",
+   "flip": false,
+   "stance_flip": "First tracked; no flip",
+   "price_at_call": "Wait for bigger dip; ~25-26x multiple, 17-18% EPS growth assumed",
+   "thesis": "CONDITIONAL_BUY / waiting for a dip: exceptional company, generational financial institution; not grossly overvalued but volatile, prefers to wait.",
+   "base_case": "Tier ranking based on his DCFs, exit multiples, disruption risk and story (stated method).",
+   "bull_case": "See thesis.",
+   "bear_case": "See thesis / valuation and disruption risks as stated."
+  },
+  {
    "video_id": "TzOK-m0PiEs",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -97,12 +115,16 @@
  ],
  "byInf": [
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Joseph Carlson After Hours",
    "idx": 0
   },
   {
+   "channel": "Mark Roussin CPA",
+   "idx": 1
+  },
+  {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 4
+   "idx": 5
   }
  ]
 }
