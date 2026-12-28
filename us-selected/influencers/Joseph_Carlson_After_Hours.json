@@ -4,6 +4,366 @@
  "slug": "Joseph_Carlson_After_Hours",
  "calls": [
   {
+   "ticker": "COST",
+   "tickerSlug": "COST",
+   "direction": "HOLD",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "Wait for dip below $900 (stated example late 2025/early 2026)",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "AAPL",
+   "tickerSlug": "AAPL",
+   "direction": "AVOID",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "$344/share, 36 forward P/E, $5tn company, up 27% YTD (stated)",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "BUY",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "P/E below 10 (stated)",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "GOOGL",
+   "tickerSlug": "GOOGL",
+   "direction": "BUY",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "Under 20 forward P/E; his position $166k, +$77k, No.4 holding (stated)",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "META",
+   "tickerSlug": "META",
+   "direction": "BUY",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "$731 today, up ~27% in last month from ~$600; ~26x multiple, ~20% earnings growth assumed",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "HOOD",
+   "tickerSlug": "HOOD",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "Wait for bigger dip; ~25-26x multiple, 17-18% EPS growth assumed",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "MCO",
+   "tickerSlug": "MCO",
+   "direction": "HOLD",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "No price stated; owns $51k position",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "SPGI",
+   "tickerSlug": "SPGI",
+   "direction": "HOLD",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "No price stated; owns $140k position",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "V",
+   "tickerSlug": "V",
+   "direction": "HOLD",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "No price stated",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "MA",
+   "tickerSlug": "MA",
+   "direction": "HOLD",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "No price stated; largest position, up $81k (stated)",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "AXP",
+   "tickerSlug": "AXP",
+   "direction": "HOLD",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "No price stated",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "CDNS",
+   "tickerSlug": "CDNS",
+   "direction": "AVOID",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "30x multiple, 15% earnings growth assumed leaves small return",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "AVGO",
+   "tickerSlug": "AVGO",
+   "direction": "HOLD",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "No price stated",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "MU",
+   "tickerSlug": "MU",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "Down ~50% (stated), still waiting",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "ASML",
+   "tickerSlug": "ASML",
+   "direction": "HOLD",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "Bought ~$700, trimmed ~20% near ~$1,800 peak (stated)",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "TSM",
+   "tickerSlug": "TSM",
+   "direction": "BUY",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "No price stated; recent buy",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "MCD",
+   "tickerSlug": "MCD",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "No price stated",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "CMG",
+   "tickerSlug": "CMG",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "No price stated",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "TXRH",
+   "tickerSlug": "TXRH",
+   "direction": "HOLD",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "12% EPS growth, 25x multiple, 10-15% return assumed",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "EAT",
+   "tickerSlug": "EAT",
+   "direction": "BUY",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "15 forward P/E; same-store traffic growing ~20%/yr (stated)",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "AMZN",
+   "tickerSlug": "AMZN",
+   "direction": "BUY",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "26 forward P/E; up 21% this year, AWS growing ~40% (stated)",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "BR",
+   "tickerSlug": "BR",
+   "direction": "HOLD",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "Up ~15% with financials (stated)",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "MSCI",
+   "tickerSlug": "MSCI",
+   "direction": "HOLD",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "No price stated",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "RDDT",
+   "tickerSlug": "RDDT",
+   "direction": "HOLD",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "No price stated",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "GE",
+   "tickerSlug": "GE",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "13-15% EPS growth, 30x multiple still too expensive in DCF",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "ISRG",
+   "tickerSlug": "ISRG",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "No price stated",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "MNST",
+   "tickerSlug": "MNST",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "No price stated",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "ANT",
+   "tickerSlug": "ANT",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "Up ~80% since his exclusive video (stated)",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "ADBE",
+   "tickerSlug": "ADBE",
+   "direction": "AVOID",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "No price stated; extremely low valuation noted",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "INTU",
+   "tickerSlug": "INTU",
+   "direction": "AVOID",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "No price stated",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "CRWD",
+   "tickerSlug": "CRWD",
+   "direction": "AVOID",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "No price stated",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "PLTR",
+   "tickerSlug": "PLTR",
+   "direction": "AVOID",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "40x multiple and 35% EPS growth for 5 years still premium (stated)",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "MSFT",
+   "tickerSlug": "MSFT",
+   "direction": "HOLD",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "No price stated; owns it",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "SPOT",
+   "tickerSlug": "SPOT",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "No price stated",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "DUOL",
+   "tickerSlug": "DUOL",
+   "direction": "BUY",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "Down $5k on $41k position after buying falls; users +6m/quarter (stated)",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "NFLX",
+   "tickerSlug": "NFLX",
+   "direction": "BUY",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "17 forward P/E, near 10-year low valuation (stated)",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "WMT",
+   "tickerSlug": "WMT",
+   "direction": "AVOID",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "No price stated",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "TJX",
+   "tickerSlug": "TJX",
+   "direction": "HOLD",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "No price stated",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "SN",
+   "tickerSlug": "SN",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "Up 119% this year (stated)",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "SHOP",
+   "tickerSlug": "SHOP",
+   "direction": "AVOID",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "No price stated",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "BKNG",
+   "tickerSlug": "BKNG",
+   "direction": "BUY",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "No price stated",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "SPCX",
+   "tickerSlug": "SPCX",
+   "direction": "AVOID",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "No price stated",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "DASH",
+   "tickerSlug": "DASH",
+   "direction": "BUY",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "No price stated",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "TSLA",
+   "tickerSlug": "TSLA",
+   "direction": "AVOID",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "Almost $400/share, 177 forward P/E (stated)",
+   "video_id": "dpWNclFDakg"
+  },
+  {
+   "ticker": "UBER",
+   "tickerSlug": "UBER",
+   "direction": "BUY",
+   "date": "2026-12-28T21:58:09.558417+00:00",
+   "price": "~$100bn company, ~1/15th Tesla size (stated)",
+   "video_id": "dpWNclFDakg"
+  },
+  {
    "ticker": "UBER",
    "tickerSlug": "UBER",
    "direction": "BUY",
