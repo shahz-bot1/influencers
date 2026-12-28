@@ -1,0 +1,45 @@
+{
+ "video_id": "Fsr9PWYGXz0",
+ "title": "The Only Cybersecurity Stock You Need for 2027",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-28T12:55:36.695574+00:00",
+ "summary": "Parkevtate reviews seven cybersecurity names after a huge 2026 (Fortinet +154%, Palo Alto +172%, Okta +167%, CrowdStrike +121%, SentinelOne +130%, Rubrik +86%, Zscaler +29%, as stated) and turns cautious: agentic AI makes security demand durable for decades, but valuations have run ahead of fundamentals, the sector is frothy, many names are downgraded from buy and a few are ranked sell. SentinelOne is his only BUY for 2027, first tracked, with DCF fair value $36 about 4% above the price (price blank in captions) and 91% forecast EPS growth a year against a 71 forward P/E. CrowdStrike is SELL at $260 versus $97 fair value, forward P/E 156, a flip from tracked AVOID on 19 Dec, and he speculates its all-stock Zscaler offer may signal management sees its own shares as overvalued. Palo Alto ($500 vs $256), Zscaler ($289 vs $265), Rubrik ($143 vs $69), Okta ($230 vs $188) and Fortinet ($202 vs $112) are all downgraded with exact rankings not stated, recorded as UNCERTAIN.",
+ "calls": [
+  {
+   "video_id": "Fsr9PWYGXz0",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "The Only Cybersecurity Stock You Need for 2027",
+   "published_at": "2026-12-28T12:55:36.695574+00:00",
+   "analyzed_at": "2026-12-28T15:00:00+00:00",
+   "collab": false,
+   "ticker": "S",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "DCF fair value $36, ~4% above current price (price blank in captions); forward P/E 71 (stated)",
+   "thesis": "BUY, first tracked, his only cybersecurity pick for 2027: only name with FV above price; analysts forecast 91% EPS growth/yr, above its 71 forward P/E. Sector overall frothy/expensive, not bullish.",
+   "base_case": "FV $36 vs price ~4% lower; 91% forecast EPS growth/yr.",
+   "bull_case": "Agentic AI drives durable cybersecurity demand for decades; growth outruns multiple.",
+   "bear_case": "Sector valuations ahead of fundamentals; only ~4% DCF upside; forward P/E 71."
+  },
+  {
+   "video_id": "Fsr9PWYGXz0",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "The Only Cybersecurity Stock You Need for 2027",
+   "published_at": "2026-12-28T12:55:36.695574+00:00",
+   "analyzed_at": "2026-12-28T15:00:00+00:00",
+   "collab": false,
+   "ticker": "CRWD",
+   "direction": "SELL",
+   "flip": true,
+   "stance_flip": "AVOID (19 Dec) -> SELL; he says sell ranking again, downgrade in tracked stance",
+   "price_at_call": "Current $260 vs DCF fair value $97 (stated); forward P/E 156",
+   "thesis": "SELL (again, per him): >60% overvalued on DCF; all-stock offer for Zscaler signals management may also see shares as overvalued (his speculation). One of few cyber names he ranks sell.",
+   "base_case": "FV $97 vs $260; 31% forecast EPS growth/yr.",
+   "bull_case": "Agentic-AI security demand durable; stock +121% in 2026 despite his caution (he admits missing it).",
+   "bear_case": "Forward P/E 156; valuation far ahead of cash flow."
+  }
+ ]
+}
