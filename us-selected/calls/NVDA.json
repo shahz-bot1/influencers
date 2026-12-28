@@ -3,6 +3,24 @@
  "slug": "NVDA",
  "calls": [
   {
+   "video_id": "dpWNclFDakg",
+   "channel": "Joseph Carlson After Hours",
+   "handle": "@JosephCarlsonAfterHours",
+   "video_title": "I Ranked The Top 50 Stocks To Invest In",
+   "published_at": "2026-12-28T21:58:09.558417+00:00",
+   "analyzed_at": "2026-12-28T23:00:00+00:00",
+   "collab": false,
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "flip": true,
+   "stance_flip": "CONDITIONAL_BUY (2026-12-22) -> BUY",
+   "price_at_call": "P/E below 10 (stated)",
+   "thesis": "BUY / A tier attractive, bullish though not owned (chose TSM): AI fallout/Jensen drama pushed price down, revenue growth solid, fundamentals very good; not S tier due to moat/durability concerns vs AMD and Amazon/Google chips.",
+   "base_case": "Tier ranking based on his DCFs, exit multiples, disruption risk and story (stated method).",
+   "bull_case": "See thesis.",
+   "bear_case": "See thesis / valuation and disruption risks as stated."
+  },
+  {
    "video_id": "744NFXGg8Rc",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
@@ -1507,28 +1525,28 @@
  ],
  "byInf": [
   {
-   "channel": "MarketBeat",
+   "channel": "Joseph Carlson After Hours",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "MarketBeat",
    "idx": 1
   },
   {
-   "channel": "Joseph Carlson After Hours",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 2
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 3
-  },
-  {
-   "channel": "Couch Investor",
    "idx": 4
   },
   {
+   "channel": "Couch Investor",
+   "idx": 5
+  },
+  {
    "channel": "BWB - Business With Brian",
-   "idx": 27
+   "idx": 28
   }
  ]
 }
