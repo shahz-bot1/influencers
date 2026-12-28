@@ -3,6 +3,25 @@
  "slug": "ATEN",
  "calls": [
   {
+   "video_id": "wMGzPtx7pgQ",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "guest": "Matt McCall (Innovation Report)",
+   "video_title": "Get Ready For The 2027 Market RESET (7 Predictions)",
+   "published_at": "2026-12-27T23:55:30.267011+00:00",
+   "analyzed_at": "2026-12-28T07:00:00+00:00",
+   "collab": false,
+   "ticker": "ATEN",
+   "direction": "CONDITIONAL_BUY",
+   "flip": true,
+   "stance_flip": "BUY (20 Nov) -> CONDITIONAL_BUY/watch on pullback; downgrade, channel-level flip",
+   "price_at_call": "No price stated; forward P/E 36 (stated), ~1/5-1/6 of CrowdStrike",
+   "thesis": "CONDITIONAL_BUY / radar, downgrade from BUY 20 Nov. Guest Matt McCall: A10 Networks, smaller (few $bn) cybersecurity name at forward P/E 36 vs CrowdStrike ~200; definitely put on radar, but everything in sector needs a pullback a bit first.",
+   "base_case": "Cyber spending growth supports smaller, cheaper names.",
+   "bull_case": "Similar sector growth at a fraction of CrowdStrike multiple.",
+   "bear_case": "Forward P/E 36 still high; sector at all-time high, pullback needed."
+  },
+  {
    "video_id": "WSpxSDpXmGo",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
