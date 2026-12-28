@@ -3,6 +3,24 @@
  "slug": "TSLA",
  "calls": [
   {
+   "video_id": "dpWNclFDakg",
+   "channel": "Joseph Carlson After Hours",
+   "handle": "@JosephCarlsonAfterHours",
+   "video_title": "I Ranked The Top 50 Stocks To Invest In",
+   "published_at": "2026-12-28T21:58:09.558417+00:00",
+   "analyzed_at": "2026-12-28T23:00:00+00:00",
+   "collab": false,
+   "ticker": "TSLA",
+   "direction": "AVOID",
+   "flip": false,
+   "stance_flip": "AVOID reiterated (was AVOID 2026-10-19; no flip)",
+   "price_at_call": "Almost $400/share, 177 forward P/E (stated)",
+   "thesis": "AVOID / D tier pass: Tesla valuation ridiculous for mature company, revenue growth flat, stock flat 5 years; Uber fraction of market cap already doing robotaxi-adjacent work.",
+   "base_case": "Tier ranking based on his DCFs, exit multiples, disruption risk and story (stated method).",
+   "bull_case": "See thesis.",
+   "bear_case": "See thesis / valuation and disruption risks as stated."
+  },
+  {
    "video_id": "3m4WBhyMwIo",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -105,19 +123,19 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Joseph Carlson After Hours",
    "idx": 0
   },
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 1
   },
   {
-   "channel": "BWB - Business With Brian",
-   "idx": 4
+   "channel": "Mark Roussin CPA",
+   "idx": 2
   },
   {
-   "channel": "Joseph Carlson After Hours",
+   "channel": "BWB - Business With Brian",
    "idx": 5
   }
  ]
