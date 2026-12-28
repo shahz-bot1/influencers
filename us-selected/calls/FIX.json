@@ -3,6 +3,25 @@
  "slug": "FIX",
  "calls": [
   {
+   "video_id": "fh9hl-rFowg",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "2 Stocks to Buy and 2 Stocks to Avoid in 2027",
+   "published_at": "2026-12-28T20:58:09.558417+00:00",
+   "analyzed_at": "2026-12-28T23:00:00+00:00",
+   "collab": true,
+   "ticker": "FIX",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (was BUY 2026-12-04; no flip)",
+   "price_at_call": "Around $1,200/share, P/E ~26 (stated); was ~$2,000 in spring; up ~21% YTD",
+   "thesis": "BUY (Motley Fool host pick on Couch collab): Comfort Systems, decentralised mechanical/electrical/plumbing rollup for hospitals, factories, schools and data centres; modular pre-assembly cuts months off schedules; skilled-labour moat amid electrician/pipefitter/HVAC shortage; pricing power, recurring maintenance; little capex to grow.",
+   "base_case": "Data-centre bottleneck demand persists even if build-out slows; traditional customers diversify.",
+   "bull_case": "Durable AI-infrastructure tailwind at more favourable valuation after pullback.",
+   "bear_case": "Data-centre/chip spending slowdown; cyclical exposure; more volatility ahead.",
+   "guest": "The Motley Fool host (collab with Couch Investor)"
+  },
+  {
    "video_id": "PcNt52XPUvc",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -68,11 +87,11 @@
   },
   {
    "channel": "MarketBeat",
-   "idx": 1
+   "idx": 2
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 2
+   "idx": 3
   }
  ]
 }
