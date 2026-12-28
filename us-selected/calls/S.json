@@ -3,6 +3,24 @@
  "slug": "S",
  "calls": [
   {
+   "video_id": "Fsr9PWYGXz0",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "The Only Cybersecurity Stock You Need for 2027",
+   "published_at": "2026-12-28T12:55:36.695574+00:00",
+   "analyzed_at": "2026-12-28T15:00:00+00:00",
+   "collab": false,
+   "ticker": "S",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": null,
+   "price_at_call": "DCF fair value $36, ~4% above current price (price blank in captions); forward P/E 71 (stated)",
+   "thesis": "BUY, first tracked, his only cybersecurity pick for 2027: only name with FV above price; analysts forecast 91% EPS growth/yr, above its 71 forward P/E. Sector overall frothy/expensive, not bullish.",
+   "base_case": "FV $36 vs price ~4% lower; 91% forecast EPS growth/yr.",
+   "bull_case": "Agentic AI drives durable cybersecurity demand for decades; growth outruns multiple.",
+   "bear_case": "Sector valuations ahead of fundamentals; only ~4% DCF upside; forward P/E 71."
+  },
+  {
    "video_id": "Ntur-NHiTLw",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -24,8 +42,12 @@
  ],
  "byInf": [
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
+  },
+  {
+   "channel": "Mark Roussin CPA",
+   "idx": 1
   }
  ]
 }
