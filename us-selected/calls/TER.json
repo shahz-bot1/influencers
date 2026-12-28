@@ -3,6 +3,25 @@
  "slug": "TER",
  "calls": [
   {
+   "video_id": "wMGzPtx7pgQ",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "guest": "Matt McCall (Innovation Report)",
+   "video_title": "Get Ready For The 2027 Market RESET (7 Predictions)",
+   "published_at": "2026-12-27T23:55:30.267011+00:00",
+   "analyzed_at": "2026-12-28T07:00:00+00:00",
+   "collab": false,
+   "ticker": "TER",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (was BUY 24 Oct, same guest Matt McCall; no flip)",
+   "price_at_call": "No price stated; held since 4 Sep 2024 entry (stated), inexpensive vs peers after pullback",
+   "thesis": "BUY reiterated. Guest Matt McCall: Teradyne is his blue-chip physical-AI pick — semiconductor testing plus robotics/automation/humanoid supply, picks-and-shovels of physical AI; nice winner held over two years, valuation inexpensive vs peers after pullback.",
+   "base_case": "Physical AI/robotics/automation moves from demos to real life in 2027.",
+   "bull_case": "Dual AI-chip and robotics exposure at a peer-discount valuation.",
+   "bear_case": "Robotics stocks did little in 2026; sector pullback may persist."
+  },
+  {
    "video_id": "MCLfOaku5MA",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
