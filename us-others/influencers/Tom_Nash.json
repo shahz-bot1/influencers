@@ -4,6 +4,38 @@
  "slug": "Tom_Nash",
  "calls": [
   {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "BUY",
+   "date": "2026-12-28T18:55:33.699817+00:00",
+   "price": null,
+   "video_id": "TUKpElrJyd4"
+  },
+  {
+   "ticker": "SPY",
+   "tickerSlug": "SPY",
+   "direction": "BUY",
+   "date": "2026-12-28T18:55:33.699817+00:00",
+   "price": null,
+   "video_id": "TUKpElrJyd4"
+  },
+  {
+   "ticker": "QQQ",
+   "tickerSlug": "QQQ",
+   "direction": "BUY",
+   "date": "2026-12-28T18:55:33.699817+00:00",
+   "price": null,
+   "video_id": "TUKpElrJyd4"
+  },
+  {
+   "ticker": "PLTR",
+   "tickerSlug": "PLTR",
+   "direction": "HOLD",
+   "date": "2026-12-28T18:55:33.699817+00:00",
+   "price": null,
+   "video_id": "TUKpElrJyd4"
+  },
+  {
    "ticker": "VRT",
    "tickerSlug": "VRT",
    "direction": "BUY",
