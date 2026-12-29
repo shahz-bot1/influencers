@@ -4,6 +4,86 @@
  "slug": "Mark_Roussin_CPA",
  "calls": [
   {
+   "ticker": "AMD",
+   "tickerSlug": "AMD",
+   "direction": "BUY",
+   "date": "2026-12-29T15:59:45.544460+00:00",
+   "price": "~$480 stated, 26% below record close, ~27x next-year earnings",
+   "video_id": "JkXFKe7utBc"
+  },
+  {
+   "ticker": "AVGO",
+   "tickerSlug": "AVGO",
+   "direction": "BUY",
+   "date": "2026-12-29T15:59:45.544460+00:00",
+   "price": "~$398 stated, +15% on year",
+   "video_id": "JkXFKe7utBc"
+  },
+  {
+   "ticker": "TSM",
+   "tickerSlug": "TSM",
+   "direction": "BUY",
+   "date": "2026-12-29T15:59:45.544460+00:00",
+   "price": "$348 stated vs ~$590 Wall St target, <17x forward earnings",
+   "video_id": "JkXFKe7utBc"
+  },
+  {
+   "ticker": "CRWD",
+   "tickerSlug": "CRWD",
+   "direction": "HOLD",
+   "date": "2026-12-29T15:59:45.544460+00:00",
+   "price": "~$260 stated, +120%+ on year, >160x forward earnings",
+   "video_id": "JkXFKe7utBc"
+  },
+  {
+   "ticker": "PANW",
+   "tickerSlug": "PANW",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-29T15:59:45.544460+00:00",
+   "price": ">$500 stated, +170% on year, ~114x forward, above $444 Wall St target",
+   "video_id": "JkXFKe7utBc"
+  },
+  {
+   "ticker": "BUG",
+   "tickerSlug": "BUG",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-29T15:59:45.544460+00:00",
+   "price": "Price not stated; doubled this year; 0.5% expense ratio",
+   "video_id": "JkXFKe7utBc"
+  },
+  {
+   "ticker": "BA",
+   "tickerSlug": "BA",
+   "direction": "BUY",
+   "date": "2026-12-29T15:59:45.544460+00:00",
+   "price": "~$160 stated, -25% on year",
+   "video_id": "JkXFKe7utBc"
+  },
+  {
+   "ticker": "CAT",
+   "tickerSlug": "CAT",
+   "direction": "BUY",
+   "date": "2026-12-29T15:59:45.544460+00:00",
+   "price": "18x next-year earnings stated; stock ~45% below June high (as captioned)",
+   "video_id": "JkXFKe7utBc"
+  },
+  {
+   "ticker": "BE",
+   "tickerSlug": "BE",
+   "direction": "BUY",
+   "date": "2026-12-29T15:59:45.544460+00:00",
+   "price": "Price not stated; +140%+ in 2026, ~40% below highs",
+   "video_id": "JkXFKe7utBc"
+  },
+  {
+   "ticker": "GDX",
+   "tickerSlug": "GDX",
+   "direction": "BUY",
+   "date": "2026-12-29T15:59:45.544460+00:00",
+   "price": "Gold ~$3,650 vs ~$5,600 Jan record; GDX price not captured, -9% on year, 0.51% expense",
+   "video_id": "JkXFKe7utBc"
+  },
+  {
    "ticker": "SCHD",
    "tickerSlug": "SCHD",
    "direction": "BUY",
