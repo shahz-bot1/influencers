@@ -3,6 +3,24 @@
  "slug": "PG",
  "calls": [
   {
+   "video_id": "JWjKJ2bo5es",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "My Forever Portfolio: 5 Stocks to Buy and Never Sell",
+   "published_at": "2026-12-29T12:55:38.884447+00:00",
+   "analyzed_at": "2026-12-29T15:00:00+00:00",
+   "collab": false,
+   "ticker": "PG",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (was BUY 2026-12-07; no flip)",
+   "price_at_call": "$176 current vs $212 fair value (stated)",
+   "thesis": "BUY forever-hold: one of best-managed companies on planet — brands, divestitures/acquisitions, distribution, marketing execution over decades.",
+   "base_case": "Forever-hold list: durable competitive advantages, buy today and hold very long term (stated).",
+   "bull_case": "Discount to $212 fair value; potential driverless-trucking beneficiary given distribution volume.",
+   "bear_case": "Rising trade barriers and transport/diesel costs."
+  },
+  {
    "video_id": "uxuIBxI3-ZU",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
