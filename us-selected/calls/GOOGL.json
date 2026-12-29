@@ -3,6 +3,24 @@
  "slug": "GOOGL",
  "calls": [
   {
+   "video_id": "JWjKJ2bo5es",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "My Forever Portfolio: 5 Stocks to Buy and Never Sell",
+   "published_at": "2026-12-29T12:55:38.884447+00:00",
+   "analyzed_at": "2026-12-29T15:00:00+00:00",
+   "collab": false,
+   "ticker": "GOOGL",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (was BUY 2026-12-11; no flip)",
+   "price_at_call": "Fair value $413 (stated); current price not captured in captions",
+   "thesis": "BUY forever-hold: best customer value proposition (free Search/YouTube/Gmail/Maps) plus >30% operating margins for over a decade; rarely at a discount, now meaningful discount; he owns it.",
+   "base_case": "Forever-hold list: durable competitive advantages, buy today and hold very long term (stated).",
+   "bull_case": "Meaningful discount to $413 fair value.",
+   "bear_case": "Huge AI investment uncertainty; AI overviews/search behaviour change may cannibalise lucrative Search."
+  },
+  {
    "video_id": "dpWNclFDakg",
    "channel": "Joseph Carlson After Hours",
    "handle": "@JosephCarlsonAfterHours",
@@ -846,32 +864,32 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Carlson After Hours",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Couch Investor",
+   "channel": "Joseph Carlson After Hours",
    "idx": 1
   },
   {
-   "channel": "Mark Roussin CPA",
-   "idx": 3
+   "channel": "Couch Investor",
+   "idx": 2
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
-   "idx": 5
+   "channel": "Mark Roussin CPA",
+   "idx": 4
   },
   {
    "channel": "The German Value Investor",
-   "idx": 8
+   "idx": 9
   },
   {
    "channel": "MarketBeat",
-   "idx": 20
+   "idx": 21
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 33
+   "idx": 34
   }
  ]
 }
