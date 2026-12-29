@@ -1,0 +1,27 @@
+{
+ "video_id": "1jwvqNHLgCA",
+ "title": "Goldman Sachs Delivers Massive News for Nvidia Stock Investors | NVDA Stock Analysis",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-29T20:58:18.755936+00:00",
+ "summary": "Parkevtate argues Goldman Sachs has delivered great news for Nvidia investors: its note of Monday 28 Dec (stated) expects AI capital expenditure to grow by another $500bn in 2027, taking annualised spending to $1.4tn by the end of 2027, only slightly below the $550bn increase in 2026. Election results and local opposition may slow data-centre building but, in his reading, will not reduce its magnitude in 2027. Amazon, Meta, Microsoft and Alphabet each spent roughly $150-200bn in 2026 and guided to meaningfully more in 2027, which he reads as at least 15% and more likely 20-30% more, putting the big four alone at $1tn-plus, with SpaceX, Tesla, Oracle and neoclouds such as CoreWeave and Nebius adding more; Bloomberg Intelligence similarly forecasts about a $500bn rise. Nvidia captures a large share of those budgets, since about two-thirds of data-centre spending goes to components. Wall Street forecasts $727bn of revenue in calendar 2027, up 71.7% (stated); he thinks Nvidia meets or beats management's upgraded 75% growth guide but with weaker margins, as it pays supply-chain partners more to ramp output and defend share against customers' proprietary chips. Verdict BUY: fair value over $268 versus a price a little under $142 (both stated), considerably undervalued; he owns it as his second-largest position. Prior tracked stance was UNCERTAIN on 27 Dec, so no flip is counted.",
+ "calls": [
+  {
+   "video_id": "1jwvqNHLgCA",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Goldman Sachs Delivers Massive News for Nvidia Stock Investors | NVDA Stock Analysis",
+   "published_at": "2026-12-29T20:58:18.755936+00:00",
+   "analyzed_at": "2026-12-29T23:00:00+00:00",
+   "collab": false,
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "Prior UNCERTAIN 2026-12-27; uncertain transition, not counted as flip (BUY before that, 2026-12-24)",
+   "price_at_call": "A little under $142 current vs fair value over $268 (both stated)",
+   "thesis": "BUY / bullish into 2027: Goldman Sachs (note Mon 28 Dec, stated) expects AI capex to rise another $500bn in 2027 to $1.4tn annualised, only slightly below the $550bn rise in 2026; Bloomberg Intelligence similar ($1.3tn to $1.8tn). Big four (AMZN/META/MSFT/GOOGL) each guided meaningfully more spend in 2027; he estimates at least $1tn from those four alone. Nvidia captures a large share of data-centre budgets (about two-thirds goes to components, per JPMorgan cited). He owns NVDA, currently his second-largest position, and calls it considerably undervalued.",
+   "base_case": "Wall Street forecasts $727bn revenue in calendar 2027 / FY2028, +71.7% growth (stated); he thinks Nvidia meets or beats management's upgraded 75% growth guide (supply-chain led, per Colette Kress).",
+   "bull_case": "Capex keeps rising despite election/data-centre opposition; Nvidia trades margin (gross approaching 75%, operating over 65%, stated) for share by paying supply-chain partners more to ramp output.",
+   "bear_case": "Margins weaker than Wall Street forecasts as Nvidia spends to defend share against customers' proprietary chips; capex growth pace slows (law of large numbers)."
+  }
+ ]
+}
