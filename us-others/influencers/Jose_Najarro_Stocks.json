@@ -4,6 +4,38 @@
  "slug": "Jose_Najarro_Stocks",
  "calls": [
   {
+   "ticker": "SPCX",
+   "tickerSlug": "SPCX",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-28T22:55:33.699817+00:00",
+   "price": null,
+   "video_id": "wNDG-AiZq8U"
+  },
+  {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-28T22:55:33.699817+00:00",
+   "price": null,
+   "video_id": "wNDG-AiZq8U"
+  },
+  {
+   "ticker": "AMD",
+   "tickerSlug": "AMD",
+   "direction": "BUY",
+   "date": "2026-12-27T20:55:30.889209+00:00",
+   "price": null,
+   "video_id": "cb6SqslIjXQ"
+  },
+  {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "BUY",
+   "date": "2026-12-27T20:55:30.889209+00:00",
+   "price": null,
+   "video_id": "cb6SqslIjXQ"
+  },
+  {
    "ticker": "NVDA",
    "tickerSlug": "NVDA",
    "direction": "BUY",
