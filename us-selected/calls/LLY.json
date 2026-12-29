@@ -3,6 +3,24 @@
  "slug": "LLY",
  "calls": [
   {
+   "video_id": "JWjKJ2bo5es",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "My Forever Portfolio: 5 Stocks to Buy and Never Sell",
+   "published_at": "2026-12-29T12:55:38.884447+00:00",
+   "analyzed_at": "2026-12-29T15:00:00+00:00",
+   "collab": false,
+   "ticker": "LLY",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (was BUY 2026-12-07; no flip)",
+   "price_at_call": "Fair value $1,710 (stated), ~27% discount; current price not captured in captions",
+   "thesis": "BUY forever-hold: leading weight-loss treatments, encouraging drug pipeline, AI in R&D raising success/home-run odds; decades of research track record; he owns it.",
+   "base_case": "Forever-hold list: durable competitive advantages, buy today and hold very long term (stated).",
+   "bull_case": "~27% discount to $1,710 fair value.",
+   "bear_case": "No specific bear case stated in captions."
+  },
+  {
    "video_id": "UugtQA66qAo",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -150,16 +168,16 @@
  ],
  "byInf": [
   {
-   "channel": "Couch Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Couch Investor",
    "idx": 1
   },
   {
    "channel": "MarketBeat",
-   "idx": 5
+   "idx": 6
   }
  ]
 }
