@@ -3,6 +3,24 @@
  "slug": "AMD",
  "calls": [
   {
+   "video_id": "cb6SqslIjXQ",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "AMD Is About to Become a Completely Different Company in 2027!!",
+   "published_at": "2026-12-27T20:55:30.889209+00:00",
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-29T05:00:00+00:00",
+   "ticker": "AMD",
+   "direction": "BUY",
+   "stance_flip": true,
+   "stated_price": "No share price stated; up nearly 125% this year, down ~26% from highs, ~28x forward PE (over 100x trailing), market cap below $1tn",
+   "thesis": "26% pullback reflects irrational fears the AI story is over and overreaction to the S.6088 chip export bill, though the AI ramp mainly starts in 2027. In 2027 AMD becomes a data-center pure play: revenue guided up over 80%, data center over 80% of revenue, opex growing at less than half revenue's pace, Helios at gigawatt scale, annual rack cadence with MI500.",
+   "base_case": "Consensus revenue ~$52B in 2026 to nearly $95B in 2027 (up over 81%); server CPU revenue doubles in 2027; Q4 2026 earnings around 2 February for formal 2027 guidance. No price target.",
+   "bull_case": "Helios up to 15% more throughput at same rack power and up to 30% more tokens per dollar (AMD claims); Anthropic first 1GW of MI450 H1 2027, OpenAI ramps through 2027, 2027 supply locked in, gross-margin expansion accelerates H2 2027, MI500 H2 2027.",
+   "bear_case": "Five risks: double-digit PC unit declines in 2027 from memory costs, OpenAI warrant dilution, executive transitions, near-term gross-margin dilution from data-center GPUs until H2 2027, execution vs Nvidia/ASICs with zero room for delays; 28x only compresses if management delivers."
+  },
+  {
    "video_id": "hHfRmmHuGyg",
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
@@ -179,16 +197,16 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Hogue, CFA",
+   "channel": "Jose Najarro Stocks",
    "idx": 0
   },
   {
-   "channel": "Jose Najarro Stocks",
+   "channel": "Joseph Hogue, CFA",
    "idx": 1
   },
   {
    "channel": "Daniel Pronk",
-   "idx": 5
+   "idx": 6
   }
  ]
 }
