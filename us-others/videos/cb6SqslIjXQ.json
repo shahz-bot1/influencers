@@ -1,0 +1,45 @@
+{
+ "video_id": "cb6SqslIjXQ",
+ "title": "AMD Is About to Become a Completely Different Company in 2027!!",
+ "creator": "Jose Najarro Stocks",
+ "published_at": "2026-12-27T20:55:30.889209+00:00",
+ "summary": "Jose Najarro argues AMD, up nearly 125% this year but down about 26% from its highs at roughly 28x forward earnings, is being sold on irrational fears: that its AI story is over before it truly begins in 2027, and that the S.6088 Export Controls Modernization Act will hurt it. He says China data-center GPU shipments are not material in 2026 or 2027, per CFO Jean Hu, so the bill largely misses AMD's growth engine. Three 2027 changes drive his bullish case. First, AMD becomes a data-center pure play, with total revenue guided up over 80%, data center passing 80% of revenue, server CPU revenue doubling on agentic AI demand, and opex growing at less than half revenue's pace; consensus implies roughly $52B in 2026 to nearly $95B in 2027. Second, Helios racks move to gigawatt scale, including Anthropic's first 1GW of MI450 in H1 2027, OpenAI ramping, HPE shipping Helios globally, and 2027 supply locked in. Third, AMD adopts an annual rack cadence, with MI500 GPUs, Verano CPUs and Pensando networking in H2 2027. He flags Q4 earnings around 2 February for 2027 guidance and OpenAI warrant clarity, and lists five risks: PC weakness, warrant dilution, executive transitions, near-term margin dilution, and execution against Nvidia and ASIC rivals. Captions garble several names ('Epic' for EPYC, 'Helius' for Helios, 'Thropic' for Anthropic, 'Max 7' for Mag 7), and a claim that Nvidia trades below 10x forward earnings appears misstated.",
+ "calls": [
+  {
+   "video_id": "cb6SqslIjXQ",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "AMD Is About to Become a Completely Different Company in 2027!!",
+   "published_at": "2026-12-27T20:55:30.889209+00:00",
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-29T05:00:00+00:00",
+   "ticker": "AMD",
+   "direction": "BUY",
+   "stance_flip": true,
+   "stated_price": "No share price stated; up nearly 125% this year, down ~26% from highs, ~28x forward PE (over 100x trailing), market cap below $1tn",
+   "thesis": "26% pullback reflects irrational fears the AI story is over and overreaction to the S.6088 chip export bill, though the AI ramp mainly starts in 2027. In 2027 AMD becomes a data-center pure play: revenue guided up over 80%, data center over 80% of revenue, opex growing at less than half revenue's pace, Helios at gigawatt scale, annual rack cadence with MI500.",
+   "base_case": "Consensus revenue ~$52B in 2026 to nearly $95B in 2027 (up over 81%); server CPU revenue doubles in 2027; Q4 2026 earnings around 2 February for formal 2027 guidance. No price target.",
+   "bull_case": "Helios up to 15% more throughput at same rack power and up to 30% more tokens per dollar (AMD claims); Anthropic first 1GW of MI450 H1 2027, OpenAI ramps through 2027, 2027 supply locked in, gross-margin expansion accelerates H2 2027, MI500 H2 2027.",
+   "bear_case": "Five risks: double-digit PC unit declines in 2027 from memory costs, OpenAI warrant dilution, executive transitions, near-term gross-margin dilution from data-center GPUs until H2 2027, execution vs Nvidia/ASICs with zero room for delays; 28x only compresses if management delivers."
+  },
+  {
+   "video_id": "cb6SqslIjXQ",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "AMD Is About to Become a Completely Different Company in 2027!!",
+   "published_at": "2026-12-27T20:55:30.889209+00:00",
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-29T05:00:00+00:00",
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "stance_flip": false,
+   "stated_price": "No share price stated; 'huge Nvidia bull', still his #1 Mag 7 stock for 2027 (caption forward-PE claim garbled, not relied on)",
+   "thesis": "Nvidia remains his top-ranked Mag 7 name for 2027 and the benchmark AMD must match on rack-scale systems and annual cadence, though AMD is now very competitive on tokens per dollar/watt.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null
+  }
+ ]
+}
