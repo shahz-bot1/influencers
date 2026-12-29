@@ -3,6 +3,24 @@
  "slug": "SPY",
  "calls": [
   {
+   "video_id": "TUKpElrJyd4",
+   "channel": "Tom Nash",
+   "handle": "@TomNashTV",
+   "video_title": "The UNTHINKABLE is About to Happen to Stocks",
+   "published_at": "2026-12-28T18:55:33.699817+00:00",
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-29T05:00:00+00:00",
+   "ticker": "SPY",
+   "direction": "BUY",
+   "stance_flip": false,
+   "stated_price": "No price stated; S&P 500/broad market to dollar-cost average into",
+   "thesis": "Keep buying the broad market through geopolitical fear because earnings, not wars, drive long-term returns; significant broad-market allocation alongside quality companies and a defensive bond layer.",
+   "base_case": "Cuba tensions resolve quickly, inflation falls, Fed cuts: dollar-cost average as usual.",
+   "bull_case": "Medium tensions/hawkish Fed cause a mild fall: buy a little more than usual before earnings drive recovery.",
+   "bear_case": "Prolonged war/crisis crash: double down and accumulate aggressively at a large discount, expecting eventual recovery."
+  },
+  {
    "video_id": "g7f1PLyEF-E",
    "channel": "Tom Nash",
    "handle": "@TomNashTV",
