@@ -1,0 +1,45 @@
+{
+ "video_id": "wNDG-AiZq8U",
+ "title": "This Could Be the Biggest AI Infrastructure Bet of 2027!!",
+ "creator": "Jose Najarro Stocks",
+ "published_at": "2026-12-28T22:55:33.699817+00:00",
+ "summary": "Jose Najarro argues SpaceX could be the biggest AI infrastructure bet of 2027, while stressing he does not own it and is only leaning bullish. He says AI was already 51.9% of Q3 revenue on $14.5 billion total, up 161% year over year after SpaceX bought xAI in February 2026, with consensus revenue rising from about $49 billion in 2026 to about $177 billion in 2027. The plan is to add 10 GW of compute in 2027, reaching about 13 GW, mainly Vera Rubin clusters, potentially building more compute than Amazon that year and competing with Microsoft, Google and Amazon. He also covers Starlink V3 satellites, direct-to-mobile deployment, Starship reuse and cadence, and a quarter-by-quarter 2027 catalyst calendar including earnings, lockup releases on 18 March, 17 May and Elon's 12 June expiry, orbital AI satellites and the EchoStar spectrum deal. Risks are execution, roughly $39B trailing free-cash-flow burn, 42x forward earnings valuation, lockups, and power, chip and permitting bottlenecks. Nvidia is a conditional beneficiary of the exclusively Nvidia-based build (CONDITIONAL_BUY framing, not a downgrade of his BUY stance). A paid Robo Global Strategy segment mentions Figure AI, Apptronic, Standard Bots and Dyna Robotics with no stock calls. Captions vary between Starmind and StarMine for the orbital satellites, and no SpaceX ticker or share price is stated.",
+ "calls": [
+  {
+   "video_id": "wNDG-AiZq8U",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "This Could Be the Biggest AI Infrastructure Bet of 2027!!",
+   "published_at": "2026-12-28T22:55:33.699817+00:00",
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-29T05:00:00+00:00",
+   "ticker": "SPCX",
+   "direction": "CONDITIONAL_BUY",
+   "stance_flip": false,
+   "stated_price": "No share price or ticker stated in captions; ~32% below post-IPO high, ~42x forward earnings heading into late December; he does not own it, leaning bullish if forced to choose",
+   "thesis": "SpaceX is building mega-hyperscale AI compute, targeting ~13 GW by end-2027 after adding 10 GW, with AI already 51.9% of Q3 revenue; Starlink V3/direct-to-mobile and reusable Starship are additional 2027 catalysts. Risks: execution, ~$39B trailing FCF burn, premium valuation, lockup volatility, capex/supply-chain bottlenecks.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null
+  },
+  {
+   "video_id": "wNDG-AiZq8U",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "This Could Be the Biggest AI Infrastructure Bet of 2027!!",
+   "published_at": "2026-12-28T22:55:33.699817+00:00",
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-29T05:00:00+00:00",
+   "ticker": "NVDA",
+   "direction": "CONDITIONAL_BUY",
+   "stance_flip": true,
+   "stated_price": "No price stated; reports SpaceX on track to spend ~$250bn on Nvidia chips in 2027; first orbital AI satellites Q3 2027 would be extremely bullish for Nvidia if they happen",
+   "thesis": "Conditional beneficiary of SpaceX's exclusively Nvidia-based 10 GW 2027 compute build and possible orbital AI satellites. Framing only — not a downgrade of his NVDA BUY stance reiterated in the AMD video.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null
+  }
+ ]
+}
