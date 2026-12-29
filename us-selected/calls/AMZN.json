@@ -3,6 +3,24 @@
  "slug": "AMZN",
  "calls": [
   {
+   "video_id": "JWjKJ2bo5es",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "My Forever Portfolio: 5 Stocks to Buy and Never Sell",
+   "published_at": "2026-12-29T12:55:38.884447+00:00",
+   "analyzed_at": "2026-12-29T15:00:00+00:00",
+   "collab": false,
+   "ticker": "AMZN",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (was BUY 2026-12-24; no flip)",
+   "price_at_call": "Fair value $334 (stated); current price not captured in captions",
+   "thesis": "BUY forever-hold: e-commerce + cloud diversification, huge logistics/fulfilment moat (only Walmart close), heavy AI/data-centre/chip investment; he owns it.",
+   "base_case": "Forever-hold list: durable competitive advantages, buy today and hold very long term (stated).",
+   "bull_case": "Discount to $334 DCF fair value.",
+   "bear_case": "AI capex strains cash flow: est. combined -$80bn FCF 2026-27 despite rising operating cash flow; trusts capital allocation to overcome."
+  },
+  {
    "video_id": "dpWNclFDakg",
    "channel": "Joseph Carlson After Hours",
    "handle": "@JosephCarlsonAfterHours",
@@ -723,24 +741,24 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Carlson After Hours",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Joseph Carlson After Hours",
    "idx": 1
   },
   {
    "channel": "Couch Investor",
-   "idx": 2
-  },
-  {
-   "channel": "Mark Roussin CPA",
    "idx": 3
   },
   {
+   "channel": "Mark Roussin CPA",
+   "idx": 4
+  },
+  {
    "channel": "BWB - Business With Brian",
-   "idx": 20
+   "idx": 21
   }
  ]
 }
