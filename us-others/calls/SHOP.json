@@ -3,6 +3,24 @@
  "slug": "SHOP",
  "calls": [
   {
+   "video_id": "3HdPxqKBS2Q",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "My $2.7 Million Portfolio REVEALED! 14 Stocks for 2027",
+   "published_at": "2026-12-27T17:55:30.889209+00:00",
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-29T05:00:00+00:00",
+   "ticker": "SHOP",
+   "direction": "SELL",
+   "stance_flip": true,
+   "stated_price": "No share price stated; up 138% on position, back near multi-year highs",
+   "thesis": "Early believer in Shopify as all-in-one e-commerce platform, growth still strong (32% revenue and earnings growth expected), but valuation popped back up so he may cut to ~100 shares and take profits in case of a pullback.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null
+  },
+  {
    "video_id": "yZ04xcND2A4",
    "channel": "Daniel Pronk",
    "handle": "@danielpronk",
@@ -24,11 +42,11 @@
  ],
  "byInf": [
   {
-   "channel": "Daniel Pronk",
+   "channel": "Joseph Hogue, CFA",
    "idx": 0
   },
   {
-   "channel": "Joseph Hogue, CFA",
+   "channel": "Daniel Pronk",
    "idx": 1
   }
  ]
