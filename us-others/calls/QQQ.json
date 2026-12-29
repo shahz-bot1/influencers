@@ -1,0 +1,30 @@
+{
+ "ticker": "QQQ",
+ "slug": "QQQ",
+ "calls": [
+  {
+   "video_id": "TUKpElrJyd4",
+   "channel": "Tom Nash",
+   "handle": "@TomNashTV",
+   "video_title": "The UNTHINKABLE is About to Happen to Stocks",
+   "published_at": "2026-12-28T18:55:33.699817+00:00",
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-29T05:00:00+00:00",
+   "ticker": "QQQ",
+   "direction": "BUY",
+   "stance_flip": false,
+   "stated_price": "No price stated; discussed as the Nasdaq, not named by ETF ticker",
+   "thesis": "Nasdaq, like the S&P 500, is one of the best long-term allocations (~1,100% over 15 years vs ~700% S&P 500, 437% defensives); technology/innovation preferred over defensives, oil, defence contractors and cash.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Tom Nash",
+   "idx": 0
+  }
+ ]
+}
