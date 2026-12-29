@@ -3,6 +3,24 @@
  "slug": "BABA",
  "calls": [
   {
+   "video_id": "3HdPxqKBS2Q",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "My $2.7 Million Portfolio REVEALED! 14 Stocks for 2027",
+   "published_at": "2026-12-27T17:55:30.889209+00:00",
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-29T05:00:00+00:00",
+   "ticker": "BABA",
+   "direction": "BUY",
+   "stance_flip": false,
+   "stated_price": "No share price stated; ~12-12.6x trailing PE and 1.3x sales vs fair value nearer 20x PE and 2x sales",
+   "thesis": "One of his highest-confidence 2027 investments: Qwen dominates open-source AI downloads (52% on Hugging Face), Chinese open models processed 17x more tokens, low expectations (9% revenue growth, 58% earnings growth), extremely cheap despite geopolitical risk; repositioning back into plain BABA shares next month.",
+   "base_case": "Fair value closer to 20x PE and 2x price-to-sales.",
+   "bull_case": null,
+   "bear_case": null
+  },
+  {
    "video_id": "hHfRmmHuGyg",
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
