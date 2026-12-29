@@ -3,6 +3,60 @@
  "slug": "NVDA",
  "calls": [
   {
+   "video_id": "wNDG-AiZq8U",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "This Could Be the Biggest AI Infrastructure Bet of 2027!!",
+   "published_at": "2026-12-28T22:55:33.699817+00:00",
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-29T05:00:00+00:00",
+   "ticker": "NVDA",
+   "direction": "CONDITIONAL_BUY",
+   "stance_flip": true,
+   "stated_price": "No price stated; reports SpaceX on track to spend ~$250bn on Nvidia chips in 2027; first orbital AI satellites Q3 2027 would be extremely bullish for Nvidia if they happen",
+   "thesis": "Conditional beneficiary of SpaceX's exclusively Nvidia-based 10 GW 2027 compute build and possible orbital AI satellites. Framing only — not a downgrade of his NVDA BUY stance reiterated in the AMD video.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null
+  },
+  {
+   "video_id": "TUKpElrJyd4",
+   "channel": "Tom Nash",
+   "handle": "@TomNashTV",
+   "video_title": "The UNTHINKABLE is About to Happen to Stocks",
+   "published_at": "2026-12-28T18:55:33.699817+00:00",
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-29T05:00:00+00:00",
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "stance_flip": false,
+   "stated_price": "No share price stated; down 24% year to date, forward P/E transcribed as 'nine' vs 59.4 five years earlier",
+   "thesis": "Number-one/best setup in the market, perfect 125/125 on his scorecard: $54bn cash vs $32bn debt, revenue growth above 100%, 67% operating margin, 38% FCF margin, short interest under 2%, Rule of 40 of 140, 2027 guidance for 75% revenue growth.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null
+  },
+  {
+   "video_id": "cb6SqslIjXQ",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "AMD Is About to Become a Completely Different Company in 2027!!",
+   "published_at": "2026-12-27T20:55:30.889209+00:00",
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-29T05:00:00+00:00",
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "stance_flip": false,
+   "stated_price": "No share price stated; 'huge Nvidia bull', still his #1 Mag 7 stock for 2027 (caption forward-PE claim garbled, not relied on)",
+   "thesis": "Nvidia remains his top-ranked Mag 7 name for 2027 and the benchmark AMD must match on rack-scale systems and annual cadence, though AMD is now very competitive on tokens per dollar/watt.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null
+  },
+  {
    "video_id": "Iu5zPWfjb1g",
    "channel": "Jose Najarro Stocks",
    "handle": "@josenajarrostocks",
@@ -572,24 +626,24 @@
    "idx": 0
   },
   {
-   "channel": "Sven Carlin",
-   "idx": 2
+   "channel": "Tom Nash",
+   "idx": 1
   },
   {
-   "channel": "Joseph Hogue, CFA",
+   "channel": "Sven Carlin",
    "idx": 5
   },
   {
-   "channel": "Tom Nash",
-   "idx": 6
+   "channel": "Joseph Hogue, CFA",
+   "idx": 8
   },
   {
    "channel": "Asymmetric Investing",
-   "idx": 11
+   "idx": 14
   },
   {
    "channel": "Daniel Pronk",
-   "idx": 14
+   "idx": 17
   }
  ]
 }
