@@ -3,6 +3,24 @@
  "slug": "MCD",
  "calls": [
   {
+   "video_id": "JWjKJ2bo5es",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "My Forever Portfolio: 5 Stocks to Buy and Never Sell",
+   "published_at": "2026-12-29T12:55:38.884447+00:00",
+   "analyzed_at": "2026-12-29T15:00:00+00:00",
+   "collab": false,
+   "ticker": "MCD",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (was BUY 2026-12-04; no flip)",
+   "price_at_call": "$287 current vs $368 fair value (stated)",
+   "thesis": "BUY forever-hold: best-in-class low-cost standardised food at scale, 40k+ locations via franchise model avoiding diseconomies of scale; AI kiosks/drive-through and driverless delivery tailwinds.",
+   "base_case": "Forever-hold list: durable competitive advantages, buy today and hold very long term (stated).",
+   "bull_case": "Discount to $368 fair value; franchise model scales.",
+   "bear_case": "Weight-loss drugs reducing demand for unhealthy food; healthier menu shift will take time, not its strength."
+  },
+  {
    "video_id": "dpWNclFDakg",
    "channel": "Joseph Carlson After Hours",
    "handle": "@JosephCarlsonAfterHours",
@@ -109,11 +127,11 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Carlson After Hours",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Joseph Carlson After Hours",
    "idx": 1
   }
  ]
