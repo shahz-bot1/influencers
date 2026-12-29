@@ -4,6 +4,142 @@
  "slug": "Joseph_Hogue_CFA",
  "calls": [
   {
+   "ticker": "SMCI",
+   "tickerSlug": "SMCI",
+   "direction": "SELL",
+   "date": "2026-12-27T17:55:30.889209+00:00",
+   "price": null,
+   "video_id": "3HdPxqKBS2Q"
+  },
+  {
+   "ticker": "ETH",
+   "tickerSlug": "ETH",
+   "direction": "HOLD",
+   "date": "2026-12-27T17:55:30.889209+00:00",
+   "price": null,
+   "video_id": "3HdPxqKBS2Q"
+  },
+  {
+   "ticker": "ETHA",
+   "tickerSlug": "ETHA",
+   "direction": "HOLD",
+   "date": "2026-12-27T17:55:30.889209+00:00",
+   "price": null,
+   "video_id": "3HdPxqKBS2Q"
+  },
+  {
+   "ticker": "SYM",
+   "tickerSlug": "SYM",
+   "direction": "HOLD",
+   "date": "2026-12-27T17:55:30.889209+00:00",
+   "price": null,
+   "video_id": "3HdPxqKBS2Q"
+  },
+  {
+   "ticker": "CRWD",
+   "tickerSlug": "CRWD",
+   "direction": "SELL",
+   "date": "2026-12-27T17:55:30.889209+00:00",
+   "price": null,
+   "video_id": "3HdPxqKBS2Q"
+  },
+  {
+   "ticker": "PANW",
+   "tickerSlug": "PANW",
+   "direction": "SELL",
+   "date": "2026-12-27T17:55:30.889209+00:00",
+   "price": null,
+   "video_id": "3HdPxqKBS2Q"
+  },
+  {
+   "ticker": "FTNT",
+   "tickerSlug": "FTNT",
+   "direction": "SELL",
+   "date": "2026-12-27T17:55:30.889209+00:00",
+   "price": null,
+   "video_id": "3HdPxqKBS2Q"
+  },
+  {
+   "ticker": "OKTA",
+   "tickerSlug": "OKTA",
+   "direction": "SELL",
+   "date": "2026-12-27T17:55:30.889209+00:00",
+   "price": null,
+   "video_id": "3HdPxqKBS2Q"
+  },
+  {
+   "ticker": "ZS",
+   "tickerSlug": "ZS",
+   "direction": "SELL",
+   "date": "2026-12-27T17:55:30.889209+00:00",
+   "price": null,
+   "video_id": "3HdPxqKBS2Q"
+  },
+  {
+   "ticker": "BABA",
+   "tickerSlug": "BABA",
+   "direction": "BUY",
+   "date": "2026-12-27T17:55:30.889209+00:00",
+   "price": null,
+   "video_id": "3HdPxqKBS2Q"
+  },
+  {
+   "ticker": "BABX",
+   "tickerSlug": "BABX",
+   "direction": "HOLD",
+   "date": "2026-12-27T17:55:30.889209+00:00",
+   "price": null,
+   "video_id": "3HdPxqKBS2Q"
+  },
+  {
+   "ticker": "SOFI",
+   "tickerSlug": "SOFI",
+   "direction": "HOLD",
+   "date": "2026-12-27T17:55:30.889209+00:00",
+   "price": null,
+   "video_id": "3HdPxqKBS2Q"
+  },
+  {
+   "ticker": "NFLX",
+   "tickerSlug": "NFLX",
+   "direction": "BUY",
+   "date": "2026-12-27T17:55:30.889209+00:00",
+   "price": null,
+   "video_id": "3HdPxqKBS2Q"
+  },
+  {
+   "ticker": "NFXL",
+   "tickerSlug": "NFXL",
+   "direction": "HOLD",
+   "date": "2026-12-27T17:55:30.889209+00:00",
+   "price": null,
+   "video_id": "3HdPxqKBS2Q"
+  },
+  {
+   "ticker": "GRAB",
+   "tickerSlug": "GRAB",
+   "direction": "HOLD",
+   "date": "2026-12-27T17:55:30.889209+00:00",
+   "price": null,
+   "video_id": "3HdPxqKBS2Q"
+  },
+  {
+   "ticker": "SHOP",
+   "tickerSlug": "SHOP",
+   "direction": "SELL",
+   "date": "2026-12-27T17:55:30.889209+00:00",
+   "price": null,
+   "video_id": "3HdPxqKBS2Q"
+  },
+  {
+   "ticker": "SOUN",
+   "tickerSlug": "SOUN",
+   "direction": "HOLD",
+   "date": "2026-12-27T17:55:30.889209+00:00",
+   "price": null,
+   "video_id": "3HdPxqKBS2Q"
+  },
+  {
    "ticker": "IHI",
    "tickerSlug": "IHI",
    "direction": "BUY",
