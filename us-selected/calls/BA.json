@@ -3,6 +3,24 @@
  "slug": "BA",
  "calls": [
   {
+   "video_id": "JkXFKe7utBc",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "3 HUGE Opportunities to BUY for 2027",
+   "published_at": "2026-12-29T15:59:45.544460+00:00",
+   "analyzed_at": "2026-12-29T19:00:00+00:00",
+   "collab": false,
+   "ticker": "BA",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (was BUY 2026-12-09; no flip)",
+   "price_at_call": "~$160 stated, -25% on year",
+   "thesis": "Comeback pick: execution not demand problem, $745bn backlog / 6,300+ planes; deliveries +10%+ expected, FCF $2bn->$3bn->$6bn by 2028.",
+   "base_case": "Patience play, 12-24 months if they build sold planes.",
+   "bull_case": "",
+   "bear_case": "Missed earnings/737 target, 2027 FCF guide $3bn vs $5.5bn expected; 777X certification slip risk."
+  },
+  {
    "video_id": "VXljUB4f0vE",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -81,7 +99,7 @@
   },
   {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 2
+   "idx": 3
   }
  ]
 }
