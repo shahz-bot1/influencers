@@ -3,6 +3,24 @@
  "slug": "ETH",
  "calls": [
   {
+   "video_id": "3HdPxqKBS2Q",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "My $2.7 Million Portfolio REVEALED! 14 Stocks for 2027",
+   "published_at": "2026-12-27T17:55:30.889209+00:00",
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-29T05:00:00+00:00",
+   "ticker": "ETH",
+   "direction": "HOLD",
+   "stance_flip": true,
+   "stated_price": "No clear price stated (Grayscale Mini ETH ETF; caption position figures garbled)",
+   "thesis": "Holding for a rebound; Ethereum should benefit most from tokenization and stablecoins (46% of stablecoins, 54% of tokenized assets); post-quantum fears a distraction given planned 2027 protections.",
+   "base_case": "Slow case ~$4,900 per Ethereum by 2030 on $2.7T tokenized assets (Goldman low; base $5.5T).",
+   "bull_case": null,
+   "bear_case": "Pop back to $2,500 would be +60%; all-time highs unlikely until post-quantum protection is in place."
+  },
+  {
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
    "video_id": "yREsOM2y6io",
