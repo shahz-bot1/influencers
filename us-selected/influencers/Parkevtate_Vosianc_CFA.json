@@ -4,6 +4,62 @@
  "slug": "Parkevtate_Vosianc_CFA",
  "calls": [
   {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "BUY",
+   "date": "2026-12-29T20:58:18.755936+00:00",
+   "price": "A little under $142 current vs fair value over $268 (both stated)",
+   "video_id": "1jwvqNHLgCA"
+  },
+  {
+   "ticker": "WDC",
+   "tickerSlug": "WDC",
+   "direction": "BUY",
+   "date": "2026-12-29T16:59:45.544460+00:00",
+   "price": "DCF fair value $500 stated; current price not captured in captions; forward P/E ~9",
+   "video_id": "T58MDYJMjXA"
+  },
+  {
+   "ticker": "AMZN",
+   "tickerSlug": "AMZN",
+   "direction": "BUY",
+   "date": "2026-12-29T12:55:38.884447+00:00",
+   "price": "Fair value $334 (stated); current price not captured in captions",
+   "video_id": "JWjKJ2bo5es"
+  },
+  {
+   "ticker": "LLY",
+   "tickerSlug": "LLY",
+   "direction": "BUY",
+   "date": "2026-12-29T12:55:38.884447+00:00",
+   "price": "Fair value $1,710 (stated), ~27% discount; current price not captured in captions",
+   "video_id": "JWjKJ2bo5es"
+  },
+  {
+   "ticker": "MCD",
+   "tickerSlug": "MCD",
+   "direction": "BUY",
+   "date": "2026-12-29T12:55:38.884447+00:00",
+   "price": "$287 current vs $368 fair value (stated)",
+   "video_id": "JWjKJ2bo5es"
+  },
+  {
+   "ticker": "PG",
+   "tickerSlug": "PG",
+   "direction": "BUY",
+   "date": "2026-12-29T12:55:38.884447+00:00",
+   "price": "$176 current vs $212 fair value (stated)",
+   "video_id": "JWjKJ2bo5es"
+  },
+  {
+   "ticker": "GOOGL",
+   "tickerSlug": "GOOGL",
+   "direction": "BUY",
+   "date": "2026-12-29T12:55:38.884447+00:00",
+   "price": "Fair value $413 (stated); current price not captured in captions",
+   "video_id": "JWjKJ2bo5es"
+  },
+  {
    "ticker": "KLAC",
    "tickerSlug": "KLAC",
    "direction": "HOLD",
