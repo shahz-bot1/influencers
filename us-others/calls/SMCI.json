@@ -3,6 +3,24 @@
  "slug": "SMCI",
  "calls": [
   {
+   "video_id": "3HdPxqKBS2Q",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "My $2.7 Million Portfolio REVEALED! 14 Stocks for 2027",
+   "published_at": "2026-12-27T17:55:30.889209+00:00",
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-29T05:00:00+00:00",
+   "ticker": "SMCI",
+   "direction": "SELL",
+   "stance_flip": true,
+   "stated_price": "~$28 (closed Thursday; his average ~$28; also stated ~$27.68)",
+   "thesis": "Undervalued AI-server play at under 4.5x earnings, revenue forecast up 99% to $78B, fair value $40+, but closing the $757k position via covered calls because management, legal flexibility and volatility make it too much of a roller coaster.",
+   "base_case": "Fair value closer to ~$40 or more per share.",
+   "bull_case": "$50-$60 on normal AI-stock multiples.",
+   "bear_case": null
+  },
+  {
    "video_id": "JbjUbxKrGAo",
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
