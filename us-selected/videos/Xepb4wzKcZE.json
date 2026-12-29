@@ -1,0 +1,27 @@
+{
+ "video_id": "Xepb4wzKcZE",
+ "title": "Is This Potential Multibagger Still Worth Buying Today?",
+ "creator": "Couch Investor",
+ "published_at": "2026-12-29T16:59:45.544460+00:00",
+ "summary": "Couch Investor devotes this single-company episode to drone maker Ondas (ONDS), a name viewers had requested, asking whether it is a potential multibagger or a bag-holder stock in the making. His verdict is a CONDITIONAL_BUY only as a very small part of a portfolio: an interesting long-term, acquisition-led growth play, but not a core holding. At around $5 a share and roughly $3bn market cap (stated), his probability-weighted DCF is $3.38, below the current price. The base case (50% weight) values it at $2.16 on $2.1bn of 2030 revenue and a 12% long-term margin, with the first year without an operating loss in 2030. The bull case (25%) reaches $9.20 on $2.9bn of 2030 revenue, profitability in 2029 and an 18% margin. The bear case (25%) is $0: $1.1bn of 2030 sales, losses until 2032 and a 6% margin. Supporting the story are an $835m backlog, a 2027 revenue target above $1.1bn and guided breakeven before non-cash items in Q3 2027. Against it are heavy dilution, $312m of trailing-twelve-month cash burn and stock-based compensation at 36% of revenue. First tracked Couch call on ONDS, no flip.",
+ "calls": [
+  {
+   "video_id": "Xepb4wzKcZE",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "Is This Potential Multibagger Still Worth Buying Today?",
+   "published_at": "2026-12-29T16:59:45.544460+00:00",
+   "analyzed_at": "2026-12-29T19:00:00+00:00",
+   "collab": false,
+   "ticker": "ONDS",
+   "direction": "CONDITIONAL_BUY",
+   "flip": false,
+   "stance_flip": "CONDITIONAL_BUY first tracked (no prior Couch call)",
+   "price_at_call": "~$5 / ~$3bn mkt cap (stated); weighted DCF $3.38",
+   "thesis": "Small-bet only long-term drone play: acquisition-led growth, $835m backlog, 2027 revenue target >$1.1bn, breakeven (pre non-cash) Q3 2027; very small portfolio part only.",
+   "base_case": "Base (50%): $2.16, $2.1bn 2030 revenue, first no operating loss 2030, 12% LT margin.",
+   "bull_case": "Bull (25%): $9.20, $2.9bn 2030 revenue, profitable 2029, 18% LT margin.",
+   "bear_case": "Bear (25%): $0, $1.1bn 2030 sales, loss until 2032, 6% margin; heavy dilution, $312m TTM cash burn, SBC 36% of revenue."
+  }
+ ]
+}
