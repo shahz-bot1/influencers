@@ -4,6 +4,14 @@
  "slug": "Couch_Investor",
  "calls": [
   {
+   "ticker": "ONDS",
+   "tickerSlug": "ONDS",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-29T16:59:45.544460+00:00",
+   "price": "~$5 / ~$3bn mkt cap (stated); weighted DCF $3.38",
+   "video_id": "Xepb4wzKcZE"
+  },
+  {
    "ticker": "MU",
    "tickerSlug": "MU",
    "direction": "BUY",
