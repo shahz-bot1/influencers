@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T05:00:13.838885+00:00",
+ "updated": "2026-12-29T05:01:25.410238+00:00",
  "tickers": [
   {
    "ticker": "6690.HK",
@@ -176,17 +176,17 @@
   {
    "ticker": "AMD",
    "slug": "AMD",
-   "lastDate": "2026-12-10T04:58:21.494667+00:00",
+   "lastDate": "2026-12-27T20:55:30.889209+00:00",
    "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": null
+    },
     {
      "dir": "CONDITIONAL_BUY",
      "n": 1,
      "avg": "$687"
-    },
-    {
-     "dir": "HOLD",
-     "n": 1,
-     "avg": null
     },
     {
      "dir": "AVOID",
@@ -195,12 +195,12 @@
     }
    ],
    "influencers": [
-    "Joseph Hogue, CFA",
     "Jose Najarro Stocks",
+    "Joseph Hogue, CFA",
     "Daniel Pronk"
    ],
    "lastStated": "Fair value ~$687/share, +53% (12x sales on 2027E $95bn revenue; $1.1T market cap",
-   "nCalls": 13
+   "nCalls": 14
   },
   {
    "ticker": "AMDY",
@@ -422,19 +422,36 @@
   {
    "ticker": "BABA",
    "slug": "BABA",
-   "lastDate": "2026-12-10T04:58:21.494667+00:00",
+   "lastDate": "2026-12-27T17:55:30.889209+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 1,
-     "avg": "$142"
+     "avg": null
     }
    ],
    "influencers": [
     "Joseph Hogue, CFA"
    ],
    "lastStated": "Fair value ~$142/share, +67% (1.9x sales on 2027E $186bn revenue; $353bn market ",
-   "nCalls": 5
+   "nCalls": 6
+  },
+  {
+   "ticker": "BABX",
+   "slug": "BABX",
+   "lastDate": "2026-12-27T17:55:30.889209+00:00",
+   "chips": [
+    {
+     "dir": "HOLD",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Joseph Hogue, CFA"
+   ],
+   "lastStated": "",
+   "nCalls": 1
   },
   {
    "ticker": "BAC",
@@ -953,10 +970,10 @@
   {
    "ticker": "CRWD",
    "slug": "CRWD",
-   "lastDate": "2026-12-06T17:55:25.676219+00:00",
+   "lastDate": "2026-12-27T17:55:30.889209+00:00",
    "chips": [
     {
-     "dir": "HOLD",
+     "dir": "SELL",
      "n": 1,
      "avg": null
     }
@@ -965,7 +982,7 @@
     "Joseph Hogue, CFA"
    ],
    "lastStated": "5.9x PEG",
-   "nCalls": 5
+   "nCalls": 6
   },
   {
    "ticker": "CRWV",
@@ -1131,10 +1148,10 @@
   {
    "ticker": "ETH",
    "slug": "ETH",
-   "lastDate": "2026-11-27T16:55:26.285315+00:00",
+   "lastDate": "2026-12-27T17:55:30.889209+00:00",
    "chips": [
     {
-     "dir": "BUY",
+     "dir": "HOLD",
      "n": 1,
      "avg": null
     }
@@ -1143,24 +1160,24 @@
     "Joseph Hogue, CFA"
    ],
    "lastStated": "",
-   "nCalls": 1
+   "nCalls": 2
   },
   {
    "ticker": "ETHA",
    "slug": "ETHA",
-   "lastDate": "2026-10-19T04:01:40.277005+00:00",
+   "lastDate": "2026-12-27T17:55:30.889209+00:00",
    "chips": [
     {
      "dir": "HOLD",
      "n": 1,
-     "avg": "$18"
+     "avg": null
     }
    ],
    "influencers": [
     "Joseph Hogue, CFA"
    ],
    "lastStated": "No share price stated; Ethereum down 18% for the year; his target is $4,000-$5,0",
-   "nCalls": 1
+   "nCalls": 2
   },
   {
    "ticker": "EXPE",
@@ -1301,10 +1318,10 @@
   {
    "ticker": "FTNT",
    "slug": "FTNT",
-   "lastDate": "2026-12-17T04:55:42.773413+00:00",
+   "lastDate": "2026-12-27T17:55:30.889209+00:00",
    "chips": [
     {
-     "dir": "CONDITIONAL_BUY",
+     "dir": "SELL",
      "n": 1,
      "avg": null
     },
@@ -1319,7 +1336,7 @@
     "Daniel Pronk"
    ],
    "lastStated": "27x free cash flow (was ~40x before earnings); no share price stated; down 35% f",
-   "nCalls": 12
+   "nCalls": 13
   },
   {
    "ticker": "GDS",
@@ -1458,19 +1475,19 @@
   {
    "ticker": "GRAB",
    "slug": "GRAB",
-   "lastDate": "2026-10-19T04:01:40.277005+00:00",
+   "lastDate": "2026-12-27T17:55:30.889209+00:00",
    "chips": [
     {
      "dir": "HOLD",
      "n": 1,
-     "avg": "$3"
+     "avg": null
     }
    ],
    "influencers": [
     "Joseph Hogue, CFA"
    ],
    "lastStated": "Average cost ~$3; sees a return to $6 (no current price stated)",
-   "nCalls": 1
+   "nCalls": 2
   },
   {
    "ticker": "HAL",
@@ -2223,7 +2240,7 @@
   {
    "ticker": "NFLX",
    "slug": "NFLX",
-   "lastDate": "2026-12-20T17:55:42.773413+00:00",
+   "lastDate": "2026-12-27T17:55:30.889209+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -2242,7 +2259,24 @@
     "Daniel Pronk"
    ],
    "lastStated": "Opened 4,000 shares at $65 (synthetic cost ~$68.59); 18.7x this year's expected ",
-   "nCalls": 4
+   "nCalls": 5
+  },
+  {
+   "ticker": "NFXL",
+   "slug": "NFXL",
+   "lastDate": "2026-12-27T17:55:30.889209+00:00",
+   "chips": [
+    {
+     "dir": "HOLD",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Joseph Hogue, CFA"
+   ],
+   "lastStated": "",
+   "nCalls": 1
   },
   {
    "ticker": "NOK",
@@ -2321,16 +2355,16 @@
   {
    "ticker": "NVDA",
    "slug": "NVDA",
-   "lastDate": "2026-12-26T18:55:26.716083+00:00",
+   "lastDate": "2026-12-28T22:55:33.699817+00:00",
    "chips": [
     {
      "dir": "BUY",
-     "n": 3,
+     "n": 2,
      "avg": null
     },
     {
      "dir": "CONDITIONAL_BUY",
-     "n": 1,
+     "n": 2,
      "avg": "$3.6"
     },
     {
@@ -2341,14 +2375,14 @@
    ],
    "influencers": [
     "Jose Najarro Stocks",
+    "Tom Nash",
     "Sven Carlin",
     "Joseph Hogue, CFA",
-    "Tom Nash",
     "Asymmetric Investing",
     "Daniel Pronk"
    ],
    "lastStated": "No price target; stock in correction after the late 10-Q filing",
-   "nCalls": 39
+   "nCalls": 42
   },
   {
    "ticker": "NVDY",
@@ -2387,10 +2421,10 @@
   {
    "ticker": "OKTA",
    "slug": "OKTA",
-   "lastDate": "2026-11-30T04:55:25.110596+00:00",
+   "lastDate": "2026-12-27T17:55:30.889209+00:00",
    "chips": [
     {
-     "dir": "HOLD",
+     "dir": "SELL",
      "n": 1,
      "avg": null
     }
@@ -2399,7 +2433,7 @@
     "Joseph Hogue, CFA"
    ],
    "lastStated": "Buyout target ~$208/share (~7.5% above Monday's price)",
-   "nCalls": 5
+   "nCalls": 6
   },
   {
    "ticker": "ORCL",
@@ -2439,10 +2473,10 @@
   {
    "ticker": "PANW",
    "slug": "PANW",
-   "lastDate": "2026-12-06T17:55:25.676219+00:00",
+   "lastDate": "2026-12-27T17:55:30.889209+00:00",
    "chips": [
     {
-     "dir": "BUY",
+     "dir": "SELL",
      "n": 1,
      "avg": null
     }
@@ -2451,7 +2485,7 @@
     "Joseph Hogue, CFA"
    ],
    "lastStated": "4.0x PEG",
-   "nCalls": 6
+   "nCalls": 7
   },
   {
    "ticker": "PATH",
@@ -2575,12 +2609,17 @@
   {
    "ticker": "PLTR",
    "slug": "PLTR",
-   "lastDate": "2026-12-06T17:55:25.676219+00:00",
+   "lastDate": "2026-12-28T18:55:33.699817+00:00",
    "chips": [
     {
      "dir": "BUY",
-     "n": 2,
-     "avg": "$1,600"
+     "n": 1,
+     "avg": null
+    },
+    {
+     "dir": "HOLD",
+     "n": 1,
+     "avg": null
     },
     {
      "dir": "AVOID",
@@ -2589,12 +2628,12 @@
     }
    ],
    "influencers": [
+    "Tom Nash",
     "Joseph Hogue, CFA",
-    "Daniel Pronk",
-    "Tom Nash"
+    "Daniel Pronk"
    ],
    "lastStated": "101x free cash flow; no share price stated; down ~19% over the past month",
-   "nCalls": 9
+   "nCalls": 10
   },
   {
    "ticker": "PTON",
@@ -2652,6 +2691,23 @@
    ],
    "lastStated": "~$50 (bought when it cratered back to ~$50/share)",
    "nCalls": 3
+  },
+  {
+   "ticker": "QQQ",
+   "slug": "QQQ",
+   "lastDate": "2026-12-28T18:55:33.699817+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Tom Nash"
+   ],
+   "lastStated": "",
+   "nCalls": 1
   },
   {
    "ticker": "QVOL",
@@ -2826,10 +2882,10 @@
   {
    "ticker": "SHOP",
    "slug": "SHOP",
-   "lastDate": "2026-11-09T05:10:39.474328+00:00",
+   "lastDate": "2026-12-27T17:55:30.889209+00:00",
    "chips": [
     {
-     "dir": "BUY",
+     "dir": "SELL",
      "n": 1,
      "avg": null
     },
@@ -2840,11 +2896,11 @@
     }
    ],
    "influencers": [
-    "Daniel Pronk",
-    "Joseph Hogue, CFA"
+    "Joseph Hogue, CFA",
+    "Daniel Pronk"
    ],
    "lastStated": "83x free cash flow; no share price stated; down 21% from recent highs",
-   "nCalls": 2
+   "nCalls": 3
   },
   {
    "ticker": "SIRI",
@@ -2883,10 +2939,10 @@
   {
    "ticker": "SMCI",
    "slug": "SMCI",
-   "lastDate": "2026-12-17T04:55:42.773413+00:00",
+   "lastDate": "2026-12-27T17:55:30.889209+00:00",
    "chips": [
     {
-     "dir": "BUY",
+     "dir": "SELL",
      "n": 1,
      "avg": null
     }
@@ -2895,7 +2951,7 @@
     "Joseph Hogue, CFA"
    ],
    "lastStated": "$18.9bn market cap",
-   "nCalls": 5
+   "nCalls": 6
   },
   {
    "ticker": "SNDK",
@@ -2951,11 +3007,16 @@
   {
    "ticker": "SOFI",
    "slug": "SOFI",
-   "lastDate": "2026-12-20T17:55:42.773413+00:00",
+   "lastDate": "2026-12-27T17:55:30.889209+00:00",
    "chips": [
     {
      "dir": "BUY",
-     "n": 2,
+     "n": 1,
+     "avg": null
+    },
+    {
+     "dir": "HOLD",
+     "n": 1,
      "avg": null
     }
    ],
@@ -2964,24 +3025,24 @@
     "Asymmetric Investing"
    ],
    "lastStated": "$20 average analyst target; holds 6,000 shares",
-   "nCalls": 9
+   "nCalls": 10
   },
   {
    "ticker": "SOUN",
    "slug": "SOUN",
-   "lastDate": "2026-11-02T05:05:00+00:00",
+   "lastDate": "2026-12-27T17:55:30.889209+00:00",
    "chips": [
     {
-     "dir": "BUY",
+     "dir": "HOLD",
      "n": 1,
-     "avg": "$4.8"
+     "avg": null
     }
    ],
    "influencers": [
     "Joseph Hogue, CFA"
    ],
    "lastStated": "Adding on dips below ~$4.80; low analyst target $6",
-   "nCalls": 3
+   "nCalls": 4
   },
   {
    "ticker": "SOXY",
@@ -3020,8 +3081,13 @@
   {
    "ticker": "SPCX",
    "slug": "SPCX",
-   "lastDate": "2026-10-15T03:59:03.849525+00:00",
+   "lastDate": "2026-12-28T22:55:33.699817+00:00",
    "chips": [
+    {
+     "dir": "CONDITIONAL_BUY",
+     "n": 1,
+     "avg": null
+    },
     {
      "dir": "HOLD",
      "n": 1,
@@ -3029,15 +3095,16 @@
     }
    ],
    "influencers": [
+    "Jose Najarro Stocks",
     "Joseph Hogue, CFA"
    ],
    "lastStated": "no price stated",
-   "nCalls": 2
+   "nCalls": 3
   },
   {
    "ticker": "SPY",
    "slug": "SPY",
-   "lastDate": "2026-12-17T16:55:59.640085+00:00",
+   "lastDate": "2026-12-28T18:55:33.699817+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -3049,7 +3116,7 @@
     "Tom Nash"
    ],
    "lastStated": "S&P 500 forward P/E 17 (below 5- and 10-year averages); Q3 earnings +30%",
-   "nCalls": 6
+   "nCalls": 7
   },
   {
    "ticker": "STX",
@@ -3088,19 +3155,19 @@
   {
    "ticker": "SYM",
    "slug": "SYM",
-   "lastDate": "2026-10-19T04:01:40.277005+00:00",
+   "lastDate": "2026-12-27T17:55:30.889209+00:00",
    "chips": [
     {
      "dir": "HOLD",
      "n": 1,
-     "avg": "$25"
+     "avg": null
     }
    ],
    "influencers": [
     "Joseph Hogue, CFA"
    ],
    "lastStated": "In at $25, still up ~55%; down from a $60-$70 peak; down 2.5% on Friday (no curr",
-   "nCalls": 1
+   "nCalls": 2
   },
   {
    "ticker": "TCEHY",
@@ -3551,10 +3618,10 @@
   {
    "ticker": "ZS",
    "slug": "ZS",
-   "lastDate": "2026-12-06T17:55:25.676219+00:00",
+   "lastDate": "2026-12-27T17:55:30.889209+00:00",
    "chips": [
     {
-     "dir": "HOLD",
+     "dir": "SELL",
      "n": 1,
      "avg": null
     }
@@ -3563,7 +3630,7 @@
     "Joseph Hogue, CFA"
    ],
    "lastStated": "Buyout ~$260/share (33% premium, $43.9B)",
-   "nCalls": 8
+   "nCalls": 9
   }
  ],
  "influencers": [
@@ -3599,15 +3666,15 @@
    "name": "Jose Najarro Stocks",
    "handle": "@josenajarrostocks",
    "slug": "Jose_Najarro_Stocks",
-   "nCalls": 79,
-   "nVideos": 36
+   "nCalls": 83,
+   "nVideos": 38
   },
   {
    "name": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
    "slug": "Joseph_Hogue_CFA",
-   "nCalls": 265,
-   "nVideos": 35
+   "nCalls": 282,
+   "nVideos": 36
   },
   {
    "name": "Patient Investor",
@@ -3627,8 +3694,8 @@
    "name": "Tom Nash",
    "handle": "@TomNashTV",
    "slug": "Tom_Nash",
-   "nCalls": 20,
-   "nVideos": 12
+   "nCalls": 24,
+   "nVideos": 13
   },
   {
    "name": "UNRIVALEDD INVESTING",
@@ -3639,6 +3706,46 @@
   }
  ],
  "videos": [
+  {
+   "id": "wNDG-AiZq8U",
+   "title": "This Could Be the Biggest AI Infrastructure Bet of 2027!!",
+   "creator": "Jose Najarro Stocks",
+   "channels": [
+    "Jose Najarro Stocks"
+   ],
+   "published_at": "2026-12-28T22:55:33.699817+00:00",
+   "nCalls": 2
+  },
+  {
+   "id": "TUKpElrJyd4",
+   "title": "The UNTHINKABLE is About to Happen to Stocks",
+   "creator": "Tom Nash",
+   "channels": [
+    "Tom Nash"
+   ],
+   "published_at": "2026-12-28T18:55:33.699817+00:00",
+   "nCalls": 4
+  },
+  {
+   "id": "cb6SqslIjXQ",
+   "title": "AMD Is About to Become a Completely Different Company in 2027!!",
+   "creator": "Jose Najarro Stocks",
+   "channels": [
+    "Jose Najarro Stocks"
+   ],
+   "published_at": "2026-12-27T20:55:30.889209+00:00",
+   "nCalls": 2
+  },
+  {
+   "id": "3HdPxqKBS2Q",
+   "title": "My $2.7 Million Portfolio REVEALED! 14 Stocks for 2027",
+   "creator": "Joseph Hogue, CFA",
+   "channels": [
+    "Joseph Hogue, CFA"
+   ],
+   "published_at": "2026-12-27T17:55:30.889209+00:00",
+   "nCalls": 17
+  },
   {
    "id": "Iu5zPWfjb1g",
    "title": "Down Nearly 24%, Nvidia Is My #1 Mag 7 Stock for 2027!!",
