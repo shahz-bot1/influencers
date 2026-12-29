@@ -3,6 +3,24 @@
  "slug": "CRWD",
  "calls": [
   {
+   "video_id": "JkXFKe7utBc",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "3 HUGE Opportunities to BUY for 2027",
+   "published_at": "2026-12-29T15:59:45.544460+00:00",
+   "analyzed_at": "2026-12-29T19:00:00+00:00",
+   "collab": false,
+   "ticker": "CRWD",
+   "direction": "HOLD",
+   "flip": true,
+   "stance_flip": "FLIP: was CONDITIONAL_BUY 2026-09-27, now HOLD (owned, not buying more)",
+   "price_at_call": "~$260 stated, +120%+ on year, >160x forward earnings",
+   "thesis": "Owns it with big gains, not buying more currently: ARR $6.3bn +~30%, net new ARR +58%, record FCF; buying Zscaler in ~$44bn all-stock deal.",
+   "base_case": "Cyber layer-in on pullbacks, not back-the-truck-up.",
+   "bull_case": "",
+   "bear_case": "Valuation and huge acquisition to digest/execute."
+  },
+  {
    "video_id": "dpWNclFDakg",
    "channel": "Joseph Carlson After Hours",
    "handle": "@JosephCarlsonAfterHours",
@@ -199,24 +217,24 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Carlson After Hours",
+   "channel": "Mark Roussin CPA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Joseph Carlson After Hours",
    "idx": 1
   },
   {
-   "channel": "MarketBeat",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 2
   },
   {
-   "channel": "BWB - Business With Brian",
-   "idx": 7
+   "channel": "MarketBeat",
+   "idx": 3
   },
   {
-   "channel": "Mark Roussin CPA",
-   "idx": 9
+   "channel": "BWB - Business With Brian",
+   "idx": 8
   }
  ]
 }
