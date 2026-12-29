@@ -3,6 +3,24 @@
  "slug": "AVGO",
  "calls": [
   {
+   "video_id": "JkXFKe7utBc",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "3 HUGE Opportunities to BUY for 2027",
+   "published_at": "2026-12-29T15:59:45.544460+00:00",
+   "analyzed_at": "2026-12-29T19:00:00+00:00",
+   "collab": false,
+   "ticker": "AVGO",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (was BUY 2026-12-22; no flip)",
+   "price_at_call": "~$398 stated, +15% on year",
+   "thesis": "Favourite high-quality chip stock: AI chip revenue surging, 2027 AI revenue outlook raised to $125bn, dividend +11%.",
+   "base_case": "Bullish 2027 chips theme.",
+   "bull_case": "Growth plus growing dividend.",
+   "bear_case": "Helping customers finance their chips."
+  },
+  {
    "video_id": "dpWNclFDakg",
    "channel": "Joseph Carlson After Hours",
    "handle": "@JosephCarlsonAfterHours",
@@ -694,28 +712,28 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Carlson After Hours",
+   "channel": "Mark Roussin CPA",
    "idx": 0
   },
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Joseph Carlson After Hours",
    "idx": 1
   },
   {
    "channel": "Couch Investor",
-   "idx": 2
+   "idx": 3
   },
   {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 4
+   "idx": 5
   },
   {
    "channel": "MarketBeat",
-   "idx": 12
+   "idx": 13
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 13
+   "idx": 14
   }
  ]
 }
