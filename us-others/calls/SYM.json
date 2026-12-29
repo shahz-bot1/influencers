@@ -3,6 +3,24 @@
  "slug": "SYM",
  "calls": [
   {
+   "video_id": "3HdPxqKBS2Q",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "My $2.7 Million Portfolio REVEALED! 14 Stocks for 2027",
+   "published_at": "2026-12-27T17:55:30.889209+00:00",
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-29T05:00:00+00:00",
+   "ticker": "SYM",
+   "direction": "HOLD",
+   "stance_flip": false,
+   "stated_price": "No current price stated; position up 35%, down hard from $70 peak",
+   "thesis": "Favourite physical-AI/robotics play: automated warehouses with Walmart and SoftBank, $22B+ backlog vs $2.8B sales, 32% revenue growth expected to $3.7B, but must prove expansion beyond Walmart concentration.",
+   "base_case": null,
+   "bull_case": null,
+   "bear_case": null
+  },
+  {
    "video_id": "IaSD9j5O_ZQ",
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
