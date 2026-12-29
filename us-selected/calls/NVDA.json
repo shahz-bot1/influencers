@@ -3,6 +3,24 @@
  "slug": "NVDA",
  "calls": [
   {
+   "video_id": "1jwvqNHLgCA",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Goldman Sachs Delivers Massive News for Nvidia Stock Investors | NVDA Stock Analysis",
+   "published_at": "2026-12-29T20:58:18.755936+00:00",
+   "analyzed_at": "2026-12-29T23:00:00+00:00",
+   "collab": false,
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "Prior UNCERTAIN 2026-12-27; uncertain transition, not counted as flip (BUY before that, 2026-12-24)",
+   "price_at_call": "A little under $142 current vs fair value over $268 (both stated)",
+   "thesis": "BUY / bullish into 2027: Goldman Sachs (note Mon 28 Dec, stated) expects AI capex to rise another $500bn in 2027 to $1.4tn annualised, only slightly below the $550bn rise in 2026; Bloomberg Intelligence similar ($1.3tn to $1.8tn). Big four (AMZN/META/MSFT/GOOGL) each guided meaningfully more spend in 2027; he estimates at least $1tn from those four alone. Nvidia captures a large share of data-centre budgets (about two-thirds goes to components, per JPMorgan cited). He owns NVDA, currently his second-largest position, and calls it considerably undervalued.",
+   "base_case": "Wall Street forecasts $727bn revenue in calendar 2027 / FY2028, +71.7% growth (stated); he thinks Nvidia meets or beats management's upgraded 75% growth guide (supply-chain led, per Colette Kress).",
+   "bull_case": "Capex keeps rising despite election/data-centre opposition; Nvidia trades margin (gross approaching 75%, operating over 65%, stated) for share by paying supply-chain partners more to ramp output.",
+   "bear_case": "Margins weaker than Wall Street forecasts as Nvidia spends to defend share against customers' proprietary chips; capex growth pace slows (law of large numbers)."
+  },
+  {
    "video_id": "dpWNclFDakg",
    "channel": "Joseph Carlson After Hours",
    "handle": "@JosephCarlsonAfterHours",
@@ -1525,28 +1543,28 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Carlson After Hours",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "MarketBeat",
+   "channel": "Joseph Carlson After Hours",
    "idx": 1
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "MarketBeat",
    "idx": 2
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 4
-  },
-  {
-   "channel": "Couch Investor",
    "idx": 5
   },
   {
+   "channel": "Couch Investor",
+   "idx": 6
+  },
+  {
    "channel": "BWB - Business With Brian",
-   "idx": 28
+   "idx": 29
   }
  ]
 }
