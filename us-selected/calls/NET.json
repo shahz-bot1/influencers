@@ -3,6 +3,24 @@
  "slug": "NET",
  "calls": [
   {
+   "video_id": "X20S24GfbQk",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "3 Beaten-Down Stocks and 1 AI Powerhouse to Buy in 2027",
+   "published_at": "2026-12-30T17:59:59.828602+00:00",
+   "analyzed_at": "2026-12-30T19:00:00+00:00",
+   "collab": true,
+   "ticker": "NET",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY first tracked (no prior NET call; no flip)",
+   "price_at_call": "~40x trailing sales stated; no share price stated",
+   "thesis": "Motley Fool host pick on Couch collab, buy-and-hold 2027 list: Cloudflare edge/security platform, AI inference at edge, monetising AI scraping (~20% of web traffic). $8.6bn 7yr AI-lab contract, Q3 revenue +40% to $782.5m, ~$5bn cash/securities. Couch agrees it is always expensive, never cheap.",
+   "base_case": "Enterprise security demand escalates in AI age; unified platform replaces legacy vendors.",
+   "bull_case": "Workers AI + Cloudflare Everywhere opens regulated/sovereign markets.",
+   "bear_case": "Steep valuation; customer concentration risk."
+  },
+  {
    "video_id": "YOTD9yGBMy8",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -61,12 +79,16 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Couch Investor",
    "idx": 0
   },
   {
-   "channel": "MarketBeat",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 1
+  },
+  {
+   "channel": "MarketBeat",
+   "idx": 2
   }
  ]
 }
