@@ -3,6 +3,24 @@
  "slug": "AAPL",
  "calls": [
   {
+   "video_id": "A2Rii-khmWg",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "I Rank the MAG 7 Stocks for 2027",
+   "published_at": "2026-12-30T12:55:40.355838+00:00",
+   "analyzed_at": "2026-12-30T15:00:00+00:00",
+   "collab": false,
+   "ticker": "AAPL",
+   "direction": "HOLD",
+   "flip": false,
+   "stance_flip": "HOLD reiterated (was HOLD 2026-12-14; no flip)",
+   "price_at_call": "$346 current vs $202 DCF fair value (both stated); forward P/E 33 (stated)",
+   "thesis": "Ranked #6 for 2027, a distance behind the top five: overvalued on both methods, EPS growth forecast only 8.9%/yr, memory/storage costs pressuring margins, price rises into a strained consumer. He does not own it and says it does not look attractive going into 2027; admits he was wrong on Apple in 2026 (best MAG 7 performer, +28% stated) and could be wrong again.",
+   "base_case": "Does not expect another good year in 2027.",
+   "bull_case": "iPhone Duo a big hit, strong pricing power, premium for not spending on AI.",
+   "bear_case": "Component-cost headwinds; margin contraction or further price rises."
+  },
+  {
    "video_id": "dpWNclFDakg",
    "channel": "Joseph Carlson After Hours",
    "handle": "@JosephCarlsonAfterHours",
@@ -123,20 +141,20 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Carlson After Hours",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Joseph Carlson After Hours",
    "idx": 1
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 2
+   "idx": 3
   },
   {
    "channel": "Couch Investor",
-   "idx": 3
+   "idx": 4
   }
  ]
 }
