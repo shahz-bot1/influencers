@@ -4,6 +4,78 @@
  "slug": "Parkevtate_Vosianc_CFA",
  "calls": [
   {
+   "ticker": "TGT",
+   "tickerSlug": "TGT",
+   "direction": "HOLD",
+   "date": "2026-12-30T16:59:59.828602+00:00",
+   "price": "$160 current vs $113 DCF fair value (both stated); forward P/E 16.4 stated",
+   "video_id": "xWIs6LR2lnI"
+  },
+  {
+   "ticker": "SBUX",
+   "tickerSlug": "SBUX",
+   "direction": "HOLD",
+   "date": "2026-12-30T16:59:59.828602+00:00",
+   "price": "$105 current vs $71 DCF fair value (both stated); forward P/E 28 stated",
+   "video_id": "xWIs6LR2lnI"
+  },
+  {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "BUY",
+   "date": "2026-12-30T12:55:40.355838+00:00",
+   "price": "$142 current (stated); DCF fair value number not captured in captions, undervalued on both DCF and forward P/E (stated)",
+   "video_id": "A2Rii-khmWg"
+  },
+  {
+   "ticker": "META",
+   "tickerSlug": "META",
+   "direction": "BUY",
+   "date": "2026-12-30T12:55:40.355838+00:00",
+   "price": "$737 current vs $914 DCF fair value (both stated)",
+   "video_id": "A2Rii-khmWg"
+  },
+  {
+   "ticker": "GOOGL",
+   "tickerSlug": "GOOGL",
+   "direction": "BUY",
+   "date": "2026-12-30T12:55:40.355838+00:00",
+   "price": "$293 current vs $413 DCF fair value, ~40% undervalued (stated)",
+   "video_id": "A2Rii-khmWg"
+  },
+  {
+   "ticker": "AMZN",
+   "tickerSlug": "AMZN",
+   "direction": "BUY",
+   "date": "2026-12-30T12:55:40.355838+00:00",
+   "price": "$274 current vs $334 DCF fair value (both stated)",
+   "video_id": "A2Rii-khmWg"
+  },
+  {
+   "ticker": "MSFT",
+   "tickerSlug": "MSFT",
+   "direction": "BUY",
+   "date": "2026-12-30T12:55:40.355838+00:00",
+   "price": "$467 current (stated); DCF fair value number not captured in captions, undervalued on both methods (stated)",
+   "video_id": "A2Rii-khmWg"
+  },
+  {
+   "ticker": "AAPL",
+   "tickerSlug": "AAPL",
+   "direction": "HOLD",
+   "date": "2026-12-30T12:55:40.355838+00:00",
+   "price": "$346 current vs $202 DCF fair value (both stated); forward P/E 33 (stated)",
+   "video_id": "A2Rii-khmWg"
+  },
+  {
+   "ticker": "TSLA",
+   "tickerSlug": "TSLA",
+   "direction": "AVOID",
+   "date": "2026-12-30T12:55:40.355838+00:00",
+   "price": "$394 current vs $94 DCF fair value (both stated); forward P/E 182 (stated)",
+   "video_id": "A2Rii-khmWg"
+  },
+  {
    "ticker": "NVDA",
    "tickerSlug": "NVDA",
    "direction": "BUY",
