@@ -3,6 +3,24 @@
  "slug": "CRWV",
  "calls": [
   {
+   "video_id": "oEKCvduv1AY",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "The Truth About CoreWeave, Nebius, and IREN Going Into 2027",
+   "published_at": "2026-12-30T16:59:59.828602+00:00",
+   "analyzed_at": "2026-12-30T19:00:00+00:00",
+   "collab": false,
+   "ticker": "CRWV",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (was BUY 2026-11-26; no flip)",
+   "price_at_call": "Market cap just over $30bn stated ($32.2bn also stated); no share price stated",
+   "thesis": "Still bullish going into 2027; owns 2028 calls. Biggest neo-cloud but most debt ($46.9bn stated), interest > operating profit; executing well since delays two quarters ago. Acquisition-target headline is opinion only, no real talks.",
+   "base_case": "2027 is the prove-it year; execution is key, interest payments cannot be delayed.",
+   "bull_case": "Executes on backlog; possible acquisition target for Microsoft/private equity (opinion piece only).",
+   "bear_case": "Nvidia rent-share model: ~28% of contracted power outside US exposed; delays + dilution/debt if cash runs short."
+  },
+  {
    "video_id": "lBnUjkG25pI",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
@@ -399,20 +417,20 @@
  ],
  "byInf": [
   {
-   "channel": "MarketBeat",
+   "channel": "Couch Investor",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "MarketBeat",
    "idx": 1
   },
   {
-   "channel": "Couch Investor",
-   "idx": 4
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 2
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 10
+   "idx": 11
   }
  ]
 }
