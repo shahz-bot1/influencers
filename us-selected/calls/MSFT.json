@@ -3,6 +3,24 @@
  "slug": "MSFT",
  "calls": [
   {
+   "video_id": "A2Rii-khmWg",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "I Rank the MAG 7 Stocks for 2027",
+   "published_at": "2026-12-30T12:55:40.355838+00:00",
+   "analyzed_at": "2026-12-30T15:00:00+00:00",
+   "collab": false,
+   "ticker": "MSFT",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (was BUY 2026-12-20; no flip)",
+   "price_at_call": "$467 current (stated); DCF fair value number not captured in captions, undervalued on both methods (stated)",
+   "thesis": "Ranked #5 for 2027: undervalued on DCF and forward P/E, in the close top five well ahead of Apple/Tesla. He owns it.",
+   "base_case": "",
+   "bull_case": "",
+   "bear_case": ""
+  },
+  {
    "video_id": "dpWNclFDakg",
    "channel": "Joseph Carlson After Hours",
    "handle": "@JosephCarlsonAfterHours",
@@ -262,24 +280,24 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Carlson After Hours",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Joseph Carlson After Hours",
    "idx": 1
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 5
-  },
-  {
-   "channel": "BWB - Business With Brian",
    "idx": 6
   },
   {
+   "channel": "BWB - Business With Brian",
+   "idx": 7
+  },
+  {
    "channel": "MarketBeat",
-   "idx": 8
+   "idx": 9
   }
  ]
 }
