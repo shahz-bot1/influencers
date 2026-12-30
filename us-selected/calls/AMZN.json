@@ -3,6 +3,24 @@
  "slug": "AMZN",
  "calls": [
   {
+   "video_id": "A2Rii-khmWg",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "I Rank the MAG 7 Stocks for 2027",
+   "published_at": "2026-12-30T12:55:40.355838+00:00",
+   "analyzed_at": "2026-12-30T15:00:00+00:00",
+   "collab": false,
+   "ticker": "AMZN",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (was BUY 2026-12-24 and 2026-12-29; no flip)",
+   "price_at_call": "$274 current vs $334 DCF fair value (both stated)",
+   "thesis": "Ranked #4 for 2027: undervalued on both valuation methods; Wall Street EPS growth forecast over 24%/yr (stated). He owns it.",
+   "base_case": "Top five very close together.",
+   "bull_case": "Battling Nvidia to $1tn trailing-12-month revenue by 2028 (stated).",
+   "bear_case": ""
+  },
+  {
    "video_id": "JWjKJ2bo5es",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -746,19 +764,19 @@
   },
   {
    "channel": "Joseph Carlson After Hours",
-   "idx": 1
+   "idx": 2
   },
   {
    "channel": "Couch Investor",
-   "idx": 3
-  },
-  {
-   "channel": "Mark Roussin CPA",
    "idx": 4
   },
   {
+   "channel": "Mark Roussin CPA",
+   "idx": 5
+  },
+  {
    "channel": "BWB - Business With Brian",
-   "idx": 21
+   "idx": 22
   }
  ]
 }
