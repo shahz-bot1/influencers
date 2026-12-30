@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-29T23:09:28.116968+00:00",
+ "updated": "2026-12-30T23:03:25.987085+00:00",
  "tickers": [
   {
    "ticker": "AAPL",
    "slug": "AAPL",
-   "lastDate": "2026-12-28T21:58:09.558417+00:00",
+   "lastDate": "2026-12-30T12:55:40.355838+00:00",
    "chips": [
     {
      "dir": "HOLD",
      "n": 3,
-     "avg": "$197"
+     "avg": "$346"
     },
     {
      "dir": "AVOID",
@@ -18,13 +18,13 @@
     }
    ],
    "influencers": [
-    "Joseph Carlson After Hours",
     "Parkevtate Vosianc CFA",
+    "Joseph Carlson After Hours",
     "Mark Roussin CPA",
     "Couch Investor"
    ],
-   "lastStated": "$344/share, 36 forward P/E, $5tn company, up 27% YTD (stated)",
-   "nCalls": 7
+   "lastStated": "$346 current vs $202 DCF fair value (both stated); forward P/E 33 (stated)",
+   "nCalls": 8
   },
   {
    "ticker": "ABBV",
@@ -294,12 +294,12 @@
   {
    "ticker": "AMZN",
    "slug": "AMZN",
-   "lastDate": "2026-12-29T12:55:38.884447+00:00",
+   "lastDate": "2026-12-30T12:55:40.355838+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 4,
-     "avg": "$227.67"
+     "avg": "$207.67"
     },
     {
      "dir": "HOLD",
@@ -314,8 +314,8 @@
     "Mark Roussin CPA",
     "BWB - Business With Brian"
    ],
-   "lastStated": "Fair value $334 (stated); current price not captured in captions",
-   "nCalls": 43
+   "lastStated": "$274 current vs $334 DCF fair value (both stated)",
+   "nCalls": 44
   },
   {
    "ticker": "ANET",
@@ -1381,12 +1381,12 @@
   {
    "ticker": "CRWV",
    "slug": "CRWV",
-   "lastDate": "2026-12-22T23:55:13.966966+00:00",
+   "lastDate": "2026-12-30T16:59:59.828602+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 2,
-     "avg": "$45"
+     "avg": "$37.5"
     },
     {
      "dir": "AVOID",
@@ -1395,13 +1395,13 @@
     }
    ],
    "influencers": [
+    "Couch Investor",
     "MarketBeat",
     "Parkevtate Vosianc CFA",
-    "Couch Investor",
     "BWB - Business With Brian"
    ],
-   "lastStated": "No guest price/target; not a bargain even at this price (stated)",
-   "nCalls": 22
+   "lastStated": "Market cap just over $30bn stated ($32.2bn also stated); no share price stated",
+   "nCalls": 23
   },
   {
    "ticker": "CSCO",
@@ -2368,12 +2368,12 @@
   {
    "ticker": "GOOGL",
    "slug": "GOOGL",
-   "lastDate": "2026-12-29T12:55:38.884447+00:00",
+   "lastDate": "2026-12-30T12:55:40.355838+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 5,
-     "avg": "$210.2"
+     "avg": "$186.2"
     },
     {
      "dir": "CONDITIONAL_BUY",
@@ -2395,8 +2395,8 @@
     "MarketBeat",
     "BWB - Business With Brian"
    ],
-   "lastStated": "Fair value $413 (stated); current price not captured in captions",
-   "nCalls": 51
+   "lastStated": "$293 current vs $413 DCF fair value, ~40% undervalued (stated)",
+   "nCalls": 52
   },
   {
    "ticker": "GRAL",
@@ -2807,12 +2807,12 @@
   {
    "ticker": "IREN",
    "slug": "IREN",
-   "lastDate": "2026-12-09T14:45:38.949671+00:00",
+   "lastDate": "2026-12-30T16:59:59.828602+00:00",
    "chips": [
     {
      "dir": "BUY",
-     "n": 1,
-     "avg": "$13"
+     "n": 2,
+     "avg": "$9"
     },
     {
      "dir": "HOLD",
@@ -2821,11 +2821,12 @@
     }
    ],
    "influencers": [
+    "Couch Investor",
     "Parkevtate Vosianc CFA",
     "MarketBeat"
    ],
-   "lastStated": "$13 (stated)",
-   "nCalls": 9
+   "lastStated": "~$5-6bn market cap stated; no share price stated",
+   "nCalls": 10
   },
   {
    "ticker": "ISRG",
@@ -3329,12 +3330,12 @@
   {
    "ticker": "MELI",
    "slug": "MELI",
-   "lastDate": "2026-12-20T21:58:30.991471+00:00",
+   "lastDate": "2026-12-30T17:59:59.828602+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 4,
-     "avg": "$380"
+     "avg": "$22.5"
     },
     {
      "dir": "CONDITIONAL_BUY",
@@ -3349,18 +3350,18 @@
     "Parkevtate Vosianc CFA",
     "BWB - Business With Brian"
    ],
-   "lastStated": "$1,456 (stated); double bottom at $1,355",
-   "nCalls": 13
+   "lastStated": "Down ~26-30% YTD stated; P/E ~39 stated; no share price stated",
+   "nCalls": 14
   },
   {
    "ticker": "META",
    "slug": "META",
-   "lastDate": "2026-12-28T21:58:09.558417+00:00",
+   "lastDate": "2026-12-30T12:55:40.355838+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 4,
-     "avg": "$874.33"
+     "avg": "$822.67"
     },
     {
      "dir": "HOLD",
@@ -3369,14 +3370,14 @@
     }
    ],
    "influencers": [
+    "Parkevtate Vosianc CFA",
     "Joseph Carlson After Hours",
     "Couch Investor",
     "Mark Roussin CPA",
-    "Parkevtate Vosianc CFA",
     "BWB - Business With Brian"
    ],
-   "lastStated": "$731 today, up ~27% in last month from ~$600; ~26x multiple, ~20% earnings growt",
-   "nCalls": 42
+   "lastStated": "$737 current vs $914 DCF fair value (both stated)",
+   "nCalls": 43
   },
   {
    "ticker": "MKC",
@@ -3564,12 +3565,12 @@
   {
    "ticker": "MSFT",
    "slug": "MSFT",
-   "lastDate": "2026-12-28T21:58:09.558417+00:00",
+   "lastDate": "2026-12-30T12:55:40.355838+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 3,
-     "avg": "$439"
+     "avg": "$467"
     },
     {
      "dir": "HOLD",
@@ -3578,14 +3579,14 @@
     }
    ],
    "influencers": [
-    "Joseph Carlson After Hours",
     "Parkevtate Vosianc CFA",
+    "Joseph Carlson After Hours",
     "Mark Roussin CPA",
     "BWB - Business With Brian",
     "MarketBeat"
    ],
-   "lastStated": "No price stated; owns it",
-   "nCalls": 16
+   "lastStated": "$467 current (stated); DCF fair value number not captured in captions, undervalu",
+   "nCalls": 17
   },
   {
    "ticker": "MTZ",
@@ -3634,12 +3635,12 @@
   {
    "ticker": "NBIS",
    "slug": "NBIS",
-   "lastDate": "2026-12-20T21:58:30.991471+00:00",
+   "lastDate": "2026-12-30T16:59:59.828602+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 2,
-     "avg": "$89"
+     "avg": "$61.5"
     },
     {
      "dir": "CONDITIONAL_BUY",
@@ -3658,8 +3659,8 @@
     "MarketBeat",
     "BWB - Business With Brian"
    ],
-   "lastStated": "No price given in this video (was $85 recently, $160 two months ago, as captione",
-   "nCalls": 34
+   "lastStated": "Market cap just under $30bn stated; no share price stated",
+   "nCalls": 35
   },
   {
    "ticker": "NEM",
@@ -3698,12 +3699,12 @@
   {
    "ticker": "NET",
    "slug": "NET",
-   "lastDate": "2026-12-17T16:00:00.823949+00:00",
+   "lastDate": "2026-12-30T17:59:59.828602+00:00",
    "chips": [
     {
      "dir": "BUY",
-     "n": 1,
-     "avg": "$185"
+     "n": 2,
+     "avg": "$112.5"
     },
     {
      "dir": "CONDITIONAL_BUY",
@@ -3712,11 +3713,12 @@
     }
    ],
    "influencers": [
+    "Couch Investor",
     "Parkevtate Vosianc CFA",
     "MarketBeat"
    ],
-   "lastStated": "Fair value raised to $232; market $343; would buy 20-30% lower (~$240-274)",
-   "nCalls": 3
+   "lastStated": "~40x trailing sales stated; no share price stated",
+   "nCalls": 4
   },
   {
    "ticker": "NFLX",
@@ -3849,20 +3851,20 @@
   {
    "ticker": "NU",
    "slug": "NU",
-   "lastDate": "2026-12-20T21:58:30.991471+00:00",
+   "lastDate": "2026-12-30T17:59:59.828602+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 2,
-     "avg": "$12.5"
+     "avg": "$18.62"
     }
    ],
    "influencers": [
     "Couch Investor",
     "MarketBeat"
    ],
-   "lastStated": "$12.76 close (stated, was under $12 intraweek); resistance $13.45; above $13 wou",
-   "nCalls": 7
+   "lastStated": "Down ~25% YTD stated; $61bn market cap, P/E 16 / forward 13 stated; no share pri",
+   "nCalls": 8
   },
   {
    "ticker": "NUKZ",
@@ -3901,7 +3903,7 @@
   {
    "ticker": "NVDA",
    "slug": "NVDA",
-   "lastDate": "2026-12-29T20:58:18.755936+00:00",
+   "lastDate": "2026-12-30T12:55:40.355838+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -3922,8 +3924,8 @@
     "Couch Investor",
     "BWB - Business With Brian"
    ],
-   "lastStated": "A little under $142 current vs fair value over $268 (both stated)",
-   "nCalls": 89
+   "lastStated": "$142 current (stated); DCF fair value number not captured in captions, undervalu",
+   "nCalls": 90
   },
   {
    "ticker": "NVO",
@@ -4882,19 +4884,19 @@
   {
    "ticker": "SBUX",
    "slug": "SBUX",
-   "lastDate": "2026-09-27T13:56:51.947282+00:00",
+   "lastDate": "2026-12-30T16:59:59.828602+00:00",
    "chips": [
     {
      "dir": "HOLD",
      "n": 1,
-     "avg": null
+     "avg": "$105"
     }
    ],
    "influencers": [
     "Parkevtate Vosianc CFA"
    ],
-   "lastStated": "",
-   "nCalls": 1
+   "lastStated": "$105 current vs $71 DCF fair value (both stated); forward P/E 28 stated",
+   "nCalls": 2
   },
   {
    "ticker": "SCCO",
@@ -5478,7 +5480,7 @@
   {
    "ticker": "TGT",
    "slug": "TGT",
-   "lastDate": "2026-09-27T00:00:00+00:00",
+   "lastDate": "2026-12-30T16:59:59.828602+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -5488,15 +5490,15 @@
     {
      "dir": "HOLD",
      "n": 1,
-     "avg": null
+     "avg": "$160"
     }
    ],
    "influencers": [
-    "MarketBeat",
-    "Parkevtate Vosianc CFA"
+    "Parkevtate Vosianc CFA",
+    "MarketBeat"
    ],
-   "lastStated": "",
-   "nCalls": 2
+   "lastStated": "$160 current vs $113 DCF fair value (both stated); forward P/E 16.4 stated",
+   "nCalls": 3
   },
   {
    "ticker": "TJX",
@@ -5553,7 +5555,7 @@
   {
    "ticker": "TSLA",
    "slug": "TSLA",
-   "lastDate": "2026-12-28T21:58:09.558417+00:00",
+   "lastDate": "2026-12-30T12:55:40.355838+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -5568,17 +5570,17 @@
     {
      "dir": "AVOID",
      "n": 2,
-     "avg": "$383"
+     "avg": "$397"
     }
    ],
    "influencers": [
-    "Joseph Carlson After Hours",
     "Parkevtate Vosianc CFA",
+    "Joseph Carlson After Hours",
     "Mark Roussin CPA",
     "BWB - Business With Brian"
    ],
-   "lastStated": "Almost $400/share, 177 forward P/E (stated)",
-   "nCalls": 7
+   "lastStated": "$394 current vs $94 DCF fair value (both stated); forward P/E 182 (stated)",
+   "nCalls": 8
   },
   {
    "ticker": "TSM",
@@ -5689,23 +5691,23 @@
   {
    "ticker": "UBER",
    "slug": "UBER",
-   "lastDate": "2026-12-28T21:58:09.558417+00:00",
+   "lastDate": "2026-12-30T17:59:59.828602+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 5,
-     "avg": "$66.75"
+     "avg": "$59"
     }
    ],
    "influencers": [
-    "Joseph Carlson After Hours",
     "Couch Investor",
+    "Joseph Carlson After Hours",
     "Parkevtate Vosianc CFA",
     "MarketBeat",
     "Mark Roussin CPA"
    ],
-   "lastStated": "~$100bn company, ~1/15th Tesla size (stated)",
-   "nCalls": 22
+   "lastStated": "Down 28% YTD stated; $122bn market cap, forward P/E 14.6 stated; no share price ",
+   "nCalls": 23
   },
   {
    "ticker": "UEC",
@@ -6353,8 +6355,8 @@
    "name": "Couch Investor",
    "handle": "@CouchInvestor",
    "slug": "Couch_Investor",
-   "nCalls": 208,
-   "nVideos": 103
+   "nCalls": 215,
+   "nVideos": 105
   },
   {
    "name": "Joseph Carlson After Hours",
@@ -6381,8 +6383,8 @@
    "name": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
    "slug": "Parkevtate_Vosianc_CFA",
-   "nCalls": 488,
-   "nVideos": 403
+   "nCalls": 497,
+   "nVideos": 405
   },
   {
    "name": "The German Value Investor",
@@ -6393,6 +6395,46 @@
   }
  ],
  "videos": [
+  {
+   "id": "X20S24GfbQk",
+   "title": "3 Beaten-Down Stocks and 1 AI Powerhouse to Buy in 2027",
+   "creator": "Couch Investor",
+   "channels": [
+    "Couch Investor"
+   ],
+   "published_at": "2026-12-30T17:59:59.828602+00:00",
+   "nCalls": 4
+  },
+  {
+   "id": "oEKCvduv1AY",
+   "title": "The Truth About CoreWeave, Nebius, and IREN Going Into 2027",
+   "creator": "Couch Investor",
+   "channels": [
+    "Couch Investor"
+   ],
+   "published_at": "2026-12-30T16:59:59.828602+00:00",
+   "nCalls": 3
+  },
+  {
+   "id": "xWIs6LR2lnI",
+   "title": "Should Investors Buy Target Stock Instead of Starbucks Stock? | TGT Stock Analysis | SBUX Stock",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-30T16:59:59.828602+00:00",
+   "nCalls": 2
+  },
+  {
+   "id": "A2Rii-khmWg",
+   "title": "I Rank the MAG 7 Stocks for 2027",
+   "creator": "Parkevtate Vosianc CFA",
+   "channels": [
+    "Parkevtate Vosianc CFA"
+   ],
+   "published_at": "2026-12-30T12:55:40.355838+00:00",
+   "nCalls": 7
+  },
   {
    "id": "1jwvqNHLgCA",
    "title": "Goldman Sachs Delivers Massive News for Nvidia Stock Investors | NVDA Stock Analysis",
