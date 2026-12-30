@@ -4,6 +4,62 @@
  "slug": "Couch_Investor",
  "calls": [
   {
+   "ticker": "UBER",
+   "tickerSlug": "UBER",
+   "direction": "BUY",
+   "date": "2026-12-30T17:59:59.828602+00:00",
+   "price": "Down 28% YTD stated; $122bn market cap, forward P/E 14.6 stated; no share price stated",
+   "video_id": "X20S24GfbQk"
+  },
+  {
+   "ticker": "NET",
+   "tickerSlug": "NET",
+   "direction": "BUY",
+   "date": "2026-12-30T17:59:59.828602+00:00",
+   "price": "~40x trailing sales stated; no share price stated",
+   "video_id": "X20S24GfbQk"
+  },
+  {
+   "ticker": "NU",
+   "tickerSlug": "NU",
+   "direction": "BUY",
+   "date": "2026-12-30T17:59:59.828602+00:00",
+   "price": "Down ~25% YTD stated; $61bn market cap, P/E 16 / forward 13 stated; no share price stated",
+   "video_id": "X20S24GfbQk"
+  },
+  {
+   "ticker": "MELI",
+   "tickerSlug": "MELI",
+   "direction": "BUY",
+   "date": "2026-12-30T17:59:59.828602+00:00",
+   "price": "Down ~26-30% YTD stated; P/E ~39 stated; no share price stated",
+   "video_id": "X20S24GfbQk"
+  },
+  {
+   "ticker": "CRWV",
+   "tickerSlug": "CRWV",
+   "direction": "BUY",
+   "date": "2026-12-30T16:59:59.828602+00:00",
+   "price": "Market cap just over $30bn stated ($32.2bn also stated); no share price stated",
+   "video_id": "oEKCvduv1AY"
+  },
+  {
+   "ticker": "NBIS",
+   "tickerSlug": "NBIS",
+   "direction": "BUY",
+   "date": "2026-12-30T16:59:59.828602+00:00",
+   "price": "Market cap just under $30bn stated; no share price stated",
+   "video_id": "oEKCvduv1AY"
+  },
+  {
+   "ticker": "IREN",
+   "tickerSlug": "IREN",
+   "direction": "BUY",
+   "date": "2026-12-30T16:59:59.828602+00:00",
+   "price": "~$5-6bn market cap stated; no share price stated",
+   "video_id": "oEKCvduv1AY"
+  },
+  {
    "ticker": "ONDS",
    "tickerSlug": "ONDS",
    "direction": "CONDITIONAL_BUY",
