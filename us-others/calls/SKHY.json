@@ -1,0 +1,30 @@
+{
+ "ticker": "SKHY",
+ "slug": "SKHY",
+ "calls": [
+  {
+   "video_id": "pppBVcCOu7Q",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "The AI Memory Stock Sell-Off Is Getting Ridiculous!! 4 Stocks to Watch",
+   "published_at": "2026-12-29T21:55:24.784486+00:00",
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-30T05:00:00+00:00",
+   "ticker": "SKHY",
+   "direction": "BUY",
+   "stance_flip": false,
+   "stated_price": "No share price stated; ~4.3x forward earnings per captions, consensus revenue +41%",
+   "thesis": "First tracked for Jose (watchlist framing). SK Hynix, the HBM leader, now US-listed as SKHY; long-term agreements with 14 key customers cover >50% of 2027-28 capacity, first to start HBM4E production (8-high 32GB) plus next-gen 3D-stacked DRAM \"SHBM\", HBM to pass HBM3E in shipments and revenue in Q4.",
+   "base_case": "2027 HBM volume/pricing finalised with major customers; customer demand still more than double what it can supply; 2027 capex up significantly incl. Yongin fab ramp.",
+   "bull_case": "HBM leadership plus locked-in contracts keep pricing power while 2027 HBM is sold out industry-wide.",
+   "bear_case": "China fab equipment licence expires Thu 31 Dec with no renewal confirmed; Samsung 12-layer HBM4E could take HBM share in 2027; 8-high mix fear."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Jose Najarro Stocks",
+   "idx": 0
+  }
+ ]
+}
