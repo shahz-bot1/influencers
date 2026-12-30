@@ -3,6 +3,24 @@
  "slug": "META",
  "calls": [
   {
+   "video_id": "A2Rii-khmWg",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "I Rank the MAG 7 Stocks for 2027",
+   "published_at": "2026-12-30T12:55:40.355838+00:00",
+   "analyzed_at": "2026-12-30T15:00:00+00:00",
+   "collab": false,
+   "ticker": "META",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (was BUY 2026-12-11; no flip)",
+   "price_at_call": "$737 current vs $914 DCF fair value (both stated)",
+   "thesis": "Ranked #2 for 2027: undervalued on DCF and forward P/E; he thinks EPS growth will be ~25%/yr vs Wall Street 19% forecast, as AI lifts revenue 20-30% with headcount flat/declining and revenue per employee rising. He owns it.",
+   "base_case": "Top five are very close together in his ranking, well ahead of Apple/Tesla.",
+   "bull_case": "",
+   "bear_case": ""
+  },
+  {
    "video_id": "dpWNclFDakg",
    "channel": "Joseph Carlson After Hours",
    "handle": "@JosephCarlsonAfterHours",
@@ -721,24 +739,24 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Carlson After Hours",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Couch Investor",
+   "channel": "Joseph Carlson After Hours",
    "idx": 1
   },
   {
-   "channel": "Mark Roussin CPA",
-   "idx": 3
+   "channel": "Couch Investor",
+   "idx": 2
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
-   "idx": 6
+   "channel": "Mark Roussin CPA",
+   "idx": 4
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 16
+   "idx": 17
   }
  ]
 }
