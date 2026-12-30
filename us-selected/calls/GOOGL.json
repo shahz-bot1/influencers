@@ -3,6 +3,24 @@
  "slug": "GOOGL",
  "calls": [
   {
+   "video_id": "A2Rii-khmWg",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "I Rank the MAG 7 Stocks for 2027",
+   "published_at": "2026-12-30T12:55:40.355838+00:00",
+   "analyzed_at": "2026-12-30T15:00:00+00:00",
+   "collab": false,
+   "ticker": "GOOGL",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (was BUY 2026-12-29; no flip)",
+   "price_at_call": "$293 current vs $413 DCF fair value, ~40% undervalued (stated)",
+   "thesis": "Ranked #3 for 2027: undervalued on both DCF and forward P/E; Wall Street EPS growth forecast 18%/yr (stated). He owns it.",
+   "base_case": "Top five very close; Waymo still has far more robotaxis overall than Tesla (stated).",
+   "bull_case": "",
+   "bear_case": "Own-chip build is a competitive lever vs Nvidia; no separate bear case given."
+  },
+  {
    "video_id": "JWjKJ2bo5es",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -869,27 +887,27 @@
   },
   {
    "channel": "Joseph Carlson After Hours",
-   "idx": 1
-  },
-  {
-   "channel": "Couch Investor",
    "idx": 2
   },
   {
+   "channel": "Couch Investor",
+   "idx": 3
+  },
+  {
    "channel": "Mark Roussin CPA",
-   "idx": 4
+   "idx": 5
   },
   {
    "channel": "The German Value Investor",
-   "idx": 9
+   "idx": 10
   },
   {
    "channel": "MarketBeat",
-   "idx": 21
+   "idx": 22
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 34
+   "idx": 35
   }
  ]
 }
