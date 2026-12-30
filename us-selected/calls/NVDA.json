@@ -3,6 +3,24 @@
  "slug": "NVDA",
  "calls": [
   {
+   "video_id": "A2Rii-khmWg",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "I Rank the MAG 7 Stocks for 2027",
+   "published_at": "2026-12-30T12:55:40.355838+00:00",
+   "analyzed_at": "2026-12-30T15:00:00+00:00",
+   "collab": false,
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (was BUY 2026-12-29; no flip)",
+   "price_at_call": "$142 current (stated); DCF fair value number not captured in captions, undervalued on both DCF and forward P/E (stated)",
+   "thesis": "Ranked #1 of the MAG 7 for 2027, his top stock to buy: demand keeps rising, revenue growth guided 75% for the coming year (market ~70%), data-centre spend seen over $1.5tn in 2027 and near $2tn in 2028 with the bulk to components/Nvidia. He owns it, his second-largest position.",
+   "base_case": "Expects Nvidia to outperform the rest once results take centre stage in the first months of 2027, after near-term negative headlines.",
+   "bull_case": "Near-trillion-dollar annual revenue by calendar 2028 (stated estimate), battling Amazon to $1tn trailing revenue.",
+   "bear_case": "Customers building own chips (especially Amazon/Alphabet) increasingly competitive; extremely negative sentiment near term."
+  },
+  {
    "video_id": "1jwvqNHLgCA",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -1548,23 +1566,23 @@
   },
   {
    "channel": "Joseph Carlson After Hours",
-   "idx": 1
-  },
-  {
-   "channel": "MarketBeat",
    "idx": 2
   },
   {
-   "channel": "Mark Roussin CPA",
-   "idx": 5
+   "channel": "MarketBeat",
+   "idx": 3
   },
   {
-   "channel": "Couch Investor",
+   "channel": "Mark Roussin CPA",
    "idx": 6
   },
   {
+   "channel": "Couch Investor",
+   "idx": 7
+  },
+  {
    "channel": "BWB - Business With Brian",
-   "idx": 29
+   "idx": 30
   }
  ]
 }
