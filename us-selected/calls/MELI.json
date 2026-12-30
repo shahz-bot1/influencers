@@ -3,6 +3,24 @@
  "slug": "MELI",
  "calls": [
   {
+   "video_id": "X20S24GfbQk",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "3 Beaten-Down Stocks and 1 AI Powerhouse to Buy in 2027",
+   "published_at": "2026-12-30T17:59:59.828602+00:00",
+   "analyzed_at": "2026-12-30T19:00:00+00:00",
+   "collab": true,
+   "ticker": "MELI",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (was BUY 2026-12-20; no flip)",
+   "price_at_call": "Down ~26-30% YTD stated; P/E ~39 stated; no share price stated",
+   "thesis": "Motley Fool host pick on Couch collab (Couch agrees, owns it personally): MercadoLibre dominant LatAm e-commerce + Mercado Pago (93m MAU), Q3 revenue +45%, ecosystem users +33%. Starter position suggested for long-term holders.",
+   "base_case": "E-commerce penetration ~14-15% in LatAm, half US/China; flywheel compounds.",
+   "bull_case": "Advertising, credit underwriting on proprietary data, logistics moat.",
+   "bear_case": "Credit portfolio +62% YoY in volatile Brazil/Argentina, doubtful-account provisions +65%, margin compression, Brazil digital-tax overhang."
+  },
+  {
    "video_id": "usRKlmPj97I",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -230,19 +248,19 @@
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 1
-  },
-  {
-   "channel": "MarketBeat",
    "idx": 2
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "MarketBeat",
    "idx": 3
   },
   {
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 4
+  },
+  {
    "channel": "BWB - Business With Brian",
-   "idx": 12
+   "idx": 13
   }
  ]
 }
