@@ -3,6 +3,24 @@
  "slug": "IREN",
  "calls": [
   {
+   "video_id": "oEKCvduv1AY",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "The Truth About CoreWeave, Nebius, and IREN Going Into 2027",
+   "published_at": "2026-12-30T16:59:59.828602+00:00",
+   "analyzed_at": "2026-12-30T19:00:00+00:00",
+   "collab": false,
+   "ticker": "IREN",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY first tracked (no prior IREN call; no flip)",
+   "price_at_call": "~$5-6bn market cap stated; no share price stated",
+   "thesis": "First tracked: still bullish even at these prices. Least exposed to Nvidia rent-share model (Texas Vera Rubin outside reported scope). Bitcoin-mining to AI-cloud transition depressing revenue short term; >$4bn AI ARR target by 31 Jan 2027, ~800MW by end-2027.",
+   "base_case": "If it does only half of what it needs to do, worth more than ~$6bn over next couple of years.",
+   "bull_case": "Hits ARR target; or becomes acquisition target for its land/power/permit portfolio.",
+   "bear_case": "Early days, targets already late (ARR target slipped from end-2026); messaging/board credibility flagged."
+  },
+  {
    "video_id": "6J5aTS68EXc",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -162,12 +180,16 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Couch Investor",
    "idx": 0
   },
   {
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 1
+  },
+  {
    "channel": "MarketBeat",
-   "idx": 4
+   "idx": 5
   }
  ]
 }
