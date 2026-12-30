@@ -3,6 +3,24 @@
  "slug": "NBIS",
  "calls": [
   {
+   "video_id": "oEKCvduv1AY",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "The Truth About CoreWeave, Nebius, and IREN Going Into 2027",
+   "published_at": "2026-12-30T16:59:59.828602+00:00",
+   "analyzed_at": "2026-12-30T19:00:00+00:00",
+   "collab": false,
+   "ticker": "NBIS",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (was BUY 2026-12-20; no flip)",
+   "price_at_call": "Market cap just under $30bn stated; no share price stated",
+   "thesis": "Still bullish and owns it; fastest-growing neo-cloud, 2027 revenue $12-13bn guided (4x), breakeven before tax Q4 2027. Most exposed to Nvidia's reported rent-share model (much capacity outside US); recent delay cut 2026 guide top end $3.4bn to $3-3.2bn.",
+   "base_case": "Continue to grow/execute with no more delays.",
+   "bull_case": "$778m Israel contract (6yr, from Nov 2027); 2027 chip supply confirmed.",
+   "bear_case": "Further delays would be an issue; Nvidia model impact unknown, market dislikes question marks."
+  },
+  {
    "video_id": "usRKlmPj97I",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -598,15 +616,15 @@
   },
   {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 1
+   "idx": 2
   },
   {
    "channel": "MarketBeat",
-   "idx": 5
+   "idx": 6
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 12
+   "idx": 13
   }
  ]
 }
