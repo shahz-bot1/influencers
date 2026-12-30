@@ -3,6 +3,24 @@
  "slug": "SNDK",
  "calls": [
   {
+   "video_id": "pppBVcCOu7Q",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "The AI Memory Stock Sell-Off Is Getting Ridiculous!! 4 Stocks to Watch",
+   "published_at": "2026-12-29T21:55:24.784486+00:00",
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-30T05:00:00+00:00",
+   "ticker": "SNDK",
+   "direction": "BUY",
+   "stance_flip": false,
+   "stated_price": "No share price stated; ~3.1x forward earnings per captions (lowest of the four), consensus revenue +142%+ in fiscal 2027",
+   "thesis": "First tracked for Jose (watchlist framing). SanDisk is the pure NAND/enterprise-SSD play; data-centre NAND bit demand +~40% in 2027, multi-year contracts cover ~50% of fiscal 2027 bits and ~two-thirds of fiscal 2028 bits, contract pipeline exceeds supply through decade-end, first high-bandwidth-flash sampling next year.",
+   "base_case": "Q2 revenue guide $12.2-12.6bn with data centre as growth engine; NAND stays as tight in 2027 as 2026 per Micron/makers.",
+   "bull_case": "Cheapest of the four on forward earnings with contracted bits rising into 2028; enterprise SSD demand offsets consumer softness.",
+   "bear_case": "Most exposed to consumer NAND weakness; no HBM wafer drain, YMTC China capacity nearly doubling by end-2027 (Omdia est.), TrendForce sees NAND contract prices easing from H1 2027, fiscal 2028 revenue flat/earnings dip expected."
+  },
+  {
    "video_id": "n-I_1ACpsGU",
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
@@ -61,8 +79,12 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Hogue, CFA",
+   "channel": "Jose Najarro Stocks",
    "idx": 0
+  },
+  {
+   "channel": "Joseph Hogue, CFA",
+   "idx": 1
   }
  ]
 }
