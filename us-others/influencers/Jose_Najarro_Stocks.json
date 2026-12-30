@@ -4,6 +4,38 @@
  "slug": "Jose_Najarro_Stocks",
  "calls": [
   {
+   "ticker": "MU",
+   "tickerSlug": "MU",
+   "direction": "BUY",
+   "date": "2026-12-29T21:55:24.784486+00:00",
+   "price": null,
+   "video_id": "pppBVcCOu7Q"
+  },
+  {
+   "ticker": "SKHY",
+   "tickerSlug": "SKHY",
+   "direction": "BUY",
+   "date": "2026-12-29T21:55:24.784486+00:00",
+   "price": null,
+   "video_id": "pppBVcCOu7Q"
+  },
+  {
+   "ticker": "SNDK",
+   "tickerSlug": "SNDK",
+   "direction": "BUY",
+   "date": "2026-12-29T21:55:24.784486+00:00",
+   "price": null,
+   "video_id": "pppBVcCOu7Q"
+  },
+  {
+   "ticker": "RMBS",
+   "tickerSlug": "RMBS",
+   "direction": "BUY",
+   "date": "2026-12-29T21:55:24.784486+00:00",
+   "price": null,
+   "video_id": "pppBVcCOu7Q"
+  },
+  {
    "ticker": "SPCX",
    "tickerSlug": "SPCX",
    "direction": "CONDITIONAL_BUY",
