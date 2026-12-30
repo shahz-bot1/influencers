@@ -1,0 +1,30 @@
+{
+ "ticker": "RMBS",
+ "slug": "RMBS",
+ "calls": [
+  {
+   "video_id": "pppBVcCOu7Q",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "The AI Memory Stock Sell-Off Is Getting Ridiculous!! 4 Stocks to Watch",
+   "published_at": "2026-12-29T21:55:24.784486+00:00",
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-30T05:00:00+00:00",
+   "ticker": "RMBS",
+   "direction": "BUY",
+   "stance_flip": false,
+   "stated_price": "No share price stated; ~26x PE per captions (most expensive of the four), ~$10bn market cap, ~79% gross margins",
+   "thesis": "First tracked for Jose (watchlist framing). Rambus is the smaller interface/IP layer of the memory stack: sells memory-interface chips and IP, not memory itself, so it does not rise/fall directly with memory prices; record Q3, SOCAMM2 solutions for 2027, server platforms moving 8 to 12/16 memory channels, tier-one HBM IP design win, $100m accelerated buyback done.",
+   "base_case": "Q4 revenue guide $227-233m; supply tight and demand strong into 2027; returns 40-50% of free cash flow over time.",
+   "bull_case": "More modules per server as channels rise, plus HBM IP wins, compound interface-chip demand independent of memory spot prices.",
+   "bear_case": "Valuation is the big risk at ~26x PE vs 3-4x for the memory makers; depends on server growth rather than memory pricing."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Jose Najarro Stocks",
+   "idx": 0
+  }
+ ]
+}
