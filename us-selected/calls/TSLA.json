@@ -3,6 +3,24 @@
  "slug": "TSLA",
  "calls": [
   {
+   "video_id": "A2Rii-khmWg",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "I Rank the MAG 7 Stocks for 2027",
+   "published_at": "2026-12-30T12:55:40.355838+00:00",
+   "analyzed_at": "2026-12-30T15:00:00+00:00",
+   "collab": false,
+   "ticker": "TSLA",
+   "direction": "AVOID",
+   "flip": false,
+   "stance_flip": "AVOID reiterated (last explicit AVOID 2026-12-19; no flip)",
+   "price_at_call": "$394 current vs $94 DCF fair value (both stated); forward P/E 182 (stated)",
+   "thesis": "Ranked a distant #7 for 2027, the only MAG 7 name he thinks should be down again in 2027: valuation ridiculously expensive, core EV sales in free fall against Chinese competition (~80% of revenue), robotaxi rollout costly with little revenue yet. He does not own it and is tempted to short again as in 2025/2026. SpaceX acquisition talks ended over Tesla valuation, removing a bailout.",
+   "base_case": "Robotaxi/FSD must scale fast enough to offset EV decline; supervised FSD approaching 2m subscribers at $100/mo.",
+   "bull_case": "Leader in driverless/supervised FSD revenue in his view; Texas robotaxi lead over Waymo.",
+   "bear_case": "EV competition, rollout costs, promises delivered late and smaller than forecast."
+  },
+  {
    "video_id": "dpWNclFDakg",
    "channel": "Joseph Carlson After Hours",
    "handle": "@JosephCarlsonAfterHours",
@@ -123,20 +141,20 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Carlson After Hours",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Joseph Carlson After Hours",
    "idx": 1
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 2
+   "idx": 3
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 5
+   "idx": 6
   }
  ]
 }
