@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T05:01:25.410238+00:00",
+ "updated": "2026-12-30T04:58:18.330685+00:00",
  "tickers": [
   {
    "ticker": "6690.HK",
@@ -2156,7 +2156,7 @@
   {
    "ticker": "MU",
    "slug": "MU",
-   "lastDate": "2026-12-21T03:55:42.773413+00:00",
+   "lastDate": "2026-12-29T21:55:24.784486+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -2188,7 +2188,7 @@
     "Asymmetric Investing"
    ],
    "lastStated": "$782bn market cap",
-   "nCalls": 17
+   "nCalls": 18
   },
   {
    "ticker": "NBIS",
@@ -2812,6 +2812,23 @@
    "nCalls": 1
   },
   {
+   "ticker": "RMBS",
+   "slug": "RMBS",
+   "lastDate": "2026-12-29T21:55:24.784486+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Jose Najarro Stocks"
+   ],
+   "lastStated": "",
+   "nCalls": 1
+  },
+  {
    "ticker": "ROAD",
    "slug": "ROAD",
    "lastDate": "2026-11-25T22:55:38.246952+00:00",
@@ -2920,6 +2937,23 @@
    "nCalls": 1
   },
   {
+   "ticker": "SKHY",
+   "slug": "SKHY",
+   "lastDate": "2026-12-29T21:55:24.784486+00:00",
+   "chips": [
+    {
+     "dir": "BUY",
+     "n": 1,
+     "avg": null
+    }
+   ],
+   "influencers": [
+    "Jose Najarro Stocks"
+   ],
+   "lastStated": "",
+   "nCalls": 1
+  },
+  {
    "ticker": "SLB",
    "slug": "SLB",
    "lastDate": "2026-11-09T05:10:39.474328+00:00",
@@ -2956,19 +2990,20 @@
   {
    "ticker": "SNDK",
    "slug": "SNDK",
-   "lastDate": "2026-12-20T17:55:42.773413+00:00",
+   "lastDate": "2026-12-29T21:55:24.784486+00:00",
    "chips": [
     {
      "dir": "BUY",
-     "n": 1,
+     "n": 2,
      "avg": null
     }
    ],
    "influencers": [
+    "Jose Najarro Stocks",
     "Joseph Hogue, CFA"
    ],
    "lastStated": "0.09x PEG",
-   "nCalls": 4
+   "nCalls": 5
   },
   {
    "ticker": "SNOW",
@@ -3666,8 +3701,8 @@
    "name": "Jose Najarro Stocks",
    "handle": "@josenajarrostocks",
    "slug": "Jose_Najarro_Stocks",
-   "nCalls": 83,
-   "nVideos": 38
+   "nCalls": 87,
+   "nVideos": 39
   },
   {
    "name": "Joseph Hogue, CFA",
@@ -3706,6 +3741,16 @@
   }
  ],
  "videos": [
+  {
+   "id": "pppBVcCOu7Q",
+   "title": "The AI Memory Stock Sell-Off Is Getting Ridiculous!! 4 Stocks to Watch",
+   "creator": "Jose Najarro Stocks",
+   "channels": [
+    "Jose Najarro Stocks"
+   ],
+   "published_at": "2026-12-29T21:55:24.784486+00:00",
+   "nCalls": 4
+  },
   {
    "id": "wNDG-AiZq8U",
    "title": "This Could Be the Biggest AI Infrastructure Bet of 2027!!",
