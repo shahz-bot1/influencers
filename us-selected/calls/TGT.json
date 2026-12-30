@@ -3,6 +3,24 @@
  "slug": "TGT",
  "calls": [
   {
+   "video_id": "xWIs6LR2lnI",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Should Investors Buy Target Stock Instead of Starbucks Stock? | TGT Stock Analysis | SBUX Stock",
+   "published_at": "2026-12-30T16:59:59.828602+00:00",
+   "analyzed_at": "2026-12-30T19:00:00+00:00",
+   "collab": false,
+   "ticker": "TGT",
+   "direction": "HOLD",
+   "flip": false,
+   "stance_flip": "HOLD reiterated (was HOLD 2026-09-26; no flip)",
+   "price_at_call": "$160 current vs $113 DCF fair value (both stated); forward P/E 16.4 stated",
+   "thesis": "Neither Target nor Starbucks is a buying opportunity at current prices; both overvalued on forward P/E and DCF. Target operations improving, analysts revising up, EPS growth forecast 7.3%, but still rich vs his $113 fair value.",
+   "base_case": "Mid-single-digit revenue growth and 11-12% EPS growth would be peak performance.",
+   "bull_case": "International expansion as dormant option; pickup-in-store convenience lead.",
+   "bear_case": "US-only, no ad business/scale of Walmart/Costco; peers themselves expensive."
+  },
+  {
    "video_id": "0BDw9kwNh4Q",
    "channel": "MarketBeat",
    "title": "Is the Rally Real? 5 Stocks to Buy Now Before Election Day",
@@ -32,11 +50,11 @@
  ],
  "byInf": [
   {
-   "channel": "MarketBeat",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "MarketBeat",
    "idx": 1
   }
  ]
