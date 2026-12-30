@@ -3,6 +3,24 @@
  "slug": "MU",
  "calls": [
   {
+   "video_id": "pppBVcCOu7Q",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "The AI Memory Stock Sell-Off Is Getting Ridiculous!! 4 Stocks to Watch",
+   "published_at": "2026-12-29T21:55:24.784486+00:00",
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2026-12-30T05:00:00+00:00",
+   "ticker": "MU",
+   "direction": "BUY",
+   "stance_flip": false,
+   "stated_price": "No share price stated; ~3.8x forward earnings per captions, consensus revenue +112%+ in fiscal 2027",
+   "thesis": "Reiterated BUY (watchlist framing; he does not give explicit buy/sell calls). Diversified US memory leader across HBM/DRAM/NAND; sell-off overdone as HBM sold out for calendar 2027 with pricing/volumes finalised, DRAM tighter in 2027-28 than 2026, record quarter and Q2 guide ~$68bn, Idaho plant mid-2027, less China-fab licence exposure than Korean makers.",
+   "base_case": "Supply/demand stays tight through 2027-28; HBM4 shipments pass HBM3E in early 2027; ~80% of fiscal 2027 volume committed, ~$172bn RPO per captions.",
+   "bull_case": "HBM repricing (price resets higher 1 Jan) and data-centre demand keep earnings far above the ~3.8x forward multiple.",
+   "bear_case": "Peak-cycle risk: multiples compress and memory stocks often look cheapest near the cycle top; consumer weakness; 8-high HBM mix loosening supply if accelerator growth slows."
+  },
+  {
    "video_id": "4hR4_2yDPV0",
    "channel": "Jose Najarro Stocks",
    "handle": "@josenajarrostocks",
@@ -272,23 +290,23 @@
   },
   {
    "channel": "Joseph Hogue, CFA",
-   "idx": 1
-  },
-  {
-   "channel": "Brian Feroldi",
    "idx": 2
   },
   {
-   "channel": "Tom Nash",
+   "channel": "Brian Feroldi",
    "idx": 3
   },
   {
+   "channel": "Tom Nash",
+   "idx": 4
+  },
+  {
    "channel": "Daniel Pronk",
-   "idx": 6
+   "idx": 7
   },
   {
    "channel": "Asymmetric Investing",
-   "idx": 16
+   "idx": 17
   }
  ]
 }
