@@ -1,0 +1,45 @@
+{
+ "video_id": "xWIs6LR2lnI",
+ "title": "Should Investors Buy Target Stock Instead of Starbucks Stock? | TGT Stock Analysis | SBUX Stock",
+ "creator": "Parkevtate Vosianc CFA",
+ "published_at": "2026-12-30T16:59:59.828602+00:00",
+ "summary": "Parkevtate compares Target and Starbucks as possible buys and concludes neither is a buying opportunity at current prices, with both overvalued on forward P/E and his DCF. Target (TGT, HOLD reiterated) is $160 stated versus $113 fair value, forward P/E 16.4; operations are improving and analysts are revising up, with EPS growth forecast at 7.3%, but it remains US-only without the advertising business or scale of Walmart/Costco, and international expansion is only a dormant option. Starbucks (SBUX, HOLD reiterated) is $105 stated versus $71 fair value, forward P/E 28, with EPS growth forecast at 14% a year and operating margin recovering from 9% toward 10.7% under CEO Brian Niccol after years of scale and execution struggles since 2017. Forced to pick one at current prices, he would pick Starbucks over Target, while still not calling either attractive. No flips.",
+ "calls": [
+  {
+   "video_id": "xWIs6LR2lnI",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Should Investors Buy Target Stock Instead of Starbucks Stock? | TGT Stock Analysis | SBUX Stock",
+   "published_at": "2026-12-30T16:59:59.828602+00:00",
+   "analyzed_at": "2026-12-30T19:00:00+00:00",
+   "collab": false,
+   "ticker": "TGT",
+   "direction": "HOLD",
+   "flip": false,
+   "stance_flip": "HOLD reiterated (was HOLD 2026-09-26; no flip)",
+   "price_at_call": "$160 current vs $113 DCF fair value (both stated); forward P/E 16.4 stated",
+   "thesis": "Neither Target nor Starbucks is a buying opportunity at current prices; both overvalued on forward P/E and DCF. Target operations improving, analysts revising up, EPS growth forecast 7.3%, but still rich vs his $113 fair value.",
+   "base_case": "Mid-single-digit revenue growth and 11-12% EPS growth would be peak performance.",
+   "bull_case": "International expansion as dormant option; pickup-in-store convenience lead.",
+   "bear_case": "US-only, no ad business/scale of Walmart/Costco; peers themselves expensive."
+  },
+  {
+   "video_id": "xWIs6LR2lnI",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "Should Investors Buy Target Stock Instead of Starbucks Stock? | TGT Stock Analysis | SBUX Stock",
+   "published_at": "2026-12-30T16:59:59.828602+00:00",
+   "analyzed_at": "2026-12-30T19:00:00+00:00",
+   "collab": false,
+   "ticker": "SBUX",
+   "direction": "HOLD",
+   "flip": false,
+   "stance_flip": "HOLD reiterated (was HOLD 2026-09-27; no flip)",
+   "price_at_call": "$105 current vs $71 DCF fair value (both stated); forward P/E 28 stated",
+   "thesis": "Neither is attractive now, but if forced to pick one at current prices he would pick Starbucks over Target. EPS growth forecast 14%/yr, operating margin recovering 9% to 10.7% under CEO Brian Niccol, but forward P/E 28 too rich for limited growth opportunity.",
+   "base_case": "7-9% revenue growth with 14% EPS growth is near premium/peak performance.",
+   "bull_case": "Niccol operational excellence; international store growth and comp sales.",
+   "bear_case": "Scale/execution struggles since 2017 (margin 18% to 9%); growth opportunity limited."
+  }
+ ]
+}
