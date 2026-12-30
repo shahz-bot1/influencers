@@ -3,6 +3,24 @@
  "slug": "NU",
  "calls": [
   {
+   "video_id": "X20S24GfbQk",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "3 Beaten-Down Stocks and 1 AI Powerhouse to Buy in 2027",
+   "published_at": "2026-12-30T17:59:59.828602+00:00",
+   "analyzed_at": "2026-12-30T19:00:00+00:00",
+   "collab": true,
+   "ticker": "NU",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (was BUY 2026-12-20; no flip)",
+   "price_at_call": "Down ~25% YTD stated; $61bn market cap, P/E 16 / forward 13 stated; no share price stated",
+   "thesis": "Couch pick (Motley Fool collab): Nu Holdings still growing ~20% top line, >100m members added in 5yrs, $2bn buyback. US expansion pressuring stock but only small share needed; core LatAm monetisation still early. Risk/reward favours reward at these prices.",
+   "base_case": "Executes as in Brazil playbook in newer markets, faster.",
+   "bull_case": "US expansion shows positive ROI in ~12 months, quick rerating; buybacks retire shares even if multiple stays flat.",
+   "bear_case": "US spend wasted / no ROI, stock punished; Brazil geopolitics, FX headwinds, LatAm multiple never expands."
+  },
+  {
    "video_id": "usRKlmPj97I",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -125,7 +143,7 @@
   },
   {
    "channel": "MarketBeat",
-   "idx": 1
+   "idx": 2
   }
  ]
 }
