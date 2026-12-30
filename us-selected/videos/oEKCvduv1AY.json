@@ -1,0 +1,63 @@
+{
+ "video_id": "oEKCvduv1AY",
+ "title": "The Truth About CoreWeave, Nebius, and IREN Going Into 2027",
+ "creator": "Couch Investor",
+ "published_at": "2026-12-30T16:59:59.828602+00:00",
+ "summary": "Couch Investor reviews the three neo-cloud names into 2027 after sentiment flipped since early 2026, focusing on Nvidia's reported $5/hour rent-share model and who is most exposed. He stays bullish on all three and calls 2027 the prove-it year on execution. CoreWeave (CRWV, BUY reiterated; he owns 2028 calls) is the biggest but carries the most debt ($46.9bn stated, interest above operating profit), with about 28% of contracted power outside the US exposed to the Nvidia model; an acquisition-target headline is opinion only. Nebius (NBIS, BUY reiterated, owned) is the fastest-growing, with 2027 revenue guided at $12-13bn, but is most exposed to the Nvidia model and recently cut its 2026 guide after a delay. IREN (BUY, first tracked, ~$5-6bn market cap stated) is least exposed via its Texas capacity, is transitioning from Bitcoin mining to AI cloud, and targets over $4bn AI ARR by 31 January 2027, though that target already slipped. No share prices stated; no flips.",
+ "calls": [
+  {
+   "video_id": "oEKCvduv1AY",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "The Truth About CoreWeave, Nebius, and IREN Going Into 2027",
+   "published_at": "2026-12-30T16:59:59.828602+00:00",
+   "analyzed_at": "2026-12-30T19:00:00+00:00",
+   "collab": false,
+   "ticker": "CRWV",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (was BUY 2026-11-26; no flip)",
+   "price_at_call": "Market cap just over $30bn stated ($32.2bn also stated); no share price stated",
+   "thesis": "Still bullish going into 2027; owns 2028 calls. Biggest neo-cloud but most debt ($46.9bn stated), interest > operating profit; executing well since delays two quarters ago. Acquisition-target headline is opinion only, no real talks.",
+   "base_case": "2027 is the prove-it year; execution is key, interest payments cannot be delayed.",
+   "bull_case": "Executes on backlog; possible acquisition target for Microsoft/private equity (opinion piece only).",
+   "bear_case": "Nvidia rent-share model: ~28% of contracted power outside US exposed; delays + dilution/debt if cash runs short."
+  },
+  {
+   "video_id": "oEKCvduv1AY",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "The Truth About CoreWeave, Nebius, and IREN Going Into 2027",
+   "published_at": "2026-12-30T16:59:59.828602+00:00",
+   "analyzed_at": "2026-12-30T19:00:00+00:00",
+   "collab": false,
+   "ticker": "NBIS",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (was BUY 2026-12-20; no flip)",
+   "price_at_call": "Market cap just under $30bn stated; no share price stated",
+   "thesis": "Still bullish and owns it; fastest-growing neo-cloud, 2027 revenue $12-13bn guided (4x), breakeven before tax Q4 2027. Most exposed to Nvidia's reported rent-share model (much capacity outside US); recent delay cut 2026 guide top end $3.4bn to $3-3.2bn.",
+   "base_case": "Continue to grow/execute with no more delays.",
+   "bull_case": "$778m Israel contract (6yr, from Nov 2027); 2027 chip supply confirmed.",
+   "bear_case": "Further delays would be an issue; Nvidia model impact unknown, market dislikes question marks."
+  },
+  {
+   "video_id": "oEKCvduv1AY",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "The Truth About CoreWeave, Nebius, and IREN Going Into 2027",
+   "published_at": "2026-12-30T16:59:59.828602+00:00",
+   "analyzed_at": "2026-12-30T19:00:00+00:00",
+   "collab": false,
+   "ticker": "IREN",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY first tracked (no prior IREN call; no flip)",
+   "price_at_call": "~$5-6bn market cap stated; no share price stated",
+   "thesis": "First tracked: still bullish even at these prices. Least exposed to Nvidia rent-share model (Texas Vera Rubin outside reported scope). Bitcoin-mining to AI-cloud transition depressing revenue short term; >$4bn AI ARR target by 31 Jan 2027, ~800MW by end-2027.",
+   "base_case": "If it does only half of what it needs to do, worth more than ~$6bn over next couple of years.",
+   "bull_case": "Hits ARR target; or becomes acquisition target for its land/power/permit portfolio.",
+   "bear_case": "Early days, targets already late (ARR target slipped from end-2026); messaging/board credibility flagged."
+  }
+ ]
+}
