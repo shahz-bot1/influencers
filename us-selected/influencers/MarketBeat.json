@@ -4,6 +4,54 @@
  "slug": "MarketBeat",
  "calls": [
   {
+   "ticker": "AMZN",
+   "tickerSlug": "AMZN",
+   "direction": "BUY",
+   "date": "2026-12-30T23:55:15.392924+00:00",
+   "price": "No share price stated",
+   "video_id": "BXCykTQyVYc"
+  },
+  {
+   "ticker": "BE",
+   "tickerSlug": "BE",
+   "direction": "BUY",
+   "date": "2026-12-30T23:55:15.392924+00:00",
+   "price": "No current price stated; peaked ~$350 in June, down ~25% in last 3 months (stated); revenue $1.2bn, capex ~$150m/yr stated",
+   "video_id": "BXCykTQyVYc"
+  },
+  {
+   "ticker": "CEG",
+   "tickerSlug": "CEG",
+   "direction": "BUY",
+   "date": "2026-12-30T23:55:15.392924+00:00",
+   "price": "No share price stated; stock down 24% YTD, forward P/E down 6% (stated)",
+   "video_id": "BXCykTQyVYc"
+  },
+  {
+   "ticker": "CRWD",
+   "tickerSlug": "CRWD",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-30T23:55:15.392924+00:00",
+   "price": "No share price stated; forward P/E 77 (some sites >100), price/sales 47 (stated)",
+   "video_id": "BXCykTQyVYc"
+  },
+  {
+   "ticker": "CRWV",
+   "tickerSlug": "CRWV",
+   "direction": "AVOID",
+   "date": "2026-12-30T23:55:15.392924+00:00",
+   "price": "No share price stated",
+   "video_id": "BXCykTQyVYc"
+  },
+  {
+   "ticker": "PLTR",
+   "tickerSlug": "PLTR",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-30T23:55:15.392924+00:00",
+   "price": "No share price stated",
+   "video_id": "BXCykTQyVYc"
+  },
+  {
    "ticker": "DE",
    "tickerSlug": "DE",
    "direction": "BUY",
