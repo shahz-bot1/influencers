@@ -3,6 +3,24 @@
  "slug": "CRWD",
  "calls": [
   {
+   "video_id": "BXCykTQyVYc",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "Don’t Plan for 2027. The Real Way to Build Wealth.",
+   "published_at": "2026-12-30T23:55:15.392924+00:00",
+   "analyzed_at": "2026-12-31T07:00:00+00:00",
+   "collab": false,
+   "ticker": "CRWD",
+   "direction": "CONDITIONAL_BUY",
+   "flip": true,
+   "stance_flip": "HOLD (2026-12-27, Matt McCall) -> CONDITIONAL_BUY (Tom Nash guest); channel-level flip",
+   "price_at_call": "No share price stated; forward P/E 77 (some sites >100), price/sales 47 (stated)",
+   "thesis": "Cybersecurity best name, held 5 years up >400%: revenue $5bn growing 30% consistently, adding ~$1bn sales/yr, near breakeven — but valuation steep, so buy paced: deploy half a monthly allocation, bank the rest, deploy heavy only >20% below 52-week high.",
+   "base_case": "Secular cybersecurity demand from agents/hacks/breaches; consistent 30% growth compounds.",
+   "bull_case": "Deeply integrated into global economy; threats make solutions priceless.",
+   "bear_case": "Crowded sector, forward P/E 77 and ~47x sales — overpaying risk without pacing."
+  },
+  {
    "video_id": "JkXFKe7utBc",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -217,24 +235,24 @@
  ],
  "byInf": [
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "MarketBeat",
    "idx": 0
   },
   {
-   "channel": "Joseph Carlson After Hours",
+   "channel": "Mark Roussin CPA",
    "idx": 1
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Joseph Carlson After Hours",
    "idx": 2
   },
   {
-   "channel": "MarketBeat",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 3
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 8
+   "idx": 9
   }
  ]
 }
