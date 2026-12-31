@@ -3,6 +3,24 @@
  "slug": "CEG",
  "calls": [
   {
+   "video_id": "BXCykTQyVYc",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "Don’t Plan for 2027. The Real Way to Build Wealth.",
+   "published_at": "2026-12-30T23:55:15.392924+00:00",
+   "analyzed_at": "2026-12-31T07:00:00+00:00",
+   "collab": false,
+   "ticker": "CEG",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (was BUY 2026-11-27; no flip)",
+   "price_at_call": "No share price stated; stock down 24% YTD, forward P/E down 6% (stated)",
+   "thesis": "Nuclear pick in his roster ~1 year: biggest US nuclear infrastructure, revenue +45% and operating income +130% stated; best-in-sector, buy and hold long term.",
+   "base_case": "Fundamentals strong despite nuclear-sector downturn dragging the stock.",
+   "bull_case": "Largest nuclear infrastructure benefits as AI power demand grows.",
+   "bear_case": "High leverage from infrastructure build; interest costs infringe margins."
+  },
+  {
    "video_id": "Az72ewVoBiU",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
@@ -81,7 +99,7 @@
   },
   {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 1
+   "idx": 2
   }
  ]
 }
