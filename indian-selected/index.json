@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:30:55.136470+00:00",
+ "updated": "2026-12-31T01:31:16.317771+00:00",
  "tickers": [
   {
    "ticker": "AVGO",
@@ -78,7 +78,7 @@
   {
    "ticker": "GOOGL",
    "slug": "GOOGL",
-   "lastDate": "2026-12-14T15:27:07.845733+00:00",
+   "lastDate": "2026-12-30T15:26:22.268741+00:00",
    "chips": [
     {
      "dir": "BUY",
@@ -90,7 +90,7 @@
     "Akshat Shrivastava"
    ],
    "lastStated": "",
-   "nCalls": 4
+   "nCalls": 5
   },
   {
    "ticker": "HEALTHCARE",
@@ -248,10 +248,10 @@
   {
    "ticker": "NASDAQ 100",
    "slug": "NASDAQ_100",
-   "lastDate": "2026-12-25T15:26:11.432649+00:00",
+   "lastDate": "2026-12-30T15:26:22.268741+00:00",
    "chips": [
     {
-     "dir": "CONDITIONAL_BUY",
+     "dir": "BUY",
      "n": 1,
      "avg": null
     },
@@ -266,7 +266,7 @@
     "Rahul Jain"
    ],
    "lastStated": "",
-   "nCalls": 9
+   "nCalls": 10
   },
   {
    "ticker": "NIFTY 100",
@@ -612,19 +612,19 @@
   {
    "ticker": "S&P 500",
    "slug": "S_P_500",
-   "lastDate": "2026-12-25T15:26:11.432649+00:00",
+   "lastDate": "2026-12-30T15:26:22.268741+00:00",
    "chips": [
     {
      "dir": "BUY",
      "n": 1,
-     "avg": "₹2,027"
+     "avg": null
     }
    ],
    "influencers": [
     "Akshat Shrivastava"
    ],
    "lastStated": "",
-   "nCalls": 4
+   "nCalls": 5
   },
   {
    "ticker": "SILVER",
@@ -646,10 +646,10 @@
   {
    "ticker": "SOXX",
    "slug": "SOXX",
-   "lastDate": "2026-11-23T15:26:20.312551+00:00",
+   "lastDate": "2026-12-30T15:26:22.268741+00:00",
    "chips": [
     {
-     "dir": "CONDITIONAL_BUY",
+     "dir": "BUY",
      "n": 1,
      "avg": null
     }
@@ -658,7 +658,7 @@
     "Akshat Shrivastava"
    ],
    "lastStated": "",
-   "nCalls": 1
+   "nCalls": 2
   },
   {
    "ticker": "TSM",
@@ -740,8 +740,8 @@
    "name": "Akshat Shrivastava",
    "handle": "@AkshatZayn",
    "slug": "Akshat_Shrivastava",
-   "nCalls": 43,
-   "nVideos": 19
+   "nCalls": 47,
+   "nVideos": 20
   },
   {
    "name": "Rahul Jain",
@@ -759,6 +759,16 @@
   }
  ],
  "videos": [
+  {
+   "id": "ABm3hKJWSEY",
+   "title": "Everything I learnt from 15 years of investing (explained in 30 mins)...",
+   "creator": "Akshat Shrivastava",
+   "channels": [
+    "Akshat Shrivastava"
+   ],
+   "published_at": "2026-12-30T15:26:22.268741+00:00",
+   "nCalls": 4
+  },
   {
    "id": "nE7qUIKtKyA",
    "title": "Multi-Year Cybersecurity BOOM! Top ETFs & Stocks to Watch in 2027 | Rahul Jain",
