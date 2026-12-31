@@ -1844,5 +1844,61 @@
   "bull_case": "AI-enabled attacks and RSA-2048 fears keep security budgets growing for years/decades.",
   "bear_case": "Valuations very premium (forward PEs >100 on some US names, high PEG/price-to-sales), volatility high (CIBR std dev ~35, 20% monthly drawdowns possible); individual-company risks (eMudhra -35% in 2 days Oct 2026, SEBI format notice for one Indian name).",
   "note": "First tracked call on this ticker. No flip. ETFs/stocks discussed for education only: US CIBR, BUG, HACK, IHAK; Palo Alto, CrowdStrike, Fortinet, Cloudflare, Zscaler; India eMudhra, Quick Heal and two names garbled in captions ('tech infosc', 'tech defense labs'). No ₹ price levels stated."
+ },
+ {
+  "video_id": "ABm3hKJWSEY",
+  "channel": "Akshat Shrivastava",
+  "handle": "@AkshatZayn",
+  "video_title": "Everything I learnt from 15 years of investing (explained in 30 mins)...",
+  "published_at": "2026-12-30T15:26:22.268741+00:00",
+  "ticker": "GOOGL",
+  "direction": "BUY",
+  "price_at_call": "not stated",
+  "thesis": "He is adding more Google himself and expects it to double over the next five years; ~18%+ profit growth example of a growth stock",
+  "base_case": "Profit growth above 12% in USD terms sustains compounding over a 3-5 year horizon",
+  "bull_case": "Doubles over five years as he expects",
+  "bear_case": "Sharp drops are normal; a 40-45% correction like 2022 can take ~3 years to recover even in a good stock"
+ },
+ {
+  "video_id": "ABm3hKJWSEY",
+  "channel": "Akshat Shrivastava",
+  "handle": "@AkshatZayn",
+  "video_title": "Everything I learnt from 15 years of investing (explained in 30 mins)...",
+  "published_at": "2026-12-30T15:26:22.268741+00:00",
+  "ticker": "NASDAQ 100",
+  "direction": "BUY",
+  "price_at_call": "not stated",
+  "thesis": "For beginners who do not want single stocks: simply buy QQQ, a low-cost passive index of US tech growth companies",
+  "base_case": "Passive index beats most active mutual funds (75%+ fail to beat benchmark, stated)",
+  "bull_case": "",
+  "bear_case": "Returns are not straight-line; size slowly and hold 3-5 years"
+ },
+ {
+  "video_id": "ABm3hKJWSEY",
+  "channel": "Akshat Shrivastava",
+  "handle": "@AkshatZayn",
+  "video_title": "Everything I learnt from 15 years of investing (explained in 30 mins)...",
+  "published_at": "2026-12-30T15:26:22.268741+00:00",
+  "ticker": "S&P 500",
+  "direction": "BUY",
+  "price_at_call": "not stated",
+  "thesis": "Simply buy SPY / the S&P 500 index if you trust the American market, instead of active mutual funds",
+  "base_case": "Low-commission passive exposure to top 500 US companies",
+  "bull_case": "",
+  "bear_case": ""
+ },
+ {
+  "video_id": "ABm3hKJWSEY",
+  "channel": "Akshat Shrivastava",
+  "handle": "@AkshatZayn",
+  "video_title": "Everything I learnt from 15 years of investing (explained in 30 mins)...",
+  "published_at": "2026-12-30T15:26:22.268741+00:00",
+  "ticker": "SOXX",
+  "direction": "BUY",
+  "price_at_call": "not stated",
+  "thesis": "If you believe AI is the next big thing but do not want individual AI names, buy SOXX, the semiconductor ETF",
+  "base_case": "Diversified semiconductor exposure instead of single-name risk",
+  "bull_case": "",
+  "bear_case": "Sector/theme chasing via news cycles traps bad investors; hold through drops"
  }
 ]
