@@ -3,6 +3,24 @@
  "slug": "MSFT",
  "calls": [
   {
+   "video_id": "QqE5mhzjlZQ",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "10 Top Dividend Stocks to BUY for 2027",
+   "published_at": "2026-12-31T15:59:59.182379+00:00",
+   "analyzed_at": "2026-12-31T19:00:00+00:00",
+   "collab": false,
+   "ticker": "MSFT",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (was BUY 2026-11-22; no flip)",
+   "price_at_call": "~$464 stated; analyst avg target $635 (~37% upside stated)",
+   "thesis": "Lagging market (-4% year, ~17% below Nov highs): FCF $60bn TTM down from $72bn fiscal 2025 only because AI capex doubled, while operating cash flow +~30%; Azure +48%, backlog $677bn (+73%); 0.9% yield, ~10% 5y dividend growth, 21 years of raises, ~22x forward earnings.",
+   "base_case": "When AI spending slows, cash flows back to FCF, buybacks and dividend; vowed to stay FCF-positive.",
+   "bull_case": "Demand still above supply; target $635.",
+   "bear_case": "Spending may not slow (>$50bn guided Dec quarter); dividend now ~45% of FCF; thesis breaks if FCF keeps falling and Azure slows."
+  },
+  {
    "video_id": "A2Rii-khmWg",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -280,24 +298,24 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Mark Roussin CPA",
    "idx": 0
   },
   {
-   "channel": "Joseph Carlson After Hours",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 1
   },
   {
-   "channel": "Mark Roussin CPA",
-   "idx": 6
+   "channel": "Joseph Carlson After Hours",
+   "idx": 2
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 7
+   "idx": 8
   },
   {
    "channel": "MarketBeat",
-   "idx": 9
+   "idx": 10
   }
  ]
 }
