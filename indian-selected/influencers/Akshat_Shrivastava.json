@@ -4,6 +4,38 @@
  "slug": "Akshat_Shrivastava",
  "calls": [
   {
+   "ticker": "GOOGL",
+   "tickerSlug": "GOOGL",
+   "direction": "BUY",
+   "date": "2026-12-30T15:26:22.268741+00:00",
+   "price": "not stated",
+   "video_id": "ABm3hKJWSEY"
+  },
+  {
+   "ticker": "NASDAQ 100",
+   "tickerSlug": "NASDAQ_100",
+   "direction": "BUY",
+   "date": "2026-12-30T15:26:22.268741+00:00",
+   "price": "not stated",
+   "video_id": "ABm3hKJWSEY"
+  },
+  {
+   "ticker": "S&P 500",
+   "tickerSlug": "S_P_500",
+   "direction": "BUY",
+   "date": "2026-12-30T15:26:22.268741+00:00",
+   "price": "not stated",
+   "video_id": "ABm3hKJWSEY"
+  },
+  {
+   "ticker": "SOXX",
+   "tickerSlug": "SOXX",
+   "direction": "BUY",
+   "date": "2026-12-30T15:26:22.268741+00:00",
+   "price": "not stated",
+   "video_id": "ABm3hKJWSEY"
+  },
+  {
    "ticker": "GOLD",
    "tickerSlug": "GOLD",
    "direction": "BUY",
