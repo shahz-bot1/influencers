@@ -3,6 +3,24 @@
  "slug": "DELL",
  "calls": [
   {
+   "video_id": "QqE5mhzjlZQ",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "10 Top Dividend Stocks to BUY for 2027",
+   "published_at": "2026-12-31T15:59:59.182379+00:00",
+   "analyzed_at": "2026-12-31T19:00:00+00:00",
+   "collab": false,
+   "ticker": "DELL",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY first tracked for Mark Roussin CPA (no prior DELL call; no flip)",
+   "price_at_call": "No share price stated (down almost 40% from September highs stated); analyst avg target $475 (~33% upside stated)",
+   "thesis": "Surprise dividend name: dividend since 2022, $0.33 to $0.63 quarterly (+90% in 4 years), latest raise 20%, committed to >=10%/yr dividend growth through fiscal 2030; FCF $11.5bn TTM, dividend <15% of FCF, 0.7% yield, ~10.5x forward earnings; AI server revenue $55bn (+103%), backlog $132bn, $25bn buyback authorised.",
+   "base_case": "AI server growth at 10.5x forward earnings; keep smaller / bottom-half sizing.",
+   "bull_case": "Written dividend-growth commitment; target $475.",
+   "bear_case": "Thin 6.4% FCF margin hardware business; inventory $7bn to $29bn; Nvidia system-sales change could hit Dell."
+  },
+  {
    "video_id": "lBnUjkG25pI",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
@@ -60,12 +78,16 @@
  ],
  "byInf": [
   {
-   "channel": "MarketBeat",
+   "channel": "Mark Roussin CPA",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "MarketBeat",
    "idx": 1
+  },
+  {
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 2
   }
  ]
 }
