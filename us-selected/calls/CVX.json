@@ -3,6 +3,24 @@
  "slug": "CVX",
  "calls": [
   {
+   "video_id": "QqE5mhzjlZQ",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "10 Top Dividend Stocks to BUY for 2027",
+   "published_at": "2026-12-31T15:59:59.182379+00:00",
+   "analyzed_at": "2026-12-31T19:00:00+00:00",
+   "collab": false,
+   "ticker": "CVX",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY first tracked for Mark Roussin CPA (no prior CVX call; no flip)",
+   "price_at_call": "~$213 stated; analyst avg target $242 (~13% upside stated)",
+   "thesis": "Energy dividend aristocrat: FCF $34.1bn TTM, doubled from ~$17bn in 2025, 2027 spending held ~$19bn, goal to cover spending + dividend with oil below $50/bbl through 2030; 3.3% yield (highest on list), ~6% 5y dividend growth, 39 years of raises, ~11.5x forward earnings.",
+   "base_case": "Cash-flow cushion at $80 oil; diversifier/hedge vs tech-heavy portfolios.",
+   "bull_case": "40th straight raise if raised again early 2027; target $242.",
+   "bear_case": "Oil price: every $1/bbl move ~$600m/yr to Chevron; cash flow falls if oil drops."
+  },
+  {
    "video_id": "_nSmSXMYkns",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -23,8 +41,12 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Mark Roussin CPA",
    "idx": 0
+  },
+  {
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 1
   }
  ]
 }
