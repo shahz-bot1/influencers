@@ -1,0 +1,30 @@
+{
+ "ticker": "BAC",
+ "slug": "BAC",
+ "calls": [
+  {
+   "video_id": "QqE5mhzjlZQ",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "10 Top Dividend Stocks to BUY for 2027",
+   "published_at": "2026-12-31T15:59:59.182379+00:00",
+   "analyzed_at": "2026-12-31T19:00:00+00:00",
+   "collab": false,
+   "ticker": "BAC",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY first tracked for Mark Roussin CPA (no prior BAC call; no flip)",
+   "price_at_call": "~$47 stated; analyst avg target $61 (~30% upside stated)",
+   "thesis": "Business better than stock (-14% year, -27% off August highs): net interest income +8% last quarter and guided +8% or more in 2027; earnings ~$31bn TTM with ~30% dividend payout, latest raise 14%, ~$6bn buyback in one quarter; 2.7% yield, ~9% 5y dividend growth, 12 years of raises, <10x forward earnings.",
+   "base_case": "Higher rates into early 2027 benefit net interest income; buybacks while down.",
+   "bull_case": "Target $61; dividend well covered by earnings.",
+   "bear_case": "2027 forecast assumes Fed keeps hiking to mid-year; recession would lift loan losses; $1.2bn settlement and higher expenses this year."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Mark Roussin CPA",
+   "idx": 0
+  }
+ ]
+}
