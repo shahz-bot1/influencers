@@ -3,6 +3,24 @@
  "slug": "ABBV",
  "calls": [
   {
+   "video_id": "QqE5mhzjlZQ",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "10 Top Dividend Stocks to BUY for 2027",
+   "published_at": "2026-12-31T15:59:59.182379+00:00",
+   "analyzed_at": "2026-12-31T19:00:00+00:00",
+   "collab": false,
+   "ticker": "ABBV",
+   "direction": "CONDITIONAL_BUY",
+   "flip": true,
+   "stance_flip": "HOLD (2026-12-22) -> CONDITIONAL_BUY: still a hold rating in his own portfolio after the run, but for new money layer in and be more aggressive on pullbacks",
+   "price_at_call": "~$290 stated; analyst avg target $319 (~9% upside stated)",
+   "thesis": "Skyrizi ($5.8bn, +23%) and Rinvoq ($2.7bn, +24%) replaced Humira; FCF $18.9bn, 28.6% FCF margin, 2.5% yield, ~7% 5y dividend growth, dividend just raised 5.5%; ~18.5x forward earnings.",
+   "base_case": "Earnings +~16% expected in 2027 and cash flow follows; layer in rather than chase near highs.",
+   "bull_case": "Post-Humira execution proven; 54 years of dividend growth incl. Abbott history.",
+   "bear_case": "Drug pricing (Vraylar Medicare price cut from 2027); less cheap after +28% year, ~3% off highs."
+  },
+  {
    "video_id": "gA1SAJehAT4",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -77,7 +95,7 @@
   },
   {
    "channel": "MarketBeat",
-   "idx": 1
+   "idx": 2
   }
  ]
 }
