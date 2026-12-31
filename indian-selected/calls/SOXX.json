@@ -3,6 +3,20 @@
  "slug": "SOXX",
  "calls": [
   {
+   "video_id": "ABm3hKJWSEY",
+   "channel": "Akshat Shrivastava",
+   "handle": "@AkshatZayn",
+   "video_title": "Everything I learnt from 15 years of investing (explained in 30 mins)...",
+   "published_at": "2026-12-30T15:26:22.268741+00:00",
+   "ticker": "SOXX",
+   "direction": "BUY",
+   "price_at_call": "not stated",
+   "thesis": "If you believe AI is the next big thing but do not want individual AI names, buy SOXX, the semiconductor ETF",
+   "base_case": "Diversified semiconductor exposure instead of single-name risk",
+   "bull_case": "",
+   "bear_case": "Sector/theme chasing via news cycles traps bad investors; hold through drops"
+  },
+  {
    "video_id": "R_GPXyQPyp8",
    "channel": "Akshat Shrivastava",
    "handle": "@AkshatZayn",
