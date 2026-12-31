@@ -3,6 +3,24 @@
  "slug": "BE",
  "calls": [
   {
+   "video_id": "BXCykTQyVYc",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "Don’t Plan for 2027. The Real Way to Build Wealth.",
+   "published_at": "2026-12-30T23:55:15.392924+00:00",
+   "analyzed_at": "2026-12-31T07:00:00+00:00",
+   "collab": false,
+   "ticker": "BE",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (was BUY 2026-12-01; no flip)",
+   "price_at_call": "No current price stated; peaked ~$350 in June, down ~25% in last 3 months (stated); revenue $1.2bn, capex ~$150m/yr stated",
+   "thesis": "Energy pick for 2030: off-grid power for data centres, revenue growth 140% and operating income growth 2,700% stated, margins exploding quasi-monopolistically; never a bad time to buy a great business.",
+   "base_case": "Revenue $1.2bn growing toward $5bn by 2030; margins scale with contracts.",
+   "bull_case": "Off-grid, no grid-connection/approval dependency; massive player by 2030.",
+   "bear_case": "Technology may not work as claimed, per some experts; stock volatile after June peak."
+  },
+  {
    "video_id": "JkXFKe7utBc",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -173,20 +191,20 @@
  ],
  "byInf": [
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "MarketBeat",
    "idx": 0
   },
   {
-   "channel": "MarketBeat",
-   "idx": 2
+   "channel": "Mark Roussin CPA",
+   "idx": 1
   },
   {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 3
+   "idx": 4
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 5
+   "idx": 6
   }
  ]
 }
