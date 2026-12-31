@@ -4,6 +4,86 @@
  "slug": "Mark_Roussin_CPA",
  "calls": [
   {
+   "ticker": "UNH",
+   "tickerSlug": "UNH",
+   "direction": "BUY",
+   "date": "2026-12-31T15:59:59.182379+00:00",
+   "price": "~$355 stated; analyst avg target $465 (~30% upside stated)",
+   "video_id": "QqE5mhzjlZQ"
+  },
+  {
+   "ticker": "ABBV",
+   "tickerSlug": "ABBV",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-31T15:59:59.182379+00:00",
+   "price": "~$290 stated; analyst avg target $319 (~9% upside stated)",
+   "video_id": "QqE5mhzjlZQ"
+  },
+  {
+   "ticker": "AVGO",
+   "tickerSlug": "AVGO",
+   "direction": "BUY",
+   "date": "2026-12-31T15:59:59.182379+00:00",
+   "price": "~$400 stated; analyst avg target $502 (~25% upside stated)",
+   "video_id": "QqE5mhzjlZQ"
+  },
+  {
+   "ticker": "TSM",
+   "tickerSlug": "TSM",
+   "direction": "BUY",
+   "date": "2026-12-31T15:59:59.182379+00:00",
+   "price": "~$350 stated; analyst avg target $592 (~70% upside stated, most on list)",
+   "video_id": "QqE5mhzjlZQ"
+  },
+  {
+   "ticker": "MSFT",
+   "tickerSlug": "MSFT",
+   "direction": "BUY",
+   "date": "2026-12-31T15:59:59.182379+00:00",
+   "price": "~$464 stated; analyst avg target $635 (~37% upside stated)",
+   "video_id": "QqE5mhzjlZQ"
+  },
+  {
+   "ticker": "DELL",
+   "tickerSlug": "DELL",
+   "direction": "BUY",
+   "date": "2026-12-31T15:59:59.182379+00:00",
+   "price": "No share price stated (down almost 40% from September highs stated); analyst avg target $475 (~33% upside stated)",
+   "video_id": "QqE5mhzjlZQ"
+  },
+  {
+   "ticker": "TSCO",
+   "tickerSlug": "TSCO",
+   "direction": "BUY",
+   "date": "2026-12-31T15:59:59.182379+00:00",
+   "price": "~$37 stated; analyst avg target ~$37 (~1% upside stated)",
+   "video_id": "QqE5mhzjlZQ"
+  },
+  {
+   "ticker": "BAC",
+   "tickerSlug": "BAC",
+   "direction": "BUY",
+   "date": "2026-12-31T15:59:59.182379+00:00",
+   "price": "~$47 stated; analyst avg target $61 (~30% upside stated)",
+   "video_id": "QqE5mhzjlZQ"
+  },
+  {
+   "ticker": "CVX",
+   "tickerSlug": "CVX",
+   "direction": "BUY",
+   "date": "2026-12-31T15:59:59.182379+00:00",
+   "price": "~$213 stated; analyst avg target $242 (~13% upside stated)",
+   "video_id": "QqE5mhzjlZQ"
+  },
+  {
+   "ticker": "PLD",
+   "tickerSlug": "PLD",
+   "direction": "BUY",
+   "date": "2026-12-31T15:59:59.182379+00:00",
+   "price": "~$130 stated; analyst avg target $151 (~14% upside stated)",
+   "video_id": "QqE5mhzjlZQ"
+  },
+  {
    "ticker": "AMD",
    "tickerSlug": "AMD",
    "direction": "BUY",
