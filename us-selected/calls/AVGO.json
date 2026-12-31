@@ -3,6 +3,24 @@
  "slug": "AVGO",
  "calls": [
   {
+   "video_id": "QqE5mhzjlZQ",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "10 Top Dividend Stocks to BUY for 2027",
+   "published_at": "2026-12-31T15:59:59.182379+00:00",
+   "analyzed_at": "2026-12-31T19:00:00+00:00",
+   "collab": false,
+   "ticker": "AVGO",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (was BUY 2026-12-29; no flip)",
+   "price_at_call": "~$400 stated; analyst avg target $502 (~25% upside stated)",
+   "thesis": "His favourite high-quality chip stock: FCF $45.3bn in fiscal 2026, 42.5% FCF margin, FCF +68%, dividend +11% latest raise using only ~27% of FCF; 0.7% yield, ~12% 5y dividend growth, 15 years of raises, ~20x forward earnings vs ~70% expected EPS growth.",
+   "base_case": "AI chip revenue $22bn last quarter (+245%), ~$26bn expected next; dividend has room to compound 5-10 years.",
+   "bull_case": "PEG well below 1 on expected growth; target $502.",
+   "bear_case": "Handful of customers drive AI revenue; Broadcom helping some finance chips."
+  },
+  {
    "video_id": "JkXFKe7utBc",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -717,23 +735,23 @@
   },
   {
    "channel": "Joseph Carlson After Hours",
-   "idx": 1
+   "idx": 2
   },
   {
    "channel": "Couch Investor",
-   "idx": 3
+   "idx": 4
   },
   {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 5
+   "idx": 6
   },
   {
    "channel": "MarketBeat",
-   "idx": 13
+   "idx": 14
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 14
+   "idx": 15
   }
  ]
 }
