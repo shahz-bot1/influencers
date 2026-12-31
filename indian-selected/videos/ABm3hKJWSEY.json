@@ -1,0 +1,65 @@
+{
+ "video_id": "ABm3hKJWSEY",
+ "title": "Everything I learnt from 15 years of investing (explained in 30 mins)...",
+ "creator": "Akshat Shrivastava",
+ "published_at": "2026-12-30T15:26:22.268741+00:00",
+ "summary": "Akshat Shrivastava distils 15 years of investing into seven beginner points. First, invest because inflation erodes buying power (at 7% inflation ₹1 crore halves in real terms in 10 years), and post-1970s fiat money printing makes this worse than in his father's era. Second, equities offer the highest growth potential and liquidity versus real estate, bonds and gold, but only inside a diversified portfolio — his own mix is roughly 60% equities, 20% cash against which he sells put options, and 20% real estate, targeting 10-14% in USD terms (rule of 72: ~12-18% is a sensible target range for tech-focused investors; younger investors can take more risk). Third, pick profitable growth stocks whose earnings grow faster than your target (12%+ in USD terms) with a 5-7 year track record — Google (~18%+ growth), Meta, Nvidia, Amazon and Netflix are his examples — start slow with experiment money across at least five stocks, and hold 3-5 years, since even buying Google at the Dec 2021 peak (~$144) and sitting through a 40-45% fall still doubled in five years. He says he is adding more Google and expects it to double over the next five years. Fourth, SIP is just dollar-cost averaging, not a product; active mutual funds mostly fail to beat benchmarks, so beginners should simply buy passive indexes — QQQ, SPY/S&P 500, or SOXX for semiconductors — rather than chase trending sectors and news cycles (IRCTC and silver are his cautionary examples; Hindustan Unilever and HDFC Bank appear only as examples, with no call). No ₹ price levels are stated; part two on selling/portfolio management is promised if feedback is good.",
+ "calls": [
+  {
+   "video_id": "ABm3hKJWSEY",
+   "channel": "Akshat Shrivastava",
+   "handle": "@AkshatZayn",
+   "video_title": "Everything I learnt from 15 years of investing (explained in 30 mins)...",
+   "published_at": "2026-12-30T15:26:22.268741+00:00",
+   "ticker": "GOOGL",
+   "direction": "BUY",
+   "price_at_call": "not stated",
+   "thesis": "He is adding more Google himself and expects it to double over the next five years; ~18%+ profit growth example of a growth stock",
+   "base_case": "Profit growth above 12% in USD terms sustains compounding over a 3-5 year horizon",
+   "bull_case": "Doubles over five years as he expects",
+   "bear_case": "Sharp drops are normal; a 40-45% correction like 2022 can take ~3 years to recover even in a good stock"
+  },
+  {
+   "video_id": "ABm3hKJWSEY",
+   "channel": "Akshat Shrivastava",
+   "handle": "@AkshatZayn",
+   "video_title": "Everything I learnt from 15 years of investing (explained in 30 mins)...",
+   "published_at": "2026-12-30T15:26:22.268741+00:00",
+   "ticker": "NASDAQ 100",
+   "direction": "BUY",
+   "price_at_call": "not stated",
+   "thesis": "For beginners who do not want single stocks: simply buy QQQ, a low-cost passive index of US tech growth companies",
+   "base_case": "Passive index beats most active mutual funds (75%+ fail to beat benchmark, stated)",
+   "bull_case": "",
+   "bear_case": "Returns are not straight-line; size slowly and hold 3-5 years"
+  },
+  {
+   "video_id": "ABm3hKJWSEY",
+   "channel": "Akshat Shrivastava",
+   "handle": "@AkshatZayn",
+   "video_title": "Everything I learnt from 15 years of investing (explained in 30 mins)...",
+   "published_at": "2026-12-30T15:26:22.268741+00:00",
+   "ticker": "S&P 500",
+   "direction": "BUY",
+   "price_at_call": "not stated",
+   "thesis": "Simply buy SPY / the S&P 500 index if you trust the American market, instead of active mutual funds",
+   "base_case": "Low-commission passive exposure to top 500 US companies",
+   "bull_case": "",
+   "bear_case": ""
+  },
+  {
+   "video_id": "ABm3hKJWSEY",
+   "channel": "Akshat Shrivastava",
+   "handle": "@AkshatZayn",
+   "video_title": "Everything I learnt from 15 years of investing (explained in 30 mins)...",
+   "published_at": "2026-12-30T15:26:22.268741+00:00",
+   "ticker": "SOXX",
+   "direction": "BUY",
+   "price_at_call": "not stated",
+   "thesis": "If you believe AI is the next big thing but do not want individual AI names, buy SOXX, the semiconductor ETF",
+   "base_case": "Diversified semiconductor exposure instead of single-name risk",
+   "bull_case": "",
+   "bear_case": "Sector/theme chasing via news cycles traps bad investors; hold through drops"
+  }
+ ]
+}
