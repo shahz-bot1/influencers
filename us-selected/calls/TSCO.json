@@ -1,0 +1,30 @@
+{
+ "ticker": "TSCO",
+ "slug": "TSCO",
+ "calls": [
+  {
+   "video_id": "QqE5mhzjlZQ",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "10 Top Dividend Stocks to BUY for 2027",
+   "published_at": "2026-12-31T15:59:59.182379+00:00",
+   "analyzed_at": "2026-12-31T19:00:00+00:00",
+   "collab": false,
+   "ticker": "TSCO",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY first tracked for Mark Roussin CPA (no prior TSCO call; no flip)",
+   "price_at_call": "~$37 stated; analyst avg target ~$37 (~1% upside stated)",
+   "thesis": "Beaten-up turnaround/recovery play, start small: -26% year on shopper pullback and fuel/freight costs; same-store sales turned positive and improved monthly, closing 75 weak PetSense stores, easier 2027 comparisons; 2.6% yield, 17 years of dividend growth, ~18x forward earnings.",
+   "base_case": "Turnaround with better margins if sales recovery holds; Wall Street not yet convinced.",
+   "bull_case": "Essential feed/fencing/pet-food demand; already +27% from June lows.",
+   "bear_case": "FCF $290m TTM did not cover ~$500m dividends (debt-funded gap); 1.8% FCF margin must improve in 2027; last raise only ~4%."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Mark Roussin CPA",
+   "idx": 0
+  }
+ ]
+}
