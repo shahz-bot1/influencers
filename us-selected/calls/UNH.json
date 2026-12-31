@@ -3,6 +3,24 @@
  "slug": "UNH",
  "calls": [
   {
+   "video_id": "QqE5mhzjlZQ",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "10 Top Dividend Stocks to BUY for 2027",
+   "published_at": "2026-12-31T15:59:59.182379+00:00",
+   "analyzed_at": "2026-12-31T19:00:00+00:00",
+   "collab": false,
+   "ticker": "UNH",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (was BUY 2026-11-05; no flip)",
+   "price_at_call": "~$355 stated; analyst avg target $465 (~30% upside stated)",
+   "thesis": "Dividend disconnect: price down 29% from end-2021 while quarterly dividend rose 60% to $2.32; FCF recovered to $22.8bn TTM, 2027 EPS guided >$23.50, dividend ~36% of FCF; 2.6% yield, ~10% 5y dividend growth, 16 years of raises, ~15x forward earnings.",
+   "base_case": "Margin recovery as membership is shrunk to fix medical-cost margins; bigger dividend raises return.",
+   "bull_case": "Analyst target $465; earnings +~13% in 2027 with FCF cover for raises.",
+   "bear_case": "Turnaround unfinished, revenue barely grows in 2027, open DOJ investigation."
+  },
+  {
    "video_id": "yMlNe3anpEc",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -103,16 +121,16 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Mark Roussin CPA",
    "idx": 0
   },
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 1
   },
   {
    "channel": "Joseph Carlson After Hours",
-   "idx": 2
+   "idx": 3
   }
  ]
 }
