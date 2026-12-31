@@ -3,6 +3,20 @@
  "slug": "S_P_500",
  "calls": [
   {
+   "video_id": "ABm3hKJWSEY",
+   "channel": "Akshat Shrivastava",
+   "handle": "@AkshatZayn",
+   "video_title": "Everything I learnt from 15 years of investing (explained in 30 mins)...",
+   "published_at": "2026-12-30T15:26:22.268741+00:00",
+   "ticker": "S&P 500",
+   "direction": "BUY",
+   "price_at_call": "not stated",
+   "thesis": "Simply buy SPY / the S&P 500 index if you trust the American market, instead of active mutual funds",
+   "base_case": "Low-commission passive exposure to top 500 US companies",
+   "bull_case": "",
+   "bear_case": ""
+  },
+  {
    "video_id": "qckNXVLtmjc",
    "channel": "Akshat Shrivastava",
    "handle": "@AkshatZayn",
