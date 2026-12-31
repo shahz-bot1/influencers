@@ -3,6 +3,20 @@
  "slug": "GOOGL",
  "calls": [
   {
+   "video_id": "ABm3hKJWSEY",
+   "channel": "Akshat Shrivastava",
+   "handle": "@AkshatZayn",
+   "video_title": "Everything I learnt from 15 years of investing (explained in 30 mins)...",
+   "published_at": "2026-12-30T15:26:22.268741+00:00",
+   "ticker": "GOOGL",
+   "direction": "BUY",
+   "price_at_call": "not stated",
+   "thesis": "He is adding more Google himself and expects it to double over the next five years; ~18%+ profit growth example of a growth stock",
+   "base_case": "Profit growth above 12% in USD terms sustains compounding over a 3-5 year horizon",
+   "bull_case": "Doubles over five years as he expects",
+   "bear_case": "Sharp drops are normal; a 40-45% correction like 2022 can take ~3 years to recover even in a good stock"
+  },
+  {
    "video_id": "5fdzDBvMvRs",
    "channel": "Akshat Shrivastava",
    "handle": "@AkshatZayn",
