@@ -1,0 +1,30 @@
+{
+ "ticker": "PLD",
+ "slug": "PLD",
+ "calls": [
+  {
+   "video_id": "QqE5mhzjlZQ",
+   "channel": "Mark Roussin CPA",
+   "handle": "@markroussincpa",
+   "video_title": "10 Top Dividend Stocks to BUY for 2027",
+   "published_at": "2026-12-31T15:59:59.182379+00:00",
+   "analyzed_at": "2026-12-31T19:00:00+00:00",
+   "collab": false,
+   "ticker": "PLD",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY first tracked for Mark Roussin CPA (no prior PLD call; no flip)",
+   "price_at_call": "~$130 stated; analyst avg target $151 (~14% upside stated)",
+   "thesis": "His favourite REIT, largest warehouse landlord: AFFO $1.2bn last quarter (+51%), dividend ~68% of core AFFO, latest raise 6%; 3.2% yield, ~11% 5y dividend growth, 12 years of raises, ~21x core AFFO; renewal rents +38% on average, market rents up 3 quarters running.",
+   "base_case": "Warehouses plus AI data-centre kicker: 5.8GW pipeline, 1.7GW secured, projects starting 2027.",
+   "bull_case": "Land + power access for AI buildout; target $151.",
+   "bear_case": "Interest rates if Fed keeps hiking; ~$19bn Segro deal not FFO-helpful in year one; REIT dividends taxed as ordinary income."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Mark Roussin CPA",
+   "idx": 0
+  }
+ ]
+}
