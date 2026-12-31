@@ -3,6 +3,24 @@
  "slug": "PLTR",
  "calls": [
   {
+   "video_id": "BXCykTQyVYc",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "Don’t Plan for 2027. The Real Way to Build Wealth.",
+   "published_at": "2026-12-30T23:55:15.392924+00:00",
+   "analyzed_at": "2026-12-31T07:00:00+00:00",
+   "collab": false,
+   "ticker": "PLTR",
+   "direction": "CONDITIONAL_BUY",
+   "flip": false,
+   "stance_flip": "CONDITIONAL_BUY reiterated (was CONDITIONAL_BUY 2026-12-09; no flip)",
+   "price_at_call": "No share price stated",
+   "thesis": "Buy Palantir only if you believe it is generational technologically over 20 years — not for government contracts/geopolitical headlines; named among superior-upside names vs neoclouds.",
+   "base_case": "Long-term generational-compounder thesis, ignore war headlines.",
+   "bull_case": "Way more upside than neoclouds in his ranking.",
+   "bear_case": "Thesis fails if not truly generational; no valuation given."
+  },
+  {
    "video_id": "dpWNclFDakg",
    "channel": "Joseph Carlson After Hours",
    "handle": "@JosephCarlsonAfterHours",
@@ -297,24 +315,24 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Carlson After Hours",
+   "channel": "MarketBeat",
    "idx": 0
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Joseph Carlson After Hours",
    "idx": 1
   },
   {
-   "channel": "MarketBeat",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 2
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 6
+   "idx": 7
   },
   {
    "channel": "Couch Investor",
-   "idx": 8
+   "idx": 9
   }
  ]
 }
