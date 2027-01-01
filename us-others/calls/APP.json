@@ -3,6 +3,24 @@
  "slug": "APP",
  "calls": [
   {
+   "video_id": "t1UPHOh6tUk",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "BUY HEAVY! 10 Stocks with Strong Buy Signals",
+   "published_at": "2026-12-30T16:55:23.858159+00:00",
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2027-01-01T05:00:00+00:00",
+   "ticker": "APP",
+   "direction": "CONDITIONAL_BUY",
+   "stance_flip": true,
+   "stated_price": "Score 91/100; analyst average target $510 (+1.7%), low $347 (-30%), high target +20% (dollar figure not stated)",
+   "thesis": "Axon AI ad engine matches ads to likely buyers across mobile apps; 205% three-year earnings CAGR and 100% ROIC, but he calls it the riskiest name and says less risk-tolerant investors should probably avoid it (risk wording garbled in captions).",
+   "base_case": "Consensus sales growth 26% this year; expansion beyond gaming into consumer advertising.",
+   "bull_case": "Consumer-ad expansion plus $1.5bn Criteo offer adds an established commerce-advertiser network.",
+   "bear_case": "AI may take AppLovin's own business, shares down 30% this year, debt/equity higher, and analysts see minimal average upside with 30% low-target downside."
+  },
+  {
    "video_id": "y3QxiBUS-oY",
    "channel": "Daniel Pronk",
    "handle": "@danielpronk",
@@ -33,12 +51,16 @@
  ],
  "byInf": [
   {
-   "channel": "Daniel Pronk",
+   "channel": "Joseph Hogue, CFA",
    "idx": 0
   },
   {
-   "channel": "Tom Nash",
+   "channel": "Daniel Pronk",
    "idx": 1
+  },
+  {
+   "channel": "Tom Nash",
+   "idx": 2
   }
  ]
 }
