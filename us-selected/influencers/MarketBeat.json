@@ -4,6 +4,246 @@
  "slug": "MarketBeat",
  "calls": [
   {
+   "ticker": "SPY",
+   "tickerSlug": "SPY",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-31T23:55:16.866030+00:00",
+   "price": "No share price stated",
+   "video_id": "48eWDdUZMR0"
+  },
+  {
+   "ticker": "PANW",
+   "tickerSlug": "PANW",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-31T23:55:16.866030+00:00",
+   "price": "No share price stated",
+   "video_id": "48eWDdUZMR0"
+  },
+  {
+   "ticker": "FTNT",
+   "tickerSlug": "FTNT",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-31T23:55:16.866030+00:00",
+   "price": "No share price stated",
+   "video_id": "48eWDdUZMR0"
+  },
+  {
+   "ticker": "CRWD",
+   "tickerSlug": "CRWD",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-31T23:55:16.866030+00:00",
+   "price": "No share price stated",
+   "video_id": "48eWDdUZMR0"
+  },
+  {
+   "ticker": "ALRM",
+   "tickerSlug": "ALRM",
+   "direction": "BUY",
+   "date": "2026-12-31T23:55:16.866030+00:00",
+   "price": "No share price stated",
+   "video_id": "48eWDdUZMR0"
+  },
+  {
+   "ticker": "DOCU",
+   "tickerSlug": "DOCU",
+   "direction": "BUY",
+   "date": "2026-12-31T23:55:16.866030+00:00",
+   "price": "No share price stated",
+   "video_id": "48eWDdUZMR0"
+  },
+  {
+   "ticker": "CLX",
+   "tickerSlug": "CLX",
+   "direction": "BUY",
+   "date": "2026-12-31T23:55:16.866030+00:00",
+   "price": "No share price stated",
+   "video_id": "48eWDdUZMR0"
+  },
+  {
+   "ticker": "COST",
+   "tickerSlug": "COST",
+   "direction": "BUY",
+   "date": "2026-12-31T23:55:16.866030+00:00",
+   "price": "No share price stated",
+   "video_id": "48eWDdUZMR0"
+  },
+  {
+   "ticker": "DG",
+   "tickerSlug": "DG",
+   "direction": "BUY",
+   "date": "2026-12-31T23:55:16.866030+00:00",
+   "price": "No share price stated",
+   "video_id": "48eWDdUZMR0"
+  },
+  {
+   "ticker": "KO",
+   "tickerSlug": "KO",
+   "direction": "AVOID",
+   "date": "2026-12-31T23:55:16.866030+00:00",
+   "price": "No share price stated",
+   "video_id": "48eWDdUZMR0"
+  },
+  {
+   "ticker": "KMB",
+   "tickerSlug": "KMB",
+   "direction": "AVOID",
+   "date": "2026-12-31T23:55:16.866030+00:00",
+   "price": "No share price stated",
+   "video_id": "48eWDdUZMR0"
+  },
+  {
+   "ticker": "STZ",
+   "tickerSlug": "STZ",
+   "direction": "AVOID",
+   "date": "2026-12-31T23:55:16.866030+00:00",
+   "price": "No share price stated",
+   "video_id": "48eWDdUZMR0"
+  },
+  {
+   "ticker": "XLV",
+   "tickerSlug": "XLV",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-31T23:55:16.866030+00:00",
+   "price": "No share price stated",
+   "video_id": "48eWDdUZMR0"
+  },
+  {
+   "ticker": "CAH",
+   "tickerSlug": "CAH",
+   "direction": "BUY",
+   "date": "2026-12-31T23:55:16.866030+00:00",
+   "price": "No share price stated",
+   "video_id": "48eWDdUZMR0"
+  },
+  {
+   "ticker": "MRNA",
+   "tickerSlug": "MRNA",
+   "direction": "BUY",
+   "date": "2026-12-31T23:55:16.866030+00:00",
+   "price": "No share price stated",
+   "video_id": "48eWDdUZMR0"
+  },
+  {
+   "ticker": "BIIB",
+   "tickerSlug": "BIIB",
+   "direction": "BUY",
+   "date": "2026-12-31T23:55:16.866030+00:00",
+   "price": "No share price stated",
+   "video_id": "48eWDdUZMR0"
+  },
+  {
+   "ticker": "BAX",
+   "tickerSlug": "BAX",
+   "direction": "BUY",
+   "date": "2026-12-31T23:55:16.866030+00:00",
+   "price": "No share price stated",
+   "video_id": "48eWDdUZMR0"
+  },
+  {
+   "ticker": "MRK",
+   "tickerSlug": "MRK",
+   "direction": "BUY",
+   "date": "2026-12-31T23:55:16.866030+00:00",
+   "price": "No share price stated",
+   "video_id": "48eWDdUZMR0"
+  },
+  {
+   "ticker": "ABT",
+   "tickerSlug": "ABT",
+   "direction": "BUY",
+   "date": "2026-12-31T23:55:16.866030+00:00",
+   "price": "No share price stated",
+   "video_id": "48eWDdUZMR0"
+  },
+  {
+   "ticker": "CNC",
+   "tickerSlug": "CNC",
+   "direction": "BUY",
+   "date": "2026-12-31T23:55:16.866030+00:00",
+   "price": "No share price stated",
+   "video_id": "48eWDdUZMR0"
+  },
+  {
+   "ticker": "IQV",
+   "tickerSlug": "IQV",
+   "direction": "BUY",
+   "date": "2026-12-31T23:55:16.866030+00:00",
+   "price": "No share price stated",
+   "video_id": "48eWDdUZMR0"
+  },
+  {
+   "ticker": "BRK.B",
+   "tickerSlug": "BRK_B",
+   "direction": "BUY",
+   "date": "2026-12-31T23:55:16.866030+00:00",
+   "price": "No share price stated",
+   "video_id": "48eWDdUZMR0"
+  },
+  {
+   "ticker": "CBOE",
+   "tickerSlug": "CBOE",
+   "direction": "BUY",
+   "date": "2026-12-31T23:55:16.866030+00:00",
+   "price": "No share price stated",
+   "video_id": "48eWDdUZMR0"
+  },
+  {
+   "ticker": "V",
+   "tickerSlug": "V",
+   "direction": "BUY",
+   "date": "2026-12-31T23:55:16.866030+00:00",
+   "price": "No share price stated",
+   "video_id": "48eWDdUZMR0"
+  },
+  {
+   "ticker": "MA",
+   "tickerSlug": "MA",
+   "direction": "BUY",
+   "date": "2026-12-31T23:55:16.866030+00:00",
+   "price": "No share price stated",
+   "video_id": "48eWDdUZMR0"
+  },
+  {
+   "ticker": "WRB",
+   "tickerSlug": "WRB",
+   "direction": "BUY",
+   "date": "2026-12-31T23:55:16.866030+00:00",
+   "price": "No share price stated",
+   "video_id": "48eWDdUZMR0"
+  },
+  {
+   "ticker": "ALL",
+   "tickerSlug": "ALL",
+   "direction": "BUY",
+   "date": "2026-12-31T23:55:16.866030+00:00",
+   "price": "No share price stated",
+   "video_id": "48eWDdUZMR0"
+  },
+  {
+   "ticker": "PGR",
+   "tickerSlug": "PGR",
+   "direction": "BUY",
+   "date": "2026-12-31T23:55:16.866030+00:00",
+   "price": "No share price stated",
+   "video_id": "48eWDdUZMR0"
+  },
+  {
+   "ticker": "COIN",
+   "tickerSlug": "COIN",
+   "direction": "AVOID",
+   "date": "2026-12-31T23:55:16.866030+00:00",
+   "price": "No share price stated",
+   "video_id": "48eWDdUZMR0"
+  },
+  {
+   "ticker": "HOOD",
+   "tickerSlug": "HOOD",
+   "direction": "AVOID",
+   "date": "2026-12-31T23:55:16.866030+00:00",
+   "price": "No share price stated",
+   "video_id": "48eWDdUZMR0"
+  },
+  {
    "ticker": "AMZN",
    "tickerSlug": "AMZN",
    "direction": "BUY",
