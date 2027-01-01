@@ -3,6 +3,24 @@
  "slug": "HIMS",
  "calls": [
   {
+   "video_id": "QI-uSiVLHPA",
+   "channel": "Asymmetric Investing",
+   "handle": "@asymmetricinvesting",
+   "video_title": "Hims & Hers Stock: Why I’m Buying the 62% Crash",
+   "published_at": "2026-12-30T17:55:23.858159+00:00",
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2027-01-01T05:00:00+00:00",
+   "ticker": "HIMS",
+   "direction": "BUY",
+   "stance_flip": false,
+   "stated_price": "No share price stated; down 62% in 2026, ~$3B market cap, almost $4B enterprise value, 1.3x forward price-to-sales (lowest-ever P/S as a public company)",
+   "thesis": "Reiterated BUY and continuing to build the position: a broadening healthcare platform at a record-low sales multiple, with revenue growth, margin expansion and multiple expansion possible if 2027 growth re-accelerates as management expects.",
+   "base_case": "Renewed customer-acquisition spending and new weight-loss, peptide and ED products lift 2027 revenue growth; more profitable subscribers ($105/month average revenue) improve margins.",
+   "bull_case": "Revenue grows 30-50% in 2027, the platform (labs, Apple Health data, peptides, global operations, possible all-encompassing $150/month subscription) succeeds, and the multiple re-rates toward his stated 10x potential.",
+   "bear_case": "Subscriber churn continues after the Eucalyptus rebrand, Ro and GLP-1 compounders keep acquisition costs/pricing under pressure, operating margin stays negative, app execution disappoints, and EPS stays negative until 2028 as analysts expect."
+  },
+  {
    "video_id": "wyYnIby0XoY",
    "channel": "Asymmetric Investing",
    "handle": "@asymmetricinvesting",
