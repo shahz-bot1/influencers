@@ -3,6 +3,24 @@
  "slug": "GOOGL",
  "calls": [
   {
+   "video_id": "aM4ftlnmoys",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "My 7 Top Ranked Stocks to Buy Right Now for 2027 | Nvidia Stock | NVDA Stock",
+   "published_at": "2027-01-01T14:45:24.020199+00:00",
+   "analyzed_at": "2027-01-01T15:00:00+00:00",
+   "collab": false,
+   "ticker": "GOOGL",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (prior BUY); no flip",
+   "price_at_call": "$286 current vs over $413 DCF fair value, at least 40% undervalued (stated)",
+   "thesis": "Top-7 buy for 2027: hall-of-fame customer value proposition (6 products over 1bn monthly users, mostly free) with operating margins over 30% and likely to improve; he owns it and wants to add more.",
+   "base_case": "DCF fair value over $413 vs $286 price.",
+   "bull_case": "Margins improve as AI scales; free products keep billions engaged.",
+   "bear_case": "AI/search behaviour shift eats search share; AI overviews cannibalise search; heavy AI spend drives negative FCF (his est. -$19bn in 2026, -$53bn in 2027)."
+  },
+  {
    "video_id": "A2Rii-khmWg",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -887,27 +905,27 @@
   },
   {
    "channel": "Joseph Carlson After Hours",
-   "idx": 2
-  },
-  {
-   "channel": "Couch Investor",
    "idx": 3
   },
   {
+   "channel": "Couch Investor",
+   "idx": 4
+  },
+  {
    "channel": "Mark Roussin CPA",
-   "idx": 5
+   "idx": 6
   },
   {
    "channel": "The German Value Investor",
-   "idx": 10
+   "idx": 11
   },
   {
    "channel": "MarketBeat",
-   "idx": 22
+   "idx": 23
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 35
+   "idx": 36
   }
  ]
 }
