@@ -3,6 +3,24 @@
  "slug": "TSM",
  "calls": [
   {
+   "video_id": "aM4ftlnmoys",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "My 7 Top Ranked Stocks to Buy Right Now for 2027 | Nvidia Stock | NVDA Stock",
+   "published_at": "2027-01-01T14:45:24.020199+00:00",
+   "analyzed_at": "2027-01-01T15:00:00+00:00",
+   "collab": false,
+   "ticker": "TSM",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (prior BUY); no flip",
+   "price_at_call": "$343 current vs $570 DCF fair value, over 66% upside (stated)",
+   "thesis": "Top-7 buy for 2027: only one of the seven he does not yet own; interested in adding.",
+   "base_case": "DCF fair value $570 vs $343 price.",
+   "bull_case": "Diversification outside Taiwan de-risks supply for customers.",
+   "bear_case": "Geopolitical tension (US/China/Taiwan, takeover/military threat); expanding in US/Japan/Europe is less efficient, margins expected to decline."
+  },
+  {
    "video_id": "QqE5mhzjlZQ",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -393,24 +411,24 @@
  ],
  "byInf": [
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Joseph Carlson After Hours",
-   "idx": 2
+   "channel": "Mark Roussin CPA",
+   "idx": 1
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
-   "idx": 4
+   "channel": "Joseph Carlson After Hours",
+   "idx": 3
   },
   {
    "channel": "MarketBeat",
-   "idx": 9
+   "idx": 10
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 10
+   "idx": 11
   }
  ]
 }
