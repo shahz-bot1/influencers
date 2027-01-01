@@ -3,6 +3,60 @@
  "slug": "NVDA",
  "calls": [
   {
+   "video_id": "_tf_tMsC9JA",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "$615 Billion Spent — Are AI Stocks in Trouble in 2027?",
+   "published_at": "2026-12-31T20:55:22.322284+00:00",
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2027-01-01T05:00:00+00:00",
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "stance_flip": false,
+   "stated_price": "No share price stated; captions say forward P/E 'below 10' (likely garbled) and ~70% gross margin expected",
+   "thesis": "Still bullish: demand outstrips supply, even 40-50% growth is a massive opportunity; $30bn OpenAI investment is only ~15% of chip bill, a 'coupon', plus equity received.",
+   "base_case": "Merchant GPUs and custom chips both stay sold out; margins around 70%, mainly memory-price driven.",
+   "bull_case": "AI progress in 2027 drives demand and capex even higher; old Hopper GPUs recontracting up to 2x original price.",
+   "bear_case": "Gross margin below ~70%, hyperscalers cutting merchant GPU orders, or 2028 capex falling 10%+; Blackwell sales to China blocked under S.6088."
+  },
+  {
+   "video_id": "S4hWWLDreE4",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "If You Own Nvidia Stock… Google Just Changed Everything for 2027",
+   "published_at": "2026-12-31T04:23:23.858159+00:00",
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2027-01-01T05:00:00+00:00",
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "stance_flip": true,
+   "stated_price": null,
+   "thesis": "Reiterated huge bull, not too worried by Google TPUs: demand exceeds supply, ~75% revenue growth guided next fiscal year, full system (GPUs, CPUs, networking) vs chips alone, and customers multi-source rather than switching away.",
+   "base_case": "Nvidia keeps selling everything it can make while customers who cannot get enough Nvidia chips also buy TPUs/Trainium; multi-sourcing is normal.",
+   "bull_case": "Massive active-GPU owners / neo-clouds win; SpaceX 10 GW build implies far more than the reported ~$250bn Nvidia spend if paying standard prices.",
+   "bear_case": "If supply/demand balances, competitive pricing emerges; AI spending slowing or data-centre funding getting harder would change the picture quickly."
+  },
+  {
+   "video_id": "t1UPHOh6tUk",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "BUY HEAVY! 10 Stocks with Strong Buy Signals",
+   "published_at": "2026-12-30T16:55:23.858159+00:00",
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2027-01-01T05:00:00+00:00",
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "stance_flip": false,
+   "stated_price": "Score 90/100; analyst average target $217 (+53%), low $130 (-8%), high $350 (+147%)",
+   "thesis": "CUDA, networking and integrated AI-factory systems create an ecosystem moat; 60% operating margin, 55% net margin and 72% ROIC after a share-price fall.",
+   "base_case": "November quarter revenue $116bn with data-centre sales +110%; fiscal Q4 guided to $130bn, fiscal-2028 growth percentage cut off in captions.",
+   "bull_case": "Each new product generation sells into the installed CUDA/system base.",
+   "bear_case": "Dependence on AI buildout, custom-chip competition, export restrictions, slower customer spending and gross-margin pressure in product transition."
+  },
+  {
    "video_id": "wNDG-AiZq8U",
    "channel": "Jose Najarro Stocks",
    "handle": "@josenajarrostocks",
@@ -626,24 +680,24 @@
    "idx": 0
   },
   {
+   "channel": "Joseph Hogue, CFA",
+   "idx": 2
+  },
+  {
    "channel": "Tom Nash",
-   "idx": 1
+   "idx": 4
   },
   {
    "channel": "Sven Carlin",
-   "idx": 5
-  },
-  {
-   "channel": "Joseph Hogue, CFA",
    "idx": 8
   },
   {
    "channel": "Asymmetric Investing",
-   "idx": 14
+   "idx": 17
   },
   {
    "channel": "Daniel Pronk",
-   "idx": 17
+   "idx": 20
   }
  ]
 }
