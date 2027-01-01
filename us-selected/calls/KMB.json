@@ -1,0 +1,30 @@
+{
+ "ticker": "KMB",
+ "slug": "KMB",
+ "calls": [
+  {
+   "video_id": "48eWDdUZMR0",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "The Market is Flashing BUY! (This Dip Won’t Last)",
+   "published_at": "2026-12-31T23:55:16.866030+00:00",
+   "analyzed_at": "2027-01-01T07:00:00+00:00",
+   "collab": false,
+   "ticker": "KMB",
+   "direction": "AVOID",
+   "flip": false,
+   "stance_flip": "AVOID first tracked for MarketBeat (no prior KMB call; no flip)",
+   "price_at_call": "No share price stated",
+   "thesis": "Guest Mark Chaikin: named among the bearish Power Gauge stocks in consumer staples, a winners-and-losers sector; no buy case made. Kimberly-Clark named bearish-rated.",
+   "base_case": "Buy 1-2% pullbacks in strong industry groups; market 'all clear' since 24 Dec, double bottom Nov/Dec, momentum and advance/decline turned up.",
+   "bull_case": "None given for this name.",
+   "bear_case": "Bearish Power Gauge rating in a winners-and-losers sector."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "MarketBeat",
+   "idx": 0
+  }
+ ]
+}
