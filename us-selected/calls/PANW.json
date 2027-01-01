@@ -3,6 +3,24 @@
  "slug": "PANW",
  "calls": [
   {
+   "video_id": "48eWDdUZMR0",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "The Market is Flashing BUY! (This Dip Won’t Last)",
+   "published_at": "2026-12-31T23:55:16.866030+00:00",
+   "analyzed_at": "2027-01-01T07:00:00+00:00",
+   "collab": false,
+   "ticker": "PANW",
+   "direction": "CONDITIONAL_BUY",
+   "flip": true,
+   "stance_flip": "BUY (2026-12-25) -> CONDITIONAL_BUY: timing caution only — at new highs/overextended, wait for pullback to 21-day average or 3-5 day pullback; 2027 cyber theme intact",
+   "price_at_call": "No share price stated",
+   "thesis": "Guest Mark Chaikin (Chaikin Analytics): cybersecurity is the 2027 software theme, names at new highs and overextended, so wait for a pullback — a gift would be a pullback to the rising 21-day average; any 3-5 day pullback with no new high for ~5 days is attractive. Daily cyber attacks drive demand. Palo Alto Networks named first among the cyber names at new highs.",
+   "base_case": "Buy 1-2% pullbacks in strong industry groups; market 'all clear' since 24 Dec, double bottom Nov/Dec, momentum and advance/decline turned up.",
+   "bull_case": "2027 the year of cybersecurity stocks; attack wave drives protection demand.",
+   "bear_case": "Overextended at highs; chasing here risks a sharp pullback."
+  },
+  {
    "video_id": "JkXFKe7utBc",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -200,20 +218,20 @@
  ],
  "byInf": [
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "MarketBeat",
    "idx": 0
   },
   {
-   "channel": "MarketBeat",
+   "channel": "Mark Roussin CPA",
    "idx": 1
   },
   {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 3
+   "idx": 4
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 8
+   "idx": 9
   }
  ]
 }
