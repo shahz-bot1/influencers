@@ -3,6 +3,24 @@
  "slug": "BRK_B",
  "calls": [
   {
+   "video_id": "48eWDdUZMR0",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "The Market is Flashing BUY! (This Dip Won’t Last)",
+   "published_at": "2026-12-31T23:55:16.866030+00:00",
+   "analyzed_at": "2027-01-01T07:00:00+00:00",
+   "collab": false,
+   "ticker": "BRK.B",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (was BUY 2026-12-05, guest Whitney Tilson; no flip)",
+   "price_at_call": "No share price stated",
+   "thesis": "Guest Mark Chaikin: financials bullish, insurance leading; strong economy, Q4 earnings ~+28% YoY expected, consumer spending holding, float spread favourable while rates stay ~5%; lower rates from H2 2027 would help further. Berkshire Hathaway named at one end of the bullish financials range ('everything from Berkshire Hathaway to the CBOE').",
+   "base_case": "Buy 1-2% pullbacks in strong industry groups; market 'all clear' since 24 Dec, double bottom Nov/Dec, momentum and advance/decline turned up.",
+   "bull_case": "Insurance/financials leading, float spread favourable.",
+   "bear_case": "No company-specific risks discussed; rating-based call."
+  },
+  {
    "video_id": "qG7er3nW3Dc",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
