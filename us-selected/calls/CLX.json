@@ -3,6 +3,24 @@
  "slug": "CLX",
  "calls": [
   {
+   "video_id": "48eWDdUZMR0",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "The Market is Flashing BUY! (This Dip Won’t Last)",
+   "published_at": "2026-12-31T23:55:16.866030+00:00",
+   "analyzed_at": "2027-01-01T07:00:00+00:00",
+   "collab": false,
+   "ticker": "CLX",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY first tracked for MarketBeat (no prior CLX call; no flip)",
+   "price_at_call": "No share price stated",
+   "thesis": "Guest Mark Chaikin: consumer staples is a strong sector price-wise but with winners and losers — only about six or seven bullish Power Gauge names; this is one of the bullish-rated examples. High P/E noted for the group leaders. Clorox named among the few bullish staples names.",
+   "base_case": "Buy 1-2% pullbacks in strong industry groups; market 'all clear' since 24 Dec, double bottom Nov/Dec, momentum and advance/decline turned up.",
+   "bull_case": "Safe-haven sector strength with a bullish rating.",
+   "bear_case": "Staples has many bearish names; stock-picking matters, sector not uniformly bullish."
+  },
+  {
    "video_id": "jFBWQkDC_1o",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -39,8 +57,12 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "MarketBeat",
    "idx": 0
+  },
+  {
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 1
   }
  ]
 }
