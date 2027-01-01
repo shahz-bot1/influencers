@@ -1,0 +1,27 @@
+{
+ "video_id": "QI-uSiVLHPA",
+ "title": "Hims & Hers Stock: Why I’m Buying the 62% Crash",
+ "creator": "Asymmetric Investing",
+ "published_at": "2026-12-30T17:55:23.858159+00:00",
+ "summary": "Travis Hoium argues Hims & Hers (HIMS) remains a buy after falling 62% in 2026 despite 30% revenue growth, trading at its lowest-ever price-to-sales multiple as a public company. He cites a roughly $3 billion market cap, almost $4 billion enterprise value and 1.3x forward price-to-sales against a $400 billion US pharmaceutical market. Q3 subscribers fell about 100,000, which he attributes mainly to churn after Australia's Eucalyptus rebrand, while average revenue per subscriber rose from $80 per month in March 2026 to $105. Management deliberately pulled back marketing as Ro and GLP-1 compounders competed aggressively; SG&A fell $18 million quarter-on-quarter while gross profit rose almost $30 million, though operating margin stayed negative. His core thesis is platform breadth beyond weight loss: Apple Health data, twice-yearly labs, peptides, Novo Nordisk and Eli Lilly weight-loss products, a daily tadalafil gummy, R&D and AI, plus operations across Europe, Canada, Japan and Australia. He expects renewed marketing and product launches to lift 2027 growth, potentially 30-50%, enabling margin and multiple expansion and, in his words, 10x potential. Risks are continued churn, fierce competition, app execution and negative earnings expected until 2028. Captions garble some names, including 'FiscalNote AI'/'Fiscal AI', 'Glemway' and 'PPC 157', and truncate the price-to-sales comparison.",
+ "calls": [
+  {
+   "video_id": "QI-uSiVLHPA",
+   "channel": "Asymmetric Investing",
+   "handle": "@asymmetricinvesting",
+   "video_title": "Hims & Hers Stock: Why I’m Buying the 62% Crash",
+   "published_at": "2026-12-30T17:55:23.858159+00:00",
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2027-01-01T05:00:00+00:00",
+   "ticker": "HIMS",
+   "direction": "BUY",
+   "stance_flip": false,
+   "stated_price": "No share price stated; down 62% in 2026, ~$3B market cap, almost $4B enterprise value, 1.3x forward price-to-sales (lowest-ever P/S as a public company)",
+   "thesis": "Reiterated BUY and continuing to build the position: a broadening healthcare platform at a record-low sales multiple, with revenue growth, margin expansion and multiple expansion possible if 2027 growth re-accelerates as management expects.",
+   "base_case": "Renewed customer-acquisition spending and new weight-loss, peptide and ED products lift 2027 revenue growth; more profitable subscribers ($105/month average revenue) improve margins.",
+   "bull_case": "Revenue grows 30-50% in 2027, the platform (labs, Apple Health data, peptides, global operations, possible all-encompassing $150/month subscription) succeeds, and the multiple re-rates toward his stated 10x potential.",
+   "bear_case": "Subscriber churn continues after the Eucalyptus rebrand, Ro and GLP-1 compounders keep acquisition costs/pricing under pressure, operating margin stays negative, app execution disappoints, and EPS stays negative until 2028 as analysts expect."
+  }
+ ]
+}
