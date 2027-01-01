@@ -3,6 +3,24 @@
  "slug": "CRWD",
  "calls": [
   {
+   "video_id": "48eWDdUZMR0",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "The Market is Flashing BUY! (This Dip Won’t Last)",
+   "published_at": "2026-12-31T23:55:16.866030+00:00",
+   "analyzed_at": "2027-01-01T07:00:00+00:00",
+   "collab": false,
+   "ticker": "CRWD",
+   "direction": "CONDITIONAL_BUY",
+   "flip": false,
+   "stance_flip": "CONDITIONAL_BUY reiterated (was CONDITIONAL_BUY 2026-12-30, guest Tom Nash; no flip) — Chaikin's condition is a pullback, Nash's was paced/heavy only >20% below 52-week high",
+   "price_at_call": "No share price stated",
+   "thesis": "Guest Mark Chaikin (Chaikin Analytics): cybersecurity is the 2027 software theme, names at new highs and overextended, so wait for a pullback — a gift would be a pullback to the rising 21-day average; any 3-5 day pullback with no new high for ~5 days is attractive. Daily cyber attacks drive demand. CrowdStrike named among cyber names at new highs; note Coinbase hack mentioned as demand example, not a CRWD thesis point.",
+   "base_case": "Buy 1-2% pullbacks in strong industry groups; market 'all clear' since 24 Dec, double bottom Nov/Dec, momentum and advance/decline turned up.",
+   "bull_case": "2027 the year of cybersecurity stocks; attack wave drives protection demand.",
+   "bear_case": "Overextended at highs and steep valuation (per 30 Dec video); chasing risks a sharp pullback."
+  },
+  {
    "video_id": "BXCykTQyVYc",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
@@ -240,19 +258,19 @@
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 1
-  },
-  {
-   "channel": "Joseph Carlson After Hours",
    "idx": 2
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Joseph Carlson After Hours",
    "idx": 3
   },
   {
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 4
+  },
+  {
    "channel": "BWB - Business With Brian",
-   "idx": 9
+   "idx": 10
   }
  ]
 }
