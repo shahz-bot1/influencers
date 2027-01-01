@@ -3,6 +3,42 @@
  "slug": "TSM",
  "calls": [
   {
+   "video_id": "_tf_tMsC9JA",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "$615 Billion Spent — Are AI Stocks in Trouble in 2027?",
+   "published_at": "2026-12-31T20:55:22.322284+00:00",
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2027-01-01T05:00:00+00:00",
+   "ticker": "TSM",
+   "direction": "BUY",
+   "stance_flip": false,
+   "stated_price": null,
+   "thesis": "Benefits from more chip competitors and tight advanced packaging; nearly 20 fabs in progress, sending teams to check US data-centre power. Bottlenecks protect the cycle.",
+   "base_case": "New TSMC capacity and hyperscaler power plants keep pace so backlog converts to revenue.",
+   "bull_case": "Every custom-chip entrant still needs TSMC/memory/packaging ecosystem.",
+   "bear_case": "Tool supply tight; power/packaging delays push cloud revenue out quarter after quarter."
+  },
+  {
+   "video_id": "S4hWWLDreE4",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "If You Own Nvidia Stock… Google Just Changed Everything for 2027",
+   "published_at": "2026-12-31T04:23:23.858159+00:00",
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2027-01-01T05:00:00+00:00",
+   "ticker": "TSM",
+   "direction": "BUY",
+   "stance_flip": false,
+   "stated_price": null,
+   "thesis": "Benefits whichever way customers go: manufactures Nvidia chips and Google TPUs and provides advanced packaging, and remains customers' top choice as supply stays outstripped by demand.",
+   "base_case": "Custom chips alongside Nvidia GPUs still route wafers/packaging through TSMC.",
+   "bull_case": null,
+   "bear_case": "A slowdown in data-centre spending would hurt TSMC."
+  },
+  {
    "video_id": "urGdfeHU9IA",
    "channel": "Jose Najarro Stocks",
    "handle": "@josenajarrostocks",
@@ -154,11 +190,11 @@
   },
   {
    "channel": "Joseph Hogue, CFA",
-   "idx": 1
+   "idx": 3
   },
   {
    "channel": "Daniel Pronk",
-   "idx": 2
+   "idx": 4
   }
  ]
 }
