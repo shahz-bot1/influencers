@@ -3,6 +3,24 @@
  "slug": "ANET",
  "calls": [
   {
+   "video_id": "t1UPHOh6tUk",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "BUY HEAVY! 10 Stocks with Strong Buy Signals",
+   "published_at": "2026-12-30T16:55:23.858159+00:00",
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2027-01-01T05:00:00+00:00",
+   "ticker": "ANET",
+   "direction": "BUY",
+   "stance_flip": true,
+   "stated_price": "Score 88/100; analyst average target $252 (+9%), low $225 (-3%), high $291 (+25%)",
+   "thesis": "High-speed Ethernet switches/routers and one EOS operating system sell AI 'picks and shovels' on open standards, with 42% operating margin, 32% ROIC and no formal long-term debt.",
+   "base_case": "2027 target $18bn sales (+38-40%), AI fabric sales doubling to $7bn, campus networking $2bn, 49% adjusted operating margin.",
+   "bull_case": "AI fabric and campus growth sustain perfect growth/profitability scores.",
+   "bear_case": "Hyperscalers could slow capex or shift networking share to Broadcom/others; price-to-sales is expensive and shares already up 80% this year."
+  },
+  {
    "video_id": "n-I_1ACpsGU",
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
