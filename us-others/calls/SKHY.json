@@ -3,6 +3,24 @@
  "slug": "SKHY",
  "calls": [
   {
+   "video_id": "S4hWWLDreE4",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "If You Own Nvidia Stock… Google Just Changed Everything for 2027",
+   "published_at": "2026-12-31T04:23:23.858159+00:00",
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2027-01-01T05:00:00+00:00",
+   "ticker": "SKHY",
+   "direction": "BUY",
+   "stance_flip": false,
+   "stated_price": null,
+   "thesis": "Memory beneficiary alongside Micron: SK Hynix said HBM demand is overwhelming, and more AI-chip buyers competing for HBM keeps supply tight and pricing in memory makers' favour.",
+   "base_case": "Tight HBM supply/pricing persists into 2027 amid bottlenecked capacity.",
+   "bull_case": null,
+   "bear_case": "A slowdown in data-centre spending would hurt memory makers."
+  },
+  {
    "video_id": "pppBVcCOu7Q",
    "channel": "Jose Najarro Stocks",
    "handle": "@josenajarrostocks",
