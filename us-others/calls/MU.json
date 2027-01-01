@@ -3,6 +3,42 @@
  "slug": "MU",
  "calls": [
   {
+   "video_id": "S4hWWLDreE4",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "If You Own Nvidia Stock… Google Just Changed Everything for 2027",
+   "published_at": "2026-12-31T04:23:23.858159+00:00",
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2027-01-01T05:00:00+00:00",
+   "ticker": "MU",
+   "direction": "BUY",
+   "stance_flip": false,
+   "stated_price": null,
+   "thesis": "Memory beneficiary: GPUs and custom chips both need HBM, Micron said in December HBM is sold out for 2027, so tight supply keeps pricing in memory makers' favour.",
+   "base_case": "More chip buyers competing for limited HBM keeps supply tight and pricing favourable.",
+   "bull_case": null,
+   "bear_case": "A slowdown in data-centre spending would hurt memory makers."
+  },
+  {
+   "video_id": "t1UPHOh6tUk",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "BUY HEAVY! 10 Stocks with Strong Buy Signals",
+   "published_at": "2026-12-30T16:55:23.858159+00:00",
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2027-01-01T05:00:00+00:00",
+   "ticker": "MU",
+   "direction": "BUY",
+   "stance_flip": false,
+   "stated_price": "Score 93/almost 94 of 100; analyst average target $1,300 (+68%), low $760 (about current price), high $3,000 (+289%)",
+   "thesis": "One of few HBM/DRAM/flash suppliers into AI shortage; HBM for the year sold out, multi-year customer agreements beyond 2030, fiscal-2026 sales $133bn versus $25bn two years earlier.",
+   "base_case": "HBM market could approach $200bn this year, with agreed prices/volumes supporting pricing power and margins.",
+   "bull_case": "Long agreements and shortage avoid past overbuild/price-collapse cycles well beyond 2030.",
+   "bear_case": "FCF conversion below industry and debt/equity slightly above industry; memory remains historically cyclical."
+  },
+  {
    "video_id": "pppBVcCOu7Q",
    "channel": "Jose Najarro Stocks",
    "handle": "@josenajarrostocks",
@@ -290,23 +326,23 @@
   },
   {
    "channel": "Joseph Hogue, CFA",
-   "idx": 2
+   "idx": 1
   },
   {
    "channel": "Brian Feroldi",
-   "idx": 3
+   "idx": 5
   },
   {
    "channel": "Tom Nash",
-   "idx": 4
+   "idx": 6
   },
   {
    "channel": "Daniel Pronk",
-   "idx": 7
+   "idx": 9
   },
   {
    "channel": "Asymmetric Investing",
-   "idx": 17
+   "idx": 19
   }
  ]
 }
