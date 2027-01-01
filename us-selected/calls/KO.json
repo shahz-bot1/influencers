@@ -3,6 +3,24 @@
  "slug": "KO",
  "calls": [
   {
+   "video_id": "48eWDdUZMR0",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "The Market is Flashing BUY! (This Dip Won’t Last)",
+   "published_at": "2026-12-31T23:55:16.866030+00:00",
+   "analyzed_at": "2027-01-01T07:00:00+00:00",
+   "collab": false,
+   "ticker": "KO",
+   "direction": "AVOID",
+   "flip": false,
+   "stance_flip": "AVOID first tracked for MarketBeat (no prior KO call; no flip)",
+   "price_at_call": "No share price stated",
+   "thesis": "Guest Mark Chaikin: named among the bearish Power Gauge stocks in consumer staples, a winners-and-losers sector; no buy case made. Coca-Cola named bearish-rated.",
+   "base_case": "Buy 1-2% pullbacks in strong industry groups; market 'all clear' since 24 Dec, double bottom Nov/Dec, momentum and advance/decline turned up.",
+   "bull_case": "None given for this name.",
+   "bear_case": "Bearish Power Gauge rating in a winners-and-losers sector."
+  },
+  {
    "video_id": "vBo53D0agvY",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -86,8 +104,12 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "MarketBeat",
    "idx": 0
+  },
+  {
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 1
   }
  ]
 }
