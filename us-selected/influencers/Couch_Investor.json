@@ -4,6 +4,22 @@
  "slug": "Couch_Investor",
  "calls": [
   {
+   "ticker": "NFLX",
+   "tickerSlug": "NFLX",
+   "direction": "BUY",
+   "date": "2027-01-01T17:59:50.852588+00:00",
+   "price": "Down 32% YTD; trailing/forward P/E ~17x, P/FCF ~20x, ~$250bn mkt cap (stated; no share price given)",
+   "video_id": "4pF0FIC6b9A"
+  },
+  {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "BUY",
+   "date": "2027-01-01T17:59:50.852588+00:00",
+   "price": "~$140 stated (down >40% from ~$243 Oct high); 14-15x earnings, >70% gross margins (stated)",
+   "video_id": "4pF0FIC6b9A"
+  },
+  {
    "ticker": "UBER",
    "tickerSlug": "UBER",
    "direction": "BUY",
