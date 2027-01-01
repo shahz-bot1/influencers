@@ -3,6 +3,24 @@
  "slug": "META",
  "calls": [
   {
+   "video_id": "aM4ftlnmoys",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "My 7 Top Ranked Stocks to Buy Right Now for 2027 | Nvidia Stock | NVDA Stock",
+   "published_at": "2027-01-01T14:45:24.020199+00:00",
+   "analyzed_at": "2027-01-01T15:00:00+00:00",
+   "collab": false,
+   "ticker": "META",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (prior BUY); no flip",
+   "price_at_call": "$965 DCF fair value, roughly 33% undervalued (stated; current price not captured in captions)",
+   "thesis": "Top-7 buy for 2027: AI lifts engagement and ad effectiveness/return on ad spend; he owns it.",
+   "base_case": "DCF fair value $965, ~33% upside.",
+   "bull_case": "AI-driven engagement and better ads offset headwinds.",
+   "bear_case": "Three years of significantly negative FCF forecast from AI spend; regulatory headwinds on user base, advertising, data collection for children/teens."
+  },
+  {
    "video_id": "A2Rii-khmWg",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -744,19 +762,19 @@
   },
   {
    "channel": "Joseph Carlson After Hours",
-   "idx": 1
-  },
-  {
-   "channel": "Couch Investor",
    "idx": 2
   },
   {
+   "channel": "Couch Investor",
+   "idx": 3
+  },
+  {
    "channel": "Mark Roussin CPA",
-   "idx": 4
+   "idx": 5
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 17
+   "idx": 18
   }
  ]
 }
