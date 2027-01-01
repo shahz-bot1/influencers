@@ -4,6 +4,78 @@
  "slug": "Jose_Najarro_Stocks",
  "calls": [
   {
+   "ticker": "AVGO",
+   "tickerSlug": "AVGO",
+   "direction": "BUY",
+   "date": "2026-12-31T20:55:22.322284+00:00",
+   "price": null,
+   "video_id": "_tf_tMsC9JA"
+  },
+  {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "BUY",
+   "date": "2026-12-31T20:55:22.322284+00:00",
+   "price": null,
+   "video_id": "_tf_tMsC9JA"
+  },
+  {
+   "ticker": "TSM",
+   "tickerSlug": "TSM",
+   "direction": "BUY",
+   "date": "2026-12-31T20:55:22.322284+00:00",
+   "price": null,
+   "video_id": "_tf_tMsC9JA"
+  },
+  {
+   "ticker": "CRWV",
+   "tickerSlug": "CRWV",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-31T20:55:22.322284+00:00",
+   "price": null,
+   "video_id": "_tf_tMsC9JA"
+  },
+  {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "BUY",
+   "date": "2026-12-31T04:23:23.858159+00:00",
+   "price": null,
+   "video_id": "S4hWWLDreE4"
+  },
+  {
+   "ticker": "AVGO",
+   "tickerSlug": "AVGO",
+   "direction": "BUY",
+   "date": "2026-12-31T04:23:23.858159+00:00",
+   "price": null,
+   "video_id": "S4hWWLDreE4"
+  },
+  {
+   "ticker": "MU",
+   "tickerSlug": "MU",
+   "direction": "BUY",
+   "date": "2026-12-31T04:23:23.858159+00:00",
+   "price": null,
+   "video_id": "S4hWWLDreE4"
+  },
+  {
+   "ticker": "SKHY",
+   "tickerSlug": "SKHY",
+   "direction": "BUY",
+   "date": "2026-12-31T04:23:23.858159+00:00",
+   "price": null,
+   "video_id": "S4hWWLDreE4"
+  },
+  {
+   "ticker": "TSM",
+   "tickerSlug": "TSM",
+   "direction": "BUY",
+   "date": "2026-12-31T04:23:23.858159+00:00",
+   "price": null,
+   "video_id": "S4hWWLDreE4"
+  },
+  {
    "ticker": "MU",
    "tickerSlug": "MU",
    "direction": "BUY",
