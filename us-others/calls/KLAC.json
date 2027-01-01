@@ -1,0 +1,30 @@
+{
+ "ticker": "KLAC",
+ "slug": "KLAC",
+ "calls": [
+  {
+   "video_id": "t1UPHOh6tUk",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "BUY HEAVY! 10 Stocks with Strong Buy Signals",
+   "published_at": "2026-12-30T16:55:23.858159+00:00",
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2027-01-01T05:00:00+00:00",
+   "ticker": "KLAC",
+   "direction": "BUY",
+   "stance_flip": true,
+   "stated_price": "Score 89/100; analyst average target $204 (+46%), low $145 (+3.9%), high target +86% (dollar figure not stated)",
+   "thesis": "Inspection/metrology equipment improves chip yields as transistors shrink and chips get larger/costlier; 41% operating margin and 44% ROIC versus 12%/27% industry averages.",
+   "base_case": "Industry equipment spending expected above $200bn in 2027; December-quarter revenue guided to $4.7bn versus about $4bn in September.",
+   "bull_case": "Smaller transistors and costlier chips make defect control more valuable.",
+   "bear_case": "High memory-component costs, slower fab construction, export restrictions, premium valuation and lower FCF conversion."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Joseph Hogue, CFA",
+   "idx": 0
+  }
+ ]
+}
