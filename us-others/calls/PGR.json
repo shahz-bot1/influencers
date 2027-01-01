@@ -3,6 +3,24 @@
  "slug": "PGR",
  "calls": [
   {
+   "video_id": "t1UPHOh6tUk",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "BUY HEAVY! 10 Stocks with Strong Buy Signals",
+   "published_at": "2026-12-30T16:55:23.858159+00:00",
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2027-01-01T05:00:00+00:00",
+   "ticker": "PGR",
+   "direction": "BUY",
+   "stance_flip": true,
+   "stated_price": "Score 90/100; analyst average target $236 (+3%), low target -15% (dollar figure missing in captions)",
+   "thesis": "Insurance growth machine with 40m+ policies, direct sales plus 40,000+ agencies, cross-sell into homeowners/other cover, and underwriting discipline (90.8 combined ratio versus 96 ceiling).",
+   "base_case": "Policies +6% year on year in November; quarterly dividend raised to $0.25 in December, expected maintained through the year.",
+   "bull_case": "Cross-selling to existing auto customers diversifies a tech-heavy portfolio without sacrificing margin.",
+   "bear_case": "Monthly net income fell (amount missing in captions), ROIC trails industry, analysts see only 3% average upside, and growth must not be bought by giving away margin."
+  },
+  {
    "video_id": "jbtxHHpX_u0",
    "channel": "Joseph Hogue, CFA",
    "handle": "@josephhogue",
