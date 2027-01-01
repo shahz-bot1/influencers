@@ -3,6 +3,24 @@
  "slug": "COIN",
  "calls": [
   {
+   "video_id": "48eWDdUZMR0",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "The Market is Flashing BUY! (This Dip Won’t Last)",
+   "published_at": "2026-12-31T23:55:16.866030+00:00",
+   "analyzed_at": "2027-01-01T07:00:00+00:00",
+   "collab": false,
+   "ticker": "COIN",
+   "direction": "AVOID",
+   "flip": true,
+   "stance_flip": "BUY (2026-09-25) -> AVOID: now a bearish Power Gauge rating, the crypto exception in financials; Coinbase hack (~$94m lost stated) mentioned",
+   "price_at_call": "No share price stated",
+   "thesis": "Guest Mark Chaikin: Coinbase is one of two crypto-linked stocks with bearish Power Gauge ratings, the exception in an otherwise bullish financial sector. Earlier in the video the Coinbase hack is cited as a cyber-demand example.",
+   "base_case": "Buy 1-2% pullbacks in strong industry groups; market 'all clear' since 24 Dec, double bottom Nov/Dec, momentum and advance/decline turned up.",
+   "bull_case": "None given for this name in this video.",
+   "bear_case": "Bearish rating; crypto linkage; hack loss ~$94m stated."
+  },
+  {
    "video_id": "qnhZxRrFN-Y",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
