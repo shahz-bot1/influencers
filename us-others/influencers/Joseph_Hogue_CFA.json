@@ -4,6 +4,86 @@
  "slug": "Joseph_Hogue_CFA",
  "calls": [
   {
+   "ticker": "BX",
+   "tickerSlug": "BX",
+   "direction": "BUY",
+   "date": "2026-12-30T16:55:23.858159+00:00",
+   "price": null,
+   "video_id": "t1UPHOh6tUk"
+  },
+  {
+   "ticker": "AVGO",
+   "tickerSlug": "AVGO",
+   "direction": "BUY",
+   "date": "2026-12-30T16:55:23.858159+00:00",
+   "price": null,
+   "video_id": "t1UPHOh6tUk"
+  },
+  {
+   "ticker": "ANET",
+   "tickerSlug": "ANET",
+   "direction": "BUY",
+   "date": "2026-12-30T16:55:23.858159+00:00",
+   "price": null,
+   "video_id": "t1UPHOh6tUk"
+  },
+  {
+   "ticker": "KLAC",
+   "tickerSlug": "KLAC",
+   "direction": "BUY",
+   "date": "2026-12-30T16:55:23.858159+00:00",
+   "price": null,
+   "video_id": "t1UPHOh6tUk"
+  },
+  {
+   "ticker": "PGR",
+   "tickerSlug": "PGR",
+   "direction": "BUY",
+   "date": "2026-12-30T16:55:23.858159+00:00",
+   "price": null,
+   "video_id": "t1UPHOh6tUk"
+  },
+  {
+   "ticker": "APH",
+   "tickerSlug": "APH",
+   "direction": "BUY",
+   "date": "2026-12-30T16:55:23.858159+00:00",
+   "price": null,
+   "video_id": "t1UPHOh6tUk"
+  },
+  {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "BUY",
+   "date": "2026-12-30T16:55:23.858159+00:00",
+   "price": null,
+   "video_id": "t1UPHOh6tUk"
+  },
+  {
+   "ticker": "LRCX",
+   "tickerSlug": "LRCX",
+   "direction": "BUY",
+   "date": "2026-12-30T16:55:23.858159+00:00",
+   "price": null,
+   "video_id": "t1UPHOh6tUk"
+  },
+  {
+   "ticker": "APP",
+   "tickerSlug": "APP",
+   "direction": "CONDITIONAL_BUY",
+   "date": "2026-12-30T16:55:23.858159+00:00",
+   "price": null,
+   "video_id": "t1UPHOh6tUk"
+  },
+  {
+   "ticker": "MU",
+   "tickerSlug": "MU",
+   "direction": "BUY",
+   "date": "2026-12-30T16:55:23.858159+00:00",
+   "price": null,
+   "video_id": "t1UPHOh6tUk"
+  },
+  {
    "ticker": "SMCI",
    "tickerSlug": "SMCI",
    "direction": "SELL",
