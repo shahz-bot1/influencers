@@ -1,0 +1,47 @@
+{
+ "video_id": "4pF0FIC6b9A",
+ "title": "2 Beaten-Down Stocks to Buy in 2027:",
+ "creator": "Couch Investor",
+ "published_at": "2027-01-01T17:59:50.852588+00:00",
+ "summary": "A Motley Fool collaboration (byline: The Motley Fool and Couch Investor) pitching two beaten-down stocks to buy in 2027. Couch Investor makes the Netflix case: down 32% year to date at about 17x earnings and 20x price-to-free-cash-flow as stated, the cheapest in a while and more profitable, with live sports (including a record Christmas NFL game and World Cup rights) and a growing ad tier offsetting slowing growth, from 14.7% trailing to roughly 9-13% expected; watch time up only about 2%, an ad target cut from $3bn to $2.7bn, and YouTube competition are the bears. NFLX is a BUY reiterated from 28 Dec. The host then pitches Nvidia after a fall of over 40% from its roughly $243 October high to about $140 stated, at 14-15x earnings with over 70% gross margins, full-stack data-centre capture rising toward $40bn per gigawatt on Vera Rubin, Groq inference racks, CUDA switching costs and guidance raised from 70% to 75% growth. Couch agrees, especially at these prices, flipping NVDA from HOLD on 20 Dec to BUY; bears named are governance and federal inquiries, China export bars on Blackwell-class chips, customer concentration and an AI capex slowdown.",
+ "calls": [
+  {
+   "video_id": "4pF0FIC6b9A",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "2 Beaten-Down Stocks to Buy in 2027:",
+   "published_at": "2027-01-01T17:59:50.852588+00:00",
+   "analyzed_at": "2027-01-01T19:00:00+00:00",
+   "collab": true,
+   "collab_byline": "The Motley Fool and Couch Investor",
+   "ticker": "NFLX",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (was BUY 2026-12-28; no flip)",
+   "price_at_call": "Down 32% YTD; trailing/forward P/E ~17x, P/FCF ~20x, ~$250bn mkt cap (stated; no share price given)",
+   "thesis": "Couch's pick: cheapest in a while and more profitable than 5-10 years ago; FCF/boring names his 2027 theme. Growth slowing (14.7% TTM to ~13%/10%/9% expected) and ad target cut $3bn to $2.7bn, but management pushing North America reacceleration, live sports (record Christmas NFL game, Women's World Cup, US Men's World Cup 2030/2034) lifts watch time/ads.",
+   "base_case": "Growth moderates but profitability/FCF and ad tier carry it; valuation reset from >50x history.",
+   "bull_case": "Content refresh (Peter Rice), ad tier high-double-digit growth + in-house ad tech in 12+ new countries 2027, live events reaccelerate viewing.",
+   "bear_case": "Growth keeps slowing, watch time +~2%, content not good enough, YouTube/short-form competition, ad delays."
+  },
+  {
+   "video_id": "4pF0FIC6b9A",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "2 Beaten-Down Stocks to Buy in 2027:",
+   "published_at": "2027-01-01T17:59:50.852588+00:00",
+   "analyzed_at": "2027-01-01T19:00:00+00:00",
+   "collab": true,
+   "collab_byline": "The Motley Fool and Couch Investor",
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "flip": true,
+   "stance_flip": "Was HOLD 2026-12-20; now BUY (host pick in collab, Couch agrees especially at these prices)",
+   "price_at_call": "~$140 stated (down >40% from ~$243 Oct high); 14-15x earnings, >70% gross margins (stated)",
+   "thesis": "Motley Fool host pick, Couch agrees: steepest large-cap tech valuation reset, business firing on all cylinders; full-stack data-centre capture rising $18bn/GW (Hopper) to $25bn (Grace Blackwell) to up to $40bn (Vera Rubin), Groq LPX inference racks, CUDA switching costs, guidance raised 70% to 75% growth.",
+   "base_case": "AI spend keeps growing; Rubin ramp + inference racks; Feb earnings, CES Jan, GTC Mar catalysts.",
+   "bull_case": "Sovereign/physical AI broadens demand; Nemotron model rumour; headline-driven selloff reverses.",
+   "bear_case": "Governance/key-person risk (Huang resignation/reinstatement, federal inquiries), customer concentration, tighter US export rules barring Blackwell to China, AI capex slowdown."
+  }
+ ]
+}
