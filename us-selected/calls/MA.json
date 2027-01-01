@@ -3,6 +3,24 @@
  "slug": "MA",
  "calls": [
   {
+   "video_id": "48eWDdUZMR0",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "The Market is Flashing BUY! (This Dip Won’t Last)",
+   "published_at": "2026-12-31T23:55:16.866030+00:00",
+   "analyzed_at": "2027-01-01T07:00:00+00:00",
+   "collab": false,
+   "ticker": "MA",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY first tracked for MarketBeat (no prior MA call; no flip)",
+   "price_at_call": "No share price stated",
+   "thesis": "Guest Mark Chaikin: financials bullish, insurance leading; strong economy, Q4 earnings ~+28% YoY expected, consumer spending holding, float spread favourable while rates stay ~5%; lower rates from H2 2027 would help further. Mastercard has a very bullish Chaikin Power Gauge rating; consumer spending benefits card companies.",
+   "base_case": "Buy 1-2% pullbacks in strong industry groups; market 'all clear' since 24 Dec, double bottom Nov/Dec, momentum and advance/decline turned up.",
+   "bull_case": "Strong economy and consumer spending; Q4 earnings ~+28% YoY expected.",
+   "bear_case": "Rates stay ~5% until H2 2027; no company-specific risks given."
+  },
+  {
    "video_id": "dpWNclFDakg",
    "channel": "Joseph Carlson After Hours",
    "handle": "@JosephCarlsonAfterHours",
@@ -120,12 +138,16 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Carlson After Hours",
+   "channel": "MarketBeat",
    "idx": 0
   },
   {
+   "channel": "Joseph Carlson After Hours",
+   "idx": 1
+  },
+  {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 3
+   "idx": 4
   }
  ]
 }
