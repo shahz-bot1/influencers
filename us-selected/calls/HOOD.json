@@ -3,6 +3,24 @@
  "slug": "HOOD",
  "calls": [
   {
+   "video_id": "48eWDdUZMR0",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "The Market is Flashing BUY! (This Dip Won’t Last)",
+   "published_at": "2026-12-31T23:55:16.866030+00:00",
+   "analyzed_at": "2027-01-01T07:00:00+00:00",
+   "collab": false,
+   "ticker": "HOOD",
+   "direction": "AVOID",
+   "flip": false,
+   "stance_flip": "AVOID first tracked for MarketBeat (no prior HOOD call; no flip)",
+   "price_at_call": "No share price stated",
+   "thesis": "Guest Mark Chaikin: Robinhood, very tied to crypto, is the other bearish Power Gauge name in financials.",
+   "base_case": "Buy 1-2% pullbacks in strong industry groups; market 'all clear' since 24 Dec, double bottom Nov/Dec, momentum and advance/decline turned up.",
+   "bull_case": "None given for this name.",
+   "bear_case": "Bearish rating; crypto linkage."
+  },
+  {
    "video_id": "dpWNclFDakg",
    "channel": "Joseph Carlson After Hours",
    "handle": "@JosephCarlsonAfterHours",
@@ -115,16 +133,20 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Carlson After Hours",
+   "channel": "MarketBeat",
    "idx": 0
   },
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Joseph Carlson After Hours",
    "idx": 1
   },
   {
+   "channel": "Mark Roussin CPA",
+   "idx": 2
+  },
+  {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 5
+   "idx": 6
   }
  ]
 }
