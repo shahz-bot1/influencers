@@ -3,6 +3,43 @@
  "slug": "NVDA",
  "calls": [
   {
+   "video_id": "4pF0FIC6b9A",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "2 Beaten-Down Stocks to Buy in 2027:",
+   "published_at": "2027-01-01T17:59:50.852588+00:00",
+   "analyzed_at": "2027-01-01T19:00:00+00:00",
+   "collab": true,
+   "collab_byline": "The Motley Fool and Couch Investor",
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "flip": true,
+   "stance_flip": "Was HOLD 2026-12-20; now BUY (host pick in collab, Couch agrees especially at these prices)",
+   "price_at_call": "~$140 stated (down >40% from ~$243 Oct high); 14-15x earnings, >70% gross margins (stated)",
+   "thesis": "Motley Fool host pick, Couch agrees: steepest large-cap tech valuation reset, business firing on all cylinders; full-stack data-centre capture rising $18bn/GW (Hopper) to $25bn (Grace Blackwell) to up to $40bn (Vera Rubin), Groq LPX inference racks, CUDA switching costs, guidance raised 70% to 75% growth.",
+   "base_case": "AI spend keeps growing; Rubin ramp + inference racks; Feb earnings, CES Jan, GTC Mar catalysts.",
+   "bull_case": "Sovereign/physical AI broadens demand; Nemotron model rumour; headline-driven selloff reverses.",
+   "bear_case": "Governance/key-person risk (Huang resignation/reinstatement, federal inquiries), customer concentration, tighter US export rules barring Blackwell to China, AI capex slowdown."
+  },
+  {
+   "video_id": "aM4ftlnmoys",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "My 7 Top Ranked Stocks to Buy Right Now for 2027 | Nvidia Stock | NVDA Stock",
+   "published_at": "2027-01-01T14:45:24.020199+00:00",
+   "analyzed_at": "2027-01-01T15:00:00+00:00",
+   "collab": false,
+   "ticker": "NVDA",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (prior BUY); no flip",
+   "price_at_call": "Over 90% upside on his DCF (stated; fair value and current price numbers not captured in captions)",
+   "thesis": "Top-7 buy for 2027: second-largest position (~10% allocation, sometimes his top position vs Netflix).",
+   "base_case": "Over 90% upside on his DCF.",
+   "bull_case": "Risk/reward worthwhile despite discount drivers.",
+   "bear_case": "Jensen Huang investigations and government restrictions discount the stock."
+  },
+  {
    "video_id": "A2Rii-khmWg",
    "channel": "Parkevtate Vosianc CFA",
    "handle": "@parkevtatevosiancfa9544",
@@ -1561,28 +1598,28 @@
  ],
  "byInf": [
   {
-   "channel": "Parkevtate Vosianc CFA",
+   "channel": "Couch Investor",
    "idx": 0
   },
   {
+   "channel": "Parkevtate Vosianc CFA",
+   "idx": 1
+  },
+  {
    "channel": "Joseph Carlson After Hours",
-   "idx": 2
+   "idx": 4
   },
   {
    "channel": "MarketBeat",
-   "idx": 3
+   "idx": 5
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 6
-  },
-  {
-   "channel": "Couch Investor",
-   "idx": 7
+   "idx": 8
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 30
+   "idx": 32
   }
  ]
 }
