@@ -3,6 +3,24 @@
  "slug": "AVGO",
  "calls": [
   {
+   "video_id": "aM4ftlnmoys",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "My 7 Top Ranked Stocks to Buy Right Now for 2027 | Nvidia Stock | NVDA Stock",
+   "published_at": "2027-01-01T14:45:24.020199+00:00",
+   "analyzed_at": "2027-01-01T15:00:00+00:00",
+   "collab": false,
+   "ticker": "AVGO",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (prior BUY); no flip",
+   "price_at_call": "Under $400 current vs $538 DCF fair value, roughly 35% undervalued (stated)",
+   "thesis": "Top-7 buy for 2027: gaining share in custom ASIC chips for hyperscalers/LLM firms (OpenAI, Anthropic); FCF forecast $20bn (2024) to $212bn (2030); he owns it and wants to add more.",
+   "base_case": "DCF fair value $538 vs under $400 price.",
+   "bull_case": "Customer count and orders per customer both rising.",
+   "bear_case": "Big customers incl. Alphabet may bring custom-chip design in-house."
+  },
+  {
    "video_id": "QqE5mhzjlZQ",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -730,28 +748,28 @@
  ],
  "byInf": [
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
+   "channel": "Mark Roussin CPA",
+   "idx": 1
+  },
+  {
    "channel": "Joseph Carlson After Hours",
-   "idx": 2
+   "idx": 3
   },
   {
    "channel": "Couch Investor",
-   "idx": 4
-  },
-  {
-   "channel": "Parkevtate Vosianc CFA",
-   "idx": 6
+   "idx": 5
   },
   {
    "channel": "MarketBeat",
-   "idx": 14
+   "idx": 15
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 15
+   "idx": 16
   }
  ]
 }
