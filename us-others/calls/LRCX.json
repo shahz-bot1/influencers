@@ -1,0 +1,30 @@
+{
+ "ticker": "LRCX",
+ "slug": "LRCX",
+ "calls": [
+  {
+   "video_id": "t1UPHOh6tUk",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "BUY HEAVY! 10 Stocks with Strong Buy Signals",
+   "published_at": "2026-12-30T16:55:23.858159+00:00",
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2027-01-01T05:00:00+00:00",
+   "ticker": "LRCX",
+   "direction": "BUY",
+   "stance_flip": true,
+   "stated_price": "Score 91/100; analyst average target $329 (+83%, highest on list), low $215 (+20%), high $435",
+   "thesis": "Deposition, etch and clean wafer equipment benefits as chips need more process steps; winning in advanced logic, DRAM and advanced packaging for HBM, with 62% ROIC.",
+   "base_case": "Calendar-2027 wafer-fab equipment spending estimated above $200bn versus mid-$150bn range in 2026, led by DRAM/memory shortage.",
+   "bull_case": "Chip complexity keeps adding Lam process steps and applications.",
+   "bear_case": "Chipmakers may postpone fab investment; supply constraints, export restrictions and cyclical valuation risk."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Joseph Hogue, CFA",
+   "idx": 0
+  }
+ ]
+}
