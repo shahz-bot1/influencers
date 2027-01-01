@@ -3,6 +3,24 @@
  "slug": "SPY",
  "calls": [
   {
+   "video_id": "48eWDdUZMR0",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "The Market is Flashing BUY! (This Dip Won’t Last)",
+   "published_at": "2026-12-31T23:55:16.866030+00:00",
+   "analyzed_at": "2027-01-01T07:00:00+00:00",
+   "collab": false,
+   "ticker": "SPY",
+   "direction": "CONDITIONAL_BUY",
+   "flip": false,
+   "stance_flip": "CONDITIONAL_BUY first tracked for MarketBeat (no prior SPY call; no flip)",
+   "price_at_call": "No share price stated",
+   "thesis": "Guest Mark Chaikin: market has signalled 'all clear' since 24 Dec — double bottom (Nov low tested Dec, no new low), momentum did not make new lows, 8% rally flipped advance/decline oversold to overbought. Told subscribers to buy dips; buy pullbacks of 1-2% in the S&P 500, in stocks in strong industry groups, not the whole market blindly.",
+   "base_case": "Buy 1-2% pullbacks in strong industry groups; market 'all clear' since 24 Dec, double bottom Nov/Dec, momentum and advance/decline turned up.",
+   "bull_case": "Midterm-year seasonality: strongest sweet spot from midterm low to mid-July/August of following year; Q4 earnings ~+28% YoY expected stated.",
+   "bear_case": "Choppy holiday tape, Cuba missile-strike headlines, ~1% pullback from highs at recording; rates stay ~5% area until H2 2027 easing."
+  },
+  {
    "video_id": "TzOK-m0PiEs",
    "channel": "Mark Roussin CPA",
    "handle": "@markroussincpa",
@@ -23,8 +41,12 @@
  ],
  "byInf": [
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "MarketBeat",
    "idx": 0
+  },
+  {
+   "channel": "Mark Roussin CPA",
+   "idx": 1
   }
  ]
 }
