@@ -1,0 +1,30 @@
+{
+ "ticker": "BX",
+ "slug": "BX",
+ "calls": [
+  {
+   "video_id": "t1UPHOh6tUk",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "BUY HEAVY! 10 Stocks with Strong Buy Signals",
+   "published_at": "2026-12-30T16:55:23.858159+00:00",
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2027-01-01T05:00:00+00:00",
+   "ticker": "BX",
+   "direction": "BUY",
+   "stance_flip": false,
+   "stated_price": "Score 86/100; analyst average target $139 (+22% upside), low $118 (+4%)",
+   "thesis": "World's largest alternative asset manager; nearly $1tn fee-earning assets, almost half perpetual capital, and $229bn+ dry powder for private equity, credit, property, energy infrastructure and data centres.",
+   "base_case": "Double-digit base-fee growth forecast for 2027 as new funds start generating fees, plus private-credit expansion.",
+   "bull_case": "Deploying $229bn+ into energy infrastructure/data centres accelerates management fees.",
+   "bear_case": "Price-to-sales valuation weaker than industry, though P/E versus industry and own history is attractive."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Joseph Hogue, CFA",
+   "idx": 0
+  }
+ ]
+}
