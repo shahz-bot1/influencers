@@ -3,6 +3,24 @@
  "slug": "UBER",
  "calls": [
   {
+   "video_id": "aM4ftlnmoys",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "My 7 Top Ranked Stocks to Buy Right Now for 2027 | Nvidia Stock | NVDA Stock",
+   "published_at": "2027-01-01T14:45:24.020199+00:00",
+   "analyzed_at": "2027-01-01T15:00:00+00:00",
+   "collab": false,
+   "ticker": "UBER",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (prior BUY); no flip",
+   "price_at_call": "$59 current vs $96 DCF fair value, over 60% upside (stated)",
+   "thesis": "Top-7 buy for 2027: he owns it and wants to add more; Uber can incorporate driverless tech itself (fleet deals, tests in 2026, expansion 2027, 2,000+ driverless cars forecast by 2028).",
+   "base_case": "DCF fair value $96 vs $59 price.",
+   "bull_case": "Own driverless fleet scales from 2027-28.",
+   "bear_case": "Driverless competition, notably Tesla marketing/leadership (supervised FSD ~$100/mo, nearly 2m subscribers, billions in revenue/profit)."
+  },
+  {
    "video_id": "X20S24GfbQk",
    "channel": "Couch Investor",
    "handle": "@CouchInvestor",
@@ -390,24 +408,24 @@
  ],
  "byInf": [
   {
-   "channel": "Couch Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 0
   },
   {
-   "channel": "Joseph Carlson After Hours",
+   "channel": "Couch Investor",
    "idx": 1
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
-   "idx": 4
+   "channel": "Joseph Carlson After Hours",
+   "idx": 2
   },
   {
    "channel": "MarketBeat",
-   "idx": 10
+   "idx": 11
   },
   {
    "channel": "Mark Roussin CPA",
-   "idx": 19
+   "idx": 20
   }
  ]
 }
