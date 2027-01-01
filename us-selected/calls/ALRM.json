@@ -1,0 +1,30 @@
+{
+ "ticker": "ALRM",
+ "slug": "ALRM",
+ "calls": [
+  {
+   "video_id": "48eWDdUZMR0",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "The Market is Flashing BUY! (This Dip Won’t Last)",
+   "published_at": "2026-12-31T23:55:16.866030+00:00",
+   "analyzed_at": "2027-01-01T07:00:00+00:00",
+   "collab": false,
+   "ticker": "ALRM",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY first tracked for MarketBeat (no prior ALRM call; no flip)",
+   "price_at_call": "No share price stated",
+   "thesis": "Guest Mark Chaikin: software bullish (about 30 bullish Power Gauge names, no bearish); buy dips in strong groups rather than chase highs. Alarm.com named as a bullish Power Gauge software name outside cybersecurity, a home-protection service.",
+   "base_case": "Buy 1-2% pullbacks in strong industry groups; market 'all clear' since 24 Dec, double bottom Nov/Dec, momentum and advance/decline turned up.",
+   "bull_case": "Software uniformly bullish, no bearish names in group.",
+   "bear_case": "No company-specific risks discussed; rating-based call only."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "MarketBeat",
+   "idx": 0
+  }
+ ]
+}
