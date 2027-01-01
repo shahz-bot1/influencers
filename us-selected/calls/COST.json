@@ -3,6 +3,24 @@
  "slug": "COST",
  "calls": [
   {
+   "video_id": "48eWDdUZMR0",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "The Market is Flashing BUY! (This Dip Won’t Last)",
+   "published_at": "2026-12-31T23:55:16.866030+00:00",
+   "analyzed_at": "2027-01-01T07:00:00+00:00",
+   "collab": false,
+   "ticker": "COST",
+   "direction": "BUY",
+   "flip": true,
+   "stance_flip": "UNCERTAIN (2026-12-15, Chaikin: 40-45x earnings 'nosebleed multiples', no explicit call) -> BUY: now named among the few bullish Power Gauge staples names; parking lots mobbed, high P/E still noted",
+   "price_at_call": "No share price stated",
+   "thesis": "Guest Mark Chaikin: consumer staples is a strong sector price-wise but with winners and losers — only about six or seven bullish Power Gauge names; this is one of the bullish-rated examples. High P/E noted for the group leaders. Costco named bullish-rated; host and guest both note mobbed parking lots / strong holiday spending.",
+   "base_case": "Buy 1-2% pullbacks in strong industry groups; market 'all clear' since 24 Dec, double bottom Nov/Dec, momentum and advance/decline turned up.",
+   "bull_case": "Consumer spending at high-to-mid end holding up.",
+   "bear_case": "High P/E noted in this video; prior valuation warning not withdrawn explicitly."
+  },
+  {
    "video_id": "dpWNclFDakg",
    "channel": "Joseph Carlson After Hours",
    "handle": "@JosephCarlsonAfterHours",
@@ -195,20 +213,24 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Carlson After Hours",
+   "channel": "MarketBeat",
    "idx": 0
   },
   {
-   "channel": "Mark Roussin CPA",
+   "channel": "Joseph Carlson After Hours",
    "idx": 1
   },
   {
+   "channel": "Mark Roussin CPA",
+   "idx": 2
+  },
+  {
    "channel": "Parkevtate Vosianc CFA",
-   "idx": 3
+   "idx": 4
   },
   {
    "channel": "BWB - Business With Brian",
-   "idx": 9
+   "idx": 10
   }
  ]
 }
