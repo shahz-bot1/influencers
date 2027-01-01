@@ -1,0 +1,30 @@
+{
+ "ticker": "APH",
+ "slug": "APH",
+ "calls": [
+  {
+   "video_id": "t1UPHOh6tUk",
+   "channel": "Joseph Hogue, CFA",
+   "handle": "@josephhogue",
+   "video_title": "BUY HEAVY! 10 Stocks with Strong Buy Signals",
+   "published_at": "2026-12-30T16:55:23.858159+00:00",
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2027-01-01T05:00:00+00:00",
+   "ticker": "APH",
+   "direction": "BUY",
+   "stance_flip": false,
+   "stated_price": "Score 90/100; analyst average target $105 (+35%), low $90 (+15%), high $115 (+47%)",
+   "thesis": "Specialised connectors, high-speed cables and sensors are designed into customer equipment, creating switching costs; data communications is 43% of sales, with auto/industrial/aerospace/defence diversification.",
+   "base_case": "AI servers/racks need its interconnect content while non-AI end markets cushion an AI falloff.",
+   "bull_case": "Breadth of technology and engineering relationships deepen design-in moat.",
+   "bear_case": "Debt raised for acquisitions lifts debt/equity; price-to-sales above industry average."
+  }
+ ],
+ "byInf": [
+  {
+   "channel": "Joseph Hogue, CFA",
+   "idx": 0
+  }
+ ]
+}
