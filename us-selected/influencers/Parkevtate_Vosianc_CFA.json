@@ -4,6 +4,62 @@
  "slug": "Parkevtate_Vosianc_CFA",
  "calls": [
   {
+   "ticker": "GOOGL",
+   "tickerSlug": "GOOGL",
+   "direction": "BUY",
+   "date": "2027-01-01T14:45:24.020199+00:00",
+   "price": "$286 current vs over $413 DCF fair value, at least 40% undervalued (stated)",
+   "video_id": "aM4ftlnmoys"
+  },
+  {
+   "ticker": "META",
+   "tickerSlug": "META",
+   "direction": "BUY",
+   "date": "2027-01-01T14:45:24.020199+00:00",
+   "price": "$965 DCF fair value, roughly 33% undervalued (stated; current price not captured in captions)",
+   "video_id": "aM4ftlnmoys"
+  },
+  {
+   "ticker": "AVGO",
+   "tickerSlug": "AVGO",
+   "direction": "BUY",
+   "date": "2027-01-01T14:45:24.020199+00:00",
+   "price": "Under $400 current vs $538 DCF fair value, roughly 35% undervalued (stated)",
+   "video_id": "aM4ftlnmoys"
+  },
+  {
+   "ticker": "NFLX",
+   "tickerSlug": "NFLX",
+   "direction": "BUY",
+   "date": "2027-01-01T14:45:24.020199+00:00",
+   "price": "A little over $63 current, roughly 70% upside (stated; DCF fair value number not captured in captions)",
+   "video_id": "aM4ftlnmoys"
+  },
+  {
+   "ticker": "NVDA",
+   "tickerSlug": "NVDA",
+   "direction": "BUY",
+   "date": "2027-01-01T14:45:24.020199+00:00",
+   "price": "Over 90% upside on his DCF (stated; fair value and current price numbers not captured in captions)",
+   "video_id": "aM4ftlnmoys"
+  },
+  {
+   "ticker": "TSM",
+   "tickerSlug": "TSM",
+   "direction": "BUY",
+   "date": "2027-01-01T14:45:24.020199+00:00",
+   "price": "$343 current vs $570 DCF fair value, over 66% upside (stated)",
+   "video_id": "aM4ftlnmoys"
+  },
+  {
+   "ticker": "UBER",
+   "tickerSlug": "UBER",
+   "direction": "BUY",
+   "date": "2027-01-01T14:45:24.020199+00:00",
+   "price": "$59 current vs $96 DCF fair value, over 60% upside (stated)",
+   "video_id": "aM4ftlnmoys"
+  },
+  {
    "ticker": "TGT",
    "tickerSlug": "TGT",
    "direction": "HOLD",
