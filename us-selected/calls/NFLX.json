@@ -3,6 +3,43 @@
  "slug": "NFLX",
  "calls": [
   {
+   "video_id": "4pF0FIC6b9A",
+   "channel": "Couch Investor",
+   "handle": "@CouchInvestor",
+   "video_title": "2 Beaten-Down Stocks to Buy in 2027:",
+   "published_at": "2027-01-01T17:59:50.852588+00:00",
+   "analyzed_at": "2027-01-01T19:00:00+00:00",
+   "collab": true,
+   "collab_byline": "The Motley Fool and Couch Investor",
+   "ticker": "NFLX",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (was BUY 2026-12-28; no flip)",
+   "price_at_call": "Down 32% YTD; trailing/forward P/E ~17x, P/FCF ~20x, ~$250bn mkt cap (stated; no share price given)",
+   "thesis": "Couch's pick: cheapest in a while and more profitable than 5-10 years ago; FCF/boring names his 2027 theme. Growth slowing (14.7% TTM to ~13%/10%/9% expected) and ad target cut $3bn to $2.7bn, but management pushing North America reacceleration, live sports (record Christmas NFL game, Women's World Cup, US Men's World Cup 2030/2034) lifts watch time/ads.",
+   "base_case": "Growth moderates but profitability/FCF and ad tier carry it; valuation reset from >50x history.",
+   "bull_case": "Content refresh (Peter Rice), ad tier high-double-digit growth + in-house ad tech in 12+ new countries 2027, live events reaccelerate viewing.",
+   "bear_case": "Growth keeps slowing, watch time +~2%, content not good enough, YouTube/short-form competition, ad delays."
+  },
+  {
+   "video_id": "aM4ftlnmoys",
+   "channel": "Parkevtate Vosianc CFA",
+   "handle": "@parkevtatevosiancfa9544",
+   "video_title": "My 7 Top Ranked Stocks to Buy Right Now for 2027 | Nvidia Stock | NVDA Stock",
+   "published_at": "2027-01-01T14:45:24.020199+00:00",
+   "analyzed_at": "2027-01-01T15:00:00+00:00",
+   "collab": false,
+   "ticker": "NFLX",
+   "direction": "BUY",
+   "flip": false,
+   "stance_flip": "BUY reiterated (prior BUY); no flip",
+   "price_at_call": "A little over $63 current, roughly 70% upside (stated; DCF fair value number not captured in captions)",
+   "thesis": "Top-7 buy for 2027: streaming pioneer at a big discount; his largest portfolio position (~10% allocation).",
+   "base_case": "Roughly 70% upside on his DCF.",
+   "bull_case": "Growth re-invigoration would close the discount.",
+   "bear_case": "Engagement slowing to low single digits; short-form video (TikTok/Reels/Shorts) eats viewership; very negative sentiment."
+  },
+  {
    "video_id": "dpWNclFDakg",
    "channel": "Joseph Carlson After Hours",
    "handle": "@JosephCarlsonAfterHours",
@@ -598,24 +635,24 @@
  ],
  "byInf": [
   {
-   "channel": "Joseph Carlson After Hours",
+   "channel": "Couch Investor",
    "idx": 0
   },
   {
-   "channel": "Couch Investor",
+   "channel": "Parkevtate Vosianc CFA",
    "idx": 1
   },
   {
-   "channel": "Parkevtate Vosianc CFA",
-   "idx": 4
+   "channel": "Joseph Carlson After Hours",
+   "idx": 2
   },
   {
    "channel": "The German Value Investor",
-   "idx": 7
+   "idx": 9
   },
   {
    "channel": "MarketBeat",
-   "idx": 8
+   "idx": 10
   }
  ]
 }
