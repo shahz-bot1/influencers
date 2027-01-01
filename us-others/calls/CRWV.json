@@ -3,6 +3,24 @@
  "slug": "CRWV",
  "calls": [
   {
+   "video_id": "_tf_tMsC9JA",
+   "channel": "Jose Najarro Stocks",
+   "handle": "@josenajarrostocks",
+   "video_title": "$615 Billion Spent — Are AI Stocks in Trouble in 2027?",
+   "published_at": "2026-12-31T20:55:22.322284+00:00",
+   "price_at_call": null,
+   "price": null,
+   "analyzed_at": "2027-01-01T05:00:00+00:00",
+   "ticker": "CRWV",
+   "direction": "CONDITIONAL_BUY",
+   "stance_flip": true,
+   "stated_price": null,
+   "thesis": "Neo-cloud/GPU-fleet owners singled out: 'very bullish' on players with lots of compute, 'CoreWeave, I'm taking a closer look at you'; paid-off GPUs keep earning cash. Framed as closer look, not an outright buy.",
+   "base_case": "Massive active GPU fleets get paid handsomely; older GPUs stay fully utilised as token prices fall.",
+   "bull_case": "2027 AI breakthrough lifts demand and rental rates further (B300 rates up, Hopper recontracting up to 2x).",
+   "bear_case": "2028 capex digestion/slowdown of 10%+; power and supply bottlenecks cap revenue conversion."
+  },
+  {
    "video_id": "y3QxiBUS-oY",
    "channel": "Daniel Pronk",
    "handle": "@danielpronk",
@@ -171,20 +189,20 @@
  ],
  "byInf": [
   {
-   "channel": "Daniel Pronk",
+   "channel": "Jose Najarro Stocks",
    "idx": 0
   },
   {
-   "channel": "Jose Najarro Stocks",
+   "channel": "Daniel Pronk",
    "idx": 1
   },
   {
    "channel": "Asymmetric Investing",
-   "idx": 6
+   "idx": 7
   },
   {
    "channel": "Joseph Hogue, CFA",
-   "idx": 13
+   "idx": 14
   }
  ]
 }
