@@ -3,6 +3,24 @@
  "slug": "MRNA",
  "calls": [
   {
+   "video_id": "48eWDdUZMR0",
+   "channel": "MarketBeat",
+   "handle": "@marketbeatmedia",
+   "video_title": "The Market is Flashing BUY! (This Dip Won’t Last)",
+   "published_at": "2026-12-31T23:55:16.866030+00:00",
+   "analyzed_at": "2027-01-01T07:00:00+00:00",
+   "collab": false,
+   "ticker": "MRNA",
+   "direction": "BUY",
+   "flip": true,
+   "stance_flip": "CONDITIONAL_BUY (2026-10-09, Kaplan: wait until after earnings) -> BUY: Chaikin names Moderna in the bullish healthcare spectrum and as a vaccine maker with policy tailwinds (anti-vaccine health secretary not there in two years, maybe six months)",
+   "price_at_call": "No share price stated",
+   "thesis": "Guest Mark Chaikin: healthcare bullish across the board (26 bullish Power Gauge names, no bearish, in XLV) — defensive plus growth, AI cuts costs, Washington change and possible Medicaid/ACA rollback reversal are tailwinds; names have front-run the election change but more to come. Moderna named as vaccine manufacturer in bullish spectrum; cancer-vaccine trial success with Merck mentioned by host.",
+   "base_case": "Buy 1-2% pullbacks in strong industry groups; market 'all clear' since 24 Dec, double bottom Nov/Dec, momentum and advance/decline turned up.",
+   "bull_case": "Policy change very bullish for vaccine makers; AI in healthcare.",
+   "bear_case": "Policy timing uncertain; names front-ran the change."
+  },
+  {
    "video_id": "8O85npme9ow",
    "channel": "MarketBeat",
    "handle": "@marketbeatmedia",
