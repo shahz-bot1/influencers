@@ -4,6 +4,14 @@
  "slug": "Asymmetric_Investing",
  "calls": [
   {
+   "ticker": "HIMS",
+   "tickerSlug": "HIMS",
+   "direction": "BUY",
+   "date": "2026-12-30T17:55:23.858159+00:00",
+   "price": null,
+   "video_id": "QI-uSiVLHPA"
+  },
+  {
    "ticker": "DIS",
    "tickerSlug": "DIS",
    "direction": "BUY",
